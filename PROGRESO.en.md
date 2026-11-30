@@ -237,6 +237,11 @@ New packages reach installed copies as data updates, without waiting for an app 
   Canaanite cities, Cyprus and the Gulf; the Cyclades, Minoan Crete and Mycenaean Greece. The Hittite 13th century
   follows Bryce's chronology, consistent with Muwatalli II until 1272; epic and biblical accounts are
   given as tradition.
+- **The Bronze Age in Europe, the steppe, Iran and the Indus**: three archaeology packages, from 3400 BC to the
+  transition to the Iron Age: late megalithism, the Bell Beaker phenomenon, El Argar, the nuraghi and the terramare;
+  Únětice, the Nordic Bronze Age, the Tollense, Yamnaya, Sintashta and Andronovo; Elam with its series of kings,
+  Jiroft, Bactria-Margiana and the Indus civilization down to early Vedic India. Dates are calibrated radiocarbon, and
+  languages and migrations are told with what ancient DNA shows and, attributed, who reads it how.
 - **What's uncertain looks different**: for someone with no known years, the narrowest span the sources allow is
   given ("at some point between 2200 and 2150 BC"), without sharing out years among the kings of a list; what only
   tradition knows says so, and an event told only by later texts is marked as weakly sourced. Each case carries a seal

@@ -237,6 +237,11 @@ trae cada uno está en [la enciclopedia](docs/es/enciclopedia.md#qué-hay-hoy).
   c. 1200: los reinos hititas con toda su serie de reyes, Mitani y el Cáucaso; Ebla, Ugarit, las ciudades cananeas,
   Chipre y el Golfo; las Cícladas, la Creta minoica y la Grecia micénica. El siglo XIII hitita sigue la cronología de
   Bryce, coherente con Muwatalli II hasta 1272; la épica y lo bíblico van como tradición.
+- **La Edad del Bronce en Europa, la estepa, Irán y el Indo**: tres paquetes de arqueología, del 3400 a. C. al paso a
+  la Edad del Hierro: el megalitismo tardío, el campaniforme, El Argar, los nuragas y las terramaras; Únětice, el
+  Bronce nórdico, el Tollense, Yamna, Sintashta y Andronovo; Elam con sus series de reyes, Jiroft, Bactria-Margiana y
+  la civilización del Indo hasta la India védica temprana. Las fechas son de radiocarbono calibrado, y las lenguas y
+  migraciones se cuentan con lo que muestra el ADN antiguo y, atribuido, quién lo interpreta cómo.
 - **Lo incierto se ve distinto**: de quien no tiene años conocidos se da el tramo más estrecho que permiten las
   fuentes («en algún punto entre 2200 y 2150 a. C.»), sin repartir años entre los reyes de una lista; lo que conoce
   solo la tradición lo dice, y un hecho que cuentan solo textos posteriores va como de fuente débil. Cada caso lleva un
