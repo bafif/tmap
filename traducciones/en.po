@@ -1165,7 +1165,7 @@ msgstr "~%s inhabitants"
 msgid "(entre %s y %s)"
 msgstr "(between %s and %s)"
 
-#: scripts/interfaz/grafico_serie.gd scripts/principal.gd
+#: scripts/interfaz/grafico_serie.gd scripts/interfaz/panel_info.gd scripts/principal.gd
 msgid "Fuente: %s"
 msgstr "Source: %s"
 
@@ -1986,6 +1986,18 @@ msgstr "Go to %s, its largest extent"
 #: scripts/interfaz/panel_info.gd
 msgid "Fronteras de Cliopatria (Seshat). %s"
 msgstr "Borders from Cliopatria (Seshat). %s"
+
+#: scripts/interfaz/panel_info.gd
+msgid "Fronteras propias de TellMAP, revisadas a mano."
+msgstr "TellMAP's own borders, reviewed by hand."
+
+#: scripts/interfaz/panel_info.gd
+msgid "Fronteras de Cliopatria (Seshat) y, en las etapas de abajo, propias de TellMAP."
+msgstr "Borders from Cliopatria (Seshat) and, in the stages below, TellMAP's own."
+
+#: scripts/interfaz/panel_info.gd
+msgid "Etapas del contorno"
+msgstr "Stages of the outline"
 
 #: scripts/interfaz/panel_info.gd
 msgid "Lugares de su territorio"

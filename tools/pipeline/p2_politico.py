@@ -10,7 +10,12 @@
    (año, unidad, dueño anterior, dueño nuevo) más fotos completas cada tanto para saltar rápido.
 5. Calcula la ubicación de las etiquetas (centro, eje, curvatura) de cada registro y asigna colores.
 
-Salida en `data/mapa/`: `unidades.bin` (RG8 crudo comprimido con zlib), `politico.json` y `politico.bin` (zlib).
+A los registros de Cliopatria se suman los de las entidades propias (`data/mapa/entidades_propias.json`, ver
+`entidades_propias.py`): donde se pisan con Cliopatria gana la propia, y la etiqueta de la entidad de Cliopatria se
+calcula sobre lo que le queda.
+
+Salida en `data/mapa/` (o en la carpeta que se pase con `--salida`): `unidades.bin` (RG8 crudo comprimido con zlib),
+`politico.json` y `politico.bin` (zlib).
 """
 
 from __future__ import annotations
@@ -22,13 +27,18 @@ import re
 import sys
 import time
 import zlib
+from pathlib import Path
 
 import numpy as np
 from PIL import Image, ImageFilter
 
+import entidades_propias
 from comun import ALTO, ANCHO, CACHE, SALIDA, anillo_a_px, area_px, guardar_json, poligonos_geojson, rasterizar_anillos
 
 RNG = np.random.default_rng(20261106)
+# Las etiquetas recortadas por entidades propias usan su propio generador: así no corren la secuencia de RNG, y las
+# celdas del resto del mapa salen iguales con o sin entidades propias.
+RNG_ETIQUETAS = np.random.default_rng(20261204)
 MULT = np.uint64(1099511628211)
 PASO_SEMILLA = 6
 CELDA_MIN = 11.0  # px (~50 km en el ecuador)
@@ -71,8 +81,14 @@ def leer_registros():
                 "miembro_de": p.get("MemberOf") or "",
                 "area": float(p.get("Area") or 0.0),
                 "polis": polis,
+                "propia": False,
             }
         )
+    datos = entidades_propias.cargar()
+    errores, _ = entidades_propias.validar(datos)
+    if errores:
+        sys.exit("entidades_propias.json tiene errores: corré python3 entidades_propias.py")
+    registros += entidades_propias.registros(datos, anillo_a_px)
     # Orden estable: por año y nombre. La firma depende del orden, así que tiene que ser reproducible.
     registros.sort(key=lambda r: (r["desde"], r["nombre"], r["hasta"]))
     return registros
@@ -83,18 +99,50 @@ def mascara_registro(reg):
     return rasterizar_anillos(anillos)
 
 
-def etiqueta_de(reg):
-    """Geometría de la etiqueta del registro, calculada sobre su polígono más grande."""
+def mayor_componente(m: np.ndarray) -> np.ndarray:
+    """La parte conexa (4 vecinos) más grande de una máscara."""
+    if not m.any():
+        return m
+    alto, ancho = m.shape
+    lab = np.where(m, np.arange(m.size, dtype=np.int64).reshape(m.shape), m.size)
+    while True:
+        previo = lab
+        lab = lab.copy()
+        lab[1:] = np.minimum(lab[1:], previo[:-1])
+        lab[:-1] = np.minimum(lab[:-1], previo[1:])
+        lab[:, 1:] = np.minimum(lab[:, 1:], previo[:, :-1])
+        lab[:, :-1] = np.minimum(lab[:, :-1], previo[:, 1:])
+        lab[~m] = m.size
+        if np.array_equal(lab, previo):
+            break
+    ids, cuenta = np.unique(lab[m], return_counts=True)
+    return lab == ids[np.argmax(cuenta)]
+
+
+def etiqueta_de(reg, quitar=(), rng=RNG):
+    """Geometría de la etiqueta del registro, calculada sobre su polígono más grande.
+
+    `quitar`: máscaras (x0, y0, m) de las entidades propias que le ganan en esos años; la etiqueta va sobre la parte
+    conexa más grande de lo que queda.
+    """
     mayor = max(reg["polis"], key=lambda poli: area_px(poli[0]))
     r = rasterizar_anillos(mayor)
     if r is None:
         return None
     x0, y0, m = r
+    if quitar:
+        m = m.copy()
+        for qx, qy, qm in quitar:
+            ax, ay = max(x0, qx), max(y0, qy)
+            bx, by = min(x0 + m.shape[1], qx + qm.shape[1]), min(y0 + m.shape[0], qy + qm.shape[0])
+            if bx > ax and by > ay:
+                m[ay - y0 : by - y0, ax - x0 : bx - x0] &= ~qm[ay - qy : by - qy, ax - qx : bx - qx]
+        m = mayor_componente(m)
     ys, xs = np.nonzero(m)
     if len(xs) < 40:
         return None
     if len(xs) > 30000:
-        sel = RNG.choice(len(xs), 30000, replace=False)
+        sel = rng.choice(len(xs), 30000, replace=False)
         xs, ys = xs[sel], ys[sel]
     pts = np.stack([xs + x0 + 0.5, ys + y0 + 0.5], axis=1).astype(np.float64)
     media = pts.mean(axis=0)
@@ -131,6 +179,61 @@ def etiqueta_de(reg):
     c2 = float(a * centro_u * centro_u + b * centro_u + cc)
     return [round(float(cx), 1), round(float(cy), 1), round(math.degrees(ang), 2), round(largo, 1),
             round(a2, 6), round(b2, 4), round(c2, 2), round(max(grosor, 4.0), 1)]
+
+
+def cajas_se_tocan(a, b) -> bool:
+    return a is not None and b is not None and a[0] < b[0] + b[2] and b[0] < a[0] + a[2] and a[1] < b[1] + b[3] and b[1] < a[1] + a[3]
+
+
+def etiquetas_recortadas(registros, etiquetas_reg):
+    """Etiquetas de los registros que alguna entidad propia pisa: una por tramo de años con las mismas propias encima.
+
+    A un registro de Cliopatria lo pisan las propias; a una propia, las propias más chicas. Devuelve, por registro,
+    la lista de (desde, hasta, etiqueta).
+    """
+    propias = [r for r in registros if r["propia"]]
+    mascaras = {}
+    out = []
+    for reg, base in zip(registros, etiquetas_reg):
+        encima = [
+            s
+            for s in propias
+            if s is not reg
+            and s["desde"] <= reg["hasta"]
+            and s["hasta"] >= reg["desde"]
+            and (not reg["propia"] or s["area"] < reg["area"])
+            and cajas_se_tocan(s["caja"], reg["caja"])
+        ]
+        if not encima:
+            out.append([(reg["desde"], reg["hasta"], base)])
+            continue
+        cortes = sorted(
+            {reg["desde"], reg["hasta"] + 1}
+            | {s["desde"] for s in encima if s["desde"] > reg["desde"]}
+            | {s["hasta"] + 1 for s in encima if s["hasta"] < reg["hasta"]}
+        )
+        tramos = []
+        for a, b in zip(cortes, cortes[1:]):
+            activas = tuple(id(s) for s in encima if s["desde"] <= a <= s["hasta"])
+            if tramos and tramos[-1][2] == activas:
+                tramos[-1][1] = b - 1
+            else:
+                tramos.append([a, b - 1, activas])
+        lista = []
+        for a, b, activas in tramos:
+            if not activas:
+                lista.append((a, b, base))
+                continue
+            quitar = []
+            for s in encima:
+                if id(s) in activas:
+                    if id(s) not in mascaras:
+                        mascaras[id(s)] = mascara_registro(s)
+                    if mascaras[id(s)] is not None:
+                        quitar.append(mascaras[id(s)])
+            lista.append((a, b, etiqueta_de(reg, quitar, RNG_ETIQUETAS)))
+        out.append(lista)
+    return out
 
 
 # ---------------------------------------------------------------------------------------------------------------
@@ -291,6 +394,7 @@ def asignar_colores(polities, vecinos):
 
 
 def main():
+    salida = Path(sys.argv[sys.argv.index("--salida") + 1]) if "--salida" in sys.argv else SALIDA
     tierra = np.load(CACHE / "tierra.npy")
     registros = leer_registros()
     print(t(), f"Registros POLITY: {len(registros)}")
@@ -306,11 +410,13 @@ def main():
             reg["caja"] = (x0, y0, m.shape[1], m.shape[0])
             vista = firma[y0 : y0 + m.shape[0], x0 : x0 + m.shape[1]]
             vista[m] = vista[m] * MULT + np.uint64(i + 1)
-        etiquetas_reg.append(etiqueta_de(reg))
+        # Las propias van con el generador de las etiquetas recortadas, para no correr la secuencia de RNG.
+        etiquetas_reg.append(etiqueta_de(reg, rng=RNG_ETIQUETAS if reg["propia"] else RNG))
         if i % 2000 == 0:
             print(t(), f"  firma {i}/{len(registros)}")
     firma[~tierra] = 0
     print(t(), "Firmas listas")
+    etiquetas_reg = etiquetas_recortadas(registros, etiquetas_reg)
 
     # --- Densidad de fronteras ---------------------------------------------------------------------------------
     borde = np.zeros((ALTO, ANCHO), dtype=bool)
@@ -404,7 +510,7 @@ def main():
     # --- Pasada 2: cobertura de cada registro sobre las unidades --------------------------------------------------
     nombres = sorted({r["nombre"] for r in registros})
     idx_nombre = {nm: i for i, nm in enumerate(nombres)}
-    candidatos = [[] for _ in range(n + 1)]  # por unidad: (desde, hasta, entidad, cobertura, area)
+    candidatos = [[] for _ in range(n + 1)]  # por unidad: (desde, hasta, entidad, cobertura, area, propia)
     for i, reg in enumerate(registros):
         if reg["caja"] is None:
             continue
@@ -426,7 +532,7 @@ def main():
                 sel[mejor] = True
         ent = idx_nombre[reg["nombre"]]
         for uid, c in zip(ids[sel].tolist(), cob[sel].tolist()):
-            candidatos[uid].append((reg["desde"], reg["hasta"], ent, c, reg["area"]))
+            candidatos[uid].append((reg["desde"], reg["hasta"], ent, c, reg["area"], reg["propia"]))
         if i % 2000 == 0:
             print(t(), f"  cobertura {i}/{len(registros)}")
 
@@ -441,7 +547,8 @@ def main():
         for k, año in enumerate(cortes):
             activos = [c for c in cands if c[0] <= año <= c[1]]
             if activos:
-                nuevo = max(activos, key=lambda c: (round(c[3], 2), -c[4]))[2]
+                # Gana la entidad propia; después, la que más cubre la unidad y, a igual cobertura, la más chica.
+                nuevo = max(activos, key=lambda c: (c[5], round(c[3], 2), -c[4]))[2]
             else:
                 nuevo = -1
             if nuevo != actual:
@@ -483,6 +590,11 @@ def main():
                 "seshat": ult["seshat"],
                 "miembro_de": ult["miembro_de"],
                 "area_max": max(r["area"] for r in regs),
+                "etapas": [
+                    [r["desde"], r["hasta"], r["etapa"], r["fuente"], r["url"], r["nota"], r["etapa_en"], r["nota_en"]]
+                    for r in sorted(regs, key=lambda r: r["desde"])
+                    if r["propia"]
+                ],
             }
         )
     # Vecinos entre entidades: dueños de unidades vecinas en años de muestra.
@@ -501,10 +613,10 @@ def main():
     colores = asignar_colores(polities, vecinos)
 
     # --- Escribir -------------------------------------------------------------------------------------------------
-    SALIDA.mkdir(parents=True, exist_ok=True)
+    salida.mkdir(parents=True, exist_ok=True)
     rg = np.stack([(unidades & 0xFF).astype(np.uint8), (unidades >> 8).astype(np.uint8)], axis=2)
     crudo = rg.tobytes()
-    with open(SALIDA / "unidades.bin", "wb") as f:
+    with open(salida / "unidades.bin", "wb") as f:
         f.write(zlib.compress(crudo, 9))
 
     partes = {}
@@ -528,14 +640,14 @@ def main():
     for j, foto in enumerate(fotos):
         agregar(f"foto_{j}", foto)
     crudo_pol = b"".join(bloques)
-    with open(SALIDA / "politico.bin", "wb") as f:
+    with open(salida / "politico.bin", "wb") as f:
         f.write(zlib.compress(crudo_pol, 9))
 
     etiquetas = []
-    for reg, et in zip(registros, etiquetas_reg):
-        if et is None:
-            continue
-        etiquetas.append([reg["desde"], reg["hasta"], idx_nombre[reg["nombre"]]] + et)
+    for reg, lista in zip(registros, etiquetas_reg):
+        for desde, hasta, et in lista:
+            if et is not None:
+                etiquetas.append([desde, hasta, idx_nombre[reg["nombre"]]] + et)
 
     meta = {
         "version": 1,
@@ -557,14 +669,17 @@ def main():
                 "d": p["wikidata"],
                 "s": p["seshat"],
                 "m": p["miembro_de"],
+                # Etapas propias: [desde, hasta, etapa, fuente, url, nota, etapa_en, nota_en]. Solo las que tienen.
+                **({"f": p["etapas"]} if p["etapas"] else {}),
             }
             for i, p in enumerate(polities)
         ],
         "etiquetas_formato": ["desde", "hasta", "entidad", "cx", "cy", "angulo", "largo", "a", "b", "c", "grosor"],
         "etiquetas": etiquetas,
-        "fuente": "Cliopatria (Seshat Global History Databank), CC BY 4.0, procesado por tools/pipeline/p2_politico.py",
+        "fuente": "Cliopatria (Seshat Global History Databank), CC BY 4.0, y entidades propias revisadas a mano "
+        "(data/mapa/entidades_propias.json), procesado por tools/pipeline/p2_politico.py",
     }
-    guardar_json(SALIDA / "politico.json", meta, compacto=True)
+    guardar_json(salida / "politico.json", meta, compacto=True)
     print(t(), f"Listo: {n} unidades, {len(ev)} eventos, {len(fotos)} fotos, {len(etiquetas)} etiquetas")
 
 

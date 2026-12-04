@@ -25,6 +25,9 @@ jobs:
       - name: Validar la enciclopedia
         run: python3 tools/enciclopedia/validar.py
 
+      - name: Validar las entidades propias del mapa
+        run: python3 tools/pipeline/entidades_propias.py
+
       - name: Textos de la interfaz y de la página en los dos idiomas
         run: python3 tools/traduccion/interfaz.py revisar
 

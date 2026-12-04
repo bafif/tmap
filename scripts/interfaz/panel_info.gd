@@ -1029,8 +1029,29 @@ func _ficha_entidad(i: int) -> void:
 		links.append("[url=https://www.wikidata.org/wiki/%s]Wikidata[/url]" % e["d"])
 	if str(e.get("s", "")) != "":
 		links.append("[url=https://seshat-db.com/core/polity/%s]Seshat[/url]" % e["s"])
-	if not links.is_empty():
-		_parrafo(tr("Fronteras de Cliopatria (Seshat). %s") % " · ".join(links), true)
+	# Etapas propias (data/mapa/entidades_propias.json): [desde, hasta, etapa, fuente, url, nota, etapa_en, nota_en].
+	var etapas: Array = e.get("f", [])
+	if etapas.is_empty():
+		if not links.is_empty():
+			_parrafo(tr("Fronteras de Cliopatria (Seshat). %s") % " · ".join(links), true)
+	else:
+		var origen := tr("Fronteras propias de TellMAP, revisadas a mano.")
+		if str(e.get("s", "")) != "":
+			origen = tr("Fronteras de Cliopatria (Seshat) y, en las etapas de abajo, propias de TellMAP.")
+		_parrafo(("%s %s" % [origen, " · ".join(links)]).strip_edges(), true)
+		_seccion(tr("Etapas del contorno"))
+		var es := Idioma.actual == "es"
+		for et in etapas:
+			var rango := Fechas.rango(int(et[0]), int(et[1]))
+			var nombre := str(et[2] if es else et[6])
+			var titulo := rango if nombre == "" else "%s · %s" % [rango, nombre]
+			if int(et[0]) <= anio and anio <= int(et[1]):
+				titulo = "[b]%s[/b]" % titulo
+			var fuente := str(et[3])
+			if str(et[4]) != "":
+				fuente = "[url=%s]%s[/url]" % [et[4], fuente]
+			_parrafo("%s\n%s" % [titulo, tr("Fuente: %s") % fuente], true)
+			_nota(str(et[5] if es else et[7]))
 
 	# Lugares, hechos y fuentes dentro de su territorio mientras le pertenecía.
 	var lugares: Array = []

@@ -1,6 +1,7 @@
 """Paso 0: baja a `tools/pipeline/cache/` los datos que no se guardan en el repo por su tamaño.
 
-- Cliopatria (Seshat Global History Databank), CC BY 4.0: fronteras de entidades políticas de -3400 a 2024.
+- Cliopatria (Seshat Global History Databank), CC BY 4.0, versión 0.2.1: fronteras de entidades políticas de -3400
+  a 2024.
 """
 
 from __future__ import annotations
@@ -11,8 +12,11 @@ import zipfile
 
 from comun import CACHE
 
+# Versión fija (0.2.1, del 3/10/2026): el mapa del repo sale de ella, y con otra cambian las fronteras y los nombres
+# que revisan nombres_es.json y correcciones.json. Para pasar a otra, cambiar el commit y revisar esos dos archivos.
+CLIOPATRIA_VERSION = "5f433377139a6eeaeacbdc894b70f8805b72c8b5"
 CLIOPATRIA_URL = (
-    "https://github.com/Seshat-Global-History-Databank/cliopatria/raw/main/cliopatria.geojson.zip"
+    f"https://github.com/Seshat-Global-History-Databank/cliopatria/raw/{CLIOPATRIA_VERSION}/cliopatria.geojson.zip"
 )
 
 
