@@ -372,6 +372,14 @@
           "familia": "casita",
           "peso": "minoritaria",
           "nota": "Solo unas pocas palabras y nombres: la dinastía escribió en acadio y sumerio."
+        },
+        {
+          "desde": -3400,
+          "hasta": -3301,
+          "nombre": "Lengua sin documentar (probablemente sumerio)",
+          "familia": "sin-clasificar",
+          "peso": "mayoritaria",
+          "nota": "Las tablillas protocuneiformes de Uruk (hacia 3350-3300) son sobre todo cuentas y no se pueden leer como lengua; se supone sumerio por la continuidad con los textos posteriores."
         }
       ],
       "demografia": [
@@ -1348,6 +1356,14 @@
           "familia": "religion-hurrita",
           "peso": "importante",
           "nota": "La reina Puduhepa y el santuario de Yazılıkaya llevan a la religión imperial a Teshub, Hebat y otros dioses hurritas."
+        },
+        {
+          "desde": -3400,
+          "hasta": -3001,
+          "nombre": "Cultos del Calcolítico final (Arslantepe)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Arslantepe, en el alto Éufrates, tiene edificios de culto y un palacio; los nombres de los dioses no se conocen."
         }
       ],
       "culturas": [
@@ -1518,6 +1534,14 @@
           "nombre": "Hurrita (Kizzuwatna y textos religiosos)",
           "familia": "hurrita",
           "peso": "minoritaria"
+        },
+        {
+          "desde": -3400,
+          "hasta": -1951,
+          "nombre": "Lenguas sin documentar de la Anatolia del Bronce Antiguo",
+          "familia": "sin-clasificar",
+          "peso": "mayoritaria",
+          "nota": "Los textos de Kültepe (hacia 1950) dan los primeros nombres hititas, luvitas y háticos; antes no hay textos. Se discute cuándo llegaron los hablantes de lenguas anatolias: con la expansión desde la estepa (hipótesis de los kurganes) o con los primeros agricultores (hipótesis anatolia)."
         }
       ],
       "demografia": [
@@ -1942,6 +1966,30 @@
           "nombre": "Cristianismo ortodoxo",
           "familia": "cristianismo-ortodoxo",
           "peso": "mayoritaria"
+        },
+        {
+          "desde": -3400,
+          "hasta": -3200,
+          "nombre": "Figurillas de arcilla y tumbas colectivas del Neolítico final",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Sin textos: se conoce por las tumbas y los hallazgos; qué creían exactamente no se sabe."
+        },
+        {
+          "desde": -3200,
+          "hasta": -2000,
+          "nombre": "Figurillas cicládicas, tumbas colectivas y cuevas sagradas (Egeo)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Las figurillas cicládicas de brazos cruzados se hallan sobre todo en tumbas; no se sabe qué representan. En Creta, las cuevas sagradas aparecen hacia 2500 a. C."
+        },
+        {
+          "desde": -2000,
+          "hasta": -1450,
+          "nombre": "Tumbas de cista y túmulos del Heládico medio y tumbas de fosa de Micenas (continente)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Sin textos en el continente hasta las tablillas en lineal B; se conoce por las tumbas. Creta tiene su propia entrada."
         }
       ],
       "culturas": [
@@ -1974,6 +2022,13 @@
           "familia": "minoica",
           "peso": "importante",
           "nota": "Desde 1450 a. C. Creta queda bajo los micénicos."
+        },
+        {
+          "desde": -3400,
+          "hasta": -3200,
+          "nombre": "Neolítica final y calcolítica del Egeo",
+          "familia": "neolitica-europea",
+          "peso": "mayoritaria"
         }
       ],
       "idiomas": [
@@ -2001,7 +2056,7 @@
           "peso": "mayoritaria"
         },
         {
-          "desde": -3200,
+          "desde": -3400,
           "hasta": -1601,
           "nombre": "Lenguas prehelénicas (sin escritura)",
           "familia": "preindoeuropeas",
@@ -2362,9 +2417,9 @@
         },
         {
           "desde": -2200,
-          "hasta": -900,
-          "nombre": "Edad del Bronce",
-          "resumen": "Palafitos y terramare en el norte, cultura apenínica en el centro y el sur, y contactos con los micénicos."
+          "hasta": -1700,
+          "nombre": "Bronce antiguo",
+          "resumen": "Palafitos en los lagos del norte, cultura de Polada y cultura de Palma Campania en el sur."
         },
         {
           "desde": -900,
@@ -2413,6 +2468,24 @@
           "hasta": null,
           "nombre": "Italia unificada",
           "resumen": "Reino de Italia desde 1861 y República desde 1946. La República Italiana en el siglo XXI, dentro de la Unión Europea y de la zona euro."
+        },
+        {
+          "desde": -2200,
+          "hasta": -1700,
+          "nombre": "Bronce antiguo",
+          "resumen": "Palafitos en los lagos del norte (Polada), campaniforme tardío y la cultura de Palma Campania en el sur, que la erupción de Avellino (hacia 1995 a. C.) sepulta en parte."
+        },
+        {
+          "desde": -1700,
+          "hasta": -1300,
+          "nombre": "Bronce medio (apenínica y terramare)",
+          "resumen": "La cultura apenínica en el centro y el sur y las terramare, poblados con foso y terraplén, en la llanura del Po; contactos con micénicos desde hacia 1600 a. C."
+        },
+        {
+          "desde": -1300,
+          "hasta": -900,
+          "nombre": "Bronce reciente y final",
+          "resumen": "Fase subapenínica en el sur y Canegrate en el noroeste; las terramare se abandonan hacia 1150 a. C. y desde hacia 1175 a. C. se extiende la cultura protovillanoviana, de los campos de urnas."
         }
       ],
       "religiones": [
@@ -2444,6 +2517,36 @@
           "familia": "catolicismo",
           "peso": "mayoritaria",
           "nota": "Mayoría nominal; la práctica regular y las minorías ortodoxa, protestante, islámica y de no creyentes han crecido."
+        },
+        {
+          "desde": -3400,
+          "hasta": -2200,
+          "nombre": "Tumbas colectivas en grutas y hipogeos, estatuas-estela y arte rupestre (Remedello, Rinaldone, Gaudo, Valcamonica)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Ötzi murió hacia 3230 a. C. con un hacha de cobre, que se interpreta como arma o como signo de rango. Sin textos: se conoce por las tumbas y los hallazgos; qué creían exactamente no se sabe."
+        },
+        {
+          "desde": -2200,
+          "hasta": -1700,
+          "nombre": "Entierros individuales y en cuevas (campaniforme, Polada, Palma Campania)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria"
+        },
+        {
+          "desde": -1700,
+          "hasta": -1300,
+          "nombre": "Cuevas-santuario (apenínica) y necrópolis de incineración (terramare)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "La interpretación de las cuevas es discutida."
+        },
+        {
+          "desde": -1300,
+          "hasta": -900,
+          "nombre": "Incineración en urnas (subapenínica, Canegrate y campos de urnas)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria"
         }
       ],
       "culturas": [
@@ -2519,6 +2622,64 @@
           "nombre": "Latina e italiana",
           "familia": "latina",
           "peso": "mayoritaria"
+        },
+        {
+          "desde": -3700,
+          "hasta": -2100,
+          "nombre": "Rinaldone (Lacio y Toscana)",
+          "familia": "neolitica-europea",
+          "peso": "importante"
+        },
+        {
+          "desde": -3500,
+          "hasta": -3000,
+          "nombre": "Gaudo (Campania)",
+          "familia": "neolitica-europea",
+          "peso": "importante"
+        },
+        {
+          "desde": -3400,
+          "hasta": -2400,
+          "nombre": "Remedello (llanura del Po)",
+          "familia": "neolitica-europea",
+          "peso": "importante"
+        },
+        {
+          "desde": -2200,
+          "hasta": -1600,
+          "nombre": "Polada (norte)",
+          "familia": "bronce-europeo",
+          "peso": "importante"
+        },
+        {
+          "desde": -1700,
+          "hasta": -1300,
+          "nombre": "Apenínica (centro y sur)",
+          "familia": "bronce-europeo",
+          "peso": "importante"
+        },
+        {
+          "desde": -1700,
+          "hasta": -1150,
+          "nombre": "Terramare (llanura del Po)",
+          "familia": "bronce-europeo",
+          "peso": "importante"
+        },
+        {
+          "desde": -1300,
+          "hasta": -1100,
+          "nombre": "Subapenínica y Canegrate",
+          "familia": "bronce-europeo",
+          "peso": "importante",
+          "nota": "La subapenínica va de 1300 a 1200 a. C. como cambio cultural; Canegrate es del siglo XIII a. C."
+        },
+        {
+          "desde": -1175,
+          "hasta": -960,
+          "nombre": "Protovillanoviana",
+          "familia": "campos-de-urnas",
+          "peso": "importante",
+          "nota": "Cultura del Bronce final con incineración en urnas, parte del sistema de los campos de urnas. Que llevara el protoitálico es una hipótesis sin textos que la respalden."
         }
       ],
       "idiomas": [
@@ -3116,6 +3277,14 @@
           "nombre": "Religiones iranias de medos y persas",
           "familia": "politeismo-iranio",
           "peso": "mayoritaria"
+        },
+        {
+          "desde": -3400,
+          "hasta": -2251,
+          "nombre": "Cultos sin textos de la meseta y de Susa (Jiroft, Shahr-i Sokhta, Tepe Yahya)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Hasta el tratado de Naram-Sin con Awan (hacia 2250) no hay textos legibles que nombren dioses elamitas; lo que se conserva son tumbas, figurillas y vasijas de clorita con escenas (Jiroft, Tepe Yahya)."
         }
       ],
       "culturas": [
@@ -3133,6 +3302,22 @@
           "nombre": "Persa",
           "familia": "persa",
           "peso": "mayoritaria"
+        },
+        {
+          "desde": -3400,
+          "hasta": -3101,
+          "nombre": "Calcolítico final de Susa y la meseta (Susa II y Sialk)",
+          "familia": "elamita",
+          "peso": "mayoritaria",
+          "nota": "Susa comparte en este período sellos y tablillas con Mesopotamia; la lengua de sus habitantes no se conoce."
+        },
+        {
+          "desde": -3400,
+          "hasta": -3101,
+          "nombre": "Presencia mesopotámica del período de Uruk (Susa y Godin Tepe)",
+          "familia": "mesopotamica",
+          "peso": "minoritaria",
+          "nota": "Godin Tepe es un asentamiento fortificado del Uruk tardío, considerado un puesto comercial."
         }
       ],
       "idiomas": [
@@ -3211,6 +3396,30 @@
           "nombre": "Acadio (administración de Susa)",
           "familia": "acadio",
           "peso": "importante"
+        },
+        {
+          "desde": -3400,
+          "hasta": -3101,
+          "nombre": "Lenguas sin documentar del Irán calcolítico",
+          "familia": "sin-clasificar",
+          "peso": "mayoritaria",
+          "nota": "Las tablillas numéricas de Susa y Sialk no registran ninguna lengua; la escritura protoelamita aparece hacia 3100."
+        },
+        {
+          "desde": -2899,
+          "hasta": -2251,
+          "nombre": "Lenguas sin documentar de Susa y Elam (probablemente elamita)",
+          "familia": "sin-clasificar",
+          "peso": "mayoritaria",
+          "nota": "La escritura protoelamita no se descifró y no se sabe si anotaba elamita; los reyes de Awan se conocen por una lista posterior y el primer texto legible en elamita es el tratado de Naram-Sin con Awan, hacia 2250."
+        },
+        {
+          "desde": -2899,
+          "hasta": -2251,
+          "nombre": "Lenguas sin documentar de Jiroft, Shahr-i Sokhta y el este",
+          "familia": "sin-clasificar",
+          "peso": "importante",
+          "nota": "No hay textos legibles; la escritura «geométrica» de Konar Sandal es discutida."
         }
       ],
       "demografia": [
@@ -3647,6 +3856,26 @@
           "hasta": null,
           "nombre": "República Popular China",
           "resumen": "Fundada por el Partido Comunista en 1949; la marcan el Gran Salto Adelante y la hambruna de 1959-1961 (de 15 a 46 millones de muertos según las estimaciones), la Revolución Cultural (1966-1976), las reformas de Deng Xiaoping desde 1978, las protestas de Tiananmén de 1989, que el ejército disolvió, y el crecimiento económico posterior."
+        },
+        {
+          "desde": -3400,
+          "hasta": -2601,
+          "nombre": "Neolítico tardío: Yangshao tardío, Dawenkou y Liangzhu",
+          "resumen": "Aldeas agrícolas de mijo en el valle del Amarillo (Yangshao tardío, Majiayao, Dawenkou) y de arroz en el bajo Yangtsé, donde hacia 3300 a. C. surge Liangzhu, con ciudad amurallada, canales y jades rituales. No hay Estado documentado."
+        },
+        {
+          "desde": -2600,
+          "hasta": -2001,
+          "nombre": "Culturas Longshan y primeras ciudades amuralladas",
+          "resumen": "Hacia 2600 a. C. se difunden las culturas Longshan, con recintos amurallados, alfarería a torno y adivinación con omóplatos; surgen centros como Taosi (hacia 2300 a. C.) y, en el Yangtsé medio, Shijiahe, y Liangzhu decae hacia 2300 a. C.",
+          "nota": "Wikipedia fecha el conjunto Longshan hacia 3000-1900 a. C., contando la fase temprana; la fase clásica, con Chengziya, Taosi (2300-1900 a. C.) y Shijiahe (2500-2000 a. C.), es de hacia 2600-1900 a. C."
+        },
+        {
+          "desde": -2000,
+          "hasta": -1761,
+          "nombre": "Fin del Neolítico y comienzos del Bronce",
+          "resumen": "Decaen Taosi y las demás culturas Longshan, mientras Shimao, en el norte de Shaanxi, alcanza hacia 2000 a. C. unas 400 ha amuralladas; en Henan aparece la fase Xinzhai, antecesora de Erlitou, y llegan del noroeste y de la estepa los primeros objetos de bronce. La historiografía tradicional china pone aquí el comienzo de los Xia.",
+          "nota": "La cronología oficial china (proyecto Xia-Shang-Zhou) fecha los Xia desde 2070 a. C.; ningún escrito contemporáneo los menciona y muchos autores occidentales los consideran no comprobados."
         }
       ],
       "demografia": [
@@ -3947,6 +4176,22 @@
           "familia": "religion-tradicional-china",
           "peso": "mayoritaria",
           "nota": "Según el Pew Research Center («Measuring Religion in China», 2023), una minoría se declara religiosa, aunque muchos practican ritos tradicionales; qué cuenta como religión se discute."
+        },
+        {
+          "desde": -3400,
+          "hasta": -2301,
+          "nombre": "Jades rituales y tumbas con ajuar (Liangzhu, Dawenkou, Yangshao)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Los cong y los bi de Liangzhu y el ajuar de las tumbas de Dawenkou muestran culto funerario y jerarquía; no hay textos que digan a quién se rendía culto."
+        },
+        {
+          "desde": -2300,
+          "hasta": -1761,
+          "nombre": "Adivinación con omóplatos y culto funerario (Longshan)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "La adivinación quemando omóplatos sin inscribir se conoce desde fines del IV milenio a. C. en Liaoning y se generaliza con Longshan; se la toma como antecedente de los ritos Shang, pero no hay textos que digan a quién se consultaba."
         }
       ],
       "culturas": [
@@ -3965,6 +4210,78 @@
           "familia": "china",
           "peso": "mayoritaria",
           "nota": "Con 55 minorías reconocidas oficialmente."
+        },
+        {
+          "desde": -3400,
+          "hasta": -2601,
+          "nombre": "Yangshao tardío, Dawenkou y Majiayao",
+          "familia": "china",
+          "peso": "mayoritaria",
+          "nota": "Culturas neolíticas del Amarillo: Yangshao tardío (Henan y Shaanxi), Dawenkou (Shandong, 4300-2600 a. C.) y Majiayao (Gansu y Qinghai, 3300-2000 a. C., que sigue después de 2600 a. C. con las fases Banshan y Machang)."
+        },
+        {
+          "desde": -3300,
+          "hasta": -2301,
+          "nombre": "Liangzhu (bajo Yangtsé)",
+          "familia": "neolitico-asiatico",
+          "peso": "importante",
+          "nota": "Hacia 3300-2300 a. C.; ciudad amurallada de Liangzhu, con red de canales y jade labrado."
+        },
+        {
+          "desde": -2600,
+          "hasta": -1901,
+          "nombre": "Culturas Longshan (Taosi, Shimao, Shijiahe)",
+          "familia": "china",
+          "peso": "mayoritaria",
+          "nota": "Hacia 2600-1900 a. C. en su fase clásica (Wikipedia da 3000-1900 a. C. para el conjunto). Taosi 2300-1900 a. C.; Shimao, hacia 2000 a. C. La familia «China (han)» se usa por la continuidad con Erlitou y Shang, no por una identidad étnica."
+        },
+        {
+          "desde": -2400,
+          "hasta": -1601,
+          "nombre": "Qijia (Gansu y Qinghai)",
+          "familia": "neolitico-asiatico",
+          "peso": "importante",
+          "nota": "Cultura de los primeros bronces del alto Amarillo (Gansu y el este de Qinghai), hacia 2400-1600 a. C. según Wikipedia; otros autores la empiezan hacia 2200 a. C."
+        },
+        {
+          "desde": -1900,
+          "hasta": -1761,
+          "nombre": "Xinzhai y Longshan final (precedentes de Erlitou)",
+          "familia": "china",
+          "peso": "mayoritaria",
+          "nota": "Fase Xinzhai, en el centro de Henan, entre Longshan y Erlitou."
+        },
+        {
+          "desde": -3400,
+          "hasta": -2001,
+          "nombre": "Qujialing y Shijiahe (Yangtsé medio)",
+          "familia": "neolitico-asiatico",
+          "peso": "importante",
+          "nota": "Qujialing (3400-2500 a. C.) y Shijiahe (2500-2000 a. C.), en Hubei y Hunan, con grandes recintos amurallados y figurillas de arcilla."
+        },
+        {
+          "desde": -2700,
+          "hasta": -1701,
+          "nombre": "Baodun (llanura de Chengdu)",
+          "familia": "neolitico-asiatico",
+          "peso": "importante",
+          "nota": "Cultura neolítica de Sichuan, hacia 2700-1700 a. C., con poblados amurallados a orillas del Min."
+        },
+        {
+          "desde": -1700,
+          "hasta": -1200,
+          "nombre": "Sanxingdui (Sichuan)",
+          "familia": "neolitico-asiatico",
+          "peso": "importante",
+          "nota": "Ciudad amurallada de Guanghan con una metalurgia del bronce distinta de la Shang; sus fosas de ofrendas con máscaras de bronce, jades y marfil se fechan en los siglos XII y XI a. C. El comienzo de la cultura hacia 1700 a. C. es aproximado."
+        },
+        {
+          "desde": -1600,
+          "hasta": -1200,
+          "nombre": "Wucheng (Jiangxi)",
+          "familia": "neolitico-asiatico",
+          "peso": "importante",
+          "nota": "Cultura del bronce del río Gan, en contacto con Erligang, con protoporcelana y signos grabados en cerámica desde hacia 1600 a. C.; de ella es la ofrenda de Dayangzhou (hacia 1200 a. C.)."
         }
       ],
       "idiomas": [
@@ -3996,6 +4313,22 @@
           "nombre": "Chino (con mandarín como lengua común)",
           "familia": "chino",
           "peso": "mayoritaria"
+        },
+        {
+          "desde": -3400,
+          "hasta": -1761,
+          "nombre": "Lenguas del Amarillo sin documentar (antecesores del sinotibetano, hipótesis)",
+          "familia": "sinotibetanas",
+          "peso": "mayoritaria",
+          "nota": "Hipótesis de que los agricultores de mijo de Yangshao y Majiayao hablaban el antecesor de las lenguas sinotibetanas (estudios filogenéticos de 2019); es discutida y no hay textos."
+        },
+        {
+          "desde": -3400,
+          "hasta": -1761,
+          "nombre": "Lenguas del Yangtsé sin documentar",
+          "familia": "sin-clasificar",
+          "peso": "importante",
+          "nota": "Se desconoce qué lenguas hablaban los pueblos del arroz del Yangtsé; se barajan antecesores de las lenguas austroasiáticas, hmong-mien, tai-kadai o austronesias."
         }
       ]
     },
@@ -4121,7 +4454,7 @@
       "eras": [
         {
           "desde": -3300,
-          "hasta": -1300,
+          "hasta": -1900,
           "nombre": "Civilización del Indo",
           "resumen": "Ciudades planificadas como Mohenjo-daro y Harappa; escritura aún sin descifrar."
         },
@@ -4172,6 +4505,19 @@
           "hasta": null,
           "nombre": "India, Pakistán y Bangladés independientes",
           "resumen": "La partición de 1947 crea la India y Pakistán con violencia masiva: unos 14,5 millones de personas cruzan las nuevas fronteras y las estimaciones de muertos van de 200 000 a 2 millones (la mayoría de los especialistas acepta cerca de un millón). La India es una república desde 1950, con la Emergencia de 1975-1977 y reformas económicas desde 1991; Pakistán pasa por varios gobiernos militares; ambos países combaten por Cachemira (1947-1948, 1965, 1999) y Bangladés se independiza de Pakistán tras la guerra de 1971."
+        },
+        {
+          "desde": -3400,
+          "hasta": -3300,
+          "nombre": "Aldeas del Indo antes de la fase Ravi",
+          "resumen": "Agricultores y pastores en aldeas de adobe del Beluchistán, el Indo y el Ghaggar-Hakra (Mehrgarh, Bhirrana, Amri-Nal), con cerámica a mano y cobre; la fase Ravi de Harappa y Kot Diji empiezan hacia 3300."
+        },
+        {
+          "desde": -1900,
+          "hasta": -1500,
+          "nombre": "Fase Harappa tardía",
+          "resumen": "Las ciudades del Indo se achican o se abandonan (Mohenjo-daro hacia 1700) y la escritura deja de usarse; la población se desplaza hacia el este y el sur, con el Cementerio H en el Punyab, Jhukar en el Sind y la cerámica ocre en el Doab.",
+          "nota": "La fase tardía se fecha hacia 1900-1300: desde 1500 convive con el período védico temprano, que es la era que se muestra desde entonces."
         }
       ],
       "religiones": [
@@ -4211,6 +4557,22 @@
           "familia": "islam-sunni",
           "peso": "importante",
           "nota": "Pakistán, Bangladés y los musulmanes del norte de la India suman más de un tercio de la población del área; en Pakistán y Bangladés es la religión de la gran mayoría."
+        },
+        {
+          "desde": -3400,
+          "hasta": -2601,
+          "nombre": "Figurillas de terracota y entierros de las aldeas pre-Harappa (Mehrgarh, Kot Diji)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Hay figurillas y tumbas con ofrendas; no se conoce ningún nombre de dioses."
+        },
+        {
+          "desde": -2600,
+          "hasta": -1501,
+          "nombre": "Religión de la civilización del Indo (sin textos)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Se conoce por sellos, figurillas, el Gran Baño de Mohenjo-daro y los altares de fuego de Kalibangan. La escritura no está descifrada, y lecturas como la del sello de Pashupati (un antecedente de Shiva) o la de una diosa madre son hipótesis discutidas. Desde hacia 1900, en el Cementerio H, los entierros son otros."
         }
       ],
       "culturas": [
@@ -4234,6 +4596,61 @@
           "nombre": "Indoaria y indo-persa",
           "familia": "india",
           "peso": "mayoritaria"
+        },
+        {
+          "desde": -3400,
+          "hasta": -3301,
+          "nombre": "Aldeas pre-Harappa (Hakra, Amri-Nal, Sheri Khan Tarakai)",
+          "familia": "india",
+          "peso": "mayoritaria"
+        },
+        {
+          "desde": -3000,
+          "hasta": -1501,
+          "nombre": "Ahar-Banas",
+          "familia": "india",
+          "peso": "minoritaria",
+          "nota": "Sudeste de Rajastán; explotó el cobre de los Aravalli."
+        },
+        {
+          "desde": -2000,
+          "hasta": -1451,
+          "nombre": "Cerámica ocre y depósitos de cobre del Doab",
+          "familia": "india",
+          "peso": "minoritaria",
+          "nota": "Doab del Ganges y el Yamuna, contemporánea de la Harappa tardía; se la fecha hacia 2000-1500 y la sigue la cerámica roja y negra."
+        },
+        {
+          "desde": -1900,
+          "hasta": -1301,
+          "nombre": "Cementerio H",
+          "familia": "india",
+          "peso": "importante",
+          "nota": "Punyab, Haryana y oeste de Uttar Pradesh."
+        },
+        {
+          "desde": -1600,
+          "hasta": -1301,
+          "nombre": "Malwa",
+          "familia": "india",
+          "peso": "minoritaria",
+          "nota": "Las dataciones calibradas la remontan hacia 2000-1750 a. C."
+        },
+        {
+          "desde": -1400,
+          "hasta": -1200,
+          "nombre": "Tumbas de Gandhara (Swat)",
+          "familia": "india",
+          "peso": "minoritaria",
+          "nota": "Se las vincula con la migración indoaria, sin prueba directa."
+        },
+        {
+          "desde": -1450,
+          "hasta": -1200,
+          "nombre": "Cerámica roja y negra (Ganges occidental)",
+          "familia": "india",
+          "peso": "minoritaria",
+          "nota": "Sigue a la cerámica ocre y precede a la gris pintada; en el Ganges central y oriental dura hasta hacia 700-500."
         }
       ],
       "idiomas": [
@@ -4242,7 +4659,7 @@
           "hasta": -1501,
           "nombre": "Lenguas desconocidas de la fase tardía del Indo (y quizá las primeras indoarias)",
           "familia": "sin-clasificar",
-          "peso": "importante",
+          "peso": "mayoritaria",
           "nota": "La escritura del Indo no está descifrada y no se sabe qué lengua hablaban sus gentes (se propusieron el protodravidiano, el munda y una lengua perdida); la lectura indoaria, defendida por S. R. Rao, es marginal. El sánscrito védico se atestigua solo por la tradición oral del Rigveda, fijada por escrito mucho después y de datación discutida (desde hacia 1500 a. C.)."
         },
         {
@@ -4266,6 +4683,14 @@
           "familia": "indoarias",
           "peso": "mayoritaria",
           "nota": "Con importantes lenguas dravidianas al sur, fuera del área de las cuencas."
+        },
+        {
+          "desde": -3400,
+          "hasta": -1761,
+          "nombre": "Lenguas sin documentar del Indo y su entorno (escritura sin descifrar)",
+          "familia": "sin-clasificar",
+          "peso": "mayoritaria",
+          "nota": "La escritura del Indo no está descifrada y no se sabe ni siquiera si anotaba una lengua (Farmer, Sproat y Witzel lo niegan). Se propusieron el protodravidiano (Knorozov, Parpola), el munda y una lengua perdida; la lectura indoaria es marginal."
         }
       ],
       "demografia": [
@@ -4625,7 +5050,8 @@
           "desde": -1500,
           "hasta": 250,
           "nombre": "Preclásico",
-          "resumen": "Aparición de las primeras aldeas y centros como San Lorenzo y La Venta (olmecas), y de la escritura y el calendario."
+          "resumen": "Aparición de las primeras aldeas y centros como San Lorenzo y La Venta (olmecas), y de la escritura y el calendario.",
+          "nota": "La cancha de juego de pelota más antigua conocida es la de Paso de la Amada (hacia 1400 a. C.), en la cultura mokaya del Soconusco; las ofrendas de El Manatí, con pelotas de hule, son de hacia 1600-1200 a. C.; San Lorenzo está en su apogeo hacia 1200-900 a. C."
         },
         {
           "desde": 250,
@@ -4656,6 +5082,20 @@
           "hasta": null,
           "nombre": "México y Centroamérica independientes",
           "resumen": "Independencia de México y de las repúblicas centroamericanas. Los países de la región en el siglo XXI, con la alternancia democrática en México desde 2000, la migración hacia el norte y la violencia del narcotráfico y de las pandillas."
+        },
+        {
+          "desde": -3400,
+          "hasta": -2300,
+          "nombre": "Arcaico: bandas móviles y horticultores",
+          "resumen": "Bandas de cazadores-recolectores que cultivan maíz, calabaza y frijol sin vivir todavía en aldeas permanentes, con campamentos en cuevas y en la costa.",
+          "nota": "Las fechas de las primeras cerámicas y aldeas varían según la región."
+        },
+        {
+          "desde": -2300,
+          "hasta": -1760,
+          "nombre": "Arcaico final: primera cerámica y aldeas pequeñas",
+          "resumen": "Aparecen las primeras cerámicas y aldeas de agricultores en la costa del Pacífico de Chiapas y Guatemala y en Guerrero y Oaxaca.",
+          "nota": "Poco conocido: la línea con el Formativo temprano es borrosa."
         }
       ],
       "religiones": [
@@ -5226,9 +5666,9 @@
       "eras": [
         {
           "desde": -3000,
-          "hasta": -900,
-          "nombre": "Caral y Formativo",
-          "resumen": "Ciudades monumentales de la costa norte central y primeros templos."
+          "hasta": -1800,
+          "nombre": "Caral-Supe y el Arcaico tardío precerámico",
+          "resumen": "Ciudades monumentales de la costa norte central, con Caral en el valle de Supe, y centros ceremoniales de la sierra como Kotosh, todavía sin cerámica."
         },
         {
           "desde": -900,
@@ -5271,6 +5711,20 @@
           "hasta": null,
           "nombre": "Perú y Bolivia independientes",
           "resumen": "Independencia (1821 y 1825) y repúblicas."
+        },
+        {
+          "desde": -3400,
+          "hasta": -3000,
+          "nombre": "Arcaico tardío: primeros centros monumentales",
+          "resumen": "Pescadores de la costa y agricultores de algodón y calabaza, antes de la cerámica, levantan los primeros centros monumentales del Norte Chico (Huaricanga) y del valle de Casma (Sechín Bajo).",
+          "nota": "Huaricanga y Sechín Bajo se fechan hacia 3500 a. C.; algunos autores cuentan a Caral-Supe desde esa fecha."
+        },
+        {
+          "desde": -1800,
+          "hasta": -900,
+          "nombre": "Período Inicial: cerámica y templos en U",
+          "resumen": "Aparece la cerámica y se levantan templos en U y plataformas: Sechín Alto, Moxeke y Cerro Sechín en el valle de Casma, Cupisnique en la costa norte y la fase Waira-jirca de Kotosh en la sierra; desde hacia 1200 a. C., los primeros edificios de Chavín de Huántar.",
+          "nota": "El Período Inicial se data de hacia 1800 a 900 a. C. La tradición religiosa Kotosh empieza antes, en el Arcaico tardío; las fechas tempranas de Chavín de Huántar son las de John Rick y otros, y la era de Chavín propiamente dicha empieza hacia 900 a. C."
         }
       ],
       "religiones": [

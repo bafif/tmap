@@ -445,6 +445,14 @@
           "nombre": "Culto egipcio (Bet Shean, Jaffa)",
           "familia": "politeismo-egipcio",
           "peso": "minoritaria"
+        },
+        {
+          "desde": -3400,
+          "hasta": -3301,
+          "nombre": "Cultos del final del Calcolítico y comienzos del Bronce Antiguo (sin textos)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "El santuario de En Gedi y el tesoro de Nahal Mishmar son del Calcolítico ghassuliense, anterior a 3500; de estos siglos de transición no hay santuarios conocidos ni textos."
         }
       ],
       "culturas": [
@@ -534,6 +542,14 @@
           "nombre": "Egipcia (administración y guarniciones)",
           "familia": "egipcia",
           "peso": "minoritaria"
+        },
+        {
+          "desde": -3400,
+          "hasta": -3301,
+          "nombre": "Transición al Bronce Antiguo I",
+          "familia": "semitica",
+          "peso": "mayoritaria",
+          "nota": "La cultura ghassuliense termina hacia 3800-3500; lo que sigue es el Bronce Antiguo I, que el radiocarbono hace empezar antes de 3300. Va en la familia de la cultura cananea que sigue desde 3300; no hay textos."
         }
       ],
       "idiomas": [
@@ -631,6 +647,14 @@
           "nombre": "Egipcio (administración)",
           "familia": "egipcio",
           "peso": "minoritaria"
+        },
+        {
+          "desde": -3400,
+          "hasta": -3301,
+          "nombre": "Lenguas sin documentar del Calcolítico",
+          "familia": "sin-clasificar",
+          "peso": "mayoritaria",
+          "nota": "No hay textos; el cananeo se atestigua mucho después."
         }
       ]
     },
@@ -1381,6 +1405,22 @@
           "nombre": "Religión hurrita (Urkesh, Mitani, Alalakh)",
           "familia": "religion-hurrita",
           "peso": "importante"
+        },
+        {
+          "desde": -3099,
+          "hasta": -2501,
+          "nombre": "Cultos del Bronce Antiguo (templos de Tell Chuera y Tell Brak)",
+          "familia": "religiones-del-antiguo-oriente-proximo",
+          "peso": "mayoritaria",
+          "nota": "No hay textos que nombren dioses antes del archivo de Ebla (hacia 2400-2300)."
+        },
+        {
+          "desde": -1350,
+          "hasta": -1300,
+          "nombre": "Dioses indoarios en el tratado de Mitani (Mitra, Varuna, Indra y los Nasatya)",
+          "familia": "vedismo",
+          "peso": "minoritaria",
+          "nota": "Aparecen entre los dioses garantes de un tratado de Mitani con los hititas (hacia 1350); no hay más rastro de culto indoario en Siria."
         }
       ],
       "culturas": [
@@ -1537,6 +1577,22 @@
           "nombre": "Hitita y luvita (Carquemish)",
           "familia": "luvita",
           "peso": "minoritaria"
+        },
+        {
+          "desde": -3400,
+          "hasta": -3101,
+          "nombre": "Lenguas sin documentar de las colonias de Uruk y de la Yezira",
+          "familia": "sin-clasificar",
+          "peso": "mayoritaria",
+          "nota": "Las colonias de Uruk dejan tablillas numéricas, no textos con lengua."
+        },
+        {
+          "desde": -1450,
+          "hasta": -1300,
+          "nombre": "Indoario (nombres reales y términos de caballos de Mitani)",
+          "familia": "indoarias",
+          "peso": "minoritaria",
+          "nota": "Solo se conocen nombres reales y palabras sueltas, dentro de textos hurritas y acadios; no hay textos en esa lengua."
         }
       ],
       "demografia": [
@@ -2465,6 +2521,12 @@
           "hasta": -1200,
           "nombre": "Dilmún casita",
           "resumen": "Dilmún queda bajo un gobernador de la dinastía casita de Babilonia."
+        },
+        {
+          "desde": -3400,
+          "hasta": -3200,
+          "nombre": "Pastores y pescadores del Neolítico final",
+          "resumen": "Pastores y pescadores del Neolítico final, con túmulos de piedra; casi no hay sitios excavados y fechados de estos siglos."
         }
       ],
       "religiones": [
@@ -2519,6 +2581,22 @@
           "familia": "religiones-del-antiguo-oriente-proximo",
           "peso": "importante",
           "nota": "Solo en la costa del golfo; del resto de la península en la Edad del Bronce no hay registro religioso."
+        },
+        {
+          "desde": -3400,
+          "hasta": -3201,
+          "nombre": "Túmulos y estelas de piedra de los pastores",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Su sentido solo se puede inferir; no hay textos."
+        },
+        {
+          "desde": -3200,
+          "hasta": -1200,
+          "nombre": "Tumbas colectivas de piedra (Hafit, Umm an-Nar y Wadi Suq)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Omán y la costa de los Emiratos; las tumbas colectivas siguen en Wadi Suq y en el Bronce Tardío. No se conocen nombres de dioses."
         }
       ],
       "culturas": [
@@ -2543,6 +2621,13 @@
           "familia": "dilmun",
           "peso": "importante",
           "nota": "Solo en la costa del golfo Pérsico y en Omán; del interior de la península en la Edad del Bronce casi no hay registro."
+        },
+        {
+          "desde": -3400,
+          "hasta": -3201,
+          "nombre": "Neolítico final del golfo y de la península",
+          "familia": "dilmun",
+          "peso": "mayoritaria"
         }
       ],
       "idiomas": [
@@ -2567,6 +2652,14 @@
           "familia": "acadio",
           "peso": "minoritaria",
           "nota": "Lo poco escrito en Dilmún está en acadio; no se sabe qué lengua hablaba su población."
+        },
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Lenguas sin documentar de la península (Magán, Dilmún y el interior)",
+          "familia": "sin-clasificar",
+          "peso": "mayoritaria",
+          "nota": "Los textos sumerios y acadios nombran Dilmún y Magán pero no dan su lengua. El sudarábigo se escribe desde hacia 1000 a. C.; el parentesco de las lenguas semíticas del sur con las de este tramo no se puede comprobar."
         }
       ],
       "demografia": [
@@ -3021,6 +3114,27 @@
           "hasta": null,
           "nombre": "Estados independientes",
           "resumen": "Libia, Túnez, Marruecos y, tras una guerra de ocho años, Argelia."
+        },
+        {
+          "desde": -3400,
+          "hasta": -2500,
+          "nombre": "Neolítico final del Magreb",
+          "resumen": "Pastores y agricultores sin Estados: en el este siguen la tradición capsiense con ovejas y cabras, y en el norte de Marruecos hay grandes aldeas de agricultores como Oued Beht (hacia 3400-2900 a. C.).",
+          "nota": "El Capsiense termina hacia 5400 a. C.; el «Neolítico de tradición capsiense» es una etiqueta arqueológica de las fases posteriores. Oued Beht se conoce por excavaciones recientes (Broodbank y otros, 2024)."
+        },
+        {
+          "desde": -2500,
+          "hasta": -1800,
+          "nombre": "Campaniforme y megalitos del norte de Marruecos",
+          "resumen": "En el norte de Marruecos aparece la cerámica campaniforme llegada de Iberia y hay monumentos megalíticos; el resto del Magreb sigue con pastores y agricultores locales.",
+          "nota": "La fecha de los megalitos marroquíes (Mzora y otros) es incierta."
+        },
+        {
+          "desde": -1800,
+          "hasta": -1200,
+          "nombre": "Bronce del Magreb: pueblos libios",
+          "resumen": "Pastores y agricultores con túmulos y grabados rupestres, que los textos egipcios llaman tjehenu, libu y meshwesh en el este; en el oeste hay contactos con Iberia por el estrecho.",
+          "nota": "Las fuentes escritas solo describen a los libios de la frontera egipcia: los tjehenu desde fines del IV milenio, los meshwesh desde la dinastía XVIII y los libu, que atacan Egipto con los Pueblos del Mar en 1208 a. C.; el resto del Magreb se conoce por la arqueología, como el asentamiento de Kach Kouch (norte de Marruecos, desde hacia 2200 a. C.)."
         }
       ],
       "religiones": [
@@ -3075,6 +3189,14 @@
           "familia": "judaismo",
           "peso": "minoritaria",
           "nota": "Comunidades muy antiguas, reforzadas por los sefardíes expulsados de España en 1492; casi todas emigraron entre 1948 y 1970."
+        },
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Culto funerario de túmulos, bazinas y megalitos; grabados rupestres",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Sin textos ni nombres de dioses: se conoce por las tumbas de piedra, los megalitos del norte de Marruecos y los grabados del Alto Atlas, de fecha discutida."
         }
       ],
       "culturas": [
@@ -3099,6 +3221,30 @@
           "nombre": "Árabe",
           "familia": "arabe",
           "peso": "importante"
+        },
+        {
+          "desde": -3400,
+          "hasta": -2500,
+          "nombre": "Neolítico final del Magreb (tradición capsiense, Oued Beht)",
+          "familia": "neolitica-africana",
+          "peso": "mayoritaria",
+          "nota": "Etiqueta arqueológica: en el este, las comunidades que continúan la tradición capsiense con pastoreo; en Marruecos, aldeas de agricultores como Oued Beht."
+        },
+        {
+          "desde": -2500,
+          "hasta": -1800,
+          "nombre": "Campaniforme del norte de Marruecos",
+          "familia": "campaniforme",
+          "peso": "importante",
+          "nota": "El campaniforme llega a la costa atlántica y mediterránea de Marruecos desde la península ibérica; no hay acuerdo sobre cuánto cambió a la población local."
+        },
+        {
+          "desde": -2500,
+          "hasta": -1200,
+          "nombre": "Pastores y agricultores del Magreb en la Edad del Bronce",
+          "familia": "neolitica-africana",
+          "peso": "mayoritaria",
+          "nota": "Se conocen por túmulos, grabados y pocos asentamientos excavados. Que sean antepasados de los bereberes históricos se infiere por la lengua y los datos genéticos, no se prueba para cada período."
         }
       ],
       "idiomas": [
@@ -3137,6 +3283,14 @@
           "nombre": "Francés",
           "familia": "frances",
           "peso": "importante"
+        },
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Lenguas sin documentar, probablemente afroasiáticas",
+          "familia": "afroasiaticas",
+          "peso": "mayoritaria",
+          "nota": "Probablemente: el protobereber del que salen las lenguas bereberes actuales parece reciente, de una antigüedad comparable a la del germánico o el romance, así que en el tramo se hablaban lenguas de las que desciende, quizá ya de la rama bereber. Los nombres libios de los textos egipcios son pocos y las inscripciones líbico-bereberes son muy posteriores."
         }
       ],
       "demografia": [
@@ -3535,6 +3689,14 @@
           "familia": "religiones-del-antiguo-oriente-proximo",
           "peso": "mayoritaria",
           "nota": "Modelos de santuario de Vounous y, en el Bronce Tardío, los templos de Kition y Enkomi (el dios del lingote); no se conocen los nombres de sus dioses."
+        },
+        {
+          "desde": -3400,
+          "hasta": -2401,
+          "nombre": "Figurillas cruciformes y cultos del Calcolítico (Erimi, Lemba)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Las figurillas cruciformes de picrolita son lo más característico; no se conocen nombres de dioses."
         }
       ],
       "culturas": [
@@ -3611,6 +3773,14 @@
           "familia": "acadio",
           "peso": "minoritaria",
           "nota": "El rey de Alashiya escribe en acadio al faraón (Amarna) y a Ugarit."
+        },
+        {
+          "desde": -3400,
+          "hasta": -1551,
+          "nombre": "Lenguas sin documentar de la isla",
+          "familia": "sin-clasificar",
+          "peso": "mayoritaria",
+          "nota": "No hay textos hasta el chipro-minoico, que se escribe desde hacia 1550 y sigue sin descifrar."
         }
       ],
       "demografia": [
@@ -3987,6 +4157,25 @@
           "hasta": null,
           "nombre": "Armenia soviética y república de Armenia",
           "resumen": "La Armenia oriental es república soviética desde 1920 e independiente desde 1991; la occidental es parte de Turquía."
+        },
+        {
+          "desde": -3400,
+          "hasta": -2400,
+          "nombre": "Kura-Araxes",
+          "resumen": "La cultura de Kura-Araxes ocupa la llanura del Ararat, con aldeas y asentamientos fortificados como Shengavit, cerámica negra pulida y metalurgia del cobre.",
+          "nota": "Algunos autores fechan Kura-Araxes desde 4000 y hasta 2000; otros la acortan según el sitio."
+        },
+        {
+          "desde": -2400,
+          "hasta": -1500,
+          "nombre": "Kurganes del Bronce Medio y Trialeti-Vanadzor",
+          "resumen": "Después de Kura-Araxes aparecen túmulos de élite y, desde hacia 2200, los de Trialeti-Vanadzor, con carros de cuatro ruedas y objetos de oro y plata (Karashamb)."
+        },
+        {
+          "desde": -1500,
+          "hasta": -1200,
+          "nombre": "Lchashen-Metsamor y Hayasa-Azzi",
+          "resumen": "Fortalezas y cementerios de la cultura de Lchashen-Metsamor, con carros completos en Lchashen y el complejo religioso de Metsamor; los textos hititas nombran en estas tierras a Hayasa-Azzi, cuyas guerras con los hititas se fechan entre hacia 1400 y 1300."
         }
       ],
       "religiones": [
@@ -4024,6 +4213,29 @@
           "nombre": "Islam sunní (turcos y kurdos)",
           "familia": "islam-sunni",
           "peso": "importante"
+        },
+        {
+          "desde": -3400,
+          "hasta": -2401,
+          "nombre": "Hogares portátiles de arcilla (Kura-Araxes)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Los hogares portátiles son típicos de Kura-Araxes; se discute si eran de uso doméstico o ritual."
+        },
+        {
+          "desde": -2400,
+          "hasta": -1501,
+          "nombre": "Túmulos de élite con carros y vasos de oro y plata (Trialeti-Vanadzor)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria"
+        },
+        {
+          "desde": -1500,
+          "hasta": -1200,
+          "nombre": "Complejo religioso de Metsamor y tumbas con carros (Lchashen)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Metsamor tuvo un complejo de cinco templos entre los siglos XV y VIII a. C.; los nombres de sus dioses no se conocen."
         }
       ],
       "culturas": [
@@ -4061,6 +4273,36 @@
           "nombre": "Turca",
           "familia": "turca",
           "peso": "importante"
+        },
+        {
+          "desde": -3400,
+          "hasta": -2401,
+          "nombre": "Kura-Araxes",
+          "familia": "kura-araxes",
+          "peso": "mayoritaria"
+        },
+        {
+          "desde": -2400,
+          "hasta": -1501,
+          "nombre": "Trialeti-Vanadzor",
+          "familia": "trialeti",
+          "peso": "mayoritaria",
+          "nota": "La cultura de Trialeti-Vanadzor se fecha desde hacia 2200; entre 2400 y 2200 la entrada incluye los kurganes anteriores, como la era vecina del Cáucaso."
+        },
+        {
+          "desde": -1500,
+          "hasta": -1200,
+          "nombre": "Lchashen-Metsamor",
+          "familia": "lchashen-metsamor",
+          "peso": "mayoritaria"
+        },
+        {
+          "desde": -1300,
+          "hasta": -1200,
+          "nombre": "Khojaly-Gadabay (Karabaj)",
+          "familia": "lchashen-metsamor",
+          "peso": "minoritaria",
+          "nota": "Siglos XIII-VII a. C. aproximadamente."
         }
       ],
       "idiomas": [
@@ -4098,6 +4340,30 @@
           "nombre": "Turco",
           "familia": "turcas",
           "peso": "importante"
+        },
+        {
+          "desde": -3400,
+          "hasta": -2401,
+          "nombre": "Lenguas sin documentar de Kura-Araxes",
+          "familia": "sin-clasificar",
+          "peso": "mayoritaria",
+          "nota": "No hay textos. Se propuso que fueran hurrito-urartianas o kartvelianas, sin pruebas."
+        },
+        {
+          "desde": -2400,
+          "hasta": -1501,
+          "nombre": "Lenguas sin documentar de Trialeti-Vanadzor",
+          "familia": "sin-clasificar",
+          "peso": "mayoritaria",
+          "nota": "No hay textos; no se puede atar la cultura a una familia lingüística."
+        },
+        {
+          "desde": -1500,
+          "hasta": -1200,
+          "nombre": "Lenguas sin documentar (Hayasa-Azzi y Lchashen-Metsamor)",
+          "familia": "sin-clasificar",
+          "peso": "mayoritaria",
+          "nota": "Los textos hititas dan nombres de reyes y lugares de Hayasa-Azzi, pero no hay textos propios. Se propuso, sin pruebas firmes, un vínculo con los antepasados de los armenios; el armenio se documenta recién en el siglo V d. C."
         }
       ],
       "demografia": [

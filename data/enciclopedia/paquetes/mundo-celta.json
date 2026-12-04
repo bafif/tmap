@@ -512,6 +512,22 @@
           "nombre": "Catolicismo",
           "familia": "catolicismo",
           "peso": "mayoritaria"
+        },
+        {
+          "desde": -3400,
+          "hasta": -2200,
+          "nombre": "Sepulcros megalíticos y tumbas colectivas",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Sin textos: se conoce por las tumbas y los hallazgos; qué creían exactamente no se sabe."
+        },
+        {
+          "desde": -2200,
+          "hasta": -800,
+          "nombre": "Tumbas individuales en fosa o cista; del Bronce pleno y final casi no se conocen necrópolis",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Cogotas I deja pocos entierros; lo que creían se desconoce."
         }
       ],
       "culturas": [
@@ -836,6 +852,22 @@
           "familia": "arrianismo",
           "peso": "minoritaria",
           "nota": "Los reyes suevos fueron católicos con Requiario (448), arrianos desde hacia 465 y otra vez católicos hacia 560, con Martín de Braga."
+        },
+        {
+          "desde": -3400,
+          "hasta": -2200,
+          "nombre": "Culto funerario megalítico (mámoas y dólmenes)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Sin textos: se conoce por las tumbas y los hallazgos; qué creían exactamente no se sabe."
+        },
+        {
+          "desde": -2200,
+          "hasta": -800,
+          "nombre": "Grabados rupestres al aire libre, tumbas de cista y tesoros de oro",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Qué significaban los petroglifos no se sabe."
         }
       ],
       "culturas": [
@@ -1091,9 +1123,9 @@
         },
         {
           "desde": -2200,
-          "hasta": -900,
-          "nombre": "Edad del Bronce",
-          "resumen": "Palafitos en los lagos y terramare en la llanura, aldeas con foso y terraplén que se abandonan hacia 1150 a. C."
+          "hasta": -1700,
+          "nombre": "Bronce antiguo (palafitos y Polada)",
+          "resumen": "Palafitos en los lagos y cultura de Polada en el norte; campaniforme tardío."
         },
         {
           "desde": -900,
@@ -1142,6 +1174,18 @@
           "hasta": null,
           "nombre": "Italia unida",
           "resumen": "La guerra de 1859 une Lombardía al reino de Cerdeña, que en 1861 se vuelve reino de Italia."
+        },
+        {
+          "desde": -1700,
+          "hasta": -1300,
+          "nombre": "Bronce medio (terramare y palafitos)",
+          "resumen": "Terramare en la llanura central del Po, con foso y terraplén, y palafitos en los lagos."
+        },
+        {
+          "desde": -1300,
+          "hasta": -900,
+          "nombre": "Bronce final (Canegrate y campos de urnas)",
+          "resumen": "Canegrate en el oeste de Lombardía, el este del Piamonte y el Tesino, y campos de urnas; las terramare se abandonan hacia 1150 a. C."
         }
       ],
       "religiones": [
@@ -1196,6 +1240,35 @@
           "nombre": "Arrianismo (ostrogodos y longobardos)",
           "familia": "arrianismo",
           "peso": "minoritaria"
+        },
+        {
+          "desde": -3400,
+          "hasta": -2200,
+          "nombre": "Estatuas-estela y arte rupestre alpino (Remedello, Valcamonica)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Sin textos: se conoce por las tumbas y los hallazgos; qué creían exactamente no se sabe."
+        },
+        {
+          "desde": -2200,
+          "hasta": -1700,
+          "nombre": "Tumbas campaniformes y arte rupestre alpino (Polada)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria"
+        },
+        {
+          "desde": -1700,
+          "hasta": -1300,
+          "nombre": "Necrópolis de incineración (terramare)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria"
+        },
+        {
+          "desde": -1300,
+          "hasta": -900,
+          "nombre": "Incineración en urnas (Canegrate y campos de urnas)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria"
         }
       ],
       "culturas": [
@@ -1209,7 +1282,7 @@
         },
         {
           "desde": -2200,
-          "hasta": -900,
+          "hasta": -1150,
           "nombre": "Palafitos y terramare",
           "familia": "bronce-europeo",
           "peso": "mayoritaria"
@@ -1293,6 +1366,44 @@
           "nombre": "Italiana (lombarda, piamontesa, emiliana, véneta)",
           "familia": "italiana",
           "peso": "mayoritaria"
+        },
+        {
+          "desde": -3400,
+          "hasta": -2400,
+          "nombre": "Remedello",
+          "familia": "neolitica-europea",
+          "peso": "importante",
+          "nota": "Cultura de la Edad del Cobre de la llanura del Po, nombrada por las tumbas de Remedello (Brescia)."
+        },
+        {
+          "desde": -2200,
+          "hasta": -1500,
+          "nombre": "Polada (palafitos)",
+          "familia": "bronce-europeo",
+          "peso": "importante"
+        },
+        {
+          "desde": -1700,
+          "hasta": -1150,
+          "nombre": "Terramare",
+          "familia": "bronce-europeo",
+          "peso": "importante",
+          "nota": "Poblados con foso y terraplén de la llanura central del Po, abandonados hacia 1150 a. C."
+        },
+        {
+          "desde": -1300,
+          "hasta": -1100,
+          "nombre": "Canegrate (oeste)",
+          "familia": "campos-de-urnas",
+          "peso": "importante"
+        },
+        {
+          "desde": -1150,
+          "hasta": -900,
+          "nombre": "Protovillanoviana y protogolasecca (campos de urnas)",
+          "familia": "campos-de-urnas",
+          "peso": "mayoritaria",
+          "nota": "Tras el abandono de las terramare, incineración en urnas en toda la llanura; en el oeste, la fase protogolasecca precede a Golasecca."
         }
       ],
       "idiomas": [
@@ -1500,9 +1611,9 @@
         },
         {
           "desde": -2200,
-          "hasta": -800,
-          "nombre": "Edad del Bronce",
-          "resumen": "Túmulos con armas y oro de los jefes armoricanos (hacia 2000-1600 a. C.) y luego el circuito del Bronce Atlántico."
+          "hasta": -1600,
+          "nombre": "Bronce antiguo (túmulos armoricanos)",
+          "resumen": "Túmulos con armas y oro de los jefes armoricanos (hacia 2000-1600 a. C.)."
         },
         {
           "desde": -800,
@@ -1533,6 +1644,12 @@
           "hasta": null,
           "nombre": "Bretaña francesa",
           "resumen": "Provincia y después región de Francia; el bretón retrocede ante el francés, sobre todo en el siglo XX."
+        },
+        {
+          "desde": -1600,
+          "hasta": -800,
+          "nombre": "Bronce medio y final (Bronce Atlántico)",
+          "resumen": "Los jefes armoricanos, después de los túmulos con armas y oro, entran en el circuito del Bronce Atlántico con hachas y espadas que circulan por la costa."
         }
       ],
       "religiones": [
@@ -1558,6 +1675,29 @@
           "familia": "catolicismo",
           "peso": "mayoritaria",
           "nota": "Los santos fundadores britanos de los siglos V y VI (Sansón, Pol Aurelian, Tudual, Brioc, Malo) dieron nombre a obispados y pueblos."
+        },
+        {
+          "desde": -3400,
+          "hasta": -2200,
+          "nombre": "Megalitismo: menhires, alineamientos de Carnac y túmulos con tumba de corredor",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Sin textos: se conoce por las tumbas y los hallazgos; qué creían exactamente no se sabe."
+        },
+        {
+          "desde": -2200,
+          "hasta": -1600,
+          "nombre": "Entierros de jefes bajo túmulos con armas y oro",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria"
+        },
+        {
+          "desde": -1600,
+          "hasta": -800,
+          "nombre": "Depósitos de metal y cremación (Bronce Atlántico)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Sin textos: se conoce solo por la arqueología."
         }
       ],
       "culturas": [
@@ -1864,8 +2004,8 @@
         },
         {
           "desde": -2400,
-          "hasta": -800,
-          "nombre": "Campaniforme y Edad del Bronce",
+          "hasta": -1500,
+          "nombre": "Campaniforme y Bronce antiguo",
           "resumen": "Llegan el campaniforme y la ascendencia esteparia (Olalde et al. 2018); en el noreste se levantan círculos de piedras con una piedra acostada."
         },
         {
@@ -1897,6 +2037,12 @@
           "hasta": null,
           "nombre": "Escocia en el Reino Unido",
           "resumen": "Unión con Inglaterra; tras Culloden (1746) y los desalojos de las Highlands, el gaélico retrocede."
+        },
+        {
+          "desde": -1500,
+          "hasta": -800,
+          "nombre": "Bronce medio y final",
+          "resumen": "Casas ovales de piedra como las de Jarlshof, en Shetland, y círculos de piedras; el bronce llega por la costa, sin Estado."
         }
       ],
       "religiones": [
@@ -1944,6 +2090,21 @@
           "familia": "catolicismo",
           "peso": "minoritaria",
           "nota": "Se conservó en algunas islas y valles de las Highlands, como Barra y South Uist."
+        },
+        {
+          "desde": -3400,
+          "hasta": -2400,
+          "nombre": "Tumbas de corredor, henges y círculos de piedras (Maeshowe, Stenness, Brodgar, Callanish)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Sin textos: se conoce por las tumbas y los hallazgos; qué creían exactamente no se sabe."
+        },
+        {
+          "desde": -2400,
+          "hasta": -800,
+          "nombre": "Cistas bajo cairn y círculos de piedras con piedra acostada (noreste); Kilmartin",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria"
         }
       ],
       "culturas": [
@@ -2197,9 +2358,9 @@
         },
         {
           "desde": -2200,
-          "hasta": -800,
-          "nombre": "Edad del Bronce",
-          "resumen": "Minas de cobre en los Alpes, como el Mitterberg, y de sal en Hallstatt."
+          "hasta": -1300,
+          "nombre": "Bronce antiguo y medio",
+          "resumen": "Culturas de Unterwölbling y Straubing, túmulos; minas de cobre en los Alpes y de sal en Hallstatt, explotada desde hacia 1500 a. C."
         },
         {
           "desde": -800,
@@ -2236,6 +2397,12 @@
           "hasta": null,
           "nombre": "Austria contemporánea",
           "resumen": "República desde 1918, anexada por Alemania entre 1938 y 1945."
+        },
+        {
+          "desde": -1300,
+          "hasta": -800,
+          "nombre": "Bronce final (campos de urnas)",
+          "resumen": "Campos de urnas; minas de cobre en los Alpes, como el Mitterberg, y de sal en Hallstatt, que se explota desde hacia 1500 a. C."
         }
       ],
       "religiones": [
@@ -2291,6 +2458,36 @@
           "familia": "protestantismo",
           "peso": "importante",
           "nota": "Mayoritario en buena parte de Austria hacia 1570, hasta la Contrarreforma de los Habsburgo."
+        },
+        {
+          "desde": -3400,
+          "hasta": -2200,
+          "nombre": "Tumbas del Calcolítico (cerámica cordada y campaniforme); de Mondsee casi no se conocen tumbas",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Sin textos: se conoce por las tumbas y los hallazgos; qué creían exactamente no se sabe."
+        },
+        {
+          "desde": -2200,
+          "hasta": -1300,
+          "nombre": "Necrópolis de inhumación (Unterwölbling, Straubing) y ofrendas",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria"
+        },
+        {
+          "desde": -1300,
+          "hasta": -800,
+          "nombre": "Incineración en urnas (campos de urnas)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria"
+        },
+        {
+          "desde": -800,
+          "hasta": -450,
+          "nombre": "Túmulos y cementerios de la primera Edad del Hierro (Hallstatt)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Sin textos: se conoce solo por la arqueología."
         }
       ],
       "culturas": [

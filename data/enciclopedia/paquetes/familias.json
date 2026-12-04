@@ -3985,6 +3985,230 @@
         "es": "Silabario chipro-minoico",
         "en": "Cypro-Minoan script"
       }
+    },
+    {
+      "capa": "religiones",
+      "id": "religiones-prehistoricas",
+      "nombre": "Creencias prehistóricas",
+      "padre": null,
+      "color": "#8a7f70",
+      "nota": "Creencias de pueblos sin escritura, conocidas solo por la arqueología: tumbas, santuarios, megalitos y arte",
+      "wikipedia": {
+        "en": "Prehistoric religion"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "cazadores-recolectores-del-norte",
+      "nombre": "Cazadores-recolectores del norte de Europa",
+      "padre": null,
+      "color": "#7d8f6a",
+      "nota": "Pueblos del norte y el este de Europa que siguieron viviendo de la caza, la pesca y la recolección en pleno Neolítico, a veces con cerámica propia (cerámica de peine, con hoyuelos, Kiukainen)",
+      "wikipedia": {
+        "es": "Cultura de la cerámica del peine",
+        "en": "Comb Ceramic culture"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "oasis-de-asia-central",
+      "nombre": "Oasis de Asia central e Irán oriental",
+      "padre": null,
+      "color": "#b7793f",
+      "nota": "Culturas de aldeas y ciudades de adobe de los oasis de Turkmenistán, Uzbekistán, Tayikistán y Afganistán (Namazga, Helmand, Bactria-Margiana), conocidas solo por la arqueología",
+      "wikipedia": {
+        "es": "Complejo arqueológico Bactria-Margiana",
+        "en": "Bactria–Margiana Archaeological Complex"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "cuenca-del-tarim",
+      "nombre": "Cuenca del Tarim (Edad del Bronce)",
+      "padre": null,
+      "color": "#a85d4a",
+      "nota": "Culturas de la Edad del Bronce de los oasis de la cuenca del Tarim (Qäwrighul o Gumugou, Xiaohe), conocidas por sus cementerios y momias",
+      "wikipedia": {
+        "es": "Momias del Tarim",
+        "en": "Tarim mummies"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "lchashen-metsamor",
+      "nombre": "Lchashen-Metsamor y Cáucaso Sur del Bronce Tardío",
+      "padre": null,
+      "color": "#8f6a8a",
+      "nota": "Culturas del Bronce Tardío y comienzos del Hierro del Cáucaso Sur (Lchashen-Metsamor en Armenia, Khojaly-Gadabay en Karabaj), con fortalezas, cementerios y carros",
+      "wikipedia": {
+        "en": "Lchashen–Metsamor culture"
+      }
+    },
+    {
+      "capa": "idiomas",
+      "id": "austronesias",
+      "nombre": "Lenguas austronesias",
+      "padre": null,
+      "color": "#3fa7a0",
+      "nota": "Familia originada en Taiwán, de donde se expandió por Filipinas, Insulindia, Oceanía y Madagascar; el protoaustronesio es una reconstrucción, sin textos.",
+      "wikipedia": {
+        "es": "Lenguas austronesias",
+        "en": "Austronesian languages"
+      }
+    },
+    {
+      "capa": "idiomas",
+      "id": "papues",
+      "nombre": "Lenguas papúes",
+      "padre": null,
+      "color": "#9c6b3f",
+      "nota": "Agrupación geográfica y no genética: reúne decenas de familias independientes de Nueva Guinea y las islas vecinas que no son austronesias.",
+      "wikipedia": {
+        "es": "Lenguas papúes",
+        "en": "Papuan languages"
+      }
+    },
+    {
+      "capa": "idiomas",
+      "id": "australianas",
+      "nombre": "Lenguas aborígenes australianas",
+      "padre": null,
+      "color": "#b5623a",
+      "nota": "Unas 250 lenguas de Australia, sin textos antiguos; la mayoría pertenece a la familia pama-ñungana y el resto a una treintena de familias menores cuyo parentesco se discute.",
+      "wikipedia": {
+        "es": "Lenguas aborígenes de Australia",
+        "en": "Australian Aboriginal languages"
+      }
+    },
+    {
+      "capa": "idiomas",
+      "id": "austroasiaticas",
+      "nombre": "Lenguas austroasiáticas",
+      "padre": null,
+      "color": "#6f9a4a",
+      "nota": "Familia del sudeste asiático continental (mon-jemer, vietnamita y otras) y de la India oriental; su origen y su expansión con la agricultura se discuten.",
+      "wikipedia": {
+        "es": "Lenguas austroasiáticas",
+        "en": "Austroasiatic languages"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "neolitico-asiatico",
+      "nombre": "Neolíticos y bronces tempranos de Asia oriental",
+      "padre": null,
+      "color": "#a58b5a",
+      "nota": "Culturas arqueológicas de Asia oriental, Siberia y el sudeste asiático anteriores a las sociedades con Estado, conocidas por su cerámica, sus aldeas y sus tumbas.",
+      "wikipedia": {
+        "es": "Neolítico",
+        "en": "Neolithic"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "jomon",
+      "nombre": "Jōmon",
+      "padre": null,
+      "color": "#8f6a4a",
+      "nota": "Cazadores-recolectores sedentarios del archipiélago japonés, con cerámica decorada a cordel desde hace unos 16 000 años.",
+      "wikipedia": {
+        "es": "Período Jōmon",
+        "en": "Jōmon period"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "austronesia",
+      "nombre": "Pueblos austronesios",
+      "padre": null,
+      "color": "#2f8f9a",
+      "nota": "Navegantes y agricultores de lenguas austronesias, originarios de Taiwán, que pueblan Filipinas, Insulindia y Oceanía.",
+      "wikipedia": {
+        "es": "Pueblos austronesios",
+        "en": "Austronesian peoples"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "lapita",
+      "nombre": "Lapita",
+      "padre": "austronesia",
+      "color": "#2f7a8a",
+      "nota": "Cultura de la cerámica con decoración dentada del archipiélago Bismarck, de donde parte la expansión hacia Fiyi, Tonga y Samoa.",
+      "wikipedia": {
+        "es": "Lapita",
+        "en": "Lapita culture"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "papues",
+      "nombre": "Pueblos papúes",
+      "padre": null,
+      "color": "#8a5a3a",
+      "nota": "Pueblos de Nueva Guinea y las islas vecinas anteriores a la llegada austronesia; agrupación geográfica.",
+      "wikipedia": {
+        "es": "Papúes",
+        "en": "Indigenous people of New Guinea"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "aborigen-australiana",
+      "nombre": "Aborigen australiana",
+      "padre": null,
+      "color": "#b0583a",
+      "nota": "Pueblos originarios de Australia, cazadores-recolectores con una de las tradiciones culturales continuas más largas.",
+      "wikipedia": {
+        "es": "Aborigen australiano",
+        "en": "Indigenous Australians"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "neolitica-africana",
+      "nombre": "Pastores y agricultores neolíticos de África",
+      "padre": null,
+      "color": "#a8814f",
+      "nota": "Las primeras sociedades africanas con ganado, cerámica o cultivos, del Sahara al Cuerno, el Sahel y el Rift. Los nombres son etiquetas de los arqueólogos, no de los pueblos, y la familia agrupa culturas distintas por su forma de vida, no por su origen.",
+      "wikipedia": {
+        "en": "Pastoral Neolithic"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "piedra-tardia-africana",
+      "nombre": "Cazadores-recolectores de la Edad de Piedra tardía africana",
+      "padre": null,
+      "color": "#8f8466",
+      "nota": "Cazadores-recolectores de África posteriores a la Edad de Piedra media que siguen viviendo junto a los pastores y los agricultores; en África se usa esta división en lugar de Paleolítico, Mesolítico y Neolítico.",
+      "wikipedia": {
+        "en": "Late Stone Age"
+      }
+    },
+    {
+      "capa": "idiomas",
+      "id": "khoisan",
+      "nombre": "Lenguas joisanas",
+      "padre": null,
+      "color": "#b5894a",
+      "nota": "Agrupación de las lenguas con chasquidos que no pertenecen a otra familia africana (san, khoekhoe, hadza, sandawe). Ya no se la considera una familia: son tres familias y dos lenguas aisladas.",
+      "wikipedia": {
+        "es": "Lenguas joisanas",
+        "en": "Khoisan languages"
+      }
+    },
+    {
+      "capa": "idiomas",
+      "id": "cusiticas",
+      "nombre": "Lenguas cusitas",
+      "padre": "afroasiaticas",
+      "color": "#c2703d",
+      "nota": "Rama afroasiática del Cuerno de África y el valle del Nilo (somalí, oromo, afar, beja)",
+      "wikipedia": {
+        "es": "Lenguas cushitas",
+        "en": "Cushitic languages"
+      }
     }
   ]
 }

@@ -544,6 +544,105 @@
           "nombre": "Colquídea (oeste)",
           "familia": "colquida",
           "peso": "importante"
+        },
+        {
+          "desde": -1500,
+          "hasta": -1200,
+          "nombre": "Lchashen-Metsamor (sur)",
+          "familia": "lchashen-metsamor",
+          "peso": "mayoritaria",
+          "nota": "Armenia y el Cáucaso Sur; en el oeste, la Cólquida."
+        },
+        {
+          "desde": -3300,
+          "hasta": -2701,
+          "nombre": "Novotitarovskaya (norte)",
+          "familia": "estepa-euroasiatica",
+          "peso": "minoritaria",
+          "nota": "Entierros con carretas en el Cáucaso norte."
+        },
+        {
+          "desde": -2500,
+          "hasta": -1901,
+          "nombre": "Catacumbas (norte)",
+          "familia": "estepa-euroasiatica",
+          "peso": "importante",
+          "nota": "Descendiente occidental de Yamna, con tumbas de catacumba."
+        },
+        {
+          "desde": -2700,
+          "hasta": -1701,
+          "nombre": "Protocolquídea (oeste)",
+          "familia": "colquida",
+          "peso": "importante",
+          "nota": "Fase protocolquídea de la cultura colquídea del oeste de Georgia, hacia 2700-1600; la sigue la colquídea antigua."
+        }
+      ],
+      "religiones": [
+        {
+          "desde": -3400,
+          "hasta": -3001,
+          "nombre": "Túmulos de Maikop con ocre y ricos ajuares",
+          "familia": "religiones-prehistoricas",
+          "peso": "importante",
+          "nota": "El kurgán de Maikop tenía más de 7000 objetos de oro y 1000 de plata; los nombres de sus dioses no se conocen."
+        },
+        {
+          "desde": -3400,
+          "hasta": -2401,
+          "nombre": "Hogares portátiles y entierros de Kura-Araxes",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Sur del Cáucaso. Se discute si los hogares portátiles eran de uso doméstico o ritual."
+        },
+        {
+          "desde": -3100,
+          "hasta": -1801,
+          "nombre": "Dólmenes del Cáucaso occidental",
+          "familia": "religiones-prehistoricas",
+          "peso": "importante",
+          "nota": "Unos 3000 dólmenes y laberintos de piedra entre fines del IV y comienzos del II milenio a. C.; no hay textos y su culto se desconoce."
+        },
+        {
+          "desde": -2400,
+          "hasta": -1501,
+          "nombre": "Túmulos de élite con carros y vasos de oro y plata (Trialeti-Vanadzor)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria"
+        },
+        {
+          "desde": -1500,
+          "hasta": -1200,
+          "nombre": "Cementerios de Lchashen-Metsamor y túmulos de la Cólquida",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Complejo religioso de Metsamor en Armenia; en la Cólquida, montículos como los de Ergeta."
+        }
+      ],
+      "idiomas": [
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Lenguas sin documentar del Cáucaso Sur (Kura-Araxes y Trialeti)",
+          "familia": "sin-clasificar",
+          "peso": "mayoritaria",
+          "nota": "No hay textos. Se propuso que Kura-Araxes hablara lenguas hurrito-urartianas o kartvelianas, sin pruebas."
+        },
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Lenguas sin documentar del Cáucaso norte y occidental (Maikop y los dólmenes)",
+          "familia": "sin-clasificar",
+          "peso": "importante",
+          "nota": "No hay textos; se especula con antecesores de las lenguas caucásicas del noroeste, sin pruebas."
+        },
+        {
+          "desde": -3300,
+          "hasta": -1901,
+          "nombre": "Lenguas sin documentar, probablemente indoeuropeas (pastores de Yamna y de las catacumbas)",
+          "familia": "indoeuropeas",
+          "peso": "minoritaria",
+          "nota": "Yamna y las catacumbas son parte de la expansión de las estepas pónticas que se asocia con el protoindoeuropeo; no hay textos."
         }
       ]
     },
@@ -788,7 +887,7 @@
       "resumen": "Las tierras del norte de la Rusia europea, de la península de Kola y Carelia al mar Blanco y la república de Komi: taiga y tundra habitadas por pueblos urálicos como los sami, carelios, komi y nenets. Nóvgorod las exploró desde el siglo XI en busca de pieles, y Arcángel fue el gran puerto ruso hacia Europa hasta la fundación de San Petersburgo.",
       "eras": [
         {
-          "desde": null,
+          "desde": -1200,
           "hasta": 1100,
           "nombre": "Pueblos urálicos del norte",
           "resumen": "Sami, carelios, vepsios, komi y nenets viven de la caza, la pesca y el reno."
@@ -816,6 +915,62 @@
           "hasta": null,
           "nombre": "URSS y Rusia",
           "resumen": "Murmansk se vuelve base naval y puerto ártico; en Komi y en Vorkutá funcionan campos del Gulag."
+        },
+        {
+          "desde": -3400,
+          "hasta": -2000,
+          "nombre": "Cerámica de peine",
+          "resumen": "Cazadores, pescadores y recolectores de la cultura de la cerámica de peine (hacia 4200-2000), que dejan petroglifos en el lago Onega y el mar Blanco; hacia 2200 llegan los primeros bronces del fenómeno de Seima-Turbino."
+        },
+        {
+          "desde": -2000,
+          "hasta": -1200,
+          "nombre": "Cazadores-pescadores con bronce",
+          "resumen": "Cazadores y pescadores que reciben objetos de bronce y entierran a sus muertos en cementerios como el de la isla Bolshoy Oleny (hacia 1500-1400)."
+        }
+      ],
+      "religiones": [
+        {
+          "desde": -3400,
+          "hasta": -2001,
+          "nombre": "Arte rupestre del lago Onega y del mar Blanco",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Su sentido solo se puede inferir; no hay textos."
+        },
+        {
+          "desde": -2000,
+          "hasta": -1200,
+          "nombre": "Cementerios de cazadores (Bolshoy Oleny) y arte rupestre",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria"
+        }
+      ],
+      "culturas": [
+        {
+          "desde": -3400,
+          "hasta": -2001,
+          "nombre": "Cerámica de peine",
+          "familia": "cazadores-recolectores-del-norte",
+          "peso": "mayoritaria"
+        },
+        {
+          "desde": -2000,
+          "hasta": -1200,
+          "nombre": "Cazadores-pescadores con bronce (Bolshoy Oleny)",
+          "familia": "cazadores-recolectores-del-norte",
+          "peso": "mayoritaria",
+          "nota": "Los primeros bronces llegan con el fenómeno de Seima-Turbino (hacia 2200-1900), un patrón de entierros con bronces parecidos y no una cultura única."
+        }
+      ],
+      "idiomas": [
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Lenguas sin documentar, probablemente urálicas",
+          "familia": "uralicas",
+          "peso": "mayoritaria",
+          "nota": "Se asocia la cerámica de peine con los hablantes de urálico; es una hipótesis, sin textos, y la patria del urálico se discute."
         }
       ]
     },
@@ -880,7 +1035,7 @@
       "resumen": "El curso medio del Volga y el Kama hasta los montes Urales, con Kazán, Samara, Ufá y Perm. Fue el país de la Bulgaria del Volga, que adoptó el islam en 922, y del kanato de Kazán, hasta que Iván el Terrible lo conquistó en 1552; hoy conviven allí rusos, tártaros, bashkires, chuvasios, maris y udmurtos.",
       "eras": [
         {
-          "desde": null,
+          "desde": -1200,
           "hasta": 700,
           "nombre": "Pueblos fino-úgricos y túrquicos",
           "resumen": "Antepasados de maris, udmurtos y mordvinos en los bosques; nómadas en la estepa del sur."
@@ -914,6 +1069,158 @@
           "hasta": null,
           "nombre": "URSS y Rusia",
           "resumen": "Repúblicas autónomas de Tartaristán, Bashkortostán, Chuvasia y otras; en la Segunda Guerra Mundial recibe la industria evacuada."
+        },
+        {
+          "desde": -3400,
+          "hasta": -2800,
+          "nombre": "Repin y Yamna",
+          "resumen": "Pastores móviles de la estepa con carros de ruedas macizas y entierros bajo kurganes (Repin, y Yamna desde hacia 3300); en los bosques del norte, cazadores y pescadores de la cultura de Volosovo."
+        },
+        {
+          "desde": -2800,
+          "hasta": -2200,
+          "nombre": "Poltavka",
+          "resumen": "Poltavka, rama oriental de Yamna, ocupa la estepa del Volga y los Urales, y en Kargaly se explota el cobre; en los bosques siguen los cazadores y pescadores."
+        },
+        {
+          "desde": -2200,
+          "hasta": -1900,
+          "nombre": "Abashevo, Sintashta y Potapovka",
+          "resumen": "Entre el Volga medio y los Urales surgen Abashevo, Potapovka y, en los Urales meridionales, los asentamientos fortificados de Sintashta, con los carros de radios más antiguos y entierros con caballos; el bronce de Seima-Turbino llega al Volga y al Kama."
+        },
+        {
+          "desde": -1900,
+          "hasta": -1200,
+          "nombre": "Srubnaya y fin de Sintashta",
+          "resumen": "Srubnaya, la cultura de las tumbas de madera, ocupa la estepa del Volga y los Urales; en los Urales del sur aparece Mezhovskaya, y en los bosques del norte siguen los cazadores y pescadores."
+        }
+      ],
+      "religiones": [
+        {
+          "desde": -3400,
+          "hasta": -2201,
+          "nombre": "Entierros bajo kurganes con ocre y carretas (Repin, Yamna y Poltavka)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Algunas estelas antropomorfas se asocian con Yamna."
+        },
+        {
+          "desde": -2200,
+          "hasta": -1901,
+          "nombre": "Entierros bajo túmulos; en Sintashta, con carros y sacrificios de caballos",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Se compara a Sintashta con los himnos del Rigveda y del Avesta; es una hipótesis, sin textos."
+        },
+        {
+          "desde": -1900,
+          "hasta": -1200,
+          "nombre": "Tumbas de madera bajo túmulos (Srubnaya)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria"
+        }
+      ],
+      "culturas": [
+        {
+          "desde": -3900,
+          "hasta": -3301,
+          "nombre": "Repin",
+          "familia": "estepa-euroasiatica",
+          "peso": "mayoritaria"
+        },
+        {
+          "desde": -3300,
+          "hasta": -2801,
+          "nombre": "Yamna",
+          "familia": "estepa-euroasiatica",
+          "peso": "mayoritaria"
+        },
+        {
+          "desde": -2800,
+          "hasta": -2201,
+          "nombre": "Poltavka",
+          "familia": "estepa-euroasiatica",
+          "peso": "mayoritaria"
+        },
+        {
+          "desde": -2200,
+          "hasta": -1801,
+          "nombre": "Abashevo",
+          "familia": "estepa-euroasiatica",
+          "peso": "mayoritaria",
+          "nota": "Volga medio, Kama y Urales meridionales."
+        },
+        {
+          "desde": -2200,
+          "hasta": -1751,
+          "nombre": "Sintashta-Petrovka",
+          "familia": "estepa-euroasiatica",
+          "peso": "importante"
+        },
+        {
+          "desde": -2100,
+          "hasta": -1801,
+          "nombre": "Potapovka",
+          "familia": "estepa-euroasiatica",
+          "peso": "importante",
+          "nota": "Volga medio; surgida de Poltavka, con estrechas relaciones con Sintashta."
+        },
+        {
+          "desde": -1900,
+          "hasta": -1200,
+          "nombre": "Srubnaya",
+          "familia": "estepa-euroasiatica",
+          "peso": "mayoritaria"
+        },
+        {
+          "desde": -1300,
+          "hasta": -1200,
+          "nombre": "Mezhovskaya",
+          "familia": "estepa-euroasiatica",
+          "peso": "minoritaria",
+          "nota": "Urales del sur."
+        },
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Cazadores y pescadores del bosque (Volosovo y sucesoras)",
+          "familia": "cazadores-recolectores-del-norte",
+          "peso": "importante",
+          "nota": "Bosques del Volga medio y el Kama; Volosovo dura hasta el II milenio a. C."
+        },
+        {
+          "desde": -2300,
+          "hasta": -2051,
+          "nombre": "Balánovo (cerámica cordada del Volga medio)",
+          "familia": "cordada",
+          "peso": "importante",
+          "nota": "Rama oriental de la cultura de Fatiánovo-Balánovo, del complejo de la cerámica cordada, con metalurgia del bronce desde hacia 2300; el conjunto se fecha hacia 2900-2050."
+        }
+      ],
+      "idiomas": [
+        {
+          "desde": -3400,
+          "hasta": -2201,
+          "nombre": "Lenguas sin documentar, probablemente indoeuropeas (Repin, Yamna y Poltavka)",
+          "familia": "indoeuropeas",
+          "peso": "mayoritaria",
+          "nota": "La estepa póntico-caspia es la patria del protoindoeuropeo más aceptada (hipótesis de los kurganes); no hay textos."
+        },
+        {
+          "desde": -2200,
+          "hasta": -1200,
+          "nombre": "Lenguas sin documentar, probablemente indoeuropeas (Sintashta, Abashevo y Srubnaya)",
+          "familia": "indoeuropeas",
+          "peso": "mayoritaria",
+          "nota": "Que fueran indoeuropeas se sostiene en la continuidad de la ascendencia esteparia del Bronce Medio y Tardío hasta los pueblos indoiranios posteriores y en los préstamos indoiranios antiguos de las lenguas urálicas; Anthony (2007) y la mayoría de los investigadores las tienen por indoiranias por los carros, los sacrificios de caballos y los parecidos con el Rigveda y el Avesta. No hay textos: la rama es una hipótesis. Abashevo deriva en parte de la cerámica cordada (Fatiánovo-Balánovo)."
+        },
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Lenguas sin documentar de los bosques, probablemente urálicas",
+          "familia": "uralicas",
+          "peso": "importante",
+          "nota": "Se asocia a los cazadores y pescadores del bosque (Volosovo y sus sucesoras) con los hablantes de urálico; es una hipótesis, sin textos."
         }
       ]
     },
@@ -1166,7 +1473,7 @@
       "resumen": "Las llanuras y mesetas entre los Urales y el lago Baikal, regadas por el Ob, el Irtish y el Yeniséi. Habitada por pueblos samoyedos, ugrios, túrquicos y tunguses, pasó del kanato de Sibir a Rusia con la expedición del cosaco Yermak (1582) y fue tierra de pieles, de destierro y, en el siglo XX, del Gulag y de la gran industria.",
       "eras": [
         {
-          "desde": null,
+          "desde": -1200,
           "hasta": 1207,
           "nombre": "Pueblos de la taiga y la estepa",
           "resumen": "Cazadores, pescadores y criadores de renos; en el sur, culturas de la estepa como la de Pazyryk (Altái) y los kirguises del Yeniséi."
@@ -1188,6 +1495,166 @@
           "hasta": null,
           "nombre": "URSS y Rusia",
           "resumen": "Campos del Gulag, industrialización, ciudades como Novosibirsk y la explotación del petróleo y el gas."
+        },
+        {
+          "desde": -3400,
+          "hasta": -2600,
+          "nombre": "Afanásievo y pueblos de la taiga",
+          "resumen": "Pastores de la cultura de Afanásievo en el Altái y la cuenca de Minusinsk (desde hacia 3300) y, en la taiga y las orillas del Baikal, cazadores y pescadores."
+        },
+        {
+          "desde": -2600,
+          "hasta": -2000,
+          "nombre": "Okunevo, Elunino y Sintashta",
+          "resumen": "En el Yeniséi medio, la cultura de Okunevo; entre el Obi y el Irtish, Elunino; en los Urales, Sintashta; en el Baikal, Glazkovo. Hacia 2200 el fenómeno de Seima-Turbino reparte objetos de bronce por el norte de Eurasia."
+        },
+        {
+          "desde": -2000,
+          "hasta": -1500,
+          "nombre": "Andronovo y Karakol",
+          "resumen": "Andronovo avanza hasta el alto Yeniséi (fase Fedorovo) y en el Altái sigue la cultura de Karakol; en la taiga continúan los cazadores y pescadores."
+        },
+        {
+          "desde": -1500,
+          "hasta": -1200,
+          "nombre": "Karasuk y fin de Andronovo",
+          "resumen": "Karasuk, con cuchillos y adornos de bronce, ocupa el alto Yeniséi y el Altái; en los Urales del sur aparece Mezhovskaya, y en el Baikal sigue Glazkovo hasta hacia 1200."
+        }
+      ],
+      "religiones": [
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Cementerios de cazadores-pescadores (Baikal y Angará)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Los cazadores y pescadores de la taiga enterraban a sus muertos en cementerios con ajuares; el sentido de sus ritos solo se puede inferir."
+        },
+        {
+          "desde": -3300,
+          "hasta": -2501,
+          "nombre": "Tumbas en fosa bajo túmulos (Afanásievo)",
+          "familia": "religiones-prehistoricas",
+          "peso": "importante"
+        },
+        {
+          "desde": -2600,
+          "hasta": -1801,
+          "nombre": "Estelas con rostros y arte rupestre (Okunevo)",
+          "familia": "religiones-prehistoricas",
+          "peso": "importante",
+          "nota": "Okunevo tiene estelas antropomorfas de piedra, con una tradición paralela en Chemurchek."
+        },
+        {
+          "desde": -2200,
+          "hasta": -1751,
+          "nombre": "Entierros con carros y sacrificios de caballos (Sintashta)",
+          "familia": "religiones-prehistoricas",
+          "peso": "importante",
+          "nota": "Se la compara con los himnos del Rigveda y del Avesta; es una hipótesis, sin textos de esa cultura."
+        },
+        {
+          "desde": -2000,
+          "hasta": -1200,
+          "nombre": "Túmulos y cistas de Andronovo, Karakol y Karasuk",
+          "familia": "religiones-prehistoricas",
+          "peso": "importante"
+        }
+      ],
+      "culturas": [
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Cazadores-pescadores de la taiga y el Baikal (Glazkovo desde hacia 2200)",
+          "familia": "cazadores-recolectores-del-norte",
+          "peso": "mayoritaria",
+          "nota": "Glazkovo, en el Baikal, se fecha hacia 2200-1200."
+        },
+        {
+          "desde": -3300,
+          "hasta": -2501,
+          "nombre": "Afanásievo",
+          "familia": "estepa-euroasiatica",
+          "peso": "importante"
+        },
+        {
+          "desde": -2600,
+          "hasta": -1801,
+          "nombre": "Okunevo",
+          "familia": "estepa-euroasiatica",
+          "peso": "importante"
+        },
+        {
+          "desde": -2300,
+          "hasta": -1801,
+          "nombre": "Elunino",
+          "familia": "estepa-euroasiatica",
+          "peso": "minoritaria",
+          "nota": "Entre el Obi y el Irtish; su final no está bien fechado."
+        },
+        {
+          "desde": -2200,
+          "hasta": -1751,
+          "nombre": "Sintashta-Petrovka",
+          "familia": "estepa-euroasiatica",
+          "peso": "importante",
+          "nota": "Urales meridionales."
+        },
+        {
+          "desde": -2000,
+          "hasta": -1301,
+          "nombre": "Andronovo (Alakul y Fedorovo)",
+          "familia": "estepa-euroasiatica",
+          "peso": "importante"
+        },
+        {
+          "desde": -2000,
+          "hasta": -1501,
+          "nombre": "Karakol",
+          "familia": "estepa-euroasiatica",
+          "peso": "minoritaria",
+          "nota": "Altái, después de Afanásievo."
+        },
+        {
+          "desde": -1500,
+          "hasta": -1200,
+          "nombre": "Karasuk",
+          "familia": "estepa-euroasiatica",
+          "peso": "importante"
+        },
+        {
+          "desde": -1300,
+          "hasta": -1200,
+          "nombre": "Mezhovskaya",
+          "familia": "estepa-euroasiatica",
+          "peso": "minoritaria",
+          "nota": "Urales del sur."
+        }
+      ],
+      "idiomas": [
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Lenguas sin documentar de la taiga",
+          "familia": "sin-clasificar",
+          "peso": "mayoritaria",
+          "nota": "No hay textos. Los orígenes de las lenguas urálicas, yeniseicas y de otras familias de Siberia son objeto de hipótesis que no se pueden atar a una cultura de este tramo."
+        },
+        {
+          "desde": -3300,
+          "hasta": -2501,
+          "nombre": "Lenguas sin documentar, probablemente indoeuropeas (Afanásievo)",
+          "familia": "indoeuropeas",
+          "peso": "minoritaria",
+          "nota": "Afanásievo deriva de la cultura de Repin de la estepa póntica; se la relacionó, con cautela, con los tocarios (hipótesis afanásievo). No hay textos."
+        },
+        {
+          "desde": -2200,
+          "hasta": -1200,
+          "nombre": "Lenguas sin documentar, probablemente indoeuropeas (Sintashta y Andronovo)",
+          "familia": "indoeuropeas",
+          "peso": "importante",
+          "nota": "Que fueran indoeuropeas se sostiene en la continuidad de la ascendencia esteparia del Bronce Medio y Tardío hasta los pueblos indoiranios posteriores y en los préstamos indoiranios antiguos de las lenguas urálicas; Anthony (2007) y la mayoría de los investigadores las tienen por indoiranias por los carros, los sacrificios de caballos y los parecidos con el Rigveda y el Avesta. No hay textos: la rama es una hipótesis."
         }
       ]
     },
@@ -1455,6 +1922,36 @@
           "nombre": "URSS y Rusia",
           "resumen": "Guerra civil e intervención japonesa (1918-1922), campos del Gulag en Kolimá y recuperación del sur de Sajalín y las Kuriles en 1945."
         }
+      ],
+      "religiones": [
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Petroglifos del Amur y entierros neolíticos",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Los petroglifos de Sikachi-Aliyán, en el bajo Amur, y los entierros son lo que se conserva; sin textos."
+        }
+      ],
+      "culturas": [
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Neolítico del Amur y del Primorie",
+          "familia": "neolitico-asiatico",
+          "peso": "mayoritaria",
+          "nota": "Cazadores-pescadores-recolectores con cerámica; en el sur del Primorie, mijo y perilla cultivados desde hacia 3300-2600 a. C. (Krounovka 1, tradición de Zaisanovka)."
+        }
+      ],
+      "idiomas": [
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Lenguas sin documentar de Siberia oriental y del Amur",
+          "familia": "sin-clasificar",
+          "peso": "mayoritaria",
+          "nota": "Se desconoce qué lenguas hablaban; los pueblos tungús y paleosiberianos actuales no pueden atribuirse con seguridad a estas culturas."
+        }
       ]
     },
     {
@@ -1669,6 +2166,52 @@
           "nombre": "República Popular China",
           "resumen": "Ocupación china (1950-1951), levantamiento de 1959 y exilio del dalái lama en la India; región autónoma desde 1965."
         }
+      ],
+      "religiones": [
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Entierros y arte rupestre de la meseta (sin textos)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "La religión bön se conoce por textos muy posteriores y no se puede rastrear hasta estas épocas."
+        }
+      ],
+      "culturas": [
+        {
+          "desde": -3400,
+          "hasta": -2001,
+          "nombre": "Karuo y neolítico del este de la meseta",
+          "familia": "neolitico-asiatico",
+          "peso": "mayoritaria",
+          "nota": "Karuo (Chamdo), hacia 3300-2000 a. C., con aldeas de agricultores de mijo y cerámica parecida a la de Majiayao."
+        },
+        {
+          "desde": -2000,
+          "hasta": -1200,
+          "nombre": "Agricultores y pastores de la meseta (Qugong, en el valle de Lhasa)",
+          "familia": "neolitico-asiatico",
+          "peso": "mayoritaria",
+          "nota": "Qugong se suele fechar hacia mediados del II milenio a. C.; la cronología de la meseta en este tramo es poco segura y hay pocos sitios excavados."
+        },
+        {
+          "desde": -3300,
+          "hasta": -1601,
+          "nombre": "Majiayao y Qijia (noreste de la meseta, Qinghai)",
+          "familia": "neolitico-asiatico",
+          "peso": "importante",
+          "nota": "Majiayao (3300-2000 a. C.) y Qijia (hacia 2400-1600 a. C.) llegan al este de Qinghai; Lajia, con sus víctimas de un terremoto, es de la fase final de Qijia."
+        }
+      ],
+      "idiomas": [
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Lenguas sin documentar, antecesoras de las tibéticas (hipótesis)",
+          "familia": "sinotibetanas",
+          "peso": "mayoritaria",
+          "nota": "Se supone que descienden de las lenguas sinotibetanas de los agricultores de Karuo y Majiayao; el tibetano se escribe desde el siglo VII d. C."
+        }
       ]
     },
     {
@@ -1882,6 +2425,124 @@
           "hasta": null,
           "nombre": "República Popular China",
           "resumen": "Región autónoma uigur desde 1955; desde 2017, detención masiva de uigures en campos, que un informe de la ONU de 2022 consideró posibles crímenes de lesa humanidad."
+        },
+        {
+          "desde": -3400,
+          "hasta": -2750,
+          "nombre": "Cazadores y pastores del Turquestán oriental",
+          "resumen": "Cazadores-recolectores y pastores de los bordes del Tarim y de Zungaria; casi no hay sitios excavados y fechados."
+        },
+        {
+          "desde": -2750,
+          "hasta": -2000,
+          "nombre": "Chemurchek y un Tarim sin fechar",
+          "resumen": "En el norte, en Zungaria y el Altái, la cultura de Chemurchek (hacia 2750-1900), con estelas antropomorfas; en la cuenca del Tarim casi no hay sitios fechados."
+        },
+        {
+          "desde": -2000,
+          "hasta": -1500,
+          "nombre": "Momias del Tarim (Xiaohe y Gumugou) y Andronovo",
+          "resumen": "En el Tarim, los cementerios de Gumugou y Xiaohe, con cuerpos conservados por la sequedad; en el noroeste, grupos de la cultura de Andronovo."
+        },
+        {
+          "desde": -1500,
+          "hasta": -1200,
+          "nombre": "Bronce tardío del Turquestán oriental",
+          "resumen": "Xiaohe se usa hasta hacia 1450; después se conocen pocos sitios fechados en el Tarim, y en el norte siguen las culturas de la estepa.",
+          "nota": "La secuencia de 1450 a 1200 está mal fechada: los estudios de las momias cubren sobre todo 2000-1500."
+        }
+      ],
+      "religiones": [
+        {
+          "desde": -3400,
+          "hasta": -2751,
+          "nombre": "Sin registro religioso conocido",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "No hay tumbas ni santuarios excavados y fechados de estos siglos."
+        },
+        {
+          "desde": -2750,
+          "hasta": -2001,
+          "nombre": "Tumbas con estelas antropomorfas (Chemurchek)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Zungaria y Altái; en la cuenca del Tarim no hay registro de estos siglos."
+        },
+        {
+          "desde": -2000,
+          "hasta": -1451,
+          "nombre": "Cuerpos en bolsas de cuero de buey bajo postes de madera (Xiaohe y Gumugou)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Los postes de madera se alzaban delante de las tumbas de Xiaohe; sobre su sentido hay solo interpretaciones."
+        },
+        {
+          "desde": -1450,
+          "hasta": -1200,
+          "nombre": "Sin registro religioso claro",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Se conocen pocos sitios fechados de estos siglos."
+        }
+      ],
+      "culturas": [
+        {
+          "desde": -3400,
+          "hasta": -2101,
+          "nombre": "Cazadores-recolectores y pastores del Tarim y Zungaria",
+          "familia": "cazadores-recolectores-del-norte",
+          "peso": "mayoritaria",
+          "nota": "Sin cultura arqueológica con nombre en la cuenca del Tarim antes de Qäwrighul."
+        },
+        {
+          "desde": -2750,
+          "hasta": -1901,
+          "nombre": "Chemurchek",
+          "familia": "estepa-euroasiatica",
+          "peso": "importante",
+          "nota": "Sigue a la cultura de Afanásievo; sus estelas tienen una tradición paralela en Okunevo."
+        },
+        {
+          "desde": -2100,
+          "hasta": -1451,
+          "nombre": "Qäwrighul (Gumugou) y Xiaohe",
+          "familia": "cuenca-del-tarim",
+          "peso": "mayoritaria",
+          "nota": "Gumugou se considera parte de la cultura de Xiaohe."
+        },
+        {
+          "desde": -2000,
+          "hasta": -1200,
+          "nombre": "Andronovo del noroeste",
+          "familia": "estepa-euroasiatica",
+          "peso": "minoritaria"
+        },
+        {
+          "desde": -1450,
+          "hasta": -1200,
+          "nombre": "Oasis del Tarim del Bronce tardío (sin cultura con nombre)",
+          "familia": "cuenca-del-tarim",
+          "peso": "mayoritaria",
+          "nota": "Se conocen pocos sitios fechados de estos siglos."
+        }
+      ],
+      "idiomas": [
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Lenguas sin documentar de la cuenca del Tarim",
+          "familia": "sin-clasificar",
+          "peso": "mayoritaria",
+          "nota": "No hay textos. Las lenguas tocarias, de la familia indoeuropea, se escriben desde hacia el siglo VI d. C.; se las relacionó con las momias, pero el ADN de Zhang y otros (2021) mostró una población local aislada, sin ascendencia esteparia en la Edad del Bronce, lo que no apoya ese vínculo."
+        },
+        {
+          "desde": -2750,
+          "hasta": -1200,
+          "nombre": "Lenguas sin documentar, probablemente indoeuropeas (Chemurchek y Andronovo del norte)",
+          "familia": "indoeuropeas",
+          "peso": "minoritaria",
+          "nota": "Chemurchek sigue a Afanásievo, que deriva de Yamna, y Andronovo se asocia con lenguas indoiranias; no hay textos."
         }
       ]
     },
@@ -2172,6 +2833,32 @@
           "hasta": null,
           "nombre": "Repúblicas independientes",
           "resumen": "Kazajistán, Uzbekistán, Turkmenistán, Kirguistán y Tayikistán."
+        },
+        {
+          "desde": -3400,
+          "hasta": -2400,
+          "nombre": "Aldeas de Namazga y pastores de la estepa",
+          "resumen": "En el piedemonte del Kopet Dag viven agricultores en aldeas de adobe con cobre (fases Namazga II a IV, y Sarazm en Tayikistán), y en la estepa del norte los cazadores de caballos de Botai (hasta hacia 3100) y después pastores poco conocidos.",
+          "nota": "Las fases de Namazga son convencionales: II hasta hacia 3200, III hacia 3200-2800 y IV hacia 2800-2400."
+        },
+        {
+          "desde": -2400,
+          "hasta": -2000,
+          "nombre": "Ciudades de Altyn-Depe y Gonur (BMAC)",
+          "resumen": "Altyn-Depe y Namazga-Tepe son ciudades de adobe, y en el delta del Murghab se levanta Gonur Tepe, con palacio y necrópolis real: son los centros del complejo arqueológico de Bactria-Margiana. Al norte, en los Urales meridionales, aparece hacia 2200 la cultura de Sintashta.",
+          "nota": "«BMAC» es un nombre de arqueólogos (Sarianidi, 1976): no se sabe cómo se llamaban estas gentes ni si formaban un Estado."
+        },
+        {
+          "desde": -2000,
+          "hasta": -1500,
+          "nombre": "Andronovo en la estepa y ocaso del BMAC",
+          "resumen": "Los pastores de Andronovo ocupan la estepa del norte y sus campamentos llegan hasta los oasis (cerámica andronovo en Gonur entre 1800 y 1500); en el sur, Sapalli, Djarkutan y Tazabagyab son las últimas ciudades y poblados del complejo de Bactria-Margiana."
+        },
+        {
+          "desde": -1500,
+          "hasta": -1200,
+          "nombre": "Karasuk y fase final de Andronovo",
+          "resumen": "En la estepa siguen las fases tardías de Andronovo (Alekseyevka) y aparece Karasuk; las ciudades del complejo de Bactria-Margiana se dan por terminadas hacia 1700, y los oasis siguen habitados pero con menos sitios conocidos."
         }
       ],
       "demografia": [
@@ -2468,6 +3155,46 @@
           "familia": "sin-religion",
           "peso": "minoritaria",
           "nota": "El 2,25 % de ateos en Kazajistán (censo de 2021) y el 2 % de ateos convencidos en Uzbekistán (WIN-Gallup, 2012; otro 16 % se declaró no religioso)."
+        },
+        {
+          "desde": -3400,
+          "hasta": -2401,
+          "nombre": "Figurillas de terracota y cultos domésticos de las aldeas (Namazga)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Hay figurillas femeninas de terracota en las aldeas del Kopet Dag; no se conoce ningún nombre de dioses."
+        },
+        {
+          "desde": -3700,
+          "hasta": -3101,
+          "nombre": "Depósitos rituales de cráneos y huesos de caballo (Botai)",
+          "familia": "religiones-prehistoricas",
+          "peso": "importante",
+          "nota": "Se los interpreta como ofrendas; lo que significaban para la gente de Botai no se sabe."
+        },
+        {
+          "desde": -2400,
+          "hasta": -1701,
+          "nombre": "Recintos monumentales y necrópolis del BMAC (Gonur, Togolok) y zigurat de Altyn-Depe",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Es la lectura de Sarianidi, que vio en Gonur y Togolok templos del fuego y los vinculó con el culto del fuego y de una bebida ritual de los textos indoiranios; otros arqueólogos la discuten, y no hay textos que la confirmen. El zigurat de Altyn-Depe es de tipo mesopotámico."
+        },
+        {
+          "desde": -2200,
+          "hasta": -1751,
+          "nombre": "Entierros con carros y sacrificios de caballos (Sintashta)",
+          "familia": "religiones-prehistoricas",
+          "peso": "importante",
+          "nota": "Sintashta, en los Urales meridionales. Se la compara con los himnos del Rigveda y del Avesta por los carros y los caballos sacrificados; la comparación es una hipótesis, porque esa cultura no dejó textos."
+        },
+        {
+          "desde": -1700,
+          "hasta": -1200,
+          "nombre": "Túmulos y cistas de Andronovo y Karasuk",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Estepa de Kazajistán y sur de Siberia; sin textos ni santuarios conocidos, de modo que las tumbas son lo único que se conserva."
         }
       ],
       "culturas": [
@@ -2502,6 +3229,82 @@
           "familia": "eslava-oriental",
           "peso": "minoritaria",
           "nota": "Desde 1991 los grupos europeos disminuyen por la emigración. El corte en 2000 es aproximado: entre el 30 % de los rusos de Kazajistán en el censo de 1999 y el 14,4 % de la estimación de 2026 no hay una cifra de censo que lo fije. Hacia 2026 los rusos son cerca del 14,4 %, los ucranianos el 1,8 % y los alemanes el 1,1 % de Kazajistán; en la región viven unos 7 millones de rusos, 500.000 ucranianos y 170.000 alemanes, sobre todo en Kazajistán."
+        },
+        {
+          "desde": -3400,
+          "hasta": -2401,
+          "nombre": "Namazga II-IV y Sarazm",
+          "familia": "oasis-de-asia-central",
+          "peso": "mayoritaria",
+          "nota": "Sarazm, en Tayikistán, sigue ocupado hasta hacia 2100."
+        },
+        {
+          "desde": -3700,
+          "hasta": -3101,
+          "nombre": "Botai",
+          "familia": "estepa-euroasiatica",
+          "peso": "importante",
+          "nota": "Cazadores de caballos del norte de Kazajistán; sus caballos habrían sido domesticados, lo que se discute."
+        },
+        {
+          "desde": -3100,
+          "hasta": -2201,
+          "nombre": "Pastores del Bronce Antiguo de la estepa (Yamna, Afanásievo, Begash)",
+          "familia": "estepa-euroasiatica",
+          "peso": "importante",
+          "nota": "Se los conoce poco en Kazajistán: Yamna al oeste, Afanásievo hacia el Altái y Begash, con fases desde hacia 2460, al sudeste."
+        },
+        {
+          "desde": -2400,
+          "hasta": -2001,
+          "nombre": "Bactria-Margiana (BMAC) y Namazga V",
+          "familia": "oasis-de-asia-central",
+          "peso": "mayoritaria"
+        },
+        {
+          "desde": -2200,
+          "hasta": -1751,
+          "nombre": "Sintashta-Petrovka",
+          "familia": "estepa-euroasiatica",
+          "peso": "importante",
+          "nota": "Aldeas fortificadas de los Urales meridionales y, desde hacia 1900, Petrovka en el norte de Kazajistán; el complejo se fecha hacia 2200-1750."
+        },
+        {
+          "desde": -2000,
+          "hasta": -1701,
+          "nombre": "BMAC tardío (Sapalli y Djarkutan)",
+          "familia": "oasis-de-asia-central",
+          "peso": "importante",
+          "nota": "Sapalli y Djarkutan están en el sur de Uzbekistán."
+        },
+        {
+          "desde": -2000,
+          "hasta": -1401,
+          "nombre": "Andronovo (Alakul y Fedorovo)",
+          "familia": "estepa-euroasiatica",
+          "peso": "mayoritaria"
+        },
+        {
+          "desde": -1850,
+          "hasta": -1200,
+          "nombre": "Tazabagyab",
+          "familia": "estepa-euroasiatica",
+          "peso": "minoritaria",
+          "nota": "Bajo Zeravshán y bajo Amu Daria; antes se la fechaba en 1500-1100 y a veces se la toma por una variante de Andronovo."
+        },
+        {
+          "desde": -1500,
+          "hasta": -1200,
+          "nombre": "Karasuk",
+          "familia": "estepa-euroasiatica",
+          "peso": "importante"
+        },
+        {
+          "desde": -1400,
+          "hasta": -1200,
+          "nombre": "Andronovo: fase Alekseyevka",
+          "familia": "estepa-euroasiatica",
+          "peso": "mayoritaria"
         }
       ],
       "idiomas": [
@@ -2536,6 +3339,38 @@
           "familia": "ruso",
           "peso": "importante",
           "nota": "En 1938 el ruso pasó a ser materia obligatoria en todas las escuelas soviéticas, también en las que enseñaban en otra lengua. En 1959 los rusos eran el 42,7 % de la población de Kazajistán. Hoy el 83,7 % lo habla en Kazajistán (censo de 2021) y se usa de forma habitual en los negocios y entre grupos étnicos; en Uzbekistán puede usarse en algunas instituciones públicas junto con otras lenguas."
+        },
+        {
+          "desde": -3400,
+          "hasta": -2201,
+          "nombre": "Lenguas sin documentar de los oasis y la estepa",
+          "familia": "sin-clasificar",
+          "peso": "mayoritaria",
+          "nota": "No hay textos. Para los oasis y para Botai no hay hipótesis firme sobre la lengua."
+        },
+        {
+          "desde": -3100,
+          "hasta": -2201,
+          "nombre": "Lenguas sin documentar, probablemente indoeuropeas (pastores de Yamna y Afanásievo)",
+          "familia": "indoeuropeas",
+          "peso": "importante",
+          "nota": "Según la hipótesis más aceptada, la patria del protoindoeuropeo está en la estepa póntico-caspia y Yamna y Afanásievo derivan de ella; no hay textos."
+        },
+        {
+          "desde": -2200,
+          "hasta": -1200,
+          "nombre": "Lenguas sin documentar, probablemente indoeuropeas (Sintashta y Andronovo)",
+          "familia": "indoeuropeas",
+          "peso": "mayoritaria",
+          "nota": "Que fueran indoeuropeas se sostiene en la continuidad de la ascendencia esteparia del Bronce Medio y Tardío hasta los pueblos indoiranios posteriores y en los préstamos indoiranios antiguos de las lenguas urálicas; Anthony (2007) y la mayoría de los investigadores las tienen por indoiranias por los carros, los sacrificios de caballos y los parecidos con el Rigveda y el Avesta. No hay textos: la rama es una hipótesis."
+        },
+        {
+          "desde": -2200,
+          "hasta": -1200,
+          "nombre": "Lengua o lenguas sin documentar de los oasis del sur (BMAC)",
+          "familia": "sin-clasificar",
+          "peso": "importante",
+          "nota": "No se sabe qué lenguas se hablaban. Mallory propone (modelo «kulturkugel») que los indoiranios tomaron rasgos del BMAC sin cambiar de lengua ni de religión; otros ven en el BMAC la fuente de palabras prestadas al indoiranio."
         }
       ]
     },
@@ -2736,6 +3571,31 @@
           "hasta": null,
           "nombre": "Afganistán independiente",
           "resumen": "Monarquía hasta 1973; invasión soviética (1979-1989), guerra civil, régimen talibán y ocupación estadounidense (2001-2021)."
+        },
+        {
+          "desde": -3400,
+          "hasta": -2600,
+          "nombre": "Aldeas de Helmand y del Beluchistán",
+          "resumen": "Aldeas de adobe y cobre en el valle del Helmand (cultura de Helmand desde hacia 3300, con Mundigak) y en el Beluchistán (Mehrgarh, Nausharo), que pasan de aldeas a pequeñas ciudades."
+        },
+        {
+          "desde": -2600,
+          "hasta": -2000,
+          "nombre": "Ciudades de Helmand y del Indo, y comienzo del BMAC",
+          "resumen": "Mundigak es una ciudad de unas 21 ha, el Beluchistán entra en la fase madura del Indo (Sokhta Koh, Sutkagan Dor) y en la cultura Kulli, y desde hacia 2500 aparecen en el norte los oasis del complejo de Bactria-Margiana.",
+          "nota": "La cultura de Helmand se fecha hacia 3300-2350."
+        },
+        {
+          "desde": -2000,
+          "hasta": -1700,
+          "nombre": "Shortugai y BMAC tardío",
+          "resumen": "Los harappa fundan hacia 2000 la colonia comercial de Shortugai, sobre el Oxus y cerca de las minas de lapislázuli; en Bactria siguen los oasis del complejo de Bactria-Margiana, y en el Beluchistán, aldeas de la fase tardía del Indo."
+        },
+        {
+          "desde": -1700,
+          "hasta": -1200,
+          "nombre": "Después del BMAC y del Indo",
+          "resumen": "Se conocen pocos sitios; en el Beluchistán, Pirak tiene figuras y huesos de caballos y camellos desde hacia 1700, y en el II milenio a. C. llega al sur de Asia la ascendencia de los pastores de la estepa."
         }
       ],
       "demografia": [
@@ -2975,6 +3835,98 @@
           "poblacion": 41454762,
           "fuente": "ONU, World Population Prospects 2024, vía Our World in Data"
         }
+      ],
+      "religiones": [
+        {
+          "desde": -3400,
+          "hasta": -2501,
+          "nombre": "Figurillas de terracota y tumbas con ofrendas (Mehrgarh, Mundigak)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "En Mehrgarh hay figurillas y entierros con ofrendas desde el Neolítico. Casal excavó en Mundigak un gran edificio que llamó palacio y templo; su uso religioso no está probado."
+        },
+        {
+          "desde": -2500,
+          "hasta": -1701,
+          "nombre": "Figurillas y recintos de culto (Kulli, Mundigak, BMAC)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "En el norte (Bactria), la lectura de Sarianidi de templos del fuego del BMAC es discutida; ver Asia central. No se conoce ningún nombre de dioses."
+        },
+        {
+          "desde": -1700,
+          "hasta": -1200,
+          "nombre": "Sin registro religioso claro (Pirak)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Se conoce muy poco de estos siglos; Pirak tiene figurillas de terracota de animales, sin santuarios ni textos."
+        }
+      ],
+      "culturas": [
+        {
+          "desde": -3400,
+          "hasta": -2351,
+          "nombre": "Mundigak y cultura de Helmand",
+          "familia": "oasis-de-asia-central",
+          "peso": "mayoritaria",
+          "nota": "Mundigak está ocupado desde mucho antes; la cultura de Helmand se fecha hacia 3300-2350."
+        },
+        {
+          "desde": -3400,
+          "hasta": -2601,
+          "nombre": "Aldeas pre-Harappa del Beluchistán (Mehrgarh, Nausharo, Nal)",
+          "familia": "india",
+          "peso": "importante"
+        },
+        {
+          "desde": -2600,
+          "hasta": -1901,
+          "nombre": "Fase madura del Indo y Kulli en el Beluchistán",
+          "familia": "india",
+          "peso": "importante",
+          "nota": "Sokhta Koh y Sutkagan Dor son puestos harappa de la costa del Makrán; Kulli, hacia 2500-2000, es una cultura contemporánea con centro en Nindowari."
+        },
+        {
+          "desde": -2500,
+          "hasta": -1701,
+          "nombre": "Bactria-Margiana (BMAC)",
+          "familia": "oasis-de-asia-central",
+          "peso": "mayoritaria",
+          "nota": "Mayoritaria en el norte, en Bactria, entre el Amu Daria y el Hindu Kush; en el resto del territorio, la gente de Helmand y del Beluchistán."
+        },
+        {
+          "desde": -2000,
+          "hasta": -1701,
+          "nombre": "Shortugai (colonia harappa)",
+          "familia": "india",
+          "peso": "minoritaria"
+        },
+        {
+          "desde": -1700,
+          "hasta": -1200,
+          "nombre": "Pirak y aldeas del Bronce Tardío",
+          "familia": "india",
+          "peso": "mayoritaria",
+          "nota": "Pirak, en la llanura de Kachi, tiene niveles desde hacia 1800."
+        }
+      ],
+      "idiomas": [
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Lenguas sin documentar",
+          "familia": "sin-clasificar",
+          "peso": "mayoritaria",
+          "nota": "No hay textos. Para el Beluchistán se discute si el brahui, de la familia dravidia, es resto de una lengua antigua o llegó después."
+        },
+        {
+          "desde": -1700,
+          "hasta": -1200,
+          "nombre": "Lenguas sin documentar, probablemente indoeuropeas",
+          "familia": "indoeuropeas",
+          "peso": "minoritaria",
+          "nota": "Se deduce de la llegada de ascendencia de pastores esteparios al sur de Asia en el II milenio; se las supone indoiranias (modelo «kulturkugel» de Mallory). No hay textos."
+        }
       ]
     },
     {
@@ -3196,6 +4148,91 @@
           "hasta": null,
           "nombre": "Siglo XX",
           "resumen": "Disputada por Rusia y Japón, que crea el Estado títere de Manchukuo (1932-1945); hoy son las provincias chinas del noreste."
+        },
+        {
+          "desde": -3400,
+          "hasta": -2901,
+          "nombre": "Hongshan tardío",
+          "resumen": "Fase final de la cultura de Hongshan (hacia 4700-2900 a. C.) en el Liaoxi, con el centro ceremonial de Niuheliang y los jades en forma de dragón; agricultores de mijo y cazadores, sin Estado conocido."
+        },
+        {
+          "desde": -2900,
+          "hasta": -2201,
+          "nombre": "Xiaoheyan y comunidades neolíticas",
+          "resumen": "Aldeas de agricultores, pastores y cazadores del Liaoxi y de las llanuras del noreste (Xiaoheyan y otras); el resto de la región, de cazadores-pescadores."
+        },
+        {
+          "desde": -2200,
+          "hasta": -1601,
+          "nombre": "Xiajiadian inferior",
+          "resumen": "Cultura de Xiajiadian inferior, en el Liaoxi: aldeas de piedra fortificadas, agricultura densa y primeros objetos de bronce."
+        },
+        {
+          "desde": -1600,
+          "hasta": -1200,
+          "nombre": "Culturas del bronce del Liaoxi y cazadores del norte",
+          "resumen": "Comunidades agrícolas y ganaderas del Liaoxi después de Xiajiadian inferior y cazadores-pescadores en el resto; hay contacto con los Shang al sur. Pocos sitios excavados.",
+          "nota": "La cronología de las culturas posteriores a Xiajiadian inferior se discute."
+        }
+      ],
+      "religiones": [
+        {
+          "desde": -3400,
+          "hasta": -2901,
+          "nombre": "Culto en Niuheliang: templo, altares y figuras femeninas (Hongshan)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "El templo de Niuheliang con figuras de arcilla y los jades en forma de dragón se toman como culto de una elite; no hay textos."
+        },
+        {
+          "desde": -2900,
+          "hasta": -1200,
+          "nombre": "Entierros con ajuar y adivinación con huesos (Xiaoheyan, Xiajiadian)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Los de Xiajiadian inferior practicaban la adivinación con huesos perforados y pulidos antes de quemarlos, sin inscripciones."
+        }
+      ],
+      "culturas": [
+        {
+          "desde": -3400,
+          "hasta": -2901,
+          "nombre": "Hongshan tardío",
+          "familia": "neolitico-asiatico",
+          "peso": "mayoritaria",
+          "nota": "Hacia 4700-2900 a. C. en el valle del Liao occidental."
+        },
+        {
+          "desde": -2900,
+          "hasta": -2201,
+          "nombre": "Xiaoheyan y neolítico del noreste",
+          "familia": "neolitico-asiatico",
+          "peso": "mayoritaria"
+        },
+        {
+          "desde": -2200,
+          "hasta": -1601,
+          "nombre": "Xiajiadian inferior",
+          "familia": "neolitico-asiatico",
+          "peso": "mayoritaria",
+          "nota": "Hacia 2200-1600 a. C.: mijo, cerdos, ovejas y vacas, aldeas de piedra y bronces pequeños de técnica llegada de la estepa."
+        },
+        {
+          "desde": -1600,
+          "hasta": -1200,
+          "nombre": "Culturas del bronce del Liaoxi y del noreste",
+          "familia": "neolitico-asiatico",
+          "peso": "mayoritaria"
+        }
+      ],
+      "idiomas": [
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Lenguas sin documentar del noreste",
+          "familia": "sin-clasificar",
+          "peso": "mayoritaria",
+          "nota": "No hay textos; las hipótesis que ligan a estos pueblos con los antecesores del mongol, el tungús, el coreano o el japonés son discutidas."
         }
       ]
     },
@@ -3406,6 +4443,30 @@
           "hasta": null,
           "nombre": "Mongolia independiente y Mongolia Interior",
           "resumen": "La Mongolia Exterior se independiza (república popular de 1924 a 1992); la Mongolia Interior sigue en China."
+        },
+        {
+          "desde": -3400,
+          "hasta": -2751,
+          "nombre": "Afanásievo y cazadores del Altái",
+          "resumen": "Pastores de la cultura de Afanásievo en el Altái, derivados de la estepa póntica, y cazadores-recolectores en el resto del territorio."
+        },
+        {
+          "desde": -2750,
+          "hasta": -1901,
+          "nombre": "Chemurchek",
+          "resumen": "Cultura de Chemurchek en el oeste, con estelas antropomorfas y túmulos; pastoreo de ovejas, vacas y caballos."
+        },
+        {
+          "desde": -1900,
+          "hasta": -1401,
+          "nombre": "Munkhkhairkhan y pastores del Bronce medio",
+          "resumen": "En el oeste, la cultura de Munkhkhairkhan (hacia 1800-1600 a. C.), con carros y cuchillos de bronce de estaño; en el resto, pastores con túmulos poco excavados."
+        },
+        {
+          "desde": -1400,
+          "hasta": -1200,
+          "nombre": "Khirigsuur y piedras de ciervo (comienzos)",
+          "resumen": "Se levantan los túmulos khirigsuur y las primeras piedras de ciervo, grandes estelas con ciervos y armas grabados que siguen hasta hacia 700 a. C.; en el este, la cultura de Ulaanzuukh (hacia 1450-1000 a. C.)."
         }
       ],
       "demografia": [
@@ -3644,6 +4705,92 @@
           "anio": 2023,
           "poblacion": 3431938,
           "fuente": "ONU, World Population Prospects 2024, vía Our World in Data"
+        }
+      ],
+      "religiones": [
+        {
+          "desde": -3400,
+          "hasta": -1401,
+          "nombre": "Túmulos y estelas antropomorfas (Afanásievo, Chemurchek)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Los túmulos y las estelas de piedra con rostro humano muestran culto funerario; no hay textos."
+        },
+        {
+          "desde": -1400,
+          "hasta": -1200,
+          "nombre": "Khirigsuur y piedras de ciervo: culto funerario y ofrendas de caballos",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Los caballos enterrados en torno a los túmulos khirigsuur se interpretan como ofrendas rituales."
+        }
+      ],
+      "culturas": [
+        {
+          "desde": -3400,
+          "hasta": -1901,
+          "nombre": "Cazadores-recolectores y primeros pastores del Neolítico y del Bronce temprano",
+          "familia": "neolitico-asiatico",
+          "peso": "mayoritaria",
+          "nota": "Poco excavado."
+        },
+        {
+          "desde": -3300,
+          "hasta": -2501,
+          "nombre": "Afanásievo (Altái)",
+          "familia": "estepa-euroasiatica",
+          "peso": "importante",
+          "nota": "Cultura de c. 3300-2500 a. C. derivada de la cultura de Repin de la estepa póntica."
+        },
+        {
+          "desde": -2750,
+          "hasta": -1901,
+          "nombre": "Chemurchek (oeste)",
+          "familia": "estepa-euroasiatica",
+          "peso": "importante",
+          "nota": "Cultura de 2750-1900 a. C. que sigue a la de Afanásievo."
+        },
+        {
+          "desde": -1900,
+          "hasta": -1401,
+          "nombre": "Munkhkhairkhan (oeste) y pastores del Bronce medio",
+          "familia": "estepa-euroasiatica",
+          "peso": "mayoritaria",
+          "nota": "Munkhkhairkhan, hacia 1800-1600 a. C., sigue a Afanásievo y Chemurchek en el oeste; el resto está poco excavado."
+        },
+        {
+          "desde": -1400,
+          "hasta": -1200,
+          "nombre": "Complejo de piedras de ciervo y khirigsuur",
+          "familia": "estepa-euroasiatica",
+          "peso": "mayoritaria",
+          "nota": "Se prolonga hasta 700 a. C. aproximadamente."
+        },
+        {
+          "desde": -1450,
+          "hasta": -1200,
+          "nombre": "Ulaanzuukh (este)",
+          "familia": "estepa-euroasiatica",
+          "peso": "importante",
+          "nota": "Cultura del Bronce tardío del este de Mongolia, hacia 1450-1000 a. C., probable antecesora de la de las tumbas de lajas."
+        }
+      ],
+      "idiomas": [
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Lenguas sin documentar de Mongolia",
+          "familia": "sin-clasificar",
+          "peso": "mayoritaria",
+          "nota": "No hay textos de estas épocas; el mongol y el túrquico se documentan siglos después."
+        },
+        {
+          "desde": -3300,
+          "hasta": -1901,
+          "nombre": "Lenguas sin documentar, probablemente indoeuropeas (oeste)",
+          "familia": "indoeuropeas",
+          "peso": "importante",
+          "nota": "Afanásievo derivaba de pastores de la estepa póntica; se ha propuesto, con cautela, que hablaban un antecesor de las lenguas tocarias, hipótesis sin textos."
         }
       ]
     },
@@ -3896,6 +5043,36 @@
           "hasta": null,
           "nombre": "República Popular China",
           "resumen": "Shenzhen es la primera zona económica especial (1980); Hong Kong (1997) y Macao (1999) vuelven a China."
+        }
+      ],
+      "religiones": [
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Entierros con ajuar en concheros y aldeas del arroz (sin textos)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Lo que se conserva son tumbas con cerámica, herramientas de piedra pulida y adornos; no hay textos que expliquen las creencias."
+        }
+      ],
+      "culturas": [
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Neolítico del sur: concheros costeros y aldeas del arroz (Shixia y otras)",
+          "familia": "neolitico-asiatico",
+          "peso": "mayoritaria",
+          "nota": "Culturas de Cantón, Guangxi, Fujian y Yunnan, de pescadores, recolectores y agricultores; Shixia, en el norte de Cantón, muestra contactos con Liangzhu. Baodun y Sanxingdui están en Sichuan y Shijiahe en Hubei, fuera de esta región."
+        }
+      ],
+      "idiomas": [
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Lenguas del sur de China sin documentar",
+          "familia": "sin-clasificar",
+          "peso": "mayoritaria",
+          "nota": "Los pueblos que la tradición llamará baiyue hablaban lenguas tai-kadai, austroasiáticas y hmong-mien, y las sinotibetanas ocupaban el oeste; en este tramo no hay textos que permitan atribuirlas a cada cultura."
         }
       ]
     },
@@ -4268,6 +5445,52 @@
           "anio": 2023,
           "poblacion": 23317145,
           "fuente": "ONU, World Population Prospects 2024, vía Our World in Data"
+        }
+      ],
+      "religiones": [
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Entierros neolíticos con ajuar; ataúdes de lajas de Peinan al final",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Culto funerario sin textos; los ataúdes de lajas con jade de Peinan, en el este, son de la segunda mitad del II milenio a. C. La religión de los pueblos austronesios se conoce por la etnografía posterior."
+        }
+      ],
+      "culturas": [
+        {
+          "desde": -3400,
+          "hasta": -3001,
+          "nombre": "Dapenkeng",
+          "familia": "austronesia",
+          "peso": "mayoritaria",
+          "nota": "Primera cultura neolítica de Taiwán, con cerámica impresa con cuerda, hacia 4000-3000 a. C. según Wikipedia y Spriggs; otros autores la llevan hasta 2500 a. C. Se la tiene por la de los antepasados de los austronesios."
+        },
+        {
+          "desde": -3000,
+          "hasta": -1501,
+          "nombre": "Neolítico medio (cerámica con engobe rojo)",
+          "familia": "austronesia",
+          "peso": "mayoritaria",
+          "nota": "Hacia 2200 a. C. salen grupos hacia las islas Batanes y Luzón; la transición desde Dapenkeng se fecha entre 3000 y 2500 a. C. según los autores."
+        },
+        {
+          "desde": -1500,
+          "hasta": -1200,
+          "nombre": "Neolítico tardío (Yuanshan, Peinan)",
+          "familia": "austronesia",
+          "peso": "mayoritaria",
+          "nota": "Culturas regionales con jade de nefrita del este de Taiwán, que circula también hacia Filipinas."
+        }
+      ],
+      "idiomas": [
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Lenguas austronesias de Taiwán (sin textos)",
+          "familia": "austronesias",
+          "peso": "mayoritaria",
+          "nota": "Las lenguas formosanas se documentan desde el siglo XVII; el protoaustronesio es una reconstrucción. Taiwán es el origen de la familia según la mayoría de los autores (Bellwood, Blust)."
         }
       ]
     },
@@ -4698,6 +5921,52 @@
           "anio": 2023,
           "poblacion": 78166940,
           "fuente": "ONU, World Population Prospects 2024, vía Our World in Data"
+        }
+      ],
+      "religiones": [
+        {
+          "desde": -3400,
+          "hasta": -1501,
+          "nombre": "Entierros en conchales y arte rupestre (Jeulmun)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Los petroglifos de Bangudae y los entierros neolíticos son lo único que se conserva; no se sabe qué creencias expresaban."
+        },
+        {
+          "desde": -1500,
+          "hasta": -1200,
+          "nombre": "Tumbas de cista y primeros dólmenes (Mumun)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "La construcción de tumbas megalíticas empieza en el Mumun temprano (1500-850 a. C.), pero la mayoría de los dólmenes coreanos es del I milenio a. C."
+        }
+      ],
+      "culturas": [
+        {
+          "desde": -3400,
+          "hasta": -1501,
+          "nombre": "Cerámica Jeulmun (de peine)",
+          "familia": "neolitico-asiatico",
+          "peso": "mayoritaria",
+          "nota": "Cazadores-pescadores-recolectores con cultivo de mijo, en aldeas costeras y de ríos."
+        },
+        {
+          "desde": -1500,
+          "hasta": -1200,
+          "nombre": "Cerámica Mumun temprana: mijo, primer arroz y cultivo itinerante",
+          "familia": "neolitico-asiatico",
+          "peso": "mayoritaria",
+          "nota": "Mumun temprano, hacia 1500-850 a. C.: aldeas de casas semisubterráneas, cerámica lisa y llegada del arroz junto al mijo. La producción local de bronce no está probada antes del siglo XIII a. C. y los objetos de bronce son raros."
+        }
+      ],
+      "idiomas": [
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Lenguas sin documentar de la península",
+          "familia": "sin-clasificar",
+          "peso": "mayoritaria",
+          "nota": "El coreano no está documentado hasta los primeros siglos d. C. con glosas en caracteres chinos; se discute si sus antecesores llegaron con el Mumun."
         }
       ]
     },
@@ -5215,6 +6484,52 @@
           "poblacion": 124370947,
           "fuente": "ONU, World Population Prospects 2024, vía Our World in Data"
         }
+      ],
+      "religiones": [
+        {
+          "desde": -3400,
+          "hasta": -300,
+          "nombre": "Rituales jōmon: figurillas dogū, círculos de piedra y cementerios",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Las figurillas dogū, los círculos de piedra como el de Oyu y los cementerios de conchales se interpretan como ritos; las explicaciones son hipótesis, sin textos."
+        }
+      ],
+      "culturas": [
+        {
+          "desde": -3400,
+          "hasta": -2471,
+          "nombre": "Jōmon medio (Sannai Maruyama, cerámica de llamas)",
+          "familia": "jomon",
+          "peso": "mayoritaria",
+          "nota": "Jōmon medio, hacia 3520-2470 a. C.: aldeas grandes, más población y cerámica de relieves exuberantes en el centro y el noreste de Honshū."
+        },
+        {
+          "desde": -2470,
+          "hasta": -1251,
+          "nombre": "Jōmon tardío",
+          "familia": "jomon",
+          "peso": "mayoritaria",
+          "nota": "Jōmon tardío, hacia 2470-1250 a. C.: clima más frío, aldeas más pequeñas, círculos de piedra y cerámica más sobria."
+        },
+        {
+          "desde": -1250,
+          "hasta": -300,
+          "nombre": "Jōmon final (Kamegaoka)",
+          "familia": "jomon",
+          "peso": "mayoritaria",
+          "nota": "Jōmon final, hacia 1250-500 a. C. en la periodización habitual; la cerámica de Kamegaoka es del noreste. En el norte de Kyūshū el arroz llega hacia 900 a. C. y el Jōmon se cierra en el resto del archipiélago hacia 300 a. C."
+        }
+      ],
+      "idiomas": [
+        {
+          "desde": -3400,
+          "hasta": -300,
+          "nombre": "Lenguas de los Jōmon, desconocidas",
+          "familia": "sin-clasificar",
+          "peso": "mayoritaria",
+          "nota": "Se ignora qué lengua hablaban los Jōmon; el japonés (japónico) llega con los agricultores yayoi, después de este tramo. La relación del ainu con los Jōmon se discute."
+        }
       ]
     },
     {
@@ -5480,6 +6795,99 @@
           "hasta": null,
           "nombre": "Raj británico e India independiente",
           "resumen": "Presidencias de Madrás y Bombay y estados principescos como Hyderabad y Mysore; desde 1947, la India."
+        },
+        {
+          "desde": -3400,
+          "hasta": -3000,
+          "nombre": "Cazadores-recolectores del Decán",
+          "resumen": "Cazadores-recolectores de las colinas y las costas del Decán, con herramientas de piedra pequeñas; casi no hay sitios excavados y fechados."
+        },
+        {
+          "desde": -3000,
+          "hasta": -2000,
+          "nombre": "Neolítico del sur de la India",
+          "resumen": "Aldeas neolíticas de Karnataka (Sanganakallu, Utnur, Piklihal) con ganado, mijos menores y legumbres, montículos de ceniza de estiércol quemado y arte rupestre (Kupgal)."
+        },
+        {
+          "desde": -2000,
+          "hasta": -1200,
+          "nombre": "Neolítico tardío y calcolítico del Decán",
+          "resumen": "En Karnataka sigue el Neolítico (Hallur, hasta hacia 1200) y en Maharashtra Daimabad y la cultura Jorwe (desde hacia 1400) son aldeas calcolíticas con cobre y bronce; el hierro llega a Hallur entre 1200 y 1000."
+        }
+      ],
+      "religiones": [
+        {
+          "desde": -3400,
+          "hasta": -3001,
+          "nombre": "Sin registro religioso conocido",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "No hay tumbas ni santuarios excavados y fechados de estos siglos."
+        },
+        {
+          "desde": -3000,
+          "hasta": -2001,
+          "nombre": "Montículos de ceniza de estiércol quemado y petroglifos (Utnur, Sanganakallu, Kupgal)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Se interpreta que quemar estiércol en montículos era un rito estacional o comunal; la hipótesis no se pudo probar."
+        },
+        {
+          "desde": -2000,
+          "hasta": -1200,
+          "nombre": "Entierros bajo las casas (Jorwe y Hallur)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "En sitios Jorwe como Inamgaon se enterraba a los muertos bajo el suelo de las casas; se lo interpreta como culto doméstico o de los antepasados."
+        }
+      ],
+      "culturas": [
+        {
+          "desde": -3400,
+          "hasta": -3001,
+          "nombre": "Cazadores-recolectores del Decán",
+          "familia": "india",
+          "peso": "mayoritaria",
+          "nota": "Va en la familia de la región: no hay una de cazadores-recolectores del sur de Asia."
+        },
+        {
+          "desde": -3000,
+          "hasta": -2001,
+          "nombre": "Neolítico del sur (Sanganakallu, Utnur y Piklihal)",
+          "familia": "india",
+          "peso": "mayoritaria"
+        },
+        {
+          "desde": -2300,
+          "hasta": -1701,
+          "nombre": "Calcolítico temprano del Pravara (Daimabad)",
+          "familia": "india",
+          "peso": "importante"
+        },
+        {
+          "desde": -2000,
+          "hasta": -1200,
+          "nombre": "Neolítico tardío del sur (Hallur)",
+          "familia": "india",
+          "peso": "mayoritaria"
+        },
+        {
+          "desde": -1400,
+          "hasta": -1200,
+          "nombre": "Jorwe",
+          "familia": "india",
+          "peso": "importante",
+          "nota": "Decán; más de 200 asentamientos, el mayor Daimabad."
+        }
+      ],
+      "idiomas": [
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Lenguas sin documentar (se discute si dravidianas)",
+          "familia": "sin-clasificar",
+          "peso": "mayoritaria",
+          "nota": "No hay textos de este tramo. La hipótesis más repetida es que ya se hablaban lenguas dravidianas en el sur, que algunos ligan al Neolítico del sur y otros a una expansión posterior; es una deducción, no un dato."
         }
       ]
     },
@@ -5590,6 +6998,43 @@
           "hasta": null,
           "nombre": "India y Bangladés",
           "resumen": "Estados indios del noreste, con largos conflictos insurgentes."
+        },
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Cazadores-recolectores y primeras aldeas",
+          "resumen": "Cazadores-recolectores en las colinas y el valle del Brahmaputra. El Neolítico del noreste (hachas pulidas con espiga y cerámica con marcas de cuerda, como en Daojali Hading) tiene fechas discutidas: las más citadas son de hacia 700 a. C., y se propusieron otras más antiguas.",
+          "nota": "Casi no hay sitios fechados del tramo."
+        }
+      ],
+      "religiones": [
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Sin registro religioso conocido",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "No hay tumbas ni santuarios excavados y fechados de estos siglos."
+        }
+      ],
+      "culturas": [
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Cazadores-recolectores y neolíticos del noreste",
+          "familia": "india",
+          "peso": "mayoritaria",
+          "nota": "Neolítico de Daojali Hading y Sarutaru, de fechas discutidas. Va en la familia de la región: no hay una de cazadores-recolectores del sur de Asia."
+        }
+      ],
+      "idiomas": [
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Lenguas sin documentar",
+          "familia": "sin-clasificar",
+          "peso": "mayoritaria",
+          "nota": "No hay textos. Las lenguas actuales de la región son de familias distintas (tibeto-birmanas, austroasiáticas como el khasi, tai e indoarias) y se discute desde cuándo están allí."
         }
       ]
     },
@@ -5694,6 +7139,12 @@
           "hasta": null,
           "nombre": "Sri Lanka independiente",
           "resumen": "Independencia en 1948 y guerra civil entre el Estado y los Tigres tamiles (1983-2009)."
+        },
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Cazadores-recolectores balangodenses",
+          "resumen": "Cazadores-recolectores que viven en cuevas y en la selva húmeda, con herramientas de piedra pequeñas; se conocen pocos sitios con fechas de estos siglos y se discute si hubo cultivos antes de la llegada del hierro y la cerámica, hacia el 1000 a. C."
         }
       ],
       "demografia": [
@@ -5932,6 +7383,36 @@
           "anio": 2023,
           "poblacion": 23497624,
           "fuente": "ONU, World Population Prospects 2024, vía Our World in Data"
+        }
+      ],
+      "religiones": [
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Entierros en cuevas (Balangoda)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Se conocen entierros de cazadores-recolectores en cuevas; no hay santuarios ni textos."
+        }
+      ],
+      "culturas": [
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Balangodense",
+          "familia": "india",
+          "peso": "mayoritaria",
+          "nota": "Va en la familia de la región: no hay una de cazadores-recolectores del sur de Asia."
+        }
+      ],
+      "idiomas": [
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Lenguas sin documentar",
+          "familia": "sin-clasificar",
+          "peso": "mayoritaria",
+          "nota": "No hay textos de esta época. El sinhala, lengua indoaria, llega mucho después, y la lengua de los cazadores-recolectores no se conoce."
         }
       ]
     },
@@ -6210,6 +7691,25 @@
           "hasta": null,
           "nombre": "Independencias y guerras",
           "resumen": "Guerras de Indochina y de Vietnam, el régimen de los Jemeres Rojos en Camboya (1975-1979) y la integración en la ASEAN."
+        },
+        {
+          "desde": -3400,
+          "hasta": -2001,
+          "nombre": "Cazadores-recolectores y pescadores costeros",
+          "resumen": "Poblaciones de tradición hoabiniense tardía y comunidades costeras (Da But, en Vietnam) que cazan, recolectan y pescan; pocos sitios excavados."
+        },
+        {
+          "desde": -2000,
+          "hasta": -1501,
+          "nombre": "Llegada de los agricultores de arroz y mijo",
+          "resumen": "Hacia 2000 a. C. llegan desde el sur de China agricultores con arroz, mijo, cerdos y cerámica (Phùng Nguyên y Mán Bạc en Vietnam, Khok Phanom Di en Tailandia); aldeas y cementerios con ofrendas."
+        },
+        {
+          "desde": -1500,
+          "hasta": -1200,
+          "nombre": "Aldeas del Neolítico tardío y comienzos del bronce (fechas discutidas)",
+          "resumen": "Aldeas de agricultores de arroz en el noreste de Tailandia (Ban Chiang, Ban Non Wat, Non Nok Tha) y en el río Rojo (Đồng Đậu). Cuándo empieza el bronce se discute.",
+          "nota": "La Universidad de Pensilvania (White) pone el bronce en Ban Chiang hacia 2000 a. C.; Higham, con fechas bayesianas, pone el asentamiento hacia 1500 a. C. y el bronce hacia 1050 a. C. Las fechas de termoluminiscencia de los años setenta (IV milenio) quedaron descartadas."
         }
       ],
       "demografia": [
@@ -6448,6 +7948,65 @@
           "anio": 2023,
           "poblacion": 251277310,
           "fuente": "ONU, World Population Prospects 2024, vía Our World in Data"
+        }
+      ],
+      "religiones": [
+        {
+          "desde": -3400,
+          "hasta": -2001,
+          "nombre": "Entierros en conchales y cuevas (tradición hoabiniense tardía)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria"
+        },
+        {
+          "desde": -2000,
+          "hasta": -1200,
+          "nombre": "Cementerios con ofrendas de cerámica y adornos (Khok Phanom Di, Ban Chiang, Phùng Nguyên)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Ofrendas de cerámica y adornos en las tumbas, sin textos."
+        }
+      ],
+      "culturas": [
+        {
+          "desde": -3400,
+          "hasta": -2001,
+          "nombre": "Cazadores-recolectores hoabinienses tardíos y costeros",
+          "familia": "neolitico-asiatico",
+          "peso": "mayoritaria"
+        },
+        {
+          "desde": -2000,
+          "hasta": -1501,
+          "nombre": "Neolítico de arroz: Phùng Nguyên, Mán Bạc, Khok Phanom Di",
+          "familia": "neolitico-asiatico",
+          "peso": "mayoritaria",
+          "nota": "Phùng Nguyên, hacia 2000-1500 a. C.; Mán Bạc, hacia 1850-1650 a. C."
+        },
+        {
+          "desde": -1500,
+          "hasta": -1200,
+          "nombre": "Neolítico tardío y primeros metales: Ban Chiang, Non Nok Tha, Đồng Đậu",
+          "familia": "neolitico-asiatico",
+          "peso": "mayoritaria",
+          "nota": "Đồng Đậu, hacia 1500-1000 a. C.; la cronología del bronce en Tailandia se discute (White frente a Higham)."
+        }
+      ],
+      "idiomas": [
+        {
+          "desde": -3400,
+          "hasta": -2001,
+          "nombre": "Lenguas desconocidas de los cazadores-recolectores",
+          "familia": "sin-clasificar",
+          "peso": "mayoritaria"
+        },
+        {
+          "desde": -2000,
+          "hasta": -1200,
+          "nombre": "Lenguas sin documentar, posiblemente austroasiáticas",
+          "familia": "austroasiaticas",
+          "peso": "mayoritaria",
+          "nota": "La hipótesis liga la expansión austroasiática con los agricultores de arroz: los de Mán Bạc mezclan ascendencia de agricultores del sur de China y de cazadores-recolectores locales (Lipson y otros, 2018). Se discute, y en el norte puede haber lenguas hmong-mien y tai-kadai. No hay textos."
         }
       ]
     },
@@ -6967,6 +8526,73 @@
           "poblacion": 438839905,
           "fuente": "ONU, World Population Prospects 2024, vía Our World in Data"
         }
+      ],
+      "religiones": [
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Entierros en cuevas y culto a los antepasados (hipótesis)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "El culto a los antepasados se reconstruye para el protoaustronesio por el vocabulario; lo que se ve son entierros en cuevas y vasijas."
+        }
+      ],
+      "culturas": [
+        {
+          "desde": -3400,
+          "hasta": -1501,
+          "nombre": "Cazadores-recolectores y primeros agricultores anteriores a los austronesios",
+          "familia": "neolitico-asiatico",
+          "peso": "mayoritaria"
+        },
+        {
+          "desde": -2200,
+          "hasta": -1501,
+          "nombre": "Primeros austronesios (Filipinas, Sulawesi y Borneo)",
+          "familia": "austronesia",
+          "peso": "importante",
+          "nota": "Llegan desde Taiwán a las islas Batanes hacia 2200 a. C. y de ahí al norte de Luzón (cerámica de Nagsabaran, 2000-1300 a. C.)."
+        },
+        {
+          "desde": -1500,
+          "hasta": -1200,
+          "nombre": "Pueblos austronesios con cerámica con engobe rojo",
+          "familia": "austronesia",
+          "peso": "mayoritaria",
+          "nota": "Se extienden por Filipinas, Borneo, Sulawesi y las islas orientales."
+        }
+      ],
+      "idiomas": [
+        {
+          "desde": -3400,
+          "hasta": -2201,
+          "nombre": "Lenguas desconocidas anteriores a los austronesios",
+          "familia": "sin-clasificar",
+          "peso": "mayoritaria"
+        },
+        {
+          "desde": -2200,
+          "hasta": -1501,
+          "nombre": "Lenguas malayo-polinesias tempranas (sin textos)",
+          "familia": "austronesias",
+          "peso": "importante",
+          "nota": "El protomalayo-polinesio es una reconstrucción; se lo supone hablado por los que pasan de Taiwán a Filipinas."
+        },
+        {
+          "desde": -2200,
+          "hasta": -1200,
+          "nombre": "Lenguas anteriores y otras sin documentar",
+          "familia": "sin-clasificar",
+          "peso": "importante",
+          "nota": "Papúes y otras lenguas locales siguen hablándose en el este y el interior."
+        },
+        {
+          "desde": -1500,
+          "hasta": -1200,
+          "nombre": "Lenguas austronesias en expansión (sin textos)",
+          "familia": "austronesias",
+          "peso": "mayoritaria"
+        }
       ]
     },
     {
@@ -7184,6 +8810,66 @@
           "hasta": null,
           "nombre": "Colonias y Estados",
           "resumen": "Francia, Italia y España se reparten el desierto; desde la independencia, petróleo y gas en Argelia y Libia, y el conflicto del Sahara Occidental."
+        },
+        {
+          "desde": -3500,
+          "hasta": -2500,
+          "nombre": "Sahara en desecación",
+          "resumen": "El período húmedo termina: los pastores dejan las llanuras y se concentran en macizos y oasis (Hoggar, Tassili, Acacus) o se van hacia el Nilo y el Sahel.",
+          "nota": "El Período Húmedo Africano termina hace unos 6000 a 5000 años (hacia 4000-3000 a. C.), en varios pasos y distinto en cada zona; el último se liga al evento climático de hacia 2200 a. C. deMenocal y otros lo ven abrupto; los sedimentos del lago Yoa (Kröpelin y otros) muestran una retirada gradual."
+        },
+        {
+          "desde": -2500,
+          "hasta": -1000,
+          "nombre": "Sahara árido",
+          "resumen": "Desierto casi continuo con pastores trashumantes en macizos y oasis, que siguen pintando y grabando; todavía no hay garamantes: el Fezán se organiza más tarde.",
+          "nota": "Poco excavado; la sucesión del arte rupestre y sus fechas son discutidas."
+        }
+      ],
+      "religiones": [
+        {
+          "desde": -3400,
+          "hasta": -1000,
+          "nombre": "Arte rupestre y monumentos funerarios de piedra de los pastores",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Sin textos: las pinturas y los grabados de ganado y de figuras humanas del Tassili y el Acacus, y los túmulos y otros monumentos de piedra. Qué significaban es interpretación de los arqueólogos."
+        }
+      ],
+      "culturas": [
+        {
+          "desde": -3400,
+          "hasta": -2500,
+          "nombre": "Pastores del Sahara (fase pastoril del arte rupestre)",
+          "familia": "neolitica-africana",
+          "peso": "mayoritaria",
+          "nota": "Etiqueta arqueológica de las poblaciones de pastores del Neolítico saharaui."
+        },
+        {
+          "desde": -2500,
+          "hasta": -1000,
+          "nombre": "Pastores de macizos y oasis del Sahara árido",
+          "familia": "neolitica-africana",
+          "peso": "mayoritaria",
+          "nota": "Pocas poblaciones y mal conocidas; los garamantes, que dan nombre a la era siguiente, aparecen en las fuentes mucho después."
+        }
+      ],
+      "idiomas": [
+        {
+          "desde": -3400,
+          "hasta": -1000,
+          "nombre": "Lenguas sin documentar, quizá afroasiáticas",
+          "familia": "afroasiaticas",
+          "peso": "importante",
+          "nota": "Quizá: se supone que los pastores del centro y el oeste del Sahara hablaban lenguas afroasiáticas de las que pudieron salir las bereberes, pero el protobereber parece mucho más reciente y no hay textos."
+        },
+        {
+          "desde": -3400,
+          "hasta": -1000,
+          "nombre": "Lenguas sin documentar, probablemente nilosaharianas (Sahara oriental)",
+          "familia": "nilosaharianas",
+          "peso": "minoritaria",
+          "nota": "Probablemente: la hipótesis para el este del Sahara, hacia el Wadi Howar y el Chad, es de lenguas nilosaharianas; no hay textos."
         }
       ]
     },
@@ -7444,6 +9130,27 @@
           "hasta": null,
           "nombre": "Estados independientes",
           "resumen": "Independencias desde Ghana (1957); guerra de Biafra (1967-1970) y conflictos en el Sahel."
+        },
+        {
+          "desde": -3400,
+          "hasta": -2500,
+          "nombre": "Cazadores-recolectores, pescadores y pastores del Sahel",
+          "resumen": "Cazadores-recolectores y pescadores en la selva y la sabana, y pastores que el Sahara seco empuja hacia el sur.",
+          "nota": "Poco excavado."
+        },
+        {
+          "desde": -2500,
+          "hasta": -1400,
+          "nombre": "Tichitt, Kintampo y los primeros cultivos",
+          "resumen": "Los pastores saharianos que bajan al sur forman la tradición de Tichitt (Mauritania, desde hacia 2200 a. C.) y el complejo Kintampo (Ghana, hacia 2500-1400 a. C.), con mijo perla, ganado y cerámica.",
+          "nota": "El mijo perla doméstico más antiguo conocido es el de Karkarichinkat (Malí), de hacia 2500-2000 a. C.; si se domesticó en el Sahel o en el Sahara se discute."
+        },
+        {
+          "desde": -1400,
+          "hasta": -1000,
+          "nombre": "Aldeas de la sabana y del Sahel",
+          "resumen": "La tradición de Tichitt levanta aldeas de piedra seca con graneros (desde hacia 1400 a. C.) y se extienden las aldeas de agricultores y pastores por la sabana; en Mauritania se registra cobre en Akjoujt desde hacia 1000 a. C.",
+          "nota": "El cobre de Akjoujt se fecha por una síntesis; Nok y el hierro vienen después."
         }
       ],
       "demografia": [
@@ -7682,6 +9389,76 @@
           "anio": 2023,
           "poblacion": 444958742,
           "fuente": "ONU, World Population Prospects 2024, vía Our World in Data"
+        }
+      ],
+      "religiones": [
+        {
+          "desde": -3400,
+          "hasta": -1000,
+          "nombre": "Túmulos, figuras de terracota y arte rupestre (Tichitt, Kintampo)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Sin textos: los túmulos de los pastores saharianos, los numerosos sepulcros y el arte rupestre de Tichitt y las figuras de Kintampo; qué creían no se sabe."
+        }
+      ],
+      "culturas": [
+        {
+          "desde": -3400,
+          "hasta": -1000,
+          "nombre": "Cazadores-recolectores y pescadores de la sabana y la selva (Punpun y otros)",
+          "familia": "piedra-tardia-africana",
+          "peso": "mayoritaria",
+          "nota": "Las poblaciones locales que vivían antes de los agricultores y siguen junto a ellos."
+        },
+        {
+          "desde": -3400,
+          "hasta": -2200,
+          "nombre": "Pastores saharianos del Sahel",
+          "familia": "neolitica-africana",
+          "peso": "importante",
+          "nota": "Pastores con ganado que se mueven por el sur del Sahara."
+        },
+        {
+          "desde": -2500,
+          "hasta": -1400,
+          "nombre": "Complejo Kintampo",
+          "familia": "neolitica-africana",
+          "peso": "importante",
+          "nota": "Agropastores del norte de Ghana y regiones vecinas, con cerámica, adornos de piedra y figuras; según Watson, una población que llegó del Sahel."
+        },
+        {
+          "desde": -2200,
+          "hasta": -1000,
+          "nombre": "Tradición de Tichitt",
+          "familia": "neolitica-africana",
+          "peso": "importante",
+          "nota": "Recintos de piedra seca del sur de Mauritania, con graneros y sepulcros, de agricultores de mijo y pastores; la fase de arquitectura de piedra es de hacia 1400-300 a. C. y la tradición sigue hasta hacia 200 a. C. Suele asociarse con los antepasados de los soninké, algo que no se puede probar."
+        }
+      ],
+      "idiomas": [
+        {
+          "desde": -3400,
+          "hasta": -1000,
+          "nombre": "Lenguas sin documentar, probablemente nigerocongolesas",
+          "familia": "niger-congo",
+          "peso": "mayoritaria",
+          "nota": "Probablemente: las lenguas actuales de la región son sobre todo nigerocongolesas; se supone que los de Tichitt hablaban lenguas mandé (hipótesis sin textos)."
+        },
+        {
+          "desde": -3400,
+          "hasta": -1000,
+          "nombre": "Lenguas sin documentar, quizá nilosaharianas (Sahel)",
+          "familia": "nilosaharianas",
+          "peso": "minoritaria",
+          "nota": "Quizá: lenguas como el songhay o las saharianas pudieron hablarse en el Sahel central; no hay datos directos."
+        },
+        {
+          "desde": -3400,
+          "hasta": -1000,
+          "nombre": "Lenguas sin documentar, quizá afroasiáticas (chádicas)",
+          "familia": "afroasiaticas",
+          "peso": "minoritaria",
+          "nota": "Quizá: las lenguas chádicas del lago Chad son afroasiáticas; su antigüedad en la región se discute."
         }
       ]
     },
@@ -7940,6 +9717,27 @@
           "hasta": null,
           "nombre": "Sudán y Sudán del Sur",
           "resumen": "Guerras civiles (1955-1972 y 1983-2005), guerra de Darfur desde 2003, independencia de Sudán del Sur (2011) y nueva guerra desde 2023."
+        },
+        {
+          "desde": -3400,
+          "hasta": -2500,
+          "nombre": "Neolítico tardío del Nilo central y Grupo de Butana",
+          "resumen": "En el Nilo central, pescadores, cazadores y recolectores con pocas cabras y ovejas (Esh Shaheinab); en la llanura oriental, el Grupo de Butana, con ganado, cerámica incisa y el sorgo domesticado más antiguo conocido; el sur es casi desconocido.",
+          "nota": "Kadero y la fase clásica del Neolítico de Jartum son anteriores (hacia 4800-3800 a. C.). Las fechas del Neolítico tardío no concuerdan entre las fuentes. El sorgo de cerca de Kassala se fecha hacia 3500-3000 a. C.; el Grupo Gash empieza hacia 3000 a. C. en el este."
+        },
+        {
+          "desde": -2500,
+          "hasta": -1800,
+          "nombre": "Grupo Gash, Wadi Howar y Sudán del Sur",
+          "resumen": "En el este el Grupo Gash tiene el asentamiento de Mahal Teglinos (Kassala), con construcciones de adobe, sellos y estelas; los pastores del Wadi Howar se retiran con la desecación; el sur sigue con cazadores, pescadores y pastores.",
+          "nota": "Se propuso que el Grupo Gash fuera Punt o parte de Punt; no hay acuerdo."
+        },
+        {
+          "desde": -1800,
+          "hasta": -1200,
+          "nombre": "Grupo Jebel Mokram y los pastores del Sudán central",
+          "resumen": "En el este continúa el Grupo Jebel Mokram, de pastores con cerámica parecida a la de Kerma y de los pan-grave; al norte, Kerma y luego Egipto dominan el Nilo (ver Nubia).",
+          "nota": "Poco investigado; el límite con Nubia es aproximado."
         }
       ],
       "demografia": [
@@ -8043,6 +9841,68 @@
           "anio": 2023,
           "poblacion": 61526170,
           "fuente": "ONU, World Population Prospects 2024, vía Our World in Data"
+        }
+      ],
+      "religiones": [
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Cementerios con ofrendas y estelas de piedra de los pastores (Mahal Teglinos)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Sin textos: se conoce por las tumbas con adornos, estelas de piedra como marcas de tumbas y banquetes funerarios; algunos entierros dobles sugieren un posible sacrificio, solo una hipótesis."
+        }
+      ],
+      "culturas": [
+        {
+          "desde": -3400,
+          "hasta": -2500,
+          "nombre": "Neolítico tardío del Nilo central y Grupo de Butana",
+          "familia": "neolitica-africana",
+          "peso": "mayoritaria",
+          "nota": "Cerámica incisa; en el Nilo central, sobre todo pesca, caza y recolección; el Grupo de Butana, del IV al comienzo del III milenio a. C., con ganado, trigo, cebada y sorgo."
+        },
+        {
+          "desde": -3000,
+          "hasta": -1800,
+          "nombre": "Grupo Gash",
+          "familia": "neolitica-africana",
+          "peso": "importante",
+          "nota": "Cultura del este de Sudán y Eritrea occidental, conocida por su cerámica y por Mahal Teglinos; tuvo contactos con Kerma, Egipto y el sur de Arabia."
+        },
+        {
+          "desde": -1800,
+          "hasta": -1200,
+          "nombre": "Grupo Jebel Mokram",
+          "familia": "neolitica-africana",
+          "peso": "importante",
+          "nota": "Sigue al Grupo Gash en el este; pastores con figuras de arcilla de animales."
+        },
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Cazadores, pescadores y pastores del Sudán central y del sur",
+          "familia": "neolitica-africana",
+          "peso": "mayoritaria",
+          "nota": "Poblaciones muy poco conocidas del interior y del sur del actual Sudán del Sur."
+        }
+      ],
+      "idiomas": [
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Lenguas sin documentar, probablemente nilosaharianas",
+          "familia": "nilosaharianas",
+          "peso": "mayoritaria",
+          "nota": "Probablemente: según Claude Rilly, el nilosahariano oriental ya se hablaba en el valle del Nilo en el Neolítico; sin textos, es una reconstrucción lingüística."
+        },
+        {
+          "desde": -3000,
+          "hasta": -1800,
+          "nombre": "Lenguas sin documentar, quizá cusitas (este de Sudán)",
+          "familia": "cusiticas",
+          "peso": "minoritaria",
+          "nota": "Quizá: algunos autores proponen que el Grupo Gash hablaba lenguas afroasiáticas del grupo cusita, antecesoras de las de los beja; es solo una hipótesis."
         }
       ]
     },
@@ -8285,6 +10145,20 @@
           "hasta": null,
           "nombre": "Derg y Estados actuales",
           "resumen": "Régimen militar del Derg, independencia de Eritrea (1993), colapso del Estado somalí (1991) y guerra del Tigré (2020-2022)."
+        },
+        {
+          "desde": -3400,
+          "hasta": -2500,
+          "nombre": "Pastores y cazadores-recolectores del Cuerno",
+          "resumen": "Cazadores-recolectores y pastores de ganado, con arte rupestre; al oeste, en Eritrea, está el Grupo Gash.",
+          "nota": "El arte rupestre ganadero de Laas Geel (Somalilandia) no tiene fechado directo: se lo estima de hace unos 5500 a 4500 años. El teff se cultiva en las tierras altas de Etiopía con seguridad desde hacia 1000 a. C., quizá desde mucho antes."
+        },
+        {
+          "desde": -2500,
+          "hasta": -980,
+          "nombre": "Pastores del Cuerno y el comercio egipcio con Punt",
+          "resumen": "Pastores y cazadores sin Estado conocido; desde la expedición de Sahure (hacia 2480 a. C.) los egipcios comercian por el mar Rojo con Punt, una tierra del sur de ubicación discutida.",
+          "nota": "Los textos egipcios no dicen dónde estaba Punt: Dominy y otros (2020), por los papiones momificados, lo sitúan en Eritrea y Etiopía oriental; Fattovich lo vio en el Grupo Gash, al este de Sudán; Meeks, en la costa occidental de Arabia."
         }
       ],
       "demografia": [
@@ -8523,6 +10397,60 @@
           "anio": 2023,
           "poblacion": 151673659,
           "fuente": "ONU, World Population Prospects 2024, vía Our World in Data"
+        }
+      ],
+      "religiones": [
+        {
+          "desde": -3400,
+          "hasta": -980,
+          "nombre": "Arte rupestre de ganado y tumbas de pastores",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Sin textos ni nombres de dioses: las pinturas rupestres de ganado (Laas Geel) y las tumbas. Los egipcios llamaban a Punt «Tierra del Dios», pero eso dice la fuente egipcia, no las creencias de sus habitantes."
+        }
+      ],
+      "culturas": [
+        {
+          "desde": -3400,
+          "hasta": -980,
+          "nombre": "Pastores y cazadores-recolectores del Cuerno de África",
+          "familia": "neolitica-africana",
+          "peso": "mayoritaria",
+          "nota": "Etiqueta que reúne a poblaciones con ganado y arte rupestre, hasta el momento poco excavadas."
+        },
+        {
+          "desde": -3000,
+          "hasta": -1800,
+          "nombre": "Grupo Gash (Eritrea occidental)",
+          "familia": "neolitica-africana",
+          "peso": "minoritaria",
+          "nota": "Parte del Grupo Gash, cultura del este de Sudán y de Eritrea occidental."
+        }
+      ],
+      "idiomas": [
+        {
+          "desde": -3400,
+          "hasta": -980,
+          "nombre": "Lenguas sin documentar, probablemente cusitas",
+          "familia": "cusiticas",
+          "peso": "mayoritaria",
+          "nota": "Probablemente: la hipótesis de Christopher Ehret y otros es que las lenguas cusitas se formaron en el Cuerno; no hay textos, y los nombres de Punt en egipcio no bastan para clasificar su lengua."
+        },
+        {
+          "desde": -3400,
+          "hasta": -980,
+          "nombre": "Lenguas sin documentar, probablemente omóticas",
+          "familia": "afroasiaticas",
+          "peso": "importante",
+          "nota": "Probablemente: las lenguas omóticas del sur de Etiopía son afroasiáticas y quizá ya se hablaban allí; su clasificación es discutida."
+        },
+        {
+          "desde": -3400,
+          "hasta": -980,
+          "nombre": "Lenguas sin documentar, quizá nilosaharianas (oeste de Etiopía)",
+          "familia": "nilosaharianas",
+          "peso": "minoritaria",
+          "nota": "Quizá: hoy se hablan lenguas nilosaharianas en el oeste; no se sabe desde cuándo."
         }
       ]
     },
@@ -8783,6 +10711,20 @@
           "hasta": null,
           "nombre": "Estados independientes",
           "resumen": "Independencias desde 1960 (Angola en 1975), guerra civil angoleña (1975-2002) y guerras del Congo (1996-2003)."
+        },
+        {
+          "desde": -3400,
+          "hasta": -1500,
+          "nombre": "Cazadores-recolectores de la selva y aldeas de Camerún",
+          "resumen": "Cazadores-recolectores en la selva ecuatorial y aldeas con cerámica en las tierras altas de Camerún (Shum Laka); no hay Estados.",
+          "nota": "Shum Laka tiene cerámica desde hacia 5000 a. C."
+        },
+        {
+          "desde": -1500,
+          "hasta": -1000,
+          "nombre": "Comienzo probable de la expansión bantú",
+          "resumen": "Hacia el fin del tramo, hablantes de lenguas bantúes empiezan a salir de la frontera entre Nigeria y Camerún hacia el sur y el este; las pruebas son lingüísticas, genéticas y arqueológicas.",
+          "nota": "Hipótesis con datos, no un hecho fechado: la expansión entera se sitúa entre hace unos 6000 y 1500 años, y su comienzo, según un estudio genético de 2023, hacia 2000 a. C.; las rutas y las fechas se discuten (Bostoen, Grollemund, Koile y otros)."
         }
       ],
       "demografia": [
@@ -9022,6 +10964,76 @@
           "poblacion": 206129940,
           "fuente": "ONU, World Population Prospects 2024, vía Our World in Data"
         }
+      ],
+      "religiones": [
+        {
+          "desde": -3400,
+          "hasta": -1000,
+          "nombre": "Creencias de cazadores-recolectores, conocidas por el arte rupestre geométrico",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Sin textos: el arte rupestre geométrico del África central se atribuye a cazadores-recolectores; no se sabe qué significaba."
+        },
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Arte rupestre de los pastores del Ennedi",
+          "familia": "religiones-prehistoricas",
+          "peso": "minoritaria",
+          "nota": "Sin textos: escenas de ganado y de personas pintadas en abrigos de la meseta; qué significaban es interpretación."
+        }
+      ],
+      "culturas": [
+        {
+          "desde": -3400,
+          "hasta": -1000,
+          "nombre": "Cazadores-recolectores de la selva",
+          "familia": "piedra-tardia-africana",
+          "peso": "mayoritaria",
+          "nota": "Antepasados probables de los pueblos pigmeos actuales; la continuidad se discute."
+        },
+        {
+          "desde": -3400,
+          "hasta": -1000,
+          "nombre": "Comunidades con cerámica de las tierras altas de Camerún (Shum Laka)",
+          "familia": "piedra-tardia-africana",
+          "peso": "importante",
+          "nota": "Ocupación con cerámica desde hace unos 7000 años; el ADN de cuatro cazadores-recolectores enterrados hace entre 8000 y 3000 años los acerca a los cazadores-recolectores de África centro-occidental y no a los hablantes de bantú actuales."
+        },
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Pastores del Ennedi (Chad)",
+          "familia": "neolitica-africana",
+          "peso": "importante",
+          "nota": "Pastores de ganado conocidos por el arte rupestre de la meseta del Ennedi, que sigue con la desecación; la cronología de las pinturas es aproximada."
+        }
+      ],
+      "idiomas": [
+        {
+          "desde": -3400,
+          "hasta": -1000,
+          "nombre": "Lenguas de cazadores-recolectores sin documentar",
+          "familia": "sin-clasificar",
+          "peso": "mayoritaria",
+          "nota": "Las lenguas originales de los cazadores-recolectores de la selva se perdieron o se mezclaron con las de sus vecinos agricultores."
+        },
+        {
+          "desde": -3400,
+          "hasta": -1000,
+          "nombre": "Lenguas sin documentar, probablemente nigerocongolesas (bantoides y protobantú)",
+          "familia": "niger-congo",
+          "peso": "importante",
+          "nota": "Probablemente: el núcleo del bantú se sitúa entre el noroeste de Camerún y el sureste de Nigeria, y su salida, hacia 2000-1500 a. C. según los autores; sin textos."
+        },
+        {
+          "desde": -3400,
+          "hasta": -1000,
+          "nombre": "Lenguas sin documentar, quizá nilosaharianas (Chad y norte)",
+          "familia": "nilosaharianas",
+          "peso": "minoritaria",
+          "nota": "Quizá: las lenguas sudánicas centrales del Chad y el norte son nilosaharianas; su antigüedad no está medida."
+        }
       ]
     },
     {
@@ -9194,9 +11206,9 @@
       "eras": [
         {
           "desde": null,
-          "hasta": 800,
+          "hasta": -3200,
           "nombre": "Primeros pueblos",
-          "resumen": "Cazadores-recolectores, pastores de lenguas cusitas y nilóticas y agricultores bantúes."
+          "resumen": "Cazadores-recolectores de la Edad de Piedra tardía, con herramientas de obsidiana del Rift (tradición eburrana)."
         },
         {
           "desde": 800,
@@ -9221,6 +11233,20 @@
           "hasta": null,
           "nombre": "Estados independientes",
           "resumen": "Independencias (1961-1963) y el genocidio de los tutsis en Ruanda (1994)."
+        },
+        {
+          "desde": -3200,
+          "hasta": -500,
+          "nombre": "Neolítico pastoral",
+          "resumen": "Llegan pastores de ganado, ovejas, cabras y burros, que levantan el cementerio monumental de Lothagam Norte junto al lago Turkana (hacia 3000-2300 a. C.) y después se extienden por las tierras altas de Kenia y Tanzania, junto a los cazadores-recolectores.",
+          "nota": "El Neolítico pastoral de la sabana y el elmenteitense son etiquetas arqueológicas; su relación con las lenguas cusitas y nilóticas es una hipótesis."
+        },
+        {
+          "desde": -500,
+          "hasta": 800,
+          "nombre": "Pastores, cazadores-recolectores y agricultores bantúes",
+          "resumen": "Cazadores-recolectores, pastores de lenguas cusitas y nilóticas y agricultores bantúes.",
+          "nota": "Era creada al cortar la era «Primeros pueblos» en 3200 a. C.: conserva la cobertura hasta 800. Los agricultores bantúes con hierro (cultura de Urewe) llegan a los Grandes Lagos hacia mediados del primer milenio a. C."
         }
       ],
       "demografia": [
@@ -9460,6 +11486,92 @@
           "poblacion": 198257148,
           "fuente": "ONU, World Population Prospects 2024, vía Our World in Data"
         }
+      ],
+      "religiones": [
+        {
+          "desde": -3400,
+          "hasta": -3200,
+          "nombre": "Creencias de cazadores-recolectores de la Edad de Piedra tardía",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Sin textos: se conocen solo por los entierros y el arte rupestre, de fecha incierta."
+        },
+        {
+          "desde": -3200,
+          "hasta": -1200,
+          "nombre": "Cultos funerarios de pastores: túmulos y pilares de piedra (Lothagam Norte, Namoratunga)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Sin textos: el cementerio comunal de Lothagam Norte (hacia 3000-2300 a. C.) y los pilares de basalto de Namoratunga II, que se creyeron de hacia 300 a. C. y una datación nueva lleva a hacia 2400 a. C.; se ha propuesto que servían de calendario, algo que no está probado."
+        },
+        {
+          "desde": -3200,
+          "hasta": -1200,
+          "nombre": "Creencias de los cazadores-recolectores que siguen",
+          "familia": "religiones-prehistoricas",
+          "peso": "importante",
+          "nota": "Sin textos: hay cazadores-recolectores junto a los pastores."
+        }
+      ],
+      "culturas": [
+        {
+          "desde": -3400,
+          "hasta": -3200,
+          "nombre": "Cazadores-recolectores de la Edad de Piedra tardía (tradición eburrana)",
+          "familia": "piedra-tardia-africana",
+          "peso": "mayoritaria",
+          "nota": "Los cazadores-recolectores de la zona del Rift siguen la tradición eburrana, con obsidiana."
+        },
+        {
+          "desde": -3200,
+          "hasta": -1200,
+          "nombre": "Cazadores-recolectores de la Edad de Piedra tardía",
+          "familia": "piedra-tardia-africana",
+          "peso": "importante",
+          "nota": "Siguen viviendo junto a los pastores."
+        },
+        {
+          "desde": -3200,
+          "hasta": -1200,
+          "nombre": "Neolítico pastoral de la sabana (Turkana, Rift y Tanzania)",
+          "familia": "neolitica-africana",
+          "peso": "mayoritaria",
+          "nota": "Pastores de ganado, ovejas, cabras y burros, con túmulos y cuencos de piedra: llegan a las tierras bajas de Kenia hace entre 5200 y 3300 años y después a las tierras altas de Kenia y Tanzania (Luxmanda, hacia 1250-950 a. C.)."
+        },
+        {
+          "desde": -1350,
+          "hasta": -1200,
+          "nombre": "Elmenteitan",
+          "familia": "neolitica-africana",
+          "peso": "minoritaria",
+          "nota": "Tradición pastoral de las llanuras occidentales de Kenia, con obsidiana del monte Eburu y cremaciones, de hace unos 3300 a 1200 años (hasta hacia el 750 d. C.); el ADN antiguo indica que su población era la del Neolítico pastoral de la sabana."
+        }
+      ],
+      "idiomas": [
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Lenguas de cazadores-recolectores sin documentar",
+          "familia": "sin-clasificar",
+          "peso": "importante",
+          "nota": "Los hadza y los sandawe, con chasquidos, pueden ser restos de lenguas antiguas de la región; no se sabe cuáles se hablaban."
+        },
+        {
+          "desde": -3200,
+          "hasta": -1200,
+          "nombre": "Lenguas sin documentar, probablemente cusitas meridionales",
+          "familia": "cusiticas",
+          "peso": "mayoritaria",
+          "nota": "Probablemente: el Neolítico pastoral de la sabana se identifica con los primeros hablantes afroasiáticos de la región según la arqueología y la lingüística histórica; sin textos."
+        },
+        {
+          "desde": -3200,
+          "hasta": -1200,
+          "nombre": "Lenguas sin documentar, quizá nilosaharianas (nilóticas)",
+          "familia": "nilosaharianas",
+          "peso": "minoritaria",
+          "nota": "Quizá: los pastores del lago Turkana pudieron hablar lenguas nilóticas; la fecha de su llegada es discutida."
+        }
       ]
     },
     {
@@ -9680,9 +11792,9 @@
       "eras": [
         {
           "desde": null,
-          "hasta": 300,
-          "nombre": "San y khoikhoi",
-          "resumen": "Cazadores-recolectores y pastores con una larga tradición de arte rupestre."
+          "hasta": -200,
+          "nombre": "Cazadores-recolectores de la Edad de Piedra tardía",
+          "resumen": "Cazadores-recolectores antepasados de los san, con una larga tradición de arte rupestre; todavía no hay pastores."
         },
         {
           "desde": 300,
@@ -9713,6 +11825,13 @@
           "hasta": null,
           "nombre": "Sudáfrica democrática",
           "resumen": "Elecciones libres y presidencia de Nelson Mandela."
+        },
+        {
+          "desde": -200,
+          "hasta": 300,
+          "nombre": "San y khoikhoi",
+          "resumen": "Cazadores-recolectores y pastores con una larga tradición de arte rupestre.",
+          "nota": "Era creada al cortar la era existente donde llegan las primeras ovejas al sur de África (hace unos 2000 años): conserva la cobertura hasta 300."
         }
       ],
       "demografia": [
@@ -9952,6 +12071,36 @@
           "poblacion": 164002152,
           "fuente": "ONU, World Population Prospects 2024, vía Our World in Data"
         }
+      ],
+      "religiones": [
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Arte rupestre de los cazadores-recolectores (quizá ligado al trance)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Sin textos de la época: el arte rupestre del sur de África se interpreta, por las costumbres san documentadas después, como arte de trance; es una interpretación y no una prueba."
+        }
+      ],
+      "culturas": [
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Cazadores-recolectores de la Edad de Piedra tardía (Wilton)",
+          "familia": "piedra-tardia-africana",
+          "peso": "mayoritaria",
+          "nota": "Etiqueta arqueológica de los cazadores-recolectores del sur de África, antepasados de los san; todavía no hay pastores."
+        }
+      ],
+      "idiomas": [
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Lenguas sin documentar, probablemente joisanas",
+          "familia": "khoisan",
+          "peso": "mayoritaria",
+          "nota": "Probablemente: los cazadores-recolectores del sur de África hablaban lenguas ancestrales de las joisanas actuales; es una agrupación tipológica y no una familia demostrada."
+        }
       ]
     },
     {
@@ -10085,6 +12234,13 @@
           "hasta": null,
           "nombre": "Madagascar independiente",
           "resumen": "República desde 1960."
+        },
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Isla sin población estable conocida",
+          "resumen": "No hay prueba de que hubiera una población estable en la isla, donde viven aves gigantes y lémures gigantes.",
+          "nota": "Hansford y otros (2018) interpretaron cortes en huesos de aves gigantes, de hace unos 10 500 años, como señal de visitas muy antiguas, y Dewar y otros (2013) atribuyeron herramientas de piedra del norte de la isla a recolectores de hace unos 4000 años; las dos propuestas se discuten y no cambian que la ocupación estable comprobada sea mucho posterior."
         }
       ],
       "demografia": [
@@ -10432,9 +12588,9 @@
       "eras": [
         {
           "desde": null,
-          "hasta": 800,
-          "nombre": "Pueblos originarios",
-          "resumen": "Cazadores de la Edad de Hielo y luego culturas como Adena y Hopewell."
+          "hasta": -3400,
+          "nombre": "Paleoindios y Arcaico",
+          "resumen": "Cazadores de la Edad de Hielo (Clovis y Folsom) y luego los pueblos del Arcaico, con cazadores-recolectores en todo el continente."
         },
         {
           "desde": 800,
@@ -10459,6 +12615,27 @@
           "hasta": null,
           "nombre": "Potencias industriales",
           "resumen": "Confederación canadiense (1867); Estados Unidos se vuelve la mayor economía del mundo."
+        },
+        {
+          "desde": -3400,
+          "hasta": -1700,
+          "nombre": "Arcaico tardío: montículos, pesca y primeros cultivos",
+          "resumen": "Cazadores-recolectores y pescadores que domestican plantas propias en el este, como la calabaza, y levantan montículos como Watson Brake en Luisiana (desde hacia 3500 a. C.); el maíz llega al Suroeste desde Mesoamérica hacia 2100 a. C., y en el Ártico entran los paleoesquimales hacia 2500 a. C.",
+          "nota": "Watson Brake se fecha hacia 3500 a. C.; la domesticación de plantas locales en el este, entre hacia 3000 y 1800 a. C."
+        },
+        {
+          "desde": -1700,
+          "hasta": -1000,
+          "nombre": "Poverty Point y el Arcaico final",
+          "resumen": "El centro de Poverty Point, en el valle bajo del Misisipi (hacia 1700-1100 a. C.), con terraplenes y montículos y objetos de piedra traídos de lejos; en el Suroeste se extiende el cultivo del maíz entre cazadores-recolectores.",
+          "nota": "Las fechas de Poverty Point son aproximadas."
+        },
+        {
+          "desde": -1000,
+          "hasta": 800,
+          "nombre": "Pueblos originarios (Woodland: Adena y Hopewell)",
+          "resumen": "Culturas del Woodland, como Adena y Hopewell, con montículos funerarios, cerámica y redes de intercambio.",
+          "nota": "Era creada al cortar la era «Pueblos originarios» en 3400 a. C.: conserva la cobertura posterior a 1000 a. C."
         }
       ],
       "demografia": [
@@ -11402,6 +13579,13 @@
           "hasta": null,
           "nombre": "Autonomía",
           "resumen": "Gobierno propio desde 1979, ampliado en 2009."
+        },
+        {
+          "desde": -3400,
+          "hasta": -2500,
+          "nombre": "Isla deshabitada",
+          "resumen": "Nadie vivía en Groenlandia: los primeros habitantes, los paleoesquimales, llegan desde el Ártico canadiense hacia 2500-2400 a. C.",
+          "nota": "Las primeras ocupaciones son la cultura Saqqaq en el sur (desde hacia 2500 a. C.) y la Independencia I en el norte (hacia 2400-1900 a. C.)."
         }
       ],
       "demografia": [
@@ -18163,6 +20347,36 @@
           "poblacion": 26451126,
           "fuente": "ONU, World Population Prospects 2024, vía Our World in Data"
         }
+      ],
+      "religiones": [
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Arte rupestre y ritos funerarios aborígenes",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "El arte rupestre de Kakadu y de Arnhem Land es muy antiguo; la tradición del Sueño solo se conoce por documentación moderna, y no puede decirse cuánto se remonta."
+        }
+      ],
+      "culturas": [
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Pueblos aborígenes cazadores-recolectores",
+          "familia": "aborigen-australiana",
+          "peso": "mayoritaria",
+          "nota": "El dingo llega del sudeste asiático: los restos más antiguos fechados directamente, de la cueva Madura (Nullarbor), son de hacia 1400-1100 a. C.; la genética da fechas más antiguas. En el Holoceno medio aparecen herramientas de piedra más pequeñas."
+        }
+      ],
+      "idiomas": [
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Lenguas aborígenes sin documentar (pama-ñunganas y otras)",
+          "familia": "australianas",
+          "peso": "mayoritaria",
+          "nota": "Sin textos; la familia pama-ñungana abarca la mayor parte del continente y su expansión se discute."
+        }
       ]
     },
     {
@@ -18332,6 +20546,12 @@
           "hasta": null,
           "nombre": "Dominio y Estado independiente",
           "resumen": "Dominio desde 1907 y plena soberanía desde 1947."
+        },
+        {
+          "desde": -3400,
+          "hasta": 1249,
+          "nombre": "Islas sin población humana",
+          "resumen": "Aotearoa no estaba habitada; los primeros polinesios llegan hacia el siglo XIII d. C."
         }
       ],
       "demografia": [
@@ -18572,15 +20792,16 @@
       "eras": [
         {
           "desde": null,
-          "hasta": -1600,
+          "hasta": -1351,
           "nombre": "Pueblos papúes y agricultura de Kuk",
           "resumen": "Pobladores llegados hace más de 40 000 años; agricultura temprana en Kuk."
         },
         {
-          "desde": -1600,
+          "desde": -1350,
           "hasta": 1568,
           "nombre": "Lapita y sociedades melanesias",
-          "resumen": "La cultura lapita (c. 1600-500 a. C.) lleva la cerámica y la navegación de altura a las islas."
+          "resumen": "La cultura lapita (hacia 1350-500 a. C.) lleva la cerámica y la navegación de altura a las islas.",
+          "nota": "Las dataciones modeladas ponen la primera cerámica lapita hacia 1500-1300 a. C. en Mussau y hacia 1400-1300 a. C. en el resto del archipiélago Bismarck (Denham, Bronk Ramsey y Specht, 2012); la fecha de 1600 a. C. es la de dataciones más antiguas sin modelar."
         },
         {
           "desde": 1568,
@@ -18787,6 +21008,52 @@
           "poblacion": 12724103,
           "fuente": "ONU, World Population Prospects 2024, vía Our World in Data"
         }
+      ],
+      "religiones": [
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Culto funerario y arte, poco conocidos (Nueva Guinea y Bismarck)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "La arqueología de las creencias de Nueva Guinea en estas épocas es escasa; los ritos de los pueblos actuales no pueden proyectarse hacia atrás."
+        }
+      ],
+      "culturas": [
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Pueblos papúes (agricultura de Kuk)",
+          "familia": "papues",
+          "peso": "mayoritaria",
+          "nota": "En Kuk, el cultivo de taro, banano y otras plantas con drenaje data de hace unos 7000-9000 años. Vanuatu, Nueva Caledonia y Fiyi están deshabitadas hasta la expansión lapita (Vanuatu hacia 1300-1150 a. C., Fiyi hacia 1200-1050 a. C.)."
+        },
+        {
+          "desde": -1350,
+          "hasta": -1200,
+          "nombre": "Lapita (archipiélago Bismarck)",
+          "familia": "lapita",
+          "peso": "importante",
+          "nota": "La cerámica lapita aparece hacia 1500-1300 a. C. en Mussau y hacia 1400-1300 a. C. en el resto del Bismarck (Denham, Bronk Ramsey y Specht, 2012); la fecha de 1600 a. C. sale de dataciones viejas sin modelar."
+        }
+      ],
+      "idiomas": [
+        {
+          "desde": -3400,
+          "hasta": -1200,
+          "nombre": "Lenguas papúes (agrupación geográfica)",
+          "familia": "papues",
+          "peso": "mayoritaria",
+          "nota": "No hay una familia papú única: son decenas de familias sin parentesco demostrado."
+        },
+        {
+          "desde": -1350,
+          "hasta": -1200,
+          "nombre": "Lenguas austronesias de los lapita (sin textos)",
+          "familia": "austronesias",
+          "peso": "importante",
+          "nota": "Se las supone antecesoras de las lenguas oceánicas (el protooceánico es una reconstrucción)."
+        }
       ]
     },
     {
@@ -18868,6 +21135,12 @@
           "hasta": null,
           "nombre": "Administración estadounidense e independencias",
           "resumen": "Fideicomiso de la ONU bajo Estados Unidos, ensayos nucleares en Bikini y Enewetak (1946-1958) e independencias desde Nauru (1968)."
+        },
+        {
+          "desde": -3400,
+          "hasta": -1501,
+          "nombre": "Islas sin población humana",
+          "resumen": "Las islas de Micronesia no estaban habitadas: los primeros pobladores llegan a las Marianas hacia 1500 a. C."
         }
       ],
       "demografia": [
@@ -18956,6 +21229,36 @@
           "anio": 2023,
           "poblacion": 525374,
           "fuente": "ONU, World Population Prospects 2024, vía Our World in Data"
+        }
+      ],
+      "religiones": [
+        {
+          "desde": -1500,
+          "hasta": -1200,
+          "nombre": "Entierros y ofrendas de los primeros pobladores de las Marianas",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Las piedras latte son posteriores (desde el siglo X d. C.)."
+        }
+      ],
+      "culturas": [
+        {
+          "desde": -1500,
+          "hasta": -1200,
+          "nombre": "Primeros pobladores de las Marianas (cerámica con engobe rojo)",
+          "familia": "austronesia",
+          "peso": "mayoritaria",
+          "nota": "Llegan desde Filipinas en un viaje marino sin tierra a la vista."
+        }
+      ],
+      "idiomas": [
+        {
+          "desde": -1500,
+          "hasta": -1200,
+          "nombre": "Lenguas austronesias ancestrales del chamorro (sin textos)",
+          "familia": "austronesias",
+          "peso": "mayoritaria",
+          "nota": "El chamorro es austronesio, pero no oceánico: sus antepasados llegan directamente de Filipinas."
         }
       ]
     },
@@ -19070,6 +21373,12 @@
           "hasta": null,
           "nombre": "Colonias y Estados",
           "resumen": "Samoa (1962) y Tonga (1970) se independizan; Francia hace ensayos nucleares en Mururoa (1966-1996)."
+        },
+        {
+          "desde": -3400,
+          "hasta": -901,
+          "nombre": "Islas sin población humana",
+          "resumen": "Las islas de Polinesia no estaban habitadas: Tonga y Samoa se pueblan hacia 900 a. C."
         }
       ],
       "demografia": [
