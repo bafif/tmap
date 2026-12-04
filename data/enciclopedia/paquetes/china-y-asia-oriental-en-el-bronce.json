@@ -1,0 +1,4988 @@
+{
+  "paquete": "china-y-asia-oriental-en-el-bronce",
+  "descripcion": "Del Neolítico tardío al fin de Shang en China, Corea, Japón, Manchuria y Mongolia: culturas arqueológicas, sitios, reyes de Shang, huesos oraculares y la tradición de Xia.",
+  "regiones": [],
+  "fuentes": [
+    {
+      "id": "huesos-oraculares-de-shang",
+      "titulo": "Inscripciones en huesos oraculares de Shang",
+      "titulo_original": "Oracle bone inscriptions",
+      "autor": "Adivinos y escribas de la corte Shang (anónimos)",
+      "autor_id": null,
+      "tipo": "primaria",
+      "genero": "inscripcion",
+      "escrita": {
+        "anio": -1250,
+        "anio_hasta": -1046,
+        "aprox": true,
+        "lugar": "Anyang (Yin)",
+        "lon": 114.31,
+        "lat": 36.1
+      },
+      "trata": {
+        "regiones": [
+          "china"
+        ],
+        "desde": -1250,
+        "hasta": -1046
+      },
+      "idioma_original": "Chino antiguo (escritura en huesos oraculares)",
+      "soporte": "Escápulas de buey y plastrones de tortuga",
+      "resumen": "Preguntas dirigidas a las deidades y a los antepasados sobre el clima, las cosechas, la salud de la familia real y las empresas militares, grabadas en huesos y caparazones que luego se agrietaban con calor. Un recuento reciente estima unos 13 000 huesos con algo más de 130 000 inscripciones en colecciones de China y de otros catorce países. Se reconocieron como escritura en 1899, cuando Wang Yirong, director de la Academia Imperial en Pekín, fue el primero en identificar sus signos como caracteres antiguos (otras exposiciones dan 1898), y en 1928 Dong Zuobin ubicó las fosas de Anyang de donde salían. Dong Zuobin las asignó a cinco períodos (I-V) correspondientes a los reyes, con criterios como la epigrafía, el estilo de la prosa, los nombres de los adivinos y la preparación del hueso, y hoy se las asigna también a grupos de adivinos que actuaron en épocas distintas, como el grupo Bin de fines de Wu Ding.",
+      "por_que_importa": "Son el mayor conjunto de escritura china temprana y los únicos documentos de la época de Shang: las inscripciones fechan los reinados desde Wu Ding y su calendario de sacrificios permite reconstruir la sucesión de reyes. Contienen unos 5000 caracteres distintos, de los que los especialistas coinciden en el sentido de unos 1200.",
+      "leer": [],
+      "wikipedia": {
+        "es": "Hueso oracular",
+        "en": "Oracle bone"
+      },
+      "confianza": "alta"
+    },
+    {
+      "id": "li-gui",
+      "titulo": "Vasija Li gui",
+      "titulo_original": "Li gui",
+      "autor": "Li, funcionario de los primeros Zhou",
+      "autor_id": null,
+      "tipo": "primaria",
+      "genero": "inscripcion",
+      "escrita": {
+        "anio": -1046,
+        "aprox": true,
+        "lugar": "Lintong",
+        "lon": 109.208,
+        "lat": 34.373
+      },
+      "trata": {
+        "regiones": [
+          "china"
+        ],
+        "desde": -1046,
+        "hasta": -1046
+      },
+      "idioma_original": "Chino antiguo (escritura en bronce)",
+      "soporte": "Vasija ritual de bronce",
+      "resumen": "Vasija gui de 28 cm de alto, hallada en 1976 en Lintong (Shaanxi), con una inscripción de 32 caracteres que conmemora el ataque del rey Wu de Zhou contra Shang. Es una de las dos vasijas fechables en el reinado de Wu con nombres propios y la única prueba epigráfica del día de la conquista. No se sabe dónde se fundió: el punto es el del hallazgo, no el de la fundición.",
+      "por_que_importa": "Su fecha en el ciclo sexagesimal coincide con la que dan para la batalla de Muye textos posteriores, y por eso se usa para fechar la caída de Shang, con la oscuridad de que su inscripción admite distintas lecturas astronómicas.",
+      "leer": [],
+      "wikipedia": {
+        "en": "Li gui (vessel)"
+      },
+      "confianza": "media"
+    },
+    {
+      "id": "anales-de-bambu",
+      "titulo": "Anales de bambú",
+      "titulo_original": "Zhushu Jinian",
+      "autor": "Anónimo",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "historia",
+      "escrita": {
+        "anio": -299,
+        "aprox": true,
+        "lugar": "Estado de Wei",
+        "lon": 114.308,
+        "lat": 34.798
+      },
+      "trata": {
+        "regiones": [
+          "china"
+        ],
+        "desde": -2600,
+        "hasta": -299
+      },
+      "idioma_original": "Chino clásico",
+      "soporte": "Tablillas de bambú",
+      "resumen": "Crónica china que empieza en el tiempo legendario del Emperador Amarillo y llega hasta el 299 a. C., con los últimos siglos centrados en la historia del Estado de Wei. Se conoce en un «texto actual» de autenticidad discutida y un «texto antiguo» incompleto.",
+      "por_que_importa": "Sus fechas de reinados de Xia, Shang y Zhou son una de las bases de las cronologías modernas, pero se escribió muchos siglos después de lo que cuenta y no es un documento de su época.",
+      "leer": [],
+      "wikipedia": {
+        "es": "Anales de Bambú",
+        "en": "Bamboo Annals"
+      },
+      "confianza": "media"
+    },
+    {
+      "id": "cambridge-history-of-ancient-china",
+      "titulo": "The Cambridge History of Ancient China: From the Origins of Civilization to 221 B.C.",
+      "titulo_original": "The Cambridge History of Ancient China",
+      "autor": "Michael Loewe y Edward L. Shaughnessy (eds.)",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "historia",
+      "escrita": {
+        "anio": 1999,
+        "aprox": false,
+        "lugar": "Cambridge",
+        "lon": 0.122,
+        "lat": 52.208
+      },
+      "trata": {
+        "regiones": [
+          "china"
+        ],
+        "desde": -3000,
+        "hasta": -221
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Libro",
+      "resumen": "Historia colectiva de la China antigua desde los orígenes hasta la unificación de los Qin, con capítulos de especialistas sobre arqueología, escritura, Shang y Zhou. Su cronología de Shang (c. 1570 a. C. para el comienzo) difiere de la del proyecto Xia-Shang-Zhou.",
+      "por_que_importa": "Referencia académica occidental para el período; permite contrastar sus fechas con las del proyecto oficial chino.",
+      "leer": [],
+      "confianza": "alta"
+    },
+    {
+      "id": "liu-chen-archaeology-of-china",
+      "titulo": "The Archaeology of China: From the Late Paleolithic to the Early Bronze Age",
+      "titulo_original": "The Archaeology of China: From the Late Paleolithic to the Early Bronze Age",
+      "autor": "Liu Li y Chen Xingcan",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "arqueologia",
+      "escrita": {
+        "anio": 2012,
+        "aprox": false,
+        "lugar": "Cambridge",
+        "lon": 0.122,
+        "lat": 52.208
+      },
+      "trata": {
+        "regiones": [
+          "china"
+        ],
+        "desde": -3400,
+        "hasta": -1046
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Libro",
+      "resumen": "Síntesis arqueológica del Neolítico y de la Edad del Bronce temprana de China, publicada por la editorial de la Universidad de Cambridge. Reúne las culturas del Yangtsé, del Huang He, del noroeste y del norte del país hasta Erlitou y Erligang.",
+      "por_que_importa": "Sostiene la descripción de las culturas y los sitios de este tema con la bibliografía arqueológica de lengua inglesa.",
+      "leer": [],
+      "confianza": "alta"
+    },
+    {
+      "id": "keightley-sources-of-shang-history",
+      "titulo": "Sources of Shang History: The Oracle-Bone Inscriptions of Bronze Age China",
+      "titulo_original": null,
+      "autor": "David N. Keightley",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "historia",
+      "escrita": {
+        "anio": 1978,
+        "aprox": false,
+        "lugar": "Berkeley",
+        "lon": -122.268,
+        "lat": 37.87
+      },
+      "trata": {
+        "regiones": [
+          "china"
+        ],
+        "desde": -1250,
+        "hasta": -1046
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Libro",
+      "resumen": "Libro de David Keightley, publicado por la University of California Press en 1978, sobre las inscripciones en huesos oraculares de la China de la Edad del Bronce como fuente de la historia de Shang. Discute, entre otras cosas, el material físico sobre el que se grabaron.",
+      "por_que_importa": "Referencia para leer los huesos oraculares como documentos históricos.",
+      "leer": [],
+      "confianza": "alta"
+    },
+    {
+      "id": "proyecto-cronologico-xia-shang-zhou",
+      "titulo": "Proyecto cronológico Xia-Shang-Zhou",
+      "titulo_original": "Xia–Shang–Zhou Chronology Project",
+      "autor": "Proyecto Xia-Shang-Zhou, dirigido por Li Xueqin",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "historia",
+      "escrita": {
+        "anio": 2000,
+        "aprox": false,
+        "lugar": "Pekín",
+        "lon": 116.408,
+        "lat": 39.904
+      },
+      "trata": {
+        "regiones": [
+          "china"
+        ],
+        "desde": -2070,
+        "hasta": -1046
+      },
+      "idioma_original": "Chino",
+      "soporte": "Informe de un proyecto de investigación estatal",
+      "resumen": "Proyecto multidisciplinario encargado en 1996 por la República Popular China para fechar con precisión las dinastías Xia, Shang y Zhou, con radiocarbono, arqueología, análisis de textos y astronomía; unos 200 especialistas. Sus resultados preliminares salieron en noviembre de 2000 y el informe final, en junio de 2022.",
+      "por_que_importa": "Fija las fechas de uso común en China: Xia desde c. 2070, Shang desde c. 1600 y Zhou desde c. 1046 a. C., que otros especialistas critican por sus métodos y por supuestos como identificar capas arqueológicas con la conquista.",
+      "leer": [],
+      "wikipedia": {
+        "en": "Xia–Shang–Zhou Chronology Project"
+      },
+      "confianza": "media"
+    },
+    {
+      "id": "jeong-2020-estepa-oriental",
+      "titulo": "A Dynamic 6,000-Year Genetic History of Eurasia's Eastern Steppe",
+      "titulo_original": null,
+      "autor": "Choongwon Jeong et al.",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "ciencia",
+      "escrita": {
+        "anio": 2020,
+        "aprox": false,
+        "lugar": "Cambridge (Massachusetts)",
+        "lon": -71.106,
+        "lat": 42.375
+      },
+      "trata": {
+        "regiones": [
+          "mongolia",
+          "siberia"
+        ],
+        "desde": -4000,
+        "hasta": -200
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Artículo científico (Cell)",
+      "resumen": "Estudio de ADN antiguo de la estepa oriental euroasiática publicado en Cell en 2020 con numerosos autores. Reconstruye con genomas de individuos antiguos la historia genética de Mongolia y regiones vecinas a lo largo de unos 6000 años.",
+      "por_que_importa": "Base de los datos genéticos sobre los constructores de khirigsuur, piedras de ciervo y tumbas de losa.",
+      "leer": [
+        {
+          "titulo": "Artículo en Cell, vía DOI",
+          "url": "https://doi.org/10.1016/j.cell.2020.10.015",
+          "idioma": "en",
+          "dominio_publico": false
+        }
+      ],
+      "confianza": "alta"
+    },
+    {
+      "id": "wang-2021-asia-oriental",
+      "titulo": "Genomic insights into the formation of human populations in East Asia",
+      "titulo_original": null,
+      "autor": "Chuan-Chao Wang et al.",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "ciencia",
+      "escrita": {
+        "anio": 2021,
+        "aprox": false,
+        "lugar": "Londres",
+        "lon": -0.128,
+        "lat": 51.507
+      },
+      "trata": {
+        "regiones": [
+          "china",
+          "manchuria",
+          "mongolia",
+          "japon",
+          "corea"
+        ],
+        "desde": -8000,
+        "hasta": -500
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Artículo científico (Nature)",
+      "resumen": "Estudio de ADN antiguo publicado en Nature en 2021 por un equipo de unos 85 autores. Analiza genomas antiguos de Asia oriental para explicar cómo se formaron sus poblaciones.",
+      "por_que_importa": "Referencia sobre las poblaciones antiguas del este de Asia y su relación con las actuales.",
+      "leer": [
+        {
+          "titulo": "Artículo en Nature, vía DOI",
+          "url": "https://doi.org/10.1038/s41586-021-03336-2",
+          "idioma": "en",
+          "dominio_publico": false
+        }
+      ],
+      "wikipedia": {
+        "es": "Historia genética de Asia oriental",
+        "en": "Genetic history of East Asians"
+      },
+      "confianza": "alta"
+    },
+    {
+      "id": "nelson-archaeology-of-korea",
+      "titulo": "The Archaeology of Korea",
+      "titulo_original": null,
+      "autor": "Sarah M. Nelson",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "arqueologia",
+      "escrita": {
+        "anio": 1993,
+        "aprox": false,
+        "lugar": "Cambridge",
+        "lon": 0.122,
+        "lat": 52.208
+      },
+      "trata": {
+        "regiones": [
+          "corea"
+        ],
+        "desde": -8000,
+        "hasta": -300
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Libro",
+      "resumen": "Síntesis de la arqueología coreana publicada por la Cambridge University Press en 1993. Sirve de referencia para los períodos Jeulmun y Mumun.",
+      "por_que_importa": "Fuente de referencia para la prehistoria de la península coreana.",
+      "leer": [],
+      "confianza": "alta"
+    },
+    {
+      "id": "imamura-prehistoric-japan",
+      "titulo": "Prehistoric Japan: New Perspectives on Insular East Asia",
+      "titulo_original": null,
+      "autor": "Keiji Imamura",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "arqueologia",
+      "escrita": {
+        "anio": 1996,
+        "aprox": false,
+        "lugar": "Londres",
+        "lon": -0.128,
+        "lat": 51.507
+      },
+      "trata": {
+        "regiones": [
+          "japon"
+        ],
+        "desde": -14000,
+        "hasta": -300
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Libro",
+      "resumen": "Síntesis de la prehistoria japonesa que incluye el período Jōmon, publicada en 1996.",
+      "por_que_importa": "Referencia para las fases del Jōmon y sus sitios.",
+      "leer": [],
+      "confianza": "media"
+    },
+    {
+      "id": "keightley-ancestral-landscape",
+      "titulo": "The Ancestral Landscape: Time, Space, and Community in Late Shang China (ca. 1200-1045 B.C.)",
+      "titulo_original": null,
+      "autor": "David N. Keightley",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "historia",
+      "escrita": {
+        "anio": 2000,
+        "aprox": false,
+        "lugar": "Berkeley",
+        "lon": -122.268,
+        "lat": 37.87
+      },
+      "trata": {
+        "regiones": [
+          "china"
+        ],
+        "desde": -1200,
+        "hasta": -1045
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Libro",
+      "resumen": "Estudio de David Keightley, publicado por el Institute of East Asian Studies de la Universidad de California en Berkeley en 2000, sobre el tiempo, el espacio y la comunidad en la China del Shang tardío, a partir de las inscripciones oraculares y de la arqueología de Anyang.",
+      "por_que_importa": "Referencia sobre la religión, el calendario ritual y la organización del Shang tardío.",
+      "leer": [],
+      "confianza": "alta"
+    },
+    {
+      "id": "keightley-shang-first-historical-dynasty",
+      "titulo": "The Shang: China's First Historical Dynasty",
+      "titulo_original": null,
+      "autor": "David N. Keightley",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "historia",
+      "escrita": {
+        "anio": 1999,
+        "aprox": false,
+        "lugar": "Cambridge",
+        "lon": 0.122,
+        "lat": 52.208
+      },
+      "trata": {
+        "regiones": [
+          "china"
+        ],
+        "desde": -1600,
+        "hasta": -1046
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Capítulo de libro (The Cambridge History of Ancient China)",
+      "resumen": "Capítulo de David Keightley en The Cambridge History of Ancient China (Cambridge University Press, 1999, editada por Michael Loewe y Edward L. Shaughnessy) sobre la historia de la dinastía Shang a partir de las inscripciones oraculares, las listas de la tradición y la arqueología.",
+      "por_que_importa": "Síntesis de un especialista en huesos oraculares para la sucesión de reyes y la cronología de Shang.",
+      "leer": [],
+      "confianza": "alta"
+    },
+    {
+      "id": "bagley-shang-archaeology",
+      "titulo": "Shang Archaeology",
+      "titulo_original": null,
+      "autor": "Robert Bagley",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "arqueologia",
+      "escrita": {
+        "anio": 1999,
+        "aprox": false,
+        "lugar": "Cambridge",
+        "lon": 0.122,
+        "lat": 52.208
+      },
+      "trata": {
+        "regiones": [
+          "china"
+        ],
+        "desde": -1600,
+        "hasta": -1046
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Capítulo de libro (The Cambridge History of Ancient China)",
+      "resumen": "Capítulo de Robert Bagley en The Cambridge History of Ancient China (Cambridge University Press, 1999) sobre la arqueología de Shang: Erlitou, las ciudades de Erligang, Anyang, las tumbas y los bronces y los sitios de las regiones periféricas.",
+      "por_que_importa": "Referencia para los sitios de Shang, los bronces y las tumbas de Yinxu.",
+      "leer": [],
+      "confianza": "alta"
+    },
+    {
+      "id": "bagley-sanxingdui-1988",
+      "titulo": "Sacrificial pits of the Shang period at Sanxingdui in Guanghan county, Sichuan Province",
+      "titulo_original": null,
+      "autor": "Robert W. Bagley",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "arqueologia",
+      "escrita": {
+        "anio": 1988,
+        "aprox": false,
+        "lugar": "París",
+        "lon": 2.352,
+        "lat": 48.857
+      },
+      "trata": {
+        "regiones": [
+          "china"
+        ],
+        "desde": -1200,
+        "hasta": -1000
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Artículo (Arts asiatiques)",
+      "resumen": "Artículo de Robert Bagley publicado en Arts asiatiques en 1988 sobre las fosas de ofrendas de Sanxingdui, en Guanghan (Sichuan), poco después de su hallazgo, con sus bronces, jades y otros objetos.",
+      "por_que_importa": "Primera descripción en una revista académica occidental de las fosas de Sanxingdui.",
+      "leer": [],
+      "confianza": "alta"
+    },
+    {
+      "id": "thorp-china-early-bronze-age",
+      "titulo": "China in the Early Bronze Age: Shang Civilization",
+      "titulo_original": null,
+      "autor": "Robert L. Thorp",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "arqueologia",
+      "escrita": {
+        "anio": 2006,
+        "aprox": false,
+        "lugar": "Filadelfia",
+        "lon": -75.164,
+        "lat": 39.953
+      },
+      "trata": {
+        "regiones": [
+          "china"
+        ],
+        "desde": -1600,
+        "hasta": -1046
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Libro",
+      "resumen": "Libro de Robert Thorp publicado por la University of Pennsylvania Press en 2006 sobre la civilización Shang desde la arqueología, con los sitios de Erlitou, Erligang y Anyang, las tumbas y los bronces.",
+      "por_que_importa": "Síntesis arqueológica de la China de la Edad del Bronce temprana.",
+      "leer": [],
+      "confianza": "alta"
+    },
+    {
+      "id": "liu-chinese-neolithic",
+      "titulo": "The Chinese Neolithic: Trajectories to Early States",
+      "titulo_original": null,
+      "autor": "Liu Li",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "arqueologia",
+      "escrita": {
+        "anio": 2005,
+        "aprox": false,
+        "lugar": "Cambridge",
+        "lon": 0.122,
+        "lat": 52.208
+      },
+      "trata": {
+        "regiones": [
+          "china"
+        ],
+        "desde": -7000,
+        "hasta": -1700
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Libro",
+      "resumen": "Libro de Liu Li publicado por la Cambridge University Press sobre el Neolítico chino, con las culturas de las distintas regiones y las trayectorias hacia las sociedades de nivel estatal.",
+      "por_que_importa": "Referencia para las culturas neolíticas de Longshan, Liangzhu, Hongshan y las demás del período.",
+      "leer": [],
+      "confianza": "alta"
+    },
+    {
+      "id": "underhill-companion-chinese-archaeology",
+      "titulo": "A Companion to Chinese Archaeology",
+      "titulo_original": null,
+      "autor": "Anne P. Underhill (ed.)",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "arqueologia",
+      "escrita": {
+        "anio": 2013,
+        "aprox": false,
+        "lugar": "Chichester",
+        "lon": -0.779,
+        "lat": 50.837
+      },
+      "trata": {
+        "regiones": [
+          "china"
+        ],
+        "desde": -7000,
+        "hasta": -1046
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Libro colectivo",
+      "resumen": "Volumen editado por Anne Underhill y publicado por Wiley en 2013, con capítulos de distintos especialistas sobre la arqueología de China, entre ellos los de la producción artesanal en Taosi y en otros sitios y los de la formación de las sociedades complejas.",
+      "por_que_importa": "Referencia general para los sitios de Longshan, Erlitou y las culturas del Neolítico y la Edad del Bronce.",
+      "leer": [],
+      "confianza": "alta"
+    },
+    {
+      "id": "renfrew-liu-liangzhu-2018",
+      "titulo": "The emergence of complex society in China: the case of Liangzhu",
+      "titulo_original": null,
+      "autor": "Colin Renfrew y Liu Bin",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "arqueologia",
+      "escrita": {
+        "anio": 2018,
+        "aprox": false,
+        "lugar": "Cambridge",
+        "lon": 0.122,
+        "lat": 52.208
+      },
+      "trata": {
+        "regiones": [
+          "china-meridional"
+        ],
+        "desde": -3300,
+        "hasta": -2300
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Artículo (Antiquity)",
+      "resumen": "Artículo de Colin Renfrew y Liu Bin en Antiquity (2018), sobre la sociedad de Liangzhu en el delta del Yangtsé: la ciudad, sus obras hidráulicas y los jades como muestra de una sociedad compleja.",
+      "por_que_importa": "Referencia para considerar a Liangzhu un estado temprano.",
+      "leer": [
+        {
+          "titulo": "Artículo en Antiquity, vía DOI",
+          "url": "https://doi.org/10.15184/aqy.2018.60",
+          "idioma": "en",
+          "dominio_publico": false
+        }
+      ],
+      "confianza": "alta"
+    },
+    {
+      "id": "jaang-shimao-2018",
+      "titulo": "When peripheries were centres: a preliminary study of the Shimao-centred polity in the loess highland, China",
+      "titulo_original": null,
+      "autor": "Jaang Li, Sun Zhouyong, Shao Jing y Li Min",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "arqueologia",
+      "escrita": {
+        "anio": 2018,
+        "aprox": false,
+        "lugar": "Cambridge",
+        "lon": 0.122,
+        "lat": 52.208
+      },
+      "trata": {
+        "regiones": [
+          "china"
+        ],
+        "desde": -2300,
+        "hasta": -1700
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Artículo (Antiquity)",
+      "resumen": "Estudio preliminar de Jaang Li, Sun Zhouyong, Shao Jing y Li Min en Antiquity (2018) sobre la entidad política centrada en Shimao en los altos del loess, al norte de la Llanura Central.",
+      "por_que_importa": "Referencia para Shimao y su región.",
+      "leer": [
+        {
+          "titulo": "Artículo en Antiquity, vía DOI",
+          "url": "https://doi.org/10.15184/aqy.2018.31",
+          "idioma": "en",
+          "dominio_publico": false
+        }
+      ],
+      "confianza": "alta"
+    },
+    {
+      "id": "rawson-shimao-erlitou-2017",
+      "titulo": "Shimao and Erlitou: new perspectives on the origins of the bronze industry in central China",
+      "titulo_original": null,
+      "autor": "Jessica Rawson",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "arqueologia",
+      "escrita": {
+        "anio": 2017,
+        "aprox": false,
+        "lugar": "Cambridge",
+        "lon": 0.122,
+        "lat": 52.208
+      },
+      "trata": {
+        "regiones": [
+          "china"
+        ],
+        "desde": -2000,
+        "hasta": -1500
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Artículo (Antiquity)",
+      "resumen": "Artículo de Jessica Rawson en Antiquity (2017) sobre la relación entre Shimao, en el norte, y Erlitou, en la Llanura Central, para explicar los orígenes de la industria del bronce de China central.",
+      "por_que_importa": "Referencia para el origen del bronce de Erlitou.",
+      "leer": [
+        {
+          "titulo": "Artículo en Antiquity, vía DOI",
+          "url": "https://doi.org/10.15184/aqy.2016.234",
+          "idioma": "en",
+          "dominio_publico": false
+        }
+      ],
+      "confianza": "alta"
+    },
+    {
+      "id": "he-nu-taosi-2020",
+      "titulo": "Longshan Culture Issues: Taosi and Cosmology",
+      "titulo_original": null,
+      "autor": "He Nu",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "arqueologia",
+      "escrita": {
+        "anio": 2020,
+        "aprox": false,
+        "lugar": "Oxford",
+        "lon": -1.258,
+        "lat": 51.752
+      },
+      "trata": {
+        "regiones": [
+          "china"
+        ],
+        "desde": -2300,
+        "hasta": -1900
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Capítulo de libro (The Oxford Handbook of Early China)",
+      "resumen": "Capítulo de He Nu en The Oxford Handbook of Early China (Oxford University Press, 2020) sobre los problemas de la cultura de Longshan en Taosi y su relación con la cosmología.",
+      "por_que_importa": "Referencia para la estructura astronómica de Taosi.",
+      "leer": [],
+      "confianza": "media"
+    },
+    {
+      "id": "linduff-zhukaigou-1995",
+      "titulo": "Zhukaigou, steppe culture and the rise of Chinese civilization",
+      "titulo_original": null,
+      "autor": "Katheryn M. Linduff",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "arqueologia",
+      "escrita": {
+        "anio": 1995,
+        "aprox": false,
+        "lugar": "Cambridge",
+        "lon": 0.122,
+        "lat": 52.208
+      },
+      "trata": {
+        "regiones": [
+          "china"
+        ],
+        "desde": -2000,
+        "hasta": -1500
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Artículo (Antiquity)",
+      "resumen": "Artículo de Katheryn Linduff en Antiquity (1995) sobre el sitio de Zhukaigou, en la meseta de Ordos, y sus relaciones con la cultura de la estepa y con las ciudades de la Llanura Central.",
+      "por_que_importa": "Referencia para la cultura de Zhukaigou.",
+      "leer": [],
+      "confianza": "alta"
+    },
+    {
+      "id": "lu-2005-fideos-de-lajia",
+      "titulo": "Millet noodles in Late Neolithic China",
+      "titulo_original": null,
+      "autor": "Lu Houyuan, Yang Xiaoyan, Ye Maolin y Liu Kam-Biu",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "ciencia",
+      "escrita": {
+        "anio": 2005,
+        "aprox": false,
+        "lugar": "Londres",
+        "lon": -0.128,
+        "lat": 51.507
+      },
+      "trata": {
+        "regiones": [
+          "china"
+        ],
+        "desde": -2000,
+        "hasta": -2000
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Artículo científico (Nature)",
+      "resumen": "Artículo de Lu Houyuan y otros en Nature (2005) sobre los fideos de mijo hallados en Lajia, en el alto Huang He, en una fase tardía de Qijia.",
+      "por_que_importa": "Base del hallazgo de los fideos más antiguos conocidos.",
+      "leer": [],
+      "confianza": "alta"
+    },
+    {
+      "id": "lu-2009-mijo",
+      "titulo": "Earliest domestication of common millet (Panicum miliaceum) in East Asia extended to 10,000 years ago",
+      "titulo_original": null,
+      "autor": "Lu Houyuan, Zhang Jianping, Liu Kam-biu y Wu Naiqin",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "ciencia",
+      "escrita": {
+        "anio": 2009,
+        "aprox": false,
+        "lugar": "Washington D. C.",
+        "lon": -77.037,
+        "lat": 38.895
+      },
+      "trata": {
+        "regiones": [
+          "china"
+        ],
+        "desde": -8000,
+        "hasta": -3400
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Artículo científico (Proceedings of the National Academy of Sciences)",
+      "resumen": "Artículo de Lu Houyuan y otros en PNAS (2009) que ubica la domesticación más antigua del mijo común (Panicum miliaceum) en el norte de China hace unos 10 000 años.",
+      "por_que_importa": "Sostiene la fecha de la domesticación del mijo común.",
+      "leer": [],
+      "confianza": "alta"
+    },
+    {
+      "id": "fuller-2009-arroz",
+      "titulo": "The Domestication Process and Domestication Rate in Rice: Spikelet Bases from the Lower Yangtze",
+      "titulo_original": null,
+      "autor": "Dorian Q. Fuller, Qin Ling, Zheng Yunfei y Zhao Zhijun",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "ciencia",
+      "escrita": {
+        "anio": 2009,
+        "aprox": false,
+        "lugar": "Washington D. C.",
+        "lon": -77.037,
+        "lat": 38.895
+      },
+      "trata": {
+        "regiones": [
+          "china-meridional"
+        ],
+        "desde": -7000,
+        "hasta": -3400
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Artículo científico (Science)",
+      "resumen": "Artículo de Dorian Fuller y otros en Science (2009) sobre la domesticación del arroz según las bases de espiguillas halladas en yacimientos del curso bajo del Yangtsé.",
+      "por_que_importa": "Sostiene el ritmo y el lugar de la domesticación del arroz.",
+      "leer": [],
+      "confianza": "alta"
+    },
+    {
+      "id": "lu-liancheng-1993-carros",
+      "titulo": "Chariot and horse burials in ancient China",
+      "titulo_original": null,
+      "autor": "Lu Liancheng",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "arqueologia",
+      "escrita": {
+        "anio": 1993,
+        "aprox": false,
+        "lugar": "Cambridge",
+        "lon": 0.122,
+        "lat": 52.208
+      },
+      "trata": {
+        "regiones": [
+          "china"
+        ],
+        "desde": -1250,
+        "hasta": -1046
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Artículo (Antiquity)",
+      "resumen": "Artículo de Lu Liancheng en Antiquity (1993) sobre los enterramientos de carros y caballos de la China antigua, entre ellos los de Anyang.",
+      "por_que_importa": "Referencia para los carros de Shang.",
+      "leer": [],
+      "confianza": "alta"
+    },
+    {
+      "id": "mizoguchi-uchida-xibeigang-2018",
+      "titulo": "The Anyang Xibeigang Shang royal tombs revisited: a social archaeological approach",
+      "titulo_original": null,
+      "autor": "Koji Mizoguchi y Junko Uchida",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "arqueologia",
+      "escrita": {
+        "anio": 2018,
+        "aprox": false,
+        "lugar": "Cambridge",
+        "lon": 0.122,
+        "lat": 52.208
+      },
+      "trata": {
+        "regiones": [
+          "china"
+        ],
+        "desde": -1250,
+        "hasta": -1046
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Artículo (Antiquity)",
+      "resumen": "Artículo de Koji Mizoguchi y Junko Uchida en Antiquity (2018) que vuelve a leer el cementerio real de Xibeigang, en Anyang, con un enfoque de arqueología social.",
+      "por_que_importa": "Referencia para las tumbas reales de Yinxu.",
+      "leer": [
+        {
+          "titulo": "Artículo en Antiquity, vía DOI",
+          "url": "https://doi.org/10.15184/aqy.2018.19",
+          "idioma": "en",
+          "dominio_publico": false
+        }
+      ],
+      "confianza": "alta"
+    },
+    {
+      "id": "pankenier-1981-fechas-astronomicas",
+      "titulo": "Astronomical Dates in Shang and Western Zhou",
+      "titulo_original": null,
+      "autor": "David W. Pankenier",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "ciencia",
+      "escrita": {
+        "anio": 1981,
+        "aprox": false,
+        "lugar": "Berkeley",
+        "lon": -122.268,
+        "lat": 37.87
+      },
+      "trata": {
+        "regiones": [
+          "china"
+        ],
+        "desde": -1250,
+        "hasta": -1046
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Artículo (Early China)",
+      "resumen": "Artículo de David Pankenier en Early China (1981) sobre las fechas astronómicas de Shang y de Zhou occidental, entre ellas los eclipses de los huesos oraculares y las conjunciones usadas para fechar la conquista.",
+      "por_que_importa": "Referencia para fechar con astronomía los huesos oraculares y la caída de Shang.",
+      "leer": [],
+      "confianza": "alta"
+    },
+    {
+      "id": "lee-2002-cronologia",
+      "titulo": "Building the Chronology of Early Chinese History",
+      "titulo_original": null,
+      "autor": "Lee Yun Kuen",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "historia",
+      "escrita": {
+        "anio": 2002,
+        "aprox": false,
+        "lugar": "Honolulu",
+        "lon": -157.857,
+        "lat": 21.305
+      },
+      "trata": {
+        "regiones": [
+          "china"
+        ],
+        "desde": -2070,
+        "hasta": -841
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Artículo (Asian Perspectives)",
+      "resumen": "Artículo de Lee Yun Kuen en Asian Perspectives 41(1), 2002, que examina los métodos del proyecto cronológico Xia-Shang-Zhou y concluye que la política no influyó en el trabajo de detalle.",
+      "por_que_importa": "Una de las evaluaciones académicas del proyecto cronológico oficial chino.",
+      "leer": [
+        {
+          "titulo": "Artículo en Asian Perspectives, vía DOI",
+          "url": "https://doi.org/10.1353/asi.2002.0006",
+          "idioma": "en",
+          "dominio_publico": false
+        }
+      ],
+      "confianza": "media"
+    },
+    {
+      "id": "shaughnessy-sources-western-zhou",
+      "titulo": "Sources of Western Zhou History: Inscribed Bronze Vessels",
+      "titulo_original": null,
+      "autor": "Edward L. Shaughnessy",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "historia",
+      "escrita": {
+        "anio": 1992,
+        "aprox": false,
+        "lugar": "Berkeley",
+        "lon": -122.268,
+        "lat": 37.87
+      },
+      "trata": {
+        "regiones": [
+          "china"
+        ],
+        "desde": -1046,
+        "hasta": -771
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Libro",
+      "resumen": "Libro de Edward Shaughnessy publicado por la University of California Press en 1992 sobre las vasijas de bronce con inscripciones como fuente de la historia de Zhou occidental, con su periodización.",
+      "por_que_importa": "Referencia para las vasijas del reinado de Wu como el Li gui.",
+      "leer": [],
+      "confianza": "alta"
+    },
+    {
+      "id": "habu-ancient-jomon",
+      "titulo": "Ancient Jomon of Japan",
+      "titulo_original": null,
+      "autor": "Junko Habu",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "arqueologia",
+      "escrita": {
+        "anio": 2004,
+        "aprox": false,
+        "lugar": "Cambridge",
+        "lon": 0.122,
+        "lat": 52.208
+      },
+      "trata": {
+        "regiones": [
+          "japon"
+        ],
+        "desde": -14000,
+        "hasta": -300
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Libro",
+      "resumen": "Síntesis de Junko Habu publicada por la Cambridge University Press en 2004 (colección Case Studies in Early Societies) sobre el período Jōmon de Japón: sus cazadores-recolectores sedentarios, sus aldeas y su cultura material.",
+      "por_que_importa": "Referencia para las fases del Jōmon y para Sannai-Maruyama.",
+      "leer": [],
+      "confianza": "alta"
+    },
+    {
+      "id": "kobayashi-jomon-reflections",
+      "titulo": "Jomon Reflections: Forager Life and Culture in the Prehistoric Japanese Archipelago",
+      "titulo_original": null,
+      "autor": "Tatsuo Kobayashi",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "arqueologia",
+      "escrita": {
+        "anio": 2004,
+        "aprox": false,
+        "lugar": "Oxford",
+        "lon": -1.258,
+        "lat": 51.752
+      },
+      "trata": {
+        "regiones": [
+          "japon"
+        ],
+        "desde": -14000,
+        "hasta": -300
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Libro",
+      "resumen": "Libro de Tatsuo Kobayashi publicado por Oxbow Books en 2004, con la edición de Simon Kaner, sobre la vida y la cultura de los cazadores-recolectores del Jōmon en el archipiélago japonés.",
+      "por_que_importa": "Referencia para las fases, los sitios y los objetos del Jōmon.",
+      "leer": [],
+      "confianza": "alta"
+    },
+    {
+      "id": "bale-ko-2006-mumun",
+      "titulo": "Craft Production and Social Change in Mumun Pottery Period Korea",
+      "titulo_original": null,
+      "autor": "Martin T. Bale y Ko Min-jung",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "arqueologia",
+      "escrita": {
+        "anio": 2006,
+        "aprox": false,
+        "lugar": "Honolulu",
+        "lon": -157.857,
+        "lat": 21.305
+      },
+      "trata": {
+        "regiones": [
+          "corea"
+        ],
+        "desde": -1500,
+        "hasta": -300
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Artículo (Asian Perspectives)",
+      "resumen": "Artículo de Martin Bale y Ko Min-jung en Asian Perspectives (2006) sobre la producción artesanal y el cambio social del período Mumun de Corea.",
+      "por_que_importa": "Referencia para el Mumun de Corea.",
+      "leer": [],
+      "confianza": "alta"
+    },
+    {
+      "id": "kim-conte-oh-2025-chulmun-mumun",
+      "titulo": "Community Formation in the Chulmun (Neolithic) and Mumun (Bronze Age) Periods of Korea",
+      "titulo_original": null,
+      "autor": "Jangsuk Kim, Matthew Conte y Yongje Oh",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "arqueologia",
+      "escrita": {
+        "anio": 2025,
+        "aprox": false,
+        "lugar": "Nueva York (Nueva Ámsterdam)",
+        "lon": -74.006,
+        "lat": 40.713
+      },
+      "trata": {
+        "regiones": [
+          "corea"
+        ],
+        "desde": -6000,
+        "hasta": -300
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Artículo (Journal of Archaeological Research)",
+      "resumen": "Artículo de Jangsuk Kim, Matthew Conte y Yongje Oh en el Journal of Archaeological Research (2025) sobre la formación de las comunidades de los períodos Jeulmun (Chulmun, Neolítico) y Mumun (Edad del Bronce) de Corea.",
+      "por_que_importa": "Referencia para las aldeas del Jeulmun y del Mumun.",
+      "leer": [],
+      "confianza": "alta"
+    },
+    {
+      "id": "fitzhugh-bayarsaikhan-2011-ciervos",
+      "titulo": "Mapping Ritual Landscapes in Bronze Age Mongolia and Beyond: Interpreting the Ideoscape of the Deer Stone-Khirigsuur Complex",
+      "titulo_original": null,
+      "autor": "William W. Fitzhugh y Jamsranjav Bayarsaikhan",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "arqueologia",
+      "escrita": {
+        "anio": 2011,
+        "aprox": false,
+        "lugar": "Filadelfia",
+        "lon": -75.164,
+        "lat": 39.953
+      },
+      "trata": {
+        "regiones": [
+          "mongolia"
+        ],
+        "desde": -1400,
+        "hasta": -700
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Capítulo de libro (Mapping Mongolia)",
+      "resumen": "Capítulo de William Fitzhugh y Jamsranjav Bayarsaikhan en Mapping Mongolia (University of Pennsylvania Museum, 2011) sobre el complejo de piedras de ciervo y khirigsuur de la Edad del Bronce de Mongolia como paisaje ritual.",
+      "por_que_importa": "Referencia para las piedras de ciervo y los khirigsuur.",
+      "leer": [],
+      "confianza": "alta"
+    },
+    {
+      "id": "li-campbell-hou-guandimiao-2018",
+      "titulo": "Guandimiao: a Shang village site and its significance",
+      "titulo_original": null,
+      "autor": "Li Suting, Roderick Campbell y Hou Yanfeng",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "arqueologia",
+      "escrita": {
+        "anio": 2018,
+        "aprox": false,
+        "lugar": "Cambridge",
+        "lon": 0.122,
+        "lat": 52.208
+      },
+      "trata": {
+        "regiones": [
+          "china"
+        ],
+        "desde": -1250,
+        "hasta": -1100
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Artículo (Antiquity)",
+      "resumen": "Artículo de Li Suting, Roderick Campbell y Hou Yanfeng en Antiquity (2018) sobre Guandimiao, una aldea de Shang tardío en Henan, y lo que enseña sobre la economía y los rituales rurales de Shang.",
+      "por_que_importa": "Referencia para la vida rural de Shang, fuera de las capitales.",
+      "leer": [
+        {
+          "titulo": "Artículo en Antiquity, vía DOI",
+          "url": "https://doi.org/10.15184/aqy.2018.176",
+          "idioma": "en",
+          "dominio_publico": false
+        }
+      ],
+      "confianza": "alta"
+    },
+    {
+      "id": "campbell-archaeology-chinese-bronze-age",
+      "titulo": "Archaeology of the Chinese Bronze Age: From Erlitou to Anyang",
+      "titulo_original": null,
+      "autor": "Roderick B. Campbell",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "arqueologia",
+      "escrita": {
+        "anio": 2014,
+        "aprox": false,
+        "lugar": "Los Ángeles",
+        "lon": -118.244,
+        "lat": 34.052
+      },
+      "trata": {
+        "regiones": [
+          "china"
+        ],
+        "desde": -1900,
+        "hasta": -1046
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Libro",
+      "resumen": "Libro de Roderick Campbell publicado por el Cotsen Institute of Archaeology Press de la Universidad de California en Los Ángeles en 2014, sobre la arqueología de la Edad del Bronce china entre Erlitou y Anyang.",
+      "por_que_importa": "Referencia para la secuencia de Erlitou, Erligang y Anyang.",
+      "leer": [],
+      "confianza": "alta"
+    },
+    {
+      "id": "liu-2020-radiocarbono-huesos",
+      "titulo": "Datación por radiocarbono de huesos oraculares de Shang tardío",
+      "titulo_original": "Radiocarbon Dating of Oracle Bones of Late Shang Period in Ancient China",
+      "autor": "Kexin Liu, Xiaohong Wu, Zhiyu Guo, Sixun Yuan, Xingfang Ding, Dongpo Fu y Yan Pan",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "ciencia",
+      "escrita": {
+        "anio": 2020,
+        "aprox": false,
+        "lugar": "Cambridge",
+        "lon": 0.122,
+        "lat": 52.208
+      },
+      "trata": {
+        "regiones": [
+          "china"
+        ],
+        "desde": -1254,
+        "hasta": -1197
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Artículo (Radiocarbon 63(1): 155-175)",
+      "resumen": "Artículo de Kexin Liu y otros en Radiocarbon (2020) que fecha por radiocarbono 26 adivinaciones del reinado de Wu Ding en 1254-1197 a. C., con un margen de ±10 años, aceptando los 59 años de reinado de la tradición.",
+      "por_que_importa": "Da la única datación absoluta independiente del reinado de Wu Ding.",
+      "leer": [
+        {
+          "titulo": "Artículo en Radiocarbon, vía DOI",
+          "url": "https://doi.org/10.1017/RDC.2020.90",
+          "idioma": "en",
+          "dominio_publico": false
+        }
+      ],
+      "confianza": "alta"
+    },
+    {
+      "id": "wu-2016-inundacion-jishi",
+      "titulo": "Una inundación por rotura de dique hacia 1920 a. C. apoya la historicidad de la Gran Inundación de China y de la dinastía Xia",
+      "titulo_original": "Outburst flood at 1920 BCE supports historicity of China's Great Flood and the Xia dynasty",
+      "autor": "Qinglong Wu y otros",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "ciencia",
+      "escrita": {
+        "anio": 2016,
+        "aprox": false,
+        "lugar": "Washington D. C.",
+        "lon": -77.037,
+        "lat": 38.895
+      },
+      "trata": {
+        "regiones": [
+          "china"
+        ],
+        "desde": -2200,
+        "hasta": -1800
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Artículo (Science 353(6299): 579-582)",
+      "resumen": "Artículo de Qinglong Wu y otros en Science (2016) que fecha hacia 1920 a. C. una inundación por rotura de un dique natural en la garganta de Jishi, en el Huang He, y la propone como origen de la tradición de la Gran Inundación. En 2017 Science publicó comentarios que discuten la fecha y la magnitud.",
+      "por_que_importa": "Es el intento más citado de dar base geológica a la tradición de Yu el Grande y de Xia.",
+      "leer": [],
+      "confianza": "media"
+    },
+    {
+      "id": "liu-2017-presas-de-liangzhu",
+      "titulo": "La obra hidráulica más antigua de China, de hace 5100 años",
+      "titulo_original": "Earliest hydraulic enterprise in China, 5,100 years ago",
+      "autor": "Bin Liu, Ningyuan Wang, Minghui Chen, Xiaohong Wu, Duowen Mo, Jianguo Liu, Shijin Xu y Yijie Zhuang",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "ciencia",
+      "escrita": {
+        "anio": 2017,
+        "aprox": false,
+        "lugar": "Washington D. C.",
+        "lon": -77.037,
+        "lat": 38.895
+      },
+      "trata": {
+        "regiones": [
+          "china-meridional"
+        ],
+        "desde": -3300,
+        "hasta": -2300
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Artículo (PNAS 114(52): 13637-13642)",
+      "resumen": "Artículo de Bin Liu y otros en PNAS (2017) que fecha por radiocarbono hacia 3100 a. C. las presas y los canales del noroeste de la ciudad de Liangzhu, y los propone como la obra hidráulica más antigua de China.",
+      "por_que_importa": "Sostiene las fechas del sistema hidráulico de Liangzhu.",
+      "leer": [
+        {
+          "titulo": "Texto completo en PubMed Central (acceso abierto)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5748178/",
+          "idioma": "en",
+          "dominio_publico": false
+        }
+      ],
+      "confianza": "alta"
+    },
+    {
+      "id": "jaffe-2022-shimao",
+      "titulo": "Shimao y el surgimiento de los estados en China: arqueología, historiografía y mito",
+      "titulo_original": "Shimao and the Rise of States in China: Archaeology, Historiography, and Myth",
+      "autor": "Yitzchak Jaffe, Roderick Campbell y Gideon Shelach-Lavi",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "arqueologia",
+      "escrita": {
+        "anio": 2022,
+        "aprox": false,
+        "lugar": "Chicago",
+        "lon": -87.628,
+        "lat": 41.882
+      },
+      "trata": {
+        "regiones": [
+          "china"
+        ],
+        "desde": -2300,
+        "hasta": -1700
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Artículo (Current Anthropology 63(1): 95-117)",
+      "resumen": "Artículo de Yitzchak Jaffe, Roderick Campbell y Gideon Shelach-Lavi en Current Anthropology (2022) que critica que se presente a Shimao como un estado temprano. Liu y Chen respondieron en la misma revista en 2023.",
+      "por_que_importa": "Muestra la discusión sobre cómo interpretar Shimao.",
+      "leer": [],
+      "confianza": "media"
+    }
+  ],
+  "personas": [
+    {
+      "id": "tang-de-shang",
+      "nombre": "Tang de Shang (Da Yi)",
+      "activo": {
+        "lugar": "Ciudad Shang de Zhengzhou",
+        "lon": 113.683,
+        "lat": 34.745,
+        "desde": -1600,
+        "hasta": -1400,
+        "aprox": true,
+        "tramo": "entre"
+      },
+      "roles": [
+        "rey"
+      ],
+      "resumen": "Primer rey de Shang según el Shiji, que le atribuye la derrota de Jie, último rey de Xia. Las inscripciones oraculares lo confirman como Da Yi, el primero de la línea de reyes que recibían sacrificios. No hay inscripciones de su época, y lo demás (la conquista de Xia, sus años) viene de textos de Zhou y Han.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Shāng Tāng",
+        "en": "Tang of Shang"
+      },
+      "wikidata": "Q471820"
+    },
+    {
+      "id": "da-ding-de-shang",
+      "nombre": "Da Ding (Tai Ding)",
+      "activo": {
+        "lugar": "Ciudad Shang de Zhengzhou",
+        "lon": 113.683,
+        "lat": 34.745,
+        "desde": -1600,
+        "hasta": -1400,
+        "aprox": true,
+        "tramo": "entre"
+      },
+      "roles": [
+        "principe"
+      ],
+      "resumen": "Hijo mayor de Tang. Según el Shiji murió antes de reinar. Las inscripciones oraculares lo cuentan como Da Ding en la línea principal de antepasados, entre Da Yi y Da Jia, con los sacrificios que se daban a los reyes.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Tai Ding",
+        "en": "Da Ding"
+      },
+      "wikidata": "Q888231"
+    },
+    {
+      "id": "wai-bing",
+      "nombre": "Wai Bing (Bu Bing)",
+      "activo": {
+        "lugar": "Ciudad Shang de Zhengzhou",
+        "lon": 113.683,
+        "lat": 34.745,
+        "desde": -1600,
+        "hasta": -1400,
+        "aprox": true,
+        "tramo": "entre"
+      },
+      "roles": [
+        "rey"
+      ],
+      "resumen": "Segundo rey de Shang en el Shiji: hijo de Tang, sube al trono porque su hermano mayor Da Ding murió antes, y la tradición le da unos dos años de reinado, con Yi Yin como ministro. Las inscripciones oraculares lo confirman como Bu Bing, pero después de Da Jia (Tai Jia) y no antes.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Wai Bing",
+        "en": "Bu Bing"
+      },
+      "wikidata": "Q536732"
+    },
+    {
+      "id": "zhong-ren",
+      "nombre": "Zhong Ren",
+      "activo": {
+        "lugar": "Ciudad Shang de Zhengzhou",
+        "lon": 113.683,
+        "lat": 34.745,
+        "tramo": "tradicion"
+      },
+      "roles": [
+        "rey"
+      ],
+      "resumen": "Tercer rey de Shang según el Shiji, hijo de Tang y hermano de Wai Bing; la tradición le da cuatro años de reinado. Las inscripciones oraculares de Yinxu no lo cuentan entre los reyes de Shang, así que solo lo conoce la tradición posterior.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Zhong Ren",
+        "en": "Zhong Ren"
+      },
+      "wikidata": "Q197821"
+    },
+    {
+      "id": "tai-jia",
+      "nombre": "Tai Jia (Da Jia)",
+      "activo": {
+        "lugar": "Ciudad Shang de Zhengzhou",
+        "lon": 113.683,
+        "lat": 34.745,
+        "desde": -1600,
+        "hasta": -1400,
+        "aprox": true,
+        "tramo": "entre"
+      },
+      "roles": [
+        "rey"
+      ],
+      "resumen": "Nieto de Tang e hijo de Da Ding; el Shiji lo pone cuarto, tras sus tíos Wai Bing y Zhong Ren, y la tradición (Shiji) cuenta que Yi Yin lo desterró y lo restituyó. Las inscripciones oraculares lo confirman como Da Jia, tercer rey, sucesor directo de Da Ding.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Tai Jia",
+        "en": "Tai Jia"
+      },
+      "wikidata": "Q878465"
+    },
+    {
+      "id": "wo-ding",
+      "nombre": "Wo Ding",
+      "activo": {
+        "lugar": "Ciudad Shang de Zhengzhou",
+        "lon": 113.683,
+        "lat": 34.745,
+        "tramo": "tradicion"
+      },
+      "roles": [
+        "rey"
+      ],
+      "resumen": "Quinto rey de Shang según el Shiji, hijo de Tai Jia, a quien la tradición da 19 años de reinado. Su lugar en la sucesión es dudoso: las inscripciones oraculares no lo cuentan entre los reyes; allí Da Geng (Tai Geng) sucede a Bu Bing.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Wo Ding",
+        "en": "Wo Ding"
+      },
+      "wikidata": "Q888017"
+    },
+    {
+      "id": "tai-geng",
+      "nombre": "Tai Geng (Da Geng)",
+      "activo": {
+        "lugar": "Ciudad Shang de Zhengzhou",
+        "lon": 113.683,
+        "lat": 34.745,
+        "desde": -1600,
+        "hasta": -1400,
+        "aprox": true,
+        "tramo": "entre"
+      },
+      "roles": [
+        "rey"
+      ],
+      "resumen": "Rey de Shang, sexto del Shiji y quinto en las inscripciones oraculares, donde es Da Geng; según el Shiji sucedió a su hermano Wo Ding.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Tai Geng",
+        "en": "Tai Geng"
+      },
+      "wikidata": "Q878477"
+    },
+    {
+      "id": "xiao-jia",
+      "nombre": "Xiao Jia",
+      "activo": {
+        "lugar": "Ciudad Shang de Zhengzhou",
+        "lon": 113.683,
+        "lat": 34.745,
+        "desde": -1600,
+        "hasta": -1400,
+        "aprox": true,
+        "tramo": "entre"
+      },
+      "roles": [
+        "rey"
+      ],
+      "resumen": "Rey de Shang, séptimo del Shiji y sexto en las inscripciones oraculares, hijo de Tai Geng en el Shiji.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Xiao Jia",
+        "en": "Xiao Jia"
+      },
+      "wikidata": "Q878459"
+    },
+    {
+      "id": "yong-ji",
+      "nombre": "Yong Ji (Lü Ji)",
+      "activo": {
+        "lugar": "Ciudad Shang de Zhengzhou",
+        "lon": 113.683,
+        "lat": 34.745,
+        "desde": -1600,
+        "hasta": -1400,
+        "aprox": true,
+        "tramo": "entre"
+      },
+      "roles": [
+        "rey"
+      ],
+      "resumen": "Octavo rey de Shang según el Shiji y hermano de Xiao Jia; las inscripciones oraculares lo ponen tras Da Wu, con el nombre Lü Ji.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Yong Ji",
+        "en": "Yong Ji"
+      },
+      "wikidata": "Q665910"
+    },
+    {
+      "id": "tai-wu",
+      "nombre": "Tai Wu (Da Wu)",
+      "activo": {
+        "lugar": "Ciudad Shang de Zhengzhou",
+        "lon": 113.683,
+        "lat": 34.745,
+        "desde": -1600,
+        "hasta": -1400,
+        "aprox": true,
+        "tramo": "entre"
+      },
+      "roles": [
+        "rey"
+      ],
+      "resumen": "Rey de Shang, noveno según el Shiji; el Shiji cuenta que nombró altos funcionarios a dos ministros. En las inscripciones oraculares es Da Wu.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Tai Wu",
+        "en": "Tai Wu"
+      },
+      "wikidata": "Q878479"
+    },
+    {
+      "id": "zhong-ding",
+      "nombre": "Zhong Ding",
+      "activo": {
+        "lugar": "Xiaoshuangqiao",
+        "lon": 113.575,
+        "lat": 34.854,
+        "desde": -1450,
+        "hasta": -1300,
+        "aprox": true,
+        "tramo": "entre"
+      },
+      "roles": [
+        "rey"
+      ],
+      "resumen": "Décimo rey de Shang según el Shiji, hijo de Tai Wu; en su primer año habría trasladado la capital de Bo a Ao, que algunos especialistas identifican con Xiaoshuangqiao. Las inscripciones oraculares lo confirman como Zhong Ding, noveno rey, sucesor de Lü Ji (Yong Ji).",
+      "obras": [],
+      "wikipedia": {
+        "es": "Zhong Ding",
+        "en": "Zhong Ding"
+      },
+      "wikidata": "Q197807"
+    },
+    {
+      "id": "wai-ren",
+      "nombre": "Wai Ren (Bu Ren)",
+      "activo": {
+        "lugar": "Xiaoshuangqiao",
+        "lon": 113.575,
+        "lat": 34.854,
+        "desde": -1450,
+        "hasta": -1300,
+        "aprox": true,
+        "tramo": "entre"
+      },
+      "roles": [
+        "rey"
+      ],
+      "resumen": "Undécimo rey de Shang según el Shiji, hermano de Zhong Ding; la tradición le atribuye rebeliones de vasallos. En las inscripciones oraculares es Bu Ren, décimo rey.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Wai Ren",
+        "en": "Wai Ren"
+      },
+      "wikidata": "Q888264"
+    },
+    {
+      "id": "he-dan-jia",
+      "nombre": "He Dan Jia",
+      "activo": {
+        "lugar": "Xiaoshuangqiao",
+        "lon": 113.575,
+        "lat": 34.854,
+        "desde": -1450,
+        "hasta": -1300,
+        "aprox": true,
+        "tramo": "entre"
+      },
+      "roles": [
+        "rey"
+      ],
+      "resumen": "Rey de Shang, hijo de Wai Ren, que el Shiji pone duodécimo; las inscripciones oraculares lo confirman como Jian Jia, undécimo rey.",
+      "obras": [],
+      "wikipedia": {
+        "es": "He Dan Jia",
+        "en": "He Dan Jia"
+      },
+      "wikidata": "Q878414"
+    },
+    {
+      "id": "zu-yi",
+      "nombre": "Zu Yi",
+      "activo": {
+        "lugar": "Xiaoshuangqiao",
+        "lon": 113.575,
+        "lat": 34.854,
+        "desde": -1450,
+        "hasta": -1300,
+        "aprox": true,
+        "tramo": "entre"
+      },
+      "roles": [
+        "rey"
+      ],
+      "resumen": "Rey de Shang, decimotercero del Shiji, hijo de He Dan Jia; duodécimo en las inscripciones oraculares, como Zu Yi o Xia Yi; el traslado de la capital a Geng y luego a Bi es del Shiji. Capital sin identificar: el punto es Xiaoshuangqiao, el centro más cercano en el tiempo.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Zu Yi",
+        "en": "Zu Yi"
+      },
+      "wikidata": "Q878487"
+    },
+    {
+      "id": "zu-xin",
+      "nombre": "Zu Xin",
+      "activo": {
+        "lugar": "Xiaoshuangqiao",
+        "lon": 113.575,
+        "lat": 34.854,
+        "desde": -1450,
+        "hasta": -1300,
+        "aprox": true,
+        "tramo": "entre"
+      },
+      "roles": [
+        "rey"
+      ],
+      "resumen": "Rey de Shang, hijo de Zu Yi, decimocuarto del Shiji y decimotercero en las inscripciones oraculares. Capital sin identificar: el punto es Xiaoshuangqiao, el centro más cercano en el tiempo.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Zu Xin",
+        "en": "Zu Xin"
+      },
+      "wikidata": "Q878449"
+    },
+    {
+      "id": "wo-jia",
+      "nombre": "Wo Jia (Qiang Jia)",
+      "activo": {
+        "lugar": "Xiaoshuangqiao",
+        "lon": 113.575,
+        "lat": 34.854,
+        "desde": -1450,
+        "hasta": -1300,
+        "aprox": true,
+        "tramo": "entre"
+      },
+      "roles": [
+        "rey"
+      ],
+      "resumen": "Rey de Shang, hermano de Zu Xin, decimoquinto del Shiji y decimocuarto en las inscripciones oraculares, donde es Qiang Jia. Capital sin identificar: el punto es Xiaoshuangqiao, el centro más cercano en el tiempo.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Wo Jia",
+        "en": "Wo Jia"
+      },
+      "wikidata": "Q887633"
+    },
+    {
+      "id": "zu-ding",
+      "nombre": "Zu Ding",
+      "activo": {
+        "lugar": "Xiaoshuangqiao",
+        "lon": 113.575,
+        "lat": 34.854,
+        "desde": -1450,
+        "hasta": -1300,
+        "aprox": true,
+        "tramo": "entre"
+      },
+      "roles": [
+        "rey"
+      ],
+      "resumen": "Rey de Shang, hijo de Zu Xin y sobrino de Wo Jia en el Shiji; las inscripciones oraculares lo confirman como Zu Ding, decimoquinto rey. Capital sin identificar: el punto es Xiaoshuangqiao, el centro más cercano en el tiempo.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Zu Ding",
+        "en": "Zu Ding"
+      },
+      "wikidata": "Q878455"
+    },
+    {
+      "id": "nan-geng",
+      "nombre": "Nan Geng",
+      "activo": {
+        "lugar": "Xiaoshuangqiao",
+        "lon": 113.575,
+        "lat": 34.854,
+        "desde": -1450,
+        "hasta": -1300,
+        "aprox": true,
+        "tramo": "entre"
+      },
+      "roles": [
+        "rey"
+      ],
+      "resumen": "Rey de Shang de la lista del Shiji, anterior a Yang Jia y a Pan Geng; las inscripciones oraculares lo confirman como Nan Geng, decimosexto rey. Capital sin identificar: el punto es Xiaoshuangqiao, el centro más cercano en el tiempo.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Nan Geng",
+        "en": "Nan Geng"
+      },
+      "wikidata": "Q878426"
+    },
+    {
+      "id": "yang-jia",
+      "nombre": "Yang Jia (Xiang Jia)",
+      "activo": {
+        "lugar": "Xiaoshuangqiao",
+        "lon": 113.575,
+        "lat": 34.854,
+        "desde": -1450,
+        "hasta": -1300,
+        "aprox": true,
+        "tramo": "entre"
+      },
+      "roles": [
+        "rey"
+      ],
+      "resumen": "Rey de Shang de la lista del Shiji, anterior a Pan Geng; las inscripciones oraculares lo confirman como Xiang Jia, decimoséptimo rey. Capital sin identificar: el punto es Xiaoshuangqiao, el centro más cercano en el tiempo.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Yang Jia",
+        "en": "Yang Jia of Shang"
+      },
+      "wikidata": "Q878422"
+    },
+    {
+      "id": "pan-geng",
+      "nombre": "Pan Geng",
+      "activo": {
+        "lugar": "Huanbei",
+        "lon": 114.34,
+        "lat": 36.13,
+        "desde": -1300,
+        "hasta": -1250,
+        "aprox": true,
+        "tramo": "entre"
+      },
+      "roles": [
+        "rey"
+      ],
+      "resumen": "Rey de Shang a quien la tradición atribuye el traslado de la capital a su última sede, Yin. Según el proyecto Xia-Shang-Zhou, Anyang es capital desde c. 1300 a. C.; la arqueología, en cambio, muestra el sitio de Yinxu ocupado como capital desde c. 1250 a. C., y entre ambos está Huanbei. Las inscripciones oraculares lo cuentan como decimoctavo rey, y la tradición (Shiji, Anales de bambú) le da unos 28 años de reinado.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Pan Geng",
+        "en": "Pan Geng"
+      },
+      "wikidata": "Q736654"
+    },
+    {
+      "id": "xiao-xin",
+      "nombre": "Xiao Xin",
+      "activo": {
+        "lugar": "Huanbei",
+        "lon": 114.34,
+        "lat": 36.13,
+        "desde": -1300,
+        "hasta": -1250,
+        "aprox": true,
+        "tramo": "entre"
+      },
+      "roles": [
+        "rey"
+      ],
+      "resumen": "Rey de Shang, hermano mayor de Xiao Yi, a quien este sucedió. Dong Zuobin lo incluyó en el período I de los huesos oraculares, pero no hay inscripciones asignables con seguridad a reinados anteriores a Wu Ding.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Xiao Xin",
+        "en": "Xiao Xin"
+      },
+      "wikidata": "Q887641"
+    },
+    {
+      "id": "xiao-yi",
+      "nombre": "Xiao Yi",
+      "activo": {
+        "lugar": "Huanbei",
+        "lon": 114.34,
+        "lat": 36.13,
+        "desde": -1300,
+        "hasta": -1250,
+        "aprox": true,
+        "tramo": "entre"
+      },
+      "roles": [
+        "rey"
+      ],
+      "resumen": "Rey de Shang, padre de Wu Ding; vigésimo primero en el Shiji y vigésimo en las inscripciones oraculares. Según el Shiji, ordenó a su hijo Wu Ding vivir en He y estudiar con Gan Pan.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Xiao Yi",
+        "en": "Xiao Yi of Shang"
+      },
+      "wikidata": "Q878463"
+    },
+    {
+      "id": "wu-ding",
+      "nombre": "Wu Ding",
+      "muerte": {
+        "anio": -1192,
+        "aprox": true
+      },
+      "activo": {
+        "lugar": "Anyang (Yin)",
+        "lon": 114.31,
+        "lat": 36.1,
+        "desde": -1250,
+        "hasta": -1192,
+        "aprox": true
+      },
+      "roles": [
+        "rey"
+      ],
+      "resumen": "Rey de Shang, la figura más antigua de la historia china mencionada en documentos de su propia época; sus inscripciones oraculares aparecen en Yinxu. Su reinado, c. 1250-1192 a. C. (59 años según la tradición), es el único con años firmes: 26 adivinaciones suyas dieron fechas por radiocarbono de 1254-1197 a. C. ±10 años, que parten de aceptar los 59 años de la tradición.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Wu Ding",
+        "en": "Wu Ding"
+      },
+      "wikidata": "Q369159"
+    },
+    {
+      "id": "zu-geng",
+      "nombre": "Zu Geng",
+      "activo": {
+        "lugar": "Anyang (Yin)",
+        "lon": 114.31,
+        "lat": 36.1,
+        "desde": -1192,
+        "hasta": -1101,
+        "aprox": true,
+        "tramo": "entre"
+      },
+      "roles": [
+        "rey"
+      ],
+      "resumen": "Hijo de Wu Ding y de Fu Jing, que sucedió a su padre. Según Nivison subió al trono en 1188 a. C.; el ding Houmuwu se atribuye a él, como ofrenda a su madre.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Zu Geng",
+        "en": "Zu Geng of Shang"
+      },
+      "wikidata": "Q291267"
+    },
+    {
+      "id": "zu-jia",
+      "nombre": "Zu Jia",
+      "activo": {
+        "lugar": "Anyang (Yin)",
+        "lon": 114.31,
+        "lat": 36.1,
+        "desde": -1192,
+        "hasta": -1101,
+        "aprox": true,
+        "tramo": "entre"
+      },
+      "roles": [
+        "rey"
+      ],
+      "resumen": "Tercer hijo conocido de Wu Ding, que reinó en Yin hacia la primera mitad del siglo XII a. C. y emprendió reformas religiosas y de sucesión; en su época el Zhou predinástico empezó a relacionarse más con la corte Shang.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Zu Jia",
+        "en": "Zu Jia"
+      },
+      "wikidata": "Q878444"
+    },
+    {
+      "id": "lin-xin",
+      "nombre": "Lin Xin",
+      "activo": {
+        "lugar": "Anyang (Yin)",
+        "lon": 114.31,
+        "lat": 36.1,
+        "desde": -1192,
+        "hasta": -1101,
+        "aprox": true,
+        "tramo": "entre"
+      },
+      "roles": [
+        "rey"
+      ],
+      "resumen": "Rey de Shang, sucesor de Zu Jia y antecesor de Kang Ding. Se sabe poco de él fuera de las listas de sucesión, y no está claro si aparece en las inscripciones oraculares.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Lin Xin",
+        "en": "Lin Xin"
+      },
+      "wikidata": "Q878432"
+    },
+    {
+      "id": "kang-ding",
+      "nombre": "Kang Ding (Geng Ding)",
+      "activo": {
+        "lugar": "Anyang (Yin)",
+        "lon": 114.31,
+        "lat": 36.1,
+        "desde": -1192,
+        "hasta": -1101,
+        "aprox": true,
+        "tramo": "entre"
+      },
+      "roles": [
+        "rey"
+      ],
+      "resumen": "Rey de Shang, sucesor de Lin Xin y padre de Wu Yi, con capital en Yin.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Geng Din",
+        "en": "Geng Ding"
+      },
+      "wikidata": "Q878469"
+    },
+    {
+      "id": "wu-yi",
+      "nombre": "Wu Yi",
+      "activo": {
+        "lugar": "Anyang (Yin)",
+        "lon": 114.31,
+        "lat": 36.1,
+        "desde": -1192,
+        "hasta": -1101,
+        "aprox": true,
+        "tramo": "entre"
+      },
+      "roles": [
+        "rey"
+      ],
+      "resumen": "Rey de Shang, hijo de Kang Ding y padre de Wen Ding, con capital en Yin. El proyecto Xia-Shang-Zhou fecha su reinado c. 1147-1113 a. C.; no hay datos de época que fijen sus años.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Wu Yi de Shang",
+        "en": "Wu Yi of Shang"
+      },
+      "wikidata": "Q878473"
+    },
+    {
+      "id": "wen-ding",
+      "nombre": "Wen Ding (Wen Wu Ding)",
+      "activo": {
+        "lugar": "Anyang (Yin)",
+        "lon": 114.31,
+        "lat": 36.1,
+        "desde": -1192,
+        "hasta": -1101,
+        "aprox": true,
+        "tramo": "entre"
+      },
+      "roles": [
+        "rey"
+      ],
+      "resumen": "Rey de Shang, hijo de Wu Yi. Su reinado se fecha 1116-1106 a. C. según la Cambridge History of China y 1112-1102 o 1101 a. C. según el proyecto Xia-Shang-Zhou.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Wen Ding",
+        "en": "Wen Wu Ding"
+      },
+      "wikidata": "Q878441"
+    },
+    {
+      "id": "di-yi",
+      "nombre": "Di Yi",
+      "activo": {
+        "lugar": "Anyang (Yin)",
+        "lon": 114.31,
+        "lat": 36.1,
+        "desde": -1101,
+        "hasta": -1076,
+        "aprox": true,
+        "tramo": "entre"
+      },
+      "roles": [
+        "rey"
+      ],
+      "resumen": "Penúltimo rey de Shang, con capital en Yin. Hay inscripciones oraculares de su reinado (período V), pero su nombre, Di Yi, es el de los textos posteriores: a lo sumo una inscripción podría referirse a él. El proyecto Xia-Shang-Zhou, contando los ciclos rituales hacia atrás desde 1046, fecha su reinado c. 1101-1076 a. C.; las estimaciones de la duración de los dos últimos reinados van de 20 a 33 años.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Di Yi",
+        "en": "Di Yi"
+      },
+      "wikidata": "Q735420"
+    },
+    {
+      "id": "di-xin",
+      "nombre": "Di Xin (Zhou de Shang)",
+      "muerte": {
+        "anio": -1046,
+        "aprox": true
+      },
+      "activo": {
+        "lugar": "Anyang (Yin)",
+        "lon": 114.31,
+        "lat": 36.1,
+        "desde": -1075,
+        "hasta": -1046,
+        "aprox": true,
+        "tramo": "entre"
+      },
+      "roles": [
+        "rey"
+      ],
+      "resumen": "Último rey de Shang (c. 1075-1046 a. C. según el proyecto Xia-Shang-Zhou). Di Xin es el nombre de los textos posteriores, porque tras la caída de Shang no quedaron registros rituales del último rey; los textos de Zhou lo llaman con desprecio «rey Zhou». Según la tradición se suicidó tras su derrota en Muye.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Di Xin",
+        "en": "Di Xin"
+      },
+      "wikidata": "Q470072"
+    },
+    {
+      "id": "fu-hao",
+      "nombre": "Fu Hao",
+      "muerte": {
+        "anio": -1200,
+        "aprox": true
+      },
+      "activo": {
+        "lugar": "Anyang (Yin)",
+        "lon": 114.31,
+        "lat": 36.1,
+        "desde": -1250,
+        "hasta": -1200,
+        "aprox": true
+      },
+      "roles": [
+        "reina consorte",
+        "general",
+        "sacerdotisa"
+      ],
+      "resumen": "Una de las esposas del rey Wu Ding, que según las inscripciones también fue general y sacerdotisa. Su vida se conoce casi solo por su tumba, hallada intacta en Yinxu en 1976, y por las 170-180 inscripciones oraculares que la mencionan.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Fu Hao",
+        "en": "Fu Hao"
+      },
+      "wikidata": "Q270018"
+    },
+    {
+      "id": "fu-jing",
+      "nombre": "Fu Jing",
+      "activo": {
+        "lugar": "Anyang (Yin)",
+        "lon": 114.31,
+        "lat": 36.1,
+        "desde": -1250,
+        "hasta": -1192,
+        "aprox": true,
+        "tramo": "entre"
+      },
+      "roles": [
+        "reina consorte"
+      ],
+      "resumen": "Esposa principal de Wu Ding y madre de Zu Geng y Zu Jia. El ding Houmuwu fue hecho tras su muerte con su nombre de templo, probablemente por su hijo Zu Geng.",
+      "obras": [],
+      "wikipedia": {
+        "en": "Fu Jing (Shang dynasty)"
+      },
+      "wikidata": "Q28418816"
+    },
+    {
+      "id": "yi-yin",
+      "nombre": "Yi Yin",
+      "activo": {
+        "lugar": "Ciudad Shang de Zhengzhou",
+        "lon": 113.683,
+        "lat": 34.745,
+        "tramo": "tradicion"
+      },
+      "roles": [
+        "primer ministro"
+      ],
+      "resumen": "Ministro de Tang de Shang y de sus sucesores inmediatos según el Shiji; los huesos oraculares lo cuentan entre los antiguos ministros a los que se hacía sacrificios. Sus datos vienen de textos posteriores.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Yi Yin",
+        "en": "Yi Yin"
+      },
+      "wikidata": "Q981363"
+    },
+    {
+      "id": "shang-jia",
+      "nombre": "Shang Jia",
+      "activo": {
+        "lugar": "Ciudad Shang de Zhengzhou",
+        "lon": 113.683,
+        "lat": 34.745,
+        "tramo": "tradicion"
+      },
+      "roles": [
+        "antepasado predinástico"
+      ],
+      "resumen": "Primero de los antepasados predinásticos de Shang que reciben sacrificios en las inscripciones oraculares, con más de 800 menciones; Li Feng lo señala como el primer antepasado predinástico al que los reyes del Shang tardío hacían ofrendas frecuentes. El Shiji lo cuenta entre los catorce señores anteriores a Tang. Sin años propios.",
+      "obras": [],
+      "wikipedia": {
+        "en": "Shang Jia"
+      },
+      "wikidata": "Q4778707"
+    },
+    {
+      "id": "yu-el-grande",
+      "nombre": "Yu el Grande",
+      "activo": {
+        "lugar": "Wangchenggang",
+        "lon": 113.146,
+        "lat": 34.415,
+        "tramo": "tradicion"
+      },
+      "roles": [
+        "rey legendario"
+      ],
+      "resumen": "Rey legendario, primero de la dinastía Xia en el Shiji, al que la tradición atribuye el control de la gran inundación. No hay pruebas contemporáneas de su existencia: su nombre no aparece en objetos de la época que se le asigna ni en los huesos oraculares. La tradición pone su residencia en Yangcheng, que algunos identifican con el sitio de Wangchenggang; la identificación es disputada.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Yu el Grande",
+        "en": "Yu the Great"
+      },
+      "wikidata": "Q627784"
+    },
+    {
+      "id": "qi-de-xia",
+      "nombre": "Qi de Xia",
+      "activo": {
+        "lugar": "Erlitou",
+        "lon": 112.69,
+        "lat": 34.693,
+        "tramo": "tradicion"
+      },
+      "roles": [
+        "rey legendario"
+      ],
+      "resumen": "Segundo rey de Xia en el Shiji, sin inscripciones propias; solo lo conoce la tradición posterior, y se lo ubica en Erlitou por referencia, sin que esté probado que Erlitou sea Xia.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Qǐ",
+        "en": "Qi of Xia"
+      },
+      "wikidata": "Q186544"
+    },
+    {
+      "id": "tai-kang",
+      "nombre": "Tai Kang",
+      "activo": {
+        "lugar": "Erlitou",
+        "lon": 112.69,
+        "lat": 34.693,
+        "tramo": "tradicion"
+      },
+      "roles": [
+        "rey legendario"
+      ],
+      "resumen": "Tercer rey de Xia según el Shiji, descrito como cazador y gobernante ineficaz; los Anales de bambú cuentan que Hou Yi ocupó Zhenxun mientras estaba de caza; solo lo conoce la tradición posterior, y se lo ubica en Erlitou por referencia, sin que esté probado que Erlitou sea Xia.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Tai Kang",
+        "en": "Tai Kang"
+      },
+      "wikidata": "Q1155744"
+    },
+    {
+      "id": "zhong-kang",
+      "nombre": "Zhong Kang",
+      "activo": {
+        "lugar": "Erlitou",
+        "lon": 112.69,
+        "lat": 34.693,
+        "tramo": "tradicion"
+      },
+      "roles": [
+        "rey legendario"
+      ],
+      "resumen": "Cuarto rey de Xia en el Shiji, sin inscripciones propias; solo lo conoce la tradición posterior, y se lo ubica en Erlitou por referencia, sin que esté probado que Erlitou sea Xia.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Zhòng Kāng",
+        "en": "Zhong Kang"
+      },
+      "wikidata": "Q1195050"
+    },
+    {
+      "id": "xiang-de-xia",
+      "nombre": "Xiang de Xia",
+      "activo": {
+        "lugar": "Erlitou",
+        "lon": 112.69,
+        "lat": 34.693,
+        "tramo": "tradicion"
+      },
+      "roles": [
+        "rey legendario"
+      ],
+      "resumen": "Quinto rey de Xia en el Shiji; según los Anales de bambú, Han Zhuo lo mató y usurpó el trono; solo lo conoce la tradición posterior, y se lo ubica en Erlitou por referencia, sin que esté probado que Erlitou sea Xia.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Xiāng",
+        "en": "Xiang of Xia"
+      },
+      "wikidata": "Q1195067"
+    },
+    {
+      "id": "shao-kang",
+      "nombre": "Shao Kang",
+      "activo": {
+        "lugar": "Erlitou",
+        "lon": 112.69,
+        "lat": 34.693,
+        "tramo": "tradicion"
+      },
+      "roles": [
+        "rey legendario"
+      ],
+      "resumen": "Sexto rey de Xia en el Shiji, hijo de Xiang, que según la tradición derrotó a Han Zhuo y restauró la dinastía; solo lo conoce la tradición posterior, y se lo ubica en Erlitou por referencia, sin que esté probado que Erlitou sea Xia.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Shǎo Kāng",
+        "en": "Shao Kang"
+      },
+      "wikidata": "Q1195072"
+    },
+    {
+      "id": "zhu-de-xia",
+      "nombre": "Zhu de Xia",
+      "activo": {
+        "lugar": "Erlitou",
+        "lon": 112.69,
+        "lat": 34.693,
+        "tramo": "tradicion"
+      },
+      "roles": [
+        "rey legendario"
+      ],
+      "resumen": "Séptimo rey de Xia en el Shiji, hijo de Shao Kang; su reinado y el de su padre se describen como de los más prósperos de Xia; sin inscripciones propias, solo lo conoce la tradición posterior, y se lo ubica en Erlitou por referencia, sin que esté probado que Erlitou sea Xia.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Zhù",
+        "en": "Zhu of Xia"
+      },
+      "wikidata": "Q428030"
+    },
+    {
+      "id": "huai-de-xia",
+      "nombre": "Huai de Xia",
+      "activo": {
+        "lugar": "Erlitou",
+        "lon": 112.69,
+        "lat": 34.693,
+        "tramo": "tradicion"
+      },
+      "roles": [
+        "rey legendario"
+      ],
+      "resumen": "Octavo rey de Xia en el Shiji, sin inscripciones propias; solo lo conoce la tradición posterior, y se lo ubica en Erlitou por referencia, sin que esté probado que Erlitou sea Xia.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Huái",
+        "en": "Huai of Xia"
+      },
+      "wikidata": "Q1204202"
+    },
+    {
+      "id": "mang-de-xia",
+      "nombre": "Mang de Xia",
+      "activo": {
+        "lugar": "Erlitou",
+        "lon": 112.69,
+        "lat": 34.693,
+        "tramo": "tradicion"
+      },
+      "roles": [
+        "rey legendario"
+      ],
+      "resumen": "Noveno rey de Xia en el Shiji, sin inscripciones propias; solo lo conoce la tradición posterior, y se lo ubica en Erlitou por referencia, sin que esté probado que Erlitou sea Xia.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Máng",
+        "en": "Mang of Xia"
+      },
+      "wikidata": "Q1193745"
+    },
+    {
+      "id": "xie-de-xia",
+      "nombre": "Xie de Xia",
+      "activo": {
+        "lugar": "Erlitou",
+        "lon": 112.69,
+        "lat": 34.693,
+        "tramo": "tradicion"
+      },
+      "roles": [
+        "rey legendario"
+      ],
+      "resumen": "Décimo rey de Xia en el Shiji, sin inscripciones propias; solo lo conoce la tradición posterior, y se lo ubica en Erlitou por referencia, sin que esté probado que Erlitou sea Xia.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Xiè",
+        "en": "Xie of Xia"
+      },
+      "wikidata": "Q1193799"
+    },
+    {
+      "id": "bu-jiang",
+      "nombre": "Bu Jiang",
+      "activo": {
+        "lugar": "Erlitou",
+        "lon": 112.69,
+        "lat": 34.693,
+        "tramo": "tradicion"
+      },
+      "roles": [
+        "rey legendario"
+      ],
+      "resumen": "Undécimo rey de Xia en el Shiji, sin inscripciones propias; solo lo conoce la tradición posterior, y se lo ubica en Erlitou por referencia, sin que esté probado que Erlitou sea Xia.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Bù Jiàng",
+        "en": "Bu Jiang"
+      },
+      "wikidata": "Q1204198"
+    },
+    {
+      "id": "jiong-de-xia",
+      "nombre": "Jiong de Xia",
+      "activo": {
+        "lugar": "Erlitou",
+        "lon": 112.69,
+        "lat": 34.693,
+        "tramo": "tradicion"
+      },
+      "roles": [
+        "rey legendario"
+      ],
+      "resumen": "Duodécimo rey de Xia en el Shiji, sin inscripciones propias; solo lo conoce la tradición posterior, y se lo ubica en Erlitou por referencia, sin que esté probado que Erlitou sea Xia.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Jiōng",
+        "en": "Jiong of Xia"
+      },
+      "wikidata": "Q780446"
+    },
+    {
+      "id": "jin-de-xia",
+      "nombre": "Jin de Xia",
+      "activo": {
+        "lugar": "Erlitou",
+        "lon": 112.69,
+        "lat": 34.693,
+        "tramo": "tradicion"
+      },
+      "roles": [
+        "rey legendario"
+      ],
+      "resumen": "Decimotercer rey de Xia en el Shiji, sin inscripciones propias; solo lo conoce la tradición posterior, y se lo ubica en Erlitou por referencia, sin que esté probado que Erlitou sea Xia.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Jǐn",
+        "en": "Jin of Xia"
+      },
+      "wikidata": "Q1151674"
+    },
+    {
+      "id": "kong-jia",
+      "nombre": "Kong Jia",
+      "activo": {
+        "lugar": "Erlitou",
+        "lon": 112.69,
+        "lat": 34.693,
+        "tramo": "tradicion"
+      },
+      "roles": [
+        "rey legendario"
+      ],
+      "resumen": "Decimocuarto rey de Xia en el Shiji, sin inscripciones propias; solo lo conoce la tradición posterior, y se lo ubica en Erlitou por referencia, sin que esté probado que Erlitou sea Xia.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Kǒng Jiǎ",
+        "en": "Kong Jia"
+      },
+      "wikidata": "Q1193337"
+    },
+    {
+      "id": "gao-de-xia",
+      "nombre": "Gao de Xia",
+      "activo": {
+        "lugar": "Erlitou",
+        "lon": 112.69,
+        "lat": 34.693,
+        "tramo": "tradicion"
+      },
+      "roles": [
+        "rey legendario"
+      ],
+      "resumen": "Decimoquinto rey de Xia en el Shiji, sin inscripciones propias; solo lo conoce la tradición posterior, y se lo ubica en Erlitou por referencia, sin que esté probado que Erlitou sea Xia.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Gāo",
+        "en": "Gao of Xia"
+      },
+      "wikidata": "Q1202982"
+    },
+    {
+      "id": "fa-de-xia",
+      "nombre": "Fa de Xia",
+      "activo": {
+        "lugar": "Erlitou",
+        "lon": 112.69,
+        "lat": 34.693,
+        "tramo": "tradicion"
+      },
+      "roles": [
+        "rey legendario"
+      ],
+      "resumen": "Decimosexto rey de Xia en el Shiji, sin inscripciones propias; solo lo conoce la tradición posterior, y se lo ubica en Erlitou por referencia, sin que esté probado que Erlitou sea Xia.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Fā",
+        "en": "Fa of Xia"
+      },
+      "wikidata": "Q1151706"
+    },
+    {
+      "id": "jie-de-xia",
+      "nombre": "Jie de Xia",
+      "activo": {
+        "lugar": "Erlitou",
+        "lon": 112.69,
+        "lat": 34.693,
+        "tramo": "tradicion"
+      },
+      "roles": [
+        "rey legendario"
+      ],
+      "resumen": "Último rey de Xia según el Shiji, descrito como inmoral y tiránico y derrocado por Tang de Shang en la batalla de Mingtiao; solo lo conoce la tradición posterior, y se lo ubica en Erlitou por referencia, sin que esté probado que Erlitou sea Xia.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Jié",
+        "en": "Jie of Xia"
+      },
+      "wikidata": "Q465081"
+    }
+  ],
+  "hechos": [
+    {
+      "id": "cultura-de-liangzhu",
+      "titulo": "Cultura de Liangzhu",
+      "anio": -3300,
+      "anio_hasta": -2300,
+      "aprox": true,
+      "lugar": "Liangzhu (ciudad)",
+      "lon": 119.985,
+      "lat": 30.397,
+      "tipo": "cultural",
+      "resumen": "Última cultura neolítica del jade en el delta del Yangtsé, de c. 3300 a 2300 a. C. Los objetos de jade, seda, marfil y laca aparecen solo en tumbas de élite, lo que indica una sociedad muy estratificada; sus excavadores la consideran un estado temprano, y su influencia llegó por el norte hasta Shanxi y por el sur hasta Guangdong.",
+      "regiones": [
+        "china",
+        "china-meridional"
+      ],
+      "fuentes": [
+        "renfrew-liu-liangzhu-2018",
+        "liu-chinese-neolithic",
+        "liu-chen-archaeology-of-china"
+      ],
+      "wikipedia": {
+        "es": "Cultura de Liangzhu",
+        "en": "Liangzhu culture"
+      }
+    },
+    {
+      "id": "ciudad-y-obras-hidraulicas-de-liangzhu",
+      "titulo": "Ciudad y obras hidráulicas de Liangzhu",
+      "anio": -3300,
+      "anio_hasta": -2300,
+      "aprox": true,
+      "lugar": "Liangzhu (ciudad)",
+      "lon": 119.985,
+      "lat": 30.397,
+      "tipo": "construccion",
+      "resumen": "Ciudad amurallada con una plataforma palaciega artificial de unas 30 ha en Mojiaoshan y un sistema de presas, canales y compuertas al noroeste que controlaba unos 100 km², que sus excavadores (Bin Liu y otros, 2017) fechan hacia 3100 a. C. y consideran la obra hidráulica más antigua de China. Las murallas se confirmaron en 2006.",
+      "regiones": [
+        "china",
+        "china-meridional"
+      ],
+      "fuentes": [
+        "renfrew-liu-liangzhu-2018",
+        "liu-2017-presas-de-liangzhu",
+        "liu-chen-archaeology-of-china"
+      ],
+      "wikipedia": {
+        "en": "Archaeological ruins of Liangzhu City"
+      }
+    },
+    {
+      "id": "jades-cong-de-liangzhu",
+      "titulo": "Jades cong de Liangzhu",
+      "anio": -3300,
+      "anio_hasta": -2300,
+      "aprox": true,
+      "lugar": "Liangzhu (ciudad)",
+      "lon": 119.985,
+      "lat": 30.397,
+      "tipo": "cultural",
+      "resumen": "Los cong, tubos de jade de sección cuadrada por fuera y circular por dentro, los producen primero las culturas de Xuejiagang y Liangzhu (3400-2250 a. C.); los de épocas posteriores son sobre todo de Shang y Zhou. En los cementerios de Fanshan y Jiangjiashan se hallaron 4229 piezas de jade; en Fanshan, en 1986, más de 3000.",
+      "regiones": [
+        "china",
+        "china-meridional"
+      ],
+      "fuentes": [
+        "renfrew-liu-liangzhu-2018",
+        "liu-chinese-neolithic",
+        "liu-chen-archaeology-of-china"
+      ],
+      "wikipedia": {
+        "es": "Cong (jade)",
+        "en": "Cong (vessel)"
+      }
+    },
+    {
+      "id": "abandono-de-liangzhu",
+      "titulo": "Abandono de Liangzhu",
+      "anio": -2300,
+      "anio_hasta": null,
+      "aprox": true,
+      "lugar": "Liangzhu (ciudad)",
+      "lon": 119.985,
+      "lat": 30.397,
+      "tipo": "desastre",
+      "resumen": "La ciudad se abandonó hacia 2300 a. C. y la cultura de Liangzhu desapareció; una de las explicaciones propuestas son inundaciones extensas ligadas a un cambio climático.",
+      "regiones": [
+        "china",
+        "china-meridional"
+      ],
+      "fuentes": [
+        "renfrew-liu-liangzhu-2018",
+        "liu-chen-archaeology-of-china"
+      ],
+      "wikipedia": {
+        "en": "Archaeological ruins of Liangzhu City"
+      }
+    },
+    {
+      "id": "cultura-de-qujialing",
+      "titulo": "Cultura de Qujialing",
+      "anio": -3400,
+      "anio_hasta": -2500,
+      "aprox": true,
+      "lugar": "Jingshan (Hubei)",
+      "lon": 113.108,
+      "lat": 31.024,
+      "tipo": "cultural",
+      "resumen": "Cultura neolítica del Yangtsé medio, en Hubei y Hunan, que sucedió a la de Daxi. Se distingue por asentamientos fortificados de gran tamaño, agricultura avanzada y artesanía especializada, con bolas de cerámica y torteras pintadas propias.",
+      "regiones": [
+        "china",
+        "china-meridional"
+      ],
+      "fuentes": [
+        "liu-chinese-neolithic",
+        "liu-chen-archaeology-of-china"
+      ],
+      "wikipedia": {
+        "en": "Qujialing culture"
+      }
+    },
+    {
+      "id": "cultura-de-shijiahe",
+      "titulo": "Cultura de Shijiahe",
+      "anio": -2500,
+      "anio_hasta": -2000,
+      "aprox": true,
+      "lugar": "Tianmen",
+      "lon": 113.167,
+      "lat": 30.667,
+      "tipo": "cultural",
+      "resumen": "Cultura del Neolítico tardío del Yangtsé medio, sucesora de Qujialing, con asentamientos amurallados de hasta 800 ha, arroz de regadío y figuras de cerámica y objetos de jade. Ocho sitios conocidos tenían murallas de tierra o fosos, que crecieron hasta una fase media y luego decayeron.",
+      "regiones": [
+        "china",
+        "china-meridional"
+      ],
+      "fuentes": [
+        "liu-chinese-neolithic",
+        "liu-chen-archaeology-of-china"
+      ],
+      "wikipedia": {
+        "es": "Cultura Shijiahe",
+        "en": "Shijiahe culture"
+      }
+    },
+    {
+      "id": "cultura-de-dawenkou",
+      "titulo": "Cultura de Dawenkou",
+      "anio": -4300,
+      "anio_hasta": -2600,
+      "aprox": true,
+      "lugar": "Tai'an",
+      "lon": 117.081,
+      "lat": 36.2,
+      "tipo": "cultural",
+      "resumen": "Cultura neolítica de Shandong, también presente en Anhui, Henan y Jiangsu, contemporánea de Yangshao. En sus sitios se hallan turquesa, jade y marfil, y los tambores de piel de caimán más antiguos; sobre su cerámica hay signos que algunos relacionan con escrituras posteriores como la de Shang. Practicaba la ablación dental y la deformación craneal.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "liu-chinese-neolithic",
+        "liu-chen-archaeology-of-china"
+      ],
+      "wikipedia": {
+        "es": "Cultura de Dawenkou",
+        "en": "Dawenkou culture"
+      }
+    },
+    {
+      "id": "cultura-de-yangshao-tardia",
+      "titulo": "Yangshao tardío",
+      "anio": -3500,
+      "anio_hasta": -3000,
+      "aprox": true,
+      "lugar": "Mianchi",
+      "lon": 111.763,
+      "lat": 34.761,
+      "tipo": "cultural",
+      "resumen": "Fase final de la cultura de Yangshao (c. 5000-3000 a. C.) en el Huang He medio, que el tema alcanza desde 3400 a. C.; en la fase media, la de Miaodigou (c. 4000-3500), aparecen jerarquías de asentamientos en el oeste de Henan, y en la tardía se extienden más y se levanta en Xishan, cerca de Zhengzhou, el primer muro de tierra apisonada conocido de China.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "liu-chinese-neolithic",
+        "liu-chen-archaeology-of-china"
+      ],
+      "wikipedia": {
+        "es": "Cultura de Yangshao",
+        "en": "Yangshao culture"
+      }
+    },
+    {
+      "id": "cultura-de-baodun",
+      "titulo": "Cultura de Baodun",
+      "anio": -2700,
+      "anio_hasta": -1700,
+      "aprox": true,
+      "lugar": "Xinjin (Chengdu)",
+      "lon": 103.81,
+      "lat": 30.417,
+      "tipo": "cultural",
+      "resumen": "Cultura neolítica de la llanura de Chengdu, con ciudades de murallas de tierra, que forma la fase I del sitio de Sanxingdui. Las únicas fechas de radiocarbono, de Bianduishan, calibran en 2467 ± 347 y 1993 ± 335 a. C.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "liu-chen-archaeology-of-china"
+      ],
+      "wikipedia": {
+        "en": "Baodun culture"
+      }
+    },
+    {
+      "id": "cultura-de-longshan",
+      "titulo": "Cultura de Longshan",
+      "anio": -3000,
+      "anio_hasta": -1900,
+      "aprox": true,
+      "lugar": "Chengziya",
+      "lon": 117.354,
+      "lat": 36.736,
+      "tipo": "cultural",
+      "resumen": "Cultura del Neolítico tardío en los valles medio y bajo del Huang He, conocida por su cerámica negra pulida. En el tercer milenio la población creció mucho y muchos asentamientos tuvieron murallas de tierra apisonada; hacia 2000 a. C. la población cayó y los grandes asentamientos se abandonaron, salvo en el centro, que evolucionó hacia Erlitou.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "liu-chinese-neolithic",
+        "underhill-companion-chinese-archaeology",
+        "liu-chen-archaeology-of-china"
+      ],
+      "wikipedia": {
+        "es": "Cultura de Longshan",
+        "en": "Longshan culture"
+      }
+    },
+    {
+      "id": "muralla-de-chengziya",
+      "titulo": "Muralla de Chengziya",
+      "anio": -2600,
+      "anio_hasta": null,
+      "aprox": true,
+      "lugar": "Chengziya",
+      "lon": 117.354,
+      "lat": 36.736,
+      "tipo": "construccion",
+      "resumen": "Hacia 2600 a. C. se cercó el asentamiento de Chengziya, en Shandong, con un muro de tierra apisonada de unos 7 m de alto y 10 m de ancho en la base. La técnica de erigir murallas con tierra apisonada era una novedad en esa época.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "liu-chinese-neolithic",
+        "underhill-companion-chinese-archaeology",
+        "liu-chen-archaeology-of-china"
+      ],
+      "wikipedia": {
+        "es": "Chengziya",
+        "en": "Chengziya"
+      }
+    },
+    {
+      "id": "cultura-de-yueshi",
+      "titulo": "Cultura de Yueshi",
+      "anio": -1900,
+      "anio_hasta": -1500,
+      "aprox": true,
+      "lugar": "Chengziya",
+      "lon": 117.354,
+      "lat": 36.736,
+      "tipo": "cultural",
+      "resumen": "Cultura de Shandong que ocupó Chengziya con un asentamiento amurallado propio después del Longshan.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "underhill-companion-chinese-archaeology",
+        "liu-chen-archaeology-of-china"
+      ],
+      "wikipedia": {
+        "en": "Yueshi culture"
+      }
+    },
+    {
+      "id": "recinto-amurallado-de-taosi",
+      "titulo": "Recinto amurallado de Taosi",
+      "anio": -2150,
+      "anio_hasta": -2050,
+      "aprox": true,
+      "lugar": "Taosi",
+      "lon": 111.49,
+      "lat": 35.893,
+      "tipo": "construccion",
+      "resumen": "En el Taosi medio, hacia 4100-4000 años antes del presente, se levantó en Shanxi un recinto de tierra apisonada de 280 ha, con un muro interior que separaba a la élite de la gente común. Se lo considera el asentamiento más organizado políticamente de la llanura central en su época, un cacicazgo avanzado.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "liu-chinese-neolithic",
+        "underhill-companion-chinese-archaeology",
+        "liu-chen-archaeology-of-china"
+      ],
+      "wikipedia": {
+        "es": "Taosi",
+        "en": "Taosi"
+      }
+    },
+    {
+      "id": "observatorio-de-taosi",
+      "titulo": "Estructura astronómica de Taosi",
+      "anio": -2150,
+      "anio_hasta": -2050,
+      "aprox": true,
+      "lugar": "Taosi",
+      "lon": 111.49,
+      "lat": 35.893,
+      "tipo": "cientifico",
+      "resumen": "En 2003-2004 se halló junto al muro sur una plataforma semicircular de tierra apisonada de unos 60 m, con un muro o fila de pilares con ranuras. Sus excavadores la interpretan como un observatorio para marcar el sol naciente en solsticios y otras fechas; es una hipótesis, y no hay un documento que lo confirme.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "he-nu-taosi-2020",
+        "liu-chen-archaeology-of-china"
+      ],
+      "wikipedia": {
+        "es": "Taosi",
+        "en": "Taosi"
+      }
+    },
+    {
+      "id": "ciudad-amurallada-de-shimao",
+      "titulo": "Ciudad amurallada de Shimao",
+      "anio": -2000,
+      "anio_hasta": -1700,
+      "aprox": true,
+      "lugar": "Shimao",
+      "lon": 110.307,
+      "lat": 38.562,
+      "tipo": "construccion",
+      "resumen": "Ciudad de unas 400 ha en el norte de Shaanxi, con muralla de piedra de 4200 m y otra exterior de 5700 m, puertas y torres. Hay una pirámide escalonada de 70 m con 11 plataformas; se la fecha hacia 2000 a. C. y se abandonó tras un cambio a un clima más frío y seco, hacia 2000-1700 a. C. Algunos especialistas proponen que de allí vinieron ideas arquitectónicas y objetos como el jade zhang. Jaffe, Campbell y Shelach-Lavi (Current Anthropology, 2022) critican que se presente a Shimao como un estado; Liu y Chen respondieron en 2023.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "jaang-shimao-2018",
+        "rawson-shimao-erlitou-2017",
+        "jaffe-2022-shimao",
+        "liu-chen-archaeology-of-china"
+      ],
+      "wikipedia": {
+        "es": "Shimao",
+        "en": "Shimao"
+      }
+    },
+    {
+      "id": "cultura-de-majiayao",
+      "titulo": "Cultura de Majiayao",
+      "anio": -3300,
+      "anio_hasta": -2000,
+      "aprox": true,
+      "lugar": "Lintao",
+      "lon": 103.861,
+      "lat": 35.377,
+      "tipo": "cultural",
+      "resumen": "Comunidades neolíticas del alto Huang He (Gansu, Qinghai y norte de Sichuan), con fases Majiayao (3300-2500), Banshan (2500-2300) y Machang (2300-2000 a. C.), famosas por su cerámica pintada, fabricada en talleres grandes y centralizados. Se la ha asociado con la expansión de los primeros pueblos sino-tibetanos.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "liu-chinese-neolithic",
+        "liu-chen-archaeology-of-china"
+      ],
+      "wikipedia": {
+        "es": "Cultura de Majiayao",
+        "en": "Majiayao culture"
+      }
+    },
+    {
+      "id": "cuchillo-de-bronce-de-linjia",
+      "titulo": "Cuchillo de bronce de Linjia",
+      "anio": -2900,
+      "anio_hasta": -2740,
+      "aprox": true,
+      "lugar": "Linjia",
+      "lon": 103.267,
+      "lat": 35.658,
+      "tipo": "cientifico",
+      "resumen": "Un cuchillo hallado en Linjia, un sitio de Majiayao en Dongxiang (Gansu), fechado hacia 3000 a. C. (2900-2740 a. C. en otra datación), se cita como el objeto de bronce más antiguo hallado en China; la tecnología se considera importada de la estepa. Con esa datación, la metalurgia del bronce sería anterior a Qijia. La datación y el contexto del hallazgo se discuten: un artículo de 2016 concluyó, por los isótopos, la falta de minas cercanas y de talleres de fundición, que el cuchillo fue probablemente importado.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "liu-chen-archaeology-of-china"
+      ],
+      "wikipedia": {
+        "es": "Cultura de Majiayao",
+        "en": "Majiayao culture"
+      }
+    },
+    {
+      "id": "cultura-de-qijia",
+      "titulo": "Cultura de Qijia",
+      "anio": -2400,
+      "anio_hasta": -1600,
+      "aprox": true,
+      "lugar": "Lanzhou",
+      "lon": 103.832,
+      "lat": 36.062,
+      "tipo": "cultural",
+      "resumen": "Cultura de la Edad del Bronce temprana del alto Huang He (Gansu y Qinghai oriental) con más de 350 sitios sobre capas de Majiayao, considerada una de las primeras culturas del bronce de China. Tiene caballos domésticos abundantes y bronces y espejos de cobre; se han considerado contactos con Afanásievo y con el complejo de Seima-Turbino.",
+      "regiones": [
+        "china",
+        "tibet"
+      ],
+      "fuentes": [
+        "underhill-companion-chinese-archaeology",
+        "kohl-making-of-bronze-age-eurasia",
+        "liu-chen-archaeology-of-china"
+      ],
+      "wikipedia": {
+        "es": "Cultura Qijia",
+        "en": "Qijia culture"
+      }
+    },
+    {
+      "id": "terremoto-de-lajia",
+      "titulo": "Terremoto de Lajia",
+      "anio": -2000,
+      "anio_hasta": null,
+      "aprox": true,
+      "lugar": "Lajia",
+      "lon": 102.804,
+      "lat": 35.865,
+      "tipo": "desastre",
+      "resumen": "En el sitio de Lajia, de la última fase de la cultura de Qijia, se halló en 2000 una fosa con víctimas de un terremoto, niños y algunos adultos, junto a un cuenco con los fideos más antiguos registrados de China, hechos de harina de mijo; el hallazgo se fecha en unos 4000 años antes del presente.",
+      "regiones": [
+        "tibet"
+      ],
+      "fuentes": [
+        "lu-2005-fideos-de-lajia",
+        "liu-chen-archaeology-of-china"
+      ],
+      "wikipedia": {
+        "en": "Lajia"
+      }
+    },
+    {
+      "id": "cultura-de-siba",
+      "titulo": "Cultura de Siba",
+      "anio": -1900,
+      "anio_hasta": -1500,
+      "aprox": true,
+      "lugar": "Shandan",
+      "lon": 101.09,
+      "lat": 38.782,
+      "tipo": "cultural",
+      "resumen": "Cultura de la Edad del Bronce del corredor de Hexi (Gansu), descubierta en 1984 en Sibatan, con cerámica pintada tras la cocción. Su cerámica es parecida a la de Tianshanbeilu, al oeste.",
+      "regiones": [
+        "turquestan-oriental"
+      ],
+      "fuentes": [
+        "underhill-companion-chinese-archaeology",
+        "liu-chen-archaeology-of-china"
+      ],
+      "wikipedia": {
+        "en": "Siba culture"
+      }
+    },
+    {
+      "id": "cultura-de-hongshan",
+      "titulo": "Cultura de Hongshan",
+      "anio": -4700,
+      "anio_hasta": -2900,
+      "aprox": true,
+      "lugar": "Niuheliang",
+      "lon": 119.528,
+      "lat": 41.334,
+      "tipo": "cultural",
+      "resumen": "Cultura neolítica de la cuenca del Liao occidental, de Mongolia Interior a Liaoning, de c. 4700 a 2900 a. C.; su fase tardía, en Niuheliang (3500-3000 a. C.), tuvo un centro funerario y sacrificial con templo, altar y túmulo.",
+      "regiones": [
+        "manchuria"
+      ],
+      "fuentes": [
+        "liu-chinese-neolithic",
+        "liu-chen-archaeology-of-china"
+      ],
+      "wikipedia": {
+        "es": "Cultura de Hongshan",
+        "en": "Hongshan culture"
+      }
+    },
+    {
+      "id": "cultura-de-xiaoheyan",
+      "titulo": "Cultura de Xiaoheyan",
+      "anio": -3500,
+      "anio_hasta": -2000,
+      "aprox": true,
+      "lugar": "Aohan",
+      "lon": 119.902,
+      "lat": 42.284,
+      "tipo": "cultural",
+      "resumen": "Cultura neolítica de Aohan (Mongolia Interior) que se considera de transición entre Hongshan y el Xiajiadian inferior.",
+      "regiones": [
+        "manchuria"
+      ],
+      "fuentes": [
+        "liu-chen-archaeology-of-china"
+      ],
+      "wikipedia": {
+        "en": "Xiaoheyan culture"
+      }
+    },
+    {
+      "id": "cultura-del-xiajiadian-inferior",
+      "titulo": "Cultura del Xiajiadian inferior",
+      "anio": -2200,
+      "anio_hasta": -1600,
+      "aprox": true,
+      "lugar": "Chifeng",
+      "lon": 118.882,
+      "lat": 42.255,
+      "tipo": "cultural",
+      "resumen": "Cultura del noreste de China (sureste de Mongolia Interior, norte de Hebei y oeste de Liaoning) de agricultores de mijo con ganadería y caza, con asentamientos permanentes y densidades de población que en la región de Chifeng no se alcanzarían hasta los Liao. Los datos genéticos muestran una zona de contacto entre grupos de la estepa y agricultores de la llanura central.",
+      "regiones": [
+        "manchuria"
+      ],
+      "fuentes": [
+        "underhill-companion-chinese-archaeology",
+        "liu-chen-archaeology-of-china"
+      ],
+      "wikipedia": {
+        "en": "Lower Xiajiadian culture"
+      }
+    },
+    {
+      "id": "cultura-de-zhukaigou",
+      "titulo": "Cultura de Zhukaigou",
+      "anio": -2000,
+      "anio_hasta": -1500,
+      "aprox": true,
+      "lugar": "Zhukaigou",
+      "lon": 110.317,
+      "lat": 39.608,
+      "tipo": "cultural",
+      "resumen": "Cultura del Neolítico tardío y la Edad del Bronce temprana de la meseta de Ordos, considerada la primera de la «zona norte»; pasó del cazador-recolector a la agricultura y luego a depender más del pastoreo. Hacia 1500 a. C. produjo bronces propios que mezclan dagas del norte con hachas-daga ge de tipo Shang.",
+      "regiones": [
+        "china",
+        "mongolia"
+      ],
+      "fuentes": [
+        "linduff-zhukaigou-1995",
+        "liu-chen-archaeology-of-china"
+      ],
+      "wikipedia": {
+        "en": "Zhukaigou culture"
+      }
+    },
+    {
+      "id": "cultura-del-xiajiadian-superior",
+      "titulo": "Cultura del Xiajiadian superior",
+      "anio": -1000,
+      "anio_hasta": -600,
+      "aprox": true,
+      "lugar": "Chifeng",
+      "lon": 118.882,
+      "lat": 42.255,
+      "tipo": "cultural",
+      "resumen": "Cultura del Bronce del noreste de China que deriva de la tradición de bronce de la estepa y se asocia con los Donghu de las fuentes chinas; solo su comienzo cae en el tramo de este tema.",
+      "regiones": [
+        "manchuria"
+      ],
+      "fuentes": [
+        "liu-chen-archaeology-of-china"
+      ],
+      "wikipedia": {
+        "es": "Cultura del Xiajiadian superior",
+        "en": "Upper Xiajiadian culture"
+      }
+    },
+    {
+      "id": "cultura-de-erlitou",
+      "titulo": "Cultura de Erlitou",
+      "anio": -1750,
+      "anio_hasta": -1500,
+      "aprox": true,
+      "lugar": "Erlitou",
+      "lon": 112.69,
+      "lat": 34.693,
+      "tipo": "cultural",
+      "resumen": "Sociedad de la Edad del Bronce temprana del valle del Huang He, con más de quinientos sitios en Henan, Shanxi, Shaanxi y Hubei. Las estimaciones antiguas la fechaban en 1900-1500 a. C.; el radiocarbono por espectrometría desde 2007 da 1750-1500. La mayoría de los arqueólogos la considera la primera sociedad de nivel estatal de China.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "liu-chen-archaeology-of-china",
+        "thorp-china-early-bronze-age",
+        "bagley-shang-archaeology",
+        "cambridge-history-of-ancient-china"
+      ],
+      "wikipedia": {
+        "es": "Cultura de Erlitou",
+        "en": "Erlitou culture"
+      }
+    },
+    {
+      "id": "palacio-de-erlitou",
+      "titulo": "Complejo palaciego de Erlitou",
+      "anio": -1700,
+      "anio_hasta": -1500,
+      "aprox": true,
+      "lugar": "Erlitou",
+      "lon": 112.69,
+      "lat": 34.693,
+      "tipo": "construccion",
+      "resumen": "En la fase II se construyó en el sureste del sitio un complejo de edificios de tierra apisonada, cercado luego por un muro de unos 2 m de grosor, de al menos 12 ha. Su función como palacio se discute: Thorp lo criticó en 1991 como identificación sin pruebas.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "liu-chen-archaeology-of-china",
+        "thorp-china-early-bronze-age",
+        "bagley-shang-archaeology"
+      ],
+      "wikipedia": {
+        "en": "Erlitou"
+      }
+    },
+    {
+      "id": "bronces-rituales-de-erlitou",
+      "titulo": "Bronces rituales de Erlitou",
+      "anio": -1750,
+      "anio_hasta": -1500,
+      "aprox": true,
+      "lugar": "Erlitou",
+      "lon": 112.69,
+      "lat": 34.693,
+      "tipo": "cientifico",
+      "resumen": "Erlitou hizo los primeros bronces rituales de China con moldes compuestos; los ding de bronce más antiguos de China son de su cuarta fase, y allí aparecieron también las primeras hachas-daga ge de bronce y campanas metálicas. No es la cultura más antigua con bronce en China, pero sí la primera en la llanura central.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "rawson-shimao-erlitou-2017",
+        "thorp-china-early-bronze-age",
+        "liu-chen-archaeology-of-china"
+      ],
+      "wikipedia": {
+        "en": "Erlitou"
+      }
+    },
+    {
+      "id": "dragon-de-turquesa-de-erlitou",
+      "titulo": "Dragón de turquesa de Erlitou",
+      "anio": -1750,
+      "anio_hasta": -1500,
+      "aprox": true,
+      "lugar": "Erlitou",
+      "lon": 112.69,
+      "lat": 34.693,
+      "tipo": "cultural",
+      "resumen": "En una tumba de Erlitou se halló, como ajuar, una escultura de dragón compuesta de unas 2000 piezas de turquesa y jade; hubo talleres de turquesa en el sitio y placas de bronce con incrustaciones de turquesa en tumbas de élite desde la fase III.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "liu-chen-archaeology-of-china",
+        "thorp-china-early-bronze-age"
+      ],
+      "wikipedia": {
+        "en": "Erlitou"
+      }
+    },
+    {
+      "id": "dinastia-xia-segun-la-tradicion",
+      "titulo": "Dinastía Xia (tradición)",
+      "anio": -2070,
+      "anio_hasta": -1600,
+      "aprox": true,
+      "lugar": "Erlitou",
+      "lon": 112.69,
+      "lat": 34.693,
+      "tipo": "politico",
+      "resumen": "Primera dinastía de la historiografía china tradicional, con diecisiete reyes en el Shiji. No hay registros contemporáneos ni mención en los huesos oraculares; las primeras menciones están en los capítulos antiguos del Libro de los documentos, de principios de Zhou occidental. Fechas: 2205-1766 a. C. (Liu Xin), 1989-1558 (Anales de bambú), 1953-1555 (Pankenier, apoyado por Nivison) y 2070-1600 (proyecto Xia-Shang-Zhou). La mayoría de los arqueólogos chinos la identifica con Erlitou; muchos occidentales consideran la identificación y la propia existencia de Xia no probadas.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "shiji",
+        "anales-de-bambu",
+        "proyecto-cronologico-xia-shang-zhou",
+        "liu-chen-archaeology-of-china"
+      ],
+      "fuente_debil": true,
+      "wikipedia": {
+        "es": "Dinastía Xia",
+        "en": "Xia dynasty"
+      }
+    },
+    {
+      "id": "inundacion-de-yu-el-grande",
+      "titulo": "Inundación de Yu el Grande",
+      "anio": -2200,
+      "anio_hasta": null,
+      "aprox": true,
+      "lugar": "Río Amarillo",
+      "lon": 116.098,
+      "lat": 36.124,
+      "tipo": "desastre",
+      "resumen": "Según el Shiji, el Huang He se desbordó y Yao nombró a Gun para contenerlo; fracasó tras nueve años y su hijo Yu logró controlar las aguas, lo que le dio el trono y la fundación de Xia. No hay pruebas contemporáneas de Yu; la fecha, el final del tercer milenio a. C., es la que la tradición le asigna. Qinglong Wu y otros (Science, 2016) propusieron que una inundación por rotura de un dique natural en la garganta de Jishi, hacia 1920 a. C., está en el origen de la tradición; varios comentarios de 2017 discutieron la fecha y la magnitud.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "shiji",
+        "wu-2016-inundacion-jishi"
+      ],
+      "fuente_debil": true,
+      "wikipedia": {
+        "es": "Inundación de Gun-Yu",
+        "en": "Great Flood (China)"
+      }
+    },
+    {
+      "id": "batalla-de-mingtiao",
+      "titulo": "Batalla de Mingtiao",
+      "anio": -1600,
+      "anio_hasta": null,
+      "aprox": true,
+      "lugar": "Condado de Xia (Shanxi)",
+      "lon": 111.216,
+      "lat": 35.139,
+      "tipo": "batalla",
+      "resumen": "Según el Shiji, Tang derrotó en Mingtiao a Jie, último rey de Xia, y fundó Shang. Solo la cuentan textos muy posteriores; la mayoría de las fuentes lo ubica cerca del condado de Xia, al sur de Shanxi, sin pruebas arqueológicas más allá del análisis de los nombres en los textos clásicos, y esa es la ubicación aproximada que se da aquí. El proyecto Xia-Shang-Zhou vincula el comienzo de Shang con la ciudad amurallada de Yanshi, hacia 1600 a. C.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "shiji",
+        "anales-de-bambu"
+      ],
+      "fuente_debil": true,
+      "wikipedia": {
+        "es": "Batalla de Mingtiao",
+        "en": "Battle of Mingtiao"
+      }
+    },
+    {
+      "id": "dinastia-shang",
+      "titulo": "Dinastía Shang",
+      "anio": -1600,
+      "anio_hasta": -1046,
+      "aprox": true,
+      "lugar": "Ciudad Shang de Zhengzhou",
+      "lon": 113.683,
+      "lat": 34.745,
+      "tipo": "politico",
+      "resumen": "Dinastía que gobernó el valle del Huang He. El Shiji la hace fundar a Tang, y solo desde Wu Ding hay documentos de su época; los huesos oraculares y el calendario de sacrificios confirman casi toda la sucesión de reyes de Sima Qian; según las inscripciones, Wu Ding es el rey 21 de la línea. El proyecto Xia-Shang-Zhou la fecha desde c. 1600 a. C., la Cambridge History desde c. 1570 y la cronología tradicional de Liu Xin, desde 1766.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "shiji",
+        "huesos-oraculares-de-shang",
+        "keightley-shang-first-historical-dynasty",
+        "thorp-china-early-bronze-age",
+        "cambridge-history-of-ancient-china",
+        "proyecto-cronologico-xia-shang-zhou"
+      ],
+      "wikipedia": {
+        "es": "Dinastía Shang",
+        "en": "Shang dynasty"
+      }
+    },
+    {
+      "id": "cultura-de-erligang",
+      "titulo": "Cultura de Erligang",
+      "anio": -1600,
+      "anio_hasta": -1400,
+      "aprox": true,
+      "lugar": "Ciudad Shang de Zhengzhou",
+      "lon": 113.683,
+      "lat": 34.745,
+      "tipo": "cultural",
+      "resumen": "Civilización urbana de la Edad del Bronce, de c. 1600 a 1400 a. C., con sede en Zhengzhou, que se identifica con el Shang temprano. Su técnica de construcción y de fundición de bronce se encuentra hasta Panlongcheng.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "liu-chen-archaeology-of-china",
+        "thorp-china-early-bronze-age",
+        "bagley-shang-archaeology"
+      ],
+      "wikipedia": {
+        "es": "Cultura de Erligang",
+        "en": "Erligang culture"
+      }
+    },
+    {
+      "id": "ciudad-shang-de-zhengzhou",
+      "titulo": "Ciudad Shang de Zhengzhou",
+      "anio": -1630,
+      "anio_hasta": -1400,
+      "aprox": true,
+      "lugar": "Ciudad Shang de Zhengzhou",
+      "lon": 113.683,
+      "lat": 34.745,
+      "tipo": "fundacion",
+      "resumen": "Ciudad amurallada de unos 6960 m de muralla y 300 ha en la cultura de Erligang, descubierta en 1950, con cuatro fases entre 1630 y 1400 a. C. Las murallas de tierra apisonada, de 20 m de ancho en la base y 8 de altura, siguen una tradición ya presente en Longshan.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "liu-chen-archaeology-of-china",
+        "thorp-china-early-bronze-age",
+        "bagley-shang-archaeology"
+      ],
+      "wikipedia": {
+        "es": "Ciudad Zhengzhou Shang",
+        "en": "Zhengzhou Shang City"
+      }
+    },
+    {
+      "id": "ciudad-shang-de-yanshi",
+      "titulo": "Ciudad Shang de Yanshi",
+      "anio": -1600,
+      "anio_hasta": null,
+      "aprox": true,
+      "lugar": "Ciudad Shang de Yanshi",
+      "lon": 112.765,
+      "lat": 34.724,
+      "tipo": "fundacion",
+      "resumen": "Ciudad amurallada de unas 200 ha de la cultura de Erligang, hallada en 1983 a 6 km de Erlitou. El proyecto Xia-Shang-Zhou la identifica con la primera capital de Shang, la Bo occidental de la tradición, y la fecha en c. 1600 a. C.; la Cambridge History da c. 1570 para el comienzo de Shang.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "liu-chen-archaeology-of-china",
+        "bagley-shang-archaeology",
+        "proyecto-cronologico-xia-shang-zhou"
+      ]
+    },
+    {
+      "id": "panlongcheng-puesto-erligang",
+      "titulo": "Panlongcheng, puesto de Erligang en el Yangtsé",
+      "anio": -1500,
+      "anio_hasta": -1300,
+      "aprox": true,
+      "lugar": "Panlongcheng",
+      "lon": 114.266,
+      "lat": 30.694,
+      "tipo": "fundacion",
+      "resumen": "Hacia el Erligang temprano el sitio de Wuhan, al norte del Yangtsé, creció de 0,2 a 1 km² con una ciudad central amurallada y dos palacios. Tiene las mismas técnicas de construcción y fundición que Zhengzhou, pero cerámica distinta; se interpreta como un puesto para controlar recursos como el cobre. Su declive coincide con el crecimiento de Wucheng.",
+      "regiones": [
+        "china",
+        "china-meridional"
+      ],
+      "fuentes": [
+        "liu-chen-archaeology-of-china",
+        "bagley-shang-archaeology"
+      ],
+      "wikipedia": {
+        "es": "Panlongcheng",
+        "en": "Panlongcheng"
+      }
+    },
+    {
+      "id": "ciudad-de-xiaoshuangqiao",
+      "titulo": "Ciudad de Xiaoshuangqiao",
+      "anio": -1400,
+      "anio_hasta": -1300,
+      "aprox": true,
+      "lugar": "Xiaoshuangqiao",
+      "lon": 113.575,
+      "lat": 34.854,
+      "tipo": "construccion",
+      "resumen": "Ciudad con cimientos de palacios de tierra apisonada y fosas de sacrificio humano y de ganado, con signos pintados en cinabrio sobre cerámica. Cae entre Zhengzhou y Huanbei; algunos la identifican con Ao, capital de Zhong Ding según el Shiji.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "liu-chen-archaeology-of-china",
+        "campbell-archaeology-chinese-bronze-age"
+      ],
+      "wikipedia": {
+        "en": "Xiaoshuangqiao"
+      }
+    },
+    {
+      "id": "ciudad-de-huanbei",
+      "titulo": "Ciudad de Huanbei",
+      "anio": -1300,
+      "anio_hasta": -1250,
+      "aprox": true,
+      "lugar": "Huanbei",
+      "lon": 114.34,
+      "lat": 36.13,
+      "tipo": "fundacion",
+      "resumen": "Ciudad amurallada de 470 ha, con un complejo palacio-templo de 41 ha, hallada en 1999 bajo el aeropuerto de Anyang. Parece haberse quemado tras unos 50 años de ocupación, poco antes de la construcción de Yinxu, y corresponde al Shang medio.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "liu-chen-archaeology-of-china",
+        "campbell-archaeology-chinese-bronze-age",
+        "bagley-shang-archaeology"
+      ],
+      "wikipedia": {
+        "en": "Huanbei"
+      }
+    },
+    {
+      "id": "yinxu-capital-de-shang",
+      "titulo": "Yinxu, capital de Shang",
+      "anio": -1250,
+      "anio_hasta": -1046,
+      "aprox": true,
+      "lugar": "Anyang (Yin)",
+      "lon": 114.31,
+      "lat": 36.1,
+      "tipo": "politico",
+      "resumen": "Última capital de Shang, en Anyang, con unos 30 km² y más de 80 cimientos de palacios, templos, tumbas y talleres. Los huesos oraculares y las tumbas reales la volvieron en 1928 el yacimiento que confirmó la existencia de la dinastía; es patrimonio mundial desde 2006.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "liu-chen-archaeology-of-china",
+        "huesos-oraculares-de-shang",
+        "bagley-shang-archaeology",
+        "thorp-china-early-bronze-age"
+      ],
+      "wikipedia": {
+        "es": "Yin Xu",
+        "en": "Yinxu"
+      }
+    },
+    {
+      "id": "traslado-de-la-capital-a-yin",
+      "titulo": "Traslado de la capital a Yin (tradición)",
+      "anio": -1300,
+      "anio_hasta": null,
+      "aprox": true,
+      "lugar": "Anyang (Yin)",
+      "lon": 114.31,
+      "lat": 36.1,
+      "tipo": "politico",
+      "resumen": "Según el Shiji, bajo Pan Geng los Shang trasladaron la capital por quinta y última vez a Yin; el proyecto Xia-Shang-Zhou fecha el traslado hacia 1300 a. C. y la ocupación de Yinxu como capital empieza hacia 1250, con Huanbei en medio.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "shiji",
+        "anales-de-bambu",
+        "proyecto-cronologico-xia-shang-zhou"
+      ],
+      "fuente_debil": true,
+      "wikipedia": {
+        "es": "Pan Geng",
+        "en": "Pan Geng"
+      }
+    },
+    {
+      "id": "reinado-de-wu-ding",
+      "titulo": "Reinado de Wu Ding",
+      "anio": -1250,
+      "anio_hasta": -1192,
+      "aprox": true,
+      "lugar": "Anyang (Yin)",
+      "lon": 114.31,
+      "lat": 36.1,
+      "tipo": "politico",
+      "resumen": "Reinado de unos 59 años del rey de cuya época proceden los huesos oraculares más antiguos. La fecha tradicional, 1324-1266, resulta de un error de retrocálculo; 26 adivinaciones de su reinado dieron por radiocarbono 1254-1197 a. C. ±10 años, una datación que parte de aceptar los 59 años de reinado.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "huesos-oraculares-de-shang",
+        "keightley-sources-of-shang-history",
+        "keightley-shang-first-historical-dynasty",
+        "pankenier-1981-fechas-astronomicas",
+        "liu-2020-radiocarbono-huesos"
+      ],
+      "wikipedia": {
+        "es": "Wu Ding",
+        "en": "Wu Ding"
+      }
+    },
+    {
+      "id": "tumbas-reales-de-yinxu",
+      "titulo": "Cementerio real de Xibeigang y tumbas reales de Yinxu",
+      "anio": -1250,
+      "anio_hasta": -1046,
+      "aprox": true,
+      "lugar": "Anyang (Yin)",
+      "lon": 114.31,
+      "lat": 36.1,
+      "tipo": "cultural",
+      "resumen": "Al otro lado del río Huan, a unos 2,5 km al noroeste del palacio, el cementerio real de Xibeigang tiene grandes tumbas (ocho o nueve según la cuenta) con un pozo cuadrado de unos 12 m de profundidad y cuatro rampas orientadas aproximadamente a los puntos cardinales, con sacrificios humanos y de animales. Fueron saqueadas en su mayoría poco después de la caída de Anyang, por lo que no se puede asignar con seguridad cada tumba a un rey; la excepción entre las tumbas reales de Yinxu es la de Fu Hao. Las excavaciones de 1928-1937 sacaron a la luz un palacio real, varias tumbas reales y más de 100 000 huesos oraculares.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "mizoguchi-uchida-xibeigang-2018",
+        "bagley-shang-archaeology",
+        "liu-chen-archaeology-of-china"
+      ],
+      "wikipedia": {
+        "es": "Yin Xu",
+        "en": "Yinxu"
+      }
+    },
+    {
+      "id": "tumba-de-fu-hao",
+      "titulo": "Tumba de Fu Hao",
+      "anio": -1200,
+      "anio_hasta": null,
+      "aprox": true,
+      "lugar": "Anyang (Yin)",
+      "lon": 114.31,
+      "lat": 36.1,
+      "tipo": "cultural",
+      "resumen": "Tumba hallada intacta en 1976 por Zheng Zhenxiang en Yinxu, con más de 200 vasijas rituales de bronce (109 inscripciones con el nombre de Fu Hao), unas 700 piezas de jade, más de 500 de hueso, armas, seis perros y dieciséis sacrificados humanos. Es la única tumba real Shang que se salvó de los saqueos.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "bagley-shang-archaeology",
+        "thorp-china-early-bronze-age",
+        "liu-chen-archaeology-of-china",
+        "huesos-oraculares-de-shang"
+      ],
+      "wikipedia": {
+        "es": "Tumba de Fu Hao",
+        "en": "Tomb of Fu Hao"
+      }
+    },
+    {
+      "id": "ding-houmuwu",
+      "titulo": "Ding Houmuwu",
+      "anio": -1190,
+      "anio_hasta": -1150,
+      "aprox": true,
+      "lugar": "Anyang (Yin)",
+      "lon": 114.31,
+      "lat": 36.1,
+      "tipo": "cultural",
+      "resumen": "Gran vasija de bronce rectangular con cuatro patas, de 133 cm de alto y 832,84 kg, la vasija de bronce más pesada que se conoce de la China antigua; se halló en 1939 cerca de Yinxu. Su inscripción nombra a Fu Jing con su nombre de templo y se supone que la mandó hacer su hijo Zu Geng; la lectura de «Houmuwu» es de Li Xueqin (1977) y reemplazó a «Simuwu».",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "bagley-shang-archaeology",
+        "liu-chen-archaeology-of-china"
+      ],
+      "wikipedia": {
+        "es": "Houmuwu ding",
+        "en": "Houmuwu ding"
+      }
+    },
+    {
+      "id": "huesos-oraculares-de-yinxu",
+      "titulo": "Huesos oraculares de Yinxu",
+      "anio": -1250,
+      "anio_hasta": -1046,
+      "aprox": true,
+      "lugar": "Anyang (Yin)",
+      "lon": 114.31,
+      "lat": 36.1,
+      "tipo": "cultural",
+      "resumen": "Escápulas de buey y plastrones de tortuga agrietados con calor para adivinar, con las preguntas y a veces los pronósticos grabados. En 1899 Wang Yirong los reconoció como escritura antigua; las excavaciones de 1928-1937 dieron unas 20 000 piezas, entre ellas más de 17 000 en el pozo YH127 (1936). Los períodos de Dong Zuobin ordenan las inscripciones por reinado, pero no hay inscripciones seguras de antes de Wu Ding. En Zhengzhou (Erligang) aparecieron cuatro huesos con signos y en Daxinzhuang, un plastrón inscrito de Shang tardío.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "huesos-oraculares-de-shang",
+        "keightley-sources-of-shang-history",
+        "keightley-shang-first-historical-dynasty"
+      ],
+      "wikipedia": {
+        "es": "Hueso oracular",
+        "en": "Oracle bone"
+      }
+    },
+    {
+      "id": "escritura-de-huesos-oraculares",
+      "titulo": "Escritura de los huesos oraculares",
+      "anio": -1250,
+      "anio_hasta": null,
+      "aprox": true,
+      "lugar": "Anyang (Yin)",
+      "lon": 114.31,
+      "lat": 36.1,
+      "tipo": "cientifico",
+      "resumen": "La escritura en huesos oraculares es el corpus más antiguo y de mayor tamaño de escritura china temprana: caracteres distintos, entre unos 4000 y unos 5000 según el recuento, de los que se leen entre 1200 y 2000. Los más antiguos son del reinado de Wu Ding.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "huesos-oraculares-de-shang",
+        "keightley-sources-of-shang-history"
+      ],
+      "wikipedia": {
+        "es": "Escritura en huesos oraculares",
+        "en": "Oracle bone script"
+      }
+    },
+    {
+      "id": "calendario-ritual-de-los-antepasados",
+      "titulo": "Calendario ritual de los antepasados Shang",
+      "anio": -1250,
+      "anio_hasta": -1046,
+      "aprox": true,
+      "lugar": "Anyang (Yin)",
+      "lon": 114.31,
+      "lat": 36.1,
+      "tipo": "religioso",
+      "resumen": "Las inscripciones no traen listas de reyes, pero registran sacrificios a los reyes anteriores según un calendario estándar que los especialistas reconstruyeron; de allí sale una lista de reyes que coincide en lo sustancial con el Shiji, sobre todo en los últimos. Wang Guowei demostró que la sucesión de Shang coincidía con la lista de Sima Qian.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "huesos-oraculares-de-shang",
+        "keightley-ancestral-landscape",
+        "keightley-shang-first-historical-dynasty"
+      ],
+      "wikipedia": {
+        "en": "Shang ancestral deification"
+      }
+    },
+    {
+      "id": "sacrificios-humanos-y-carros-de-yinxu",
+      "titulo": "Sacrificios humanos y tumbas de carros en Yinxu",
+      "anio": -1250,
+      "anio_hasta": -1046,
+      "aprox": true,
+      "lugar": "Anyang (Yin)",
+      "lon": 114.31,
+      "lat": 36.1,
+      "tipo": "religioso",
+      "resumen": "A fines del primer período de Yinxu aparecen grandes edificios, inscripciones oraculares, sacrificios humanos a gran escala y tumbas de carros. Una fosa excavada en 2023, de Di Yi y Di Xin, tenía un 67 % menos de huesos humanos que las anteriores, más vacas y ovejas, y los humanos eran prisioneros de guerra.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "mizoguchi-uchida-xibeigang-2018",
+        "bagley-shang-archaeology",
+        "lu-liancheng-1993-carros",
+        "huesos-oraculares-de-shang"
+      ],
+      "wikipedia": {
+        "es": "Yin Xu",
+        "en": "Yinxu"
+      }
+    },
+    {
+      "id": "campanas-militares-de-wu-ding",
+      "titulo": "Campañas de Wu Ding contra los fang",
+      "anio": -1250,
+      "anio_hasta": -1192,
+      "aprox": true,
+      "lugar": "Anyang (Yin)",
+      "lon": 114.31,
+      "lat": 36.1,
+      "tipo": "batalla",
+      "resumen": "Las inscripciones de Wu Ding mencionan relaciones inestables con pueblos y jefaturas llamados fang, entre ellos los Guifang al noroeste de Yin; los Anales de bambú, muy posteriores, dicen que en su año 32 envió tropas contra ellos y que combatieron tres años.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "huesos-oraculares-de-shang",
+        "anales-de-bambu",
+        "keightley-shang-first-historical-dynasty"
+      ],
+      "wikipedia": {
+        "es": "Wu Ding",
+        "en": "Wu Ding"
+      }
+    },
+    {
+      "id": "cronologia-xia-shang-zhou",
+      "titulo": "Proyecto cronológico Xia-Shang-Zhou",
+      "anio": 1996,
+      "anio_hasta": 2000,
+      "aprox": false,
+      "lugar": "Pekín",
+      "lon": 116.408,
+      "lat": 39.904,
+      "tipo": "cientifico",
+      "resumen": "Encargado por China en 1996, resultó en fechas de Xia desde c. 2070, Shang desde c. 1600 y Zhou desde c. 1046 a. C. Nivison, entre otros, criticó sus métodos en la reunión de 2002 de la Association for Asian Studies; Yun Kuen Lee, en un artículo de 2002, concluyó que la política no influyó en el trabajo de detalle. Se le objetó que el vínculo entre los estratos y la conquista es incierto, que usó intervalos de confianza del 68 % en vez del 95 % y que los textos astronómicos son muy oscuros. Sus fechas son hoy las de los libros de texto chinos.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "proyecto-cronologico-xia-shang-zhou",
+        "lee-2002-cronologia",
+        "pankenier-1981-fechas-astronomicas"
+      ],
+      "wikipedia": {
+        "en": "Xia–Shang–Zhou Chronology Project"
+      }
+    },
+    {
+      "id": "batalla-de-muye",
+      "titulo": "Batalla de Muye",
+      "anio": -1046,
+      "anio_hasta": null,
+      "aprox": true,
+      "lugar": "Muye",
+      "lon": 113.896,
+      "lat": 35.316,
+      "tipo": "batalla",
+      "resumen": "El ejército de Di Xin fue derrotado por el rebelde Zhou del rey Wu, que tomó la capital Yin y puso fin a Shang. El día está claro; el año, no: se propusieron al menos 44 fechas entre 1130 y 1018 a. C., con 1122 (Liu Xin) y 1027 (Anales de bambú) como las más difundidas. El proyecto Xia-Shang-Zhou dio 1046; Nivison y otros critican que las inscripciones astronómicas admiten varias lecturas. Se desconoce el sitio exacto: el punto es estimado, en el distrito de Muye (Xinxiang), que conserva el nombre.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "li-gui",
+        "shiji",
+        "proyecto-cronologico-xia-shang-zhou",
+        "pankenier-1981-fechas-astronomicas",
+        "shaughnessy-sources-western-zhou"
+      ],
+      "wikipedia": {
+        "es": "Batalla de Muye",
+        "en": "Battle of Muye"
+      }
+    },
+    {
+      "id": "campana-de-di-xin-contra-los-renfang",
+      "titulo": "Campaña de Di Xin contra los Renfang",
+      "anio": -1075,
+      "anio_hasta": -1046,
+      "aprox": true,
+      "lugar": "Río Huai",
+      "lon": 115.404,
+      "lat": 32.41,
+      "tipo": "batalla",
+      "resumen": "Las inscripciones del período V registran una campaña real contra los Renfang, en el valle del río Huai, que pudo durar al menos siete meses; es la única gran expedición del rey en las inscripciones tardías. Los años son los del reinado según el proyecto Xia-Shang-Zhou: la campaña no se fecha con más precisión.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "huesos-oraculares-de-shang"
+      ],
+      "wikipedia": {
+        "en": "Late Shang"
+      }
+    },
+    {
+      "id": "fosas-de-ofrendas-de-sanxingdui",
+      "titulo": "Fosas de ofrendas de Sanxingdui",
+      "anio": -1200,
+      "anio_hasta": -1000,
+      "aprox": true,
+      "lugar": "Sanxingdui",
+      "lon": 104.2,
+      "lat": 30.994,
+      "tipo": "religioso",
+      "resumen": "Fosas de Sichuan con miles de objetos de bronce, jade, oro y marfil, rotos y quemados antes de enterrarlos, de estilo desconocido en el arte chino, como las máscaras de ojos saltones. El radiocarbono las sitúa en los siglos XII-XI a. C.; se descubrieron en 1986, y entre 2020 y 2022 aparecieron seis fosas más. Muchos arqueólogos chinos la vinculan con el reino de Shu.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "bagley-sanxingdui-1988",
+        "liu-chen-archaeology-of-china",
+        "bagley-shang-archaeology"
+      ],
+      "wikipedia": {
+        "es": "Sanxingdui",
+        "en": "Sanxingdui"
+      }
+    },
+    {
+      "id": "jinsha-sucesor-de-sanxingdui",
+      "titulo": "Jinsha, sucesor de Sanxingdui",
+      "anio": -1200,
+      "anio_hasta": -500,
+      "aprox": true,
+      "lugar": "Jinsha",
+      "lon": 104.011,
+      "lat": 30.683,
+      "tipo": "cultural",
+      "resumen": "Sitio de Chengdu hallado en 2001, con el pájaro solar de oro, una máscara de oro y figuras de piedra arrodilladas. Se piensa que fue la capital del reino de Shu tras el declive de Sanxingdui.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "liu-chen-archaeology-of-china"
+      ],
+      "wikipedia": {
+        "es": "Jinsha (yacimiento arqueológico)",
+        "en": "Jinsha site"
+      }
+    },
+    {
+      "id": "cultura-de-wucheng",
+      "titulo": "Cultura de Wucheng",
+      "anio": -1600,
+      "anio_hasta": -1046,
+      "aprox": true,
+      "lugar": "Wucheng (Jiangxi)",
+      "lon": 116.01,
+      "lat": 29.18,
+      "tipo": "cultural",
+      "resumen": "Cultura de la Edad del Bronce de Jiangxi, desarrollada tras el contacto con Erligang, con producción regional de protoporcelana, campanas de bronce sin badajo y cerámica geométrica. Sus niveles más antiguos, hacia 1600, tienen cerámica con series de signos, demasiado pocos para descifrarlos. Fue contemporánea de Sanxingdui y de Yinxu.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "liu-chen-archaeology-of-china",
+        "bagley-shang-archaeology"
+      ],
+      "wikipedia": {
+        "en": "Wucheng culture"
+      }
+    },
+    {
+      "id": "ofrenda-de-dayangzhou",
+      "titulo": "Ofrenda de Dayangzhou",
+      "anio": -1200,
+      "anio_hasta": null,
+      "aprox": true,
+      "lugar": "Dayangzhou",
+      "lon": 115.451,
+      "lat": 27.919,
+      "tipo": "cultural",
+      "resumen": "Estructura rectangular bajo un túmulo, tal vez una tumba, con 54 vasijas de bronce y más de 480 objetos de bronce, además de más de 1000 de jade. Los fundidores copiaron las técnicas de Erligang y las localizaron en un estilo propio; es la segunda ofrenda más rica conocida después de Fu Hao.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "liu-chen-archaeology-of-china",
+        "bagley-shang-archaeology"
+      ],
+      "wikipedia": {
+        "en": "Dayangzhou site"
+      }
+    },
+    {
+      "id": "periodo-jeulmun-tardio",
+      "titulo": "Período Jeulmun, fases media y tardía",
+      "anio": -3500,
+      "anio_hasta": -1500,
+      "aprox": true,
+      "lugar": "Daepyeong",
+      "lon": 127.963,
+      "lat": 35.224,
+      "tipo": "cultural",
+      "resumen": "Fases media y tardía del período de la cerámica con decoración de peine de Corea, de c. 3500 a 1500 a. C., con caza, recolección y cultivo a pequeña escala. A veces se lo llama «Neolítico coreano».",
+      "regiones": [
+        "corea"
+      ],
+      "fuentes": [
+        "nelson-archaeology-of-korea",
+        "kim-conte-oh-2025-chulmun-mumun"
+      ],
+      "wikipedia": {
+        "es": "Periodo de la cerámica Chulmun",
+        "en": "Jeulmun pottery period"
+      }
+    },
+    {
+      "id": "periodo-mumun-temprano",
+      "titulo": "Período Mumun temprano",
+      "anio": -1500,
+      "anio_hasta": -850,
+      "aprox": true,
+      "lugar": "Daepyeong",
+      "lon": 127.963,
+      "lat": 35.224,
+      "tipo": "cultural",
+      "resumen": "Desde c. 1500 a. C., cultivo itinerante, pesca y caza, con viviendas semisubterráneas, y aparece el arroz junto al mijo. La producción de bronce local no está probada hasta mucho después y los primeros objetos son raros, por lo que llamarlo «Edad del Bronce coreana» puede inducir a error. Los dólmenes de Gochang, Hwasun y Ganghwa, patrimonio mundial, son del siglo VII a. C. y posteriores.",
+      "regiones": [
+        "corea"
+      ],
+      "fuentes": [
+        "nelson-archaeology-of-korea",
+        "bale-ko-2006-mumun",
+        "kim-conte-oh-2025-chulmun-mumun"
+      ],
+      "wikipedia": {
+        "es": "Periodo de la cerámica Mumun",
+        "en": "Mumun pottery period"
+      }
+    },
+    {
+      "id": "jomon-medio",
+      "titulo": "Jōmon medio",
+      "anio": -3520,
+      "anio_hasta": -2470,
+      "aprox": true,
+      "lugar": "Sannai-Maruyama",
+      "lon": 140.696,
+      "lat": 40.812,
+      "tipo": "cultural",
+      "resumen": "Cuarta fase de las seis en que se divide el período Jōmon, de 3520 a 2470 a. C., con la mayor población del período en Sannai-Maruyama y, hacia 2500 a. C., la Venus de Jōmon.",
+      "regiones": [
+        "japon"
+      ],
+      "fuentes": [
+        "imamura-prehistoric-japan",
+        "habu-ancient-jomon",
+        "kobayashi-jomon-reflections"
+      ],
+      "wikipedia": {
+        "es": "Período Jōmon",
+        "en": "Jōmon period"
+      }
+    },
+    {
+      "id": "jomon-tardio",
+      "titulo": "Jōmon tardío",
+      "anio": -2470,
+      "anio_hasta": -1250,
+      "aprox": true,
+      "lugar": "Honshū",
+      "lon": 138.0,
+      "lat": 36.0,
+      "tipo": "cultural",
+      "resumen": "Quinta fase, de 2470 a 1250 a. C. Después de 1500 a. C. el clima se enfrió y la población parece haber disminuido mucho: hay pocos sitios posteriores a esa fecha. El castaño japonés se vuelve esencial como alimento y madera de construcción.",
+      "regiones": [
+        "japon"
+      ],
+      "fuentes": [
+        "imamura-prehistoric-japan",
+        "habu-ancient-jomon",
+        "kobayashi-jomon-reflections"
+      ],
+      "wikipedia": {
+        "es": "Período Jōmon",
+        "en": "Jōmon period"
+      }
+    },
+    {
+      "id": "jomon-final",
+      "titulo": "Jōmon final",
+      "anio": -1250,
+      "anio_hasta": -300,
+      "aprox": true,
+      "lugar": "Honshū",
+      "lon": 138.0,
+      "lat": 36.0,
+      "tipo": "cultural",
+      "resumen": "Última fase, de 1250 a 500 a. C. en la periodización convencional, aunque datas recientes la llevan a 300 a. C. La cerámica de estilo Yayoi aparece en un sitio Jōmon del norte de Kyūshū desde 800 a. C.",
+      "regiones": [
+        "japon"
+      ],
+      "fuentes": [
+        "imamura-prehistoric-japan",
+        "habu-ancient-jomon",
+        "kobayashi-jomon-reflections"
+      ],
+      "wikipedia": {
+        "es": "Período Jōmon",
+        "en": "Jōmon period"
+      }
+    },
+    {
+      "id": "asentamiento-de-sannai-maruyama",
+      "titulo": "Asentamiento de Sannai-Maruyama",
+      "anio": -3900,
+      "anio_hasta": -2200,
+      "aprox": true,
+      "lugar": "Sannai-Maruyama",
+      "lon": 140.696,
+      "lat": 40.812,
+      "tipo": "fundacion",
+      "resumen": "De campamento estacional pasó a aldea sedentaria hacia 2900 a. C., con almacenes elevados y casas largas de hasta 32 m. Un edificio de seis pilares de castaño se levantó hacia 2600 a. C. El asentamiento terminó hacia 2200 a. C., posiblemente por el enfriamiento del evento de 4,2 mil años.",
+      "regiones": [
+        "japon"
+      ],
+      "fuentes": [
+        "habu-ancient-jomon",
+        "imamura-prehistoric-japan"
+      ],
+      "wikipedia": {
+        "es": "Sannai-Maruyama",
+        "en": "Sannai-Maruyama Site"
+      }
+    },
+    {
+      "id": "dogu-jomon",
+      "titulo": "Figuras dogū",
+      "anio": -2500,
+      "anio_hasta": -400,
+      "aprox": true,
+      "lugar": "Honshū",
+      "lon": 138.0,
+      "lat": 36.0,
+      "tipo": "cultural",
+      "resumen": "Figuras humanoides y animales de arcilla de la parte tardía del Jōmon; hay unas 15 000 a 18 000, sobre todo en el este de Japón. Su finalidad se desconoce y las hay de estilos distintos según la zona y la época.",
+      "regiones": [
+        "japon"
+      ],
+      "fuentes": [
+        "kobayashi-jomon-reflections",
+        "habu-ancient-jomon",
+        "imamura-prehistoric-japan"
+      ],
+      "wikipedia": {
+        "es": "Dogū",
+        "en": "Dogū"
+      }
+    },
+    {
+      "id": "venus-de-jomon",
+      "titulo": "Venus de Jōmon",
+      "anio": -2500,
+      "anio_hasta": null,
+      "aprox": true,
+      "lugar": "Chino (Nagano)",
+      "lon": 138.159,
+      "lat": 35.996,
+      "tipo": "cultural",
+      "resumen": "Figura dogū femenina del Jōmon medio hallada en 1986 en Chino (Nagano), entre las tumbas de una aldea de 149 viviendas que parece haber sido un centro de comercio de obsidiana. Fue la primera pieza Jōmon declarada tesoro nacional, en 1995.",
+      "regiones": [
+        "japon"
+      ],
+      "fuentes": [
+        "kobayashi-jomon-reflections",
+        "habu-ancient-jomon"
+      ],
+      "wikipedia": {
+        "es": "Venus de Jōmon",
+        "en": "Jōmon Venus"
+      }
+    },
+    {
+      "id": "dogu-hueco-de-hakodate",
+      "titulo": "Dogū hueco de Hakodate",
+      "anio": -1500,
+      "anio_hasta": -1300,
+      "aprox": true,
+      "lugar": "Hakodate",
+      "lon": 140.729,
+      "lat": 41.769,
+      "tipo": "cultural",
+      "resumen": "Figura dogū del Jōmon tardío hallada en 1975 en Hokkaidō, hueca y hecha con placas de arcilla y tubos para las piernas. Es tesoro nacional, el único de Hokkaidō.",
+      "regiones": [
+        "japon"
+      ],
+      "fuentes": [
+        "kobayashi-jomon-reflections",
+        "habu-ancient-jomon"
+      ],
+      "wikipedia": {
+        "es": "Dogū hueco",
+        "en": "Hollow Dogū"
+      }
+    },
+    {
+      "id": "diosa-enmascarada-de-nakappara",
+      "titulo": "Diosa enmascarada de Nakappara",
+      "anio": -2000,
+      "anio_hasta": -1000,
+      "aprox": true,
+      "lugar": "Chino (Nagano)",
+      "lon": 138.159,
+      "lat": 35.996,
+      "tipo": "cultural",
+      "resumen": "Dogū de gran tamaño del Jōmon tardío hallado en el sitio de Nakappara, en Chino (Nagano), que fue ocupado del Jōmon medio al tardío temprano. Se declaró bien de interés cultural en 2006 y tesoro nacional en 2014.",
+      "regiones": [
+        "japon"
+      ],
+      "fuentes": [
+        "kobayashi-jomon-reflections",
+        "habu-ancient-jomon"
+      ],
+      "wikipedia": {
+        "en": "Masked Goddess"
+      }
+    },
+    {
+      "id": "piedras-de-ciervo-y-khirigsuur",
+      "titulo": "Piedras de ciervo y khirigsuur",
+      "anio": -1400,
+      "anio_hasta": -700,
+      "aprox": true,
+      "lugar": "Mongolia",
+      "lon": 105.0,
+      "lat": 46.0,
+      "tipo": "cultural",
+      "resumen": "Megalitos grabados con ciervos voladores, la mayoría en Mongolia, asociados con los túmulos khirigsuur, que son anteriores y fueron reutilizados por sus constructores. Las piedras datan de c. 1400 a 700 a. C. Los análisis de ADN de tumbas del norte de Mongolia muestran sobre todo ascendencia de poblaciones del Baikal de la Edad del Bronce temprana, con una pequeña parte de tipo Sintashta.",
+      "regiones": [
+        "mongolia",
+        "siberia"
+      ],
+      "fuentes": [
+        "fitzhugh-bayarsaikhan-2011-ciervos",
+        "jeong-2020-estepa-oriental"
+      ],
+      "wikipedia": {
+        "es": "Piedras de ciervo",
+        "en": "Deer stones culture"
+      }
+    },
+    {
+      "id": "cultura-de-ulaanzuukh",
+      "titulo": "Cultura de Ulaanzuukh",
+      "anio": -1450,
+      "anio_hasta": -1000,
+      "aprox": true,
+      "lugar": "Mongolia",
+      "lon": 105.0,
+      "lat": 46.0,
+      "tipo": "cultural",
+      "resumen": "Cultura del Bronce tardío del este de Mongolia, que probablemente precedió y originó la cultura de las tumbas de losa. El ADN de sus entierros muestra un perfil casi enteramente del noreste de Asia, a diferencia de las piedras de ciervo del norte.",
+      "regiones": [
+        "mongolia"
+      ],
+      "fuentes": [
+        "jeong-2020-estepa-oriental",
+        "wang-2021-asia-oriental"
+      ],
+      "wikipedia": {
+        "en": "Ulaanzuukh culture"
+      }
+    },
+    {
+      "id": "centros-rivales-de-longshan-en-shandong",
+      "titulo": "Liangchengzhen y Yaowangcheng, centros de Longshan en Shandong",
+      "anio": -2600,
+      "anio_hasta": -2000,
+      "aprox": true,
+      "lugar": "Liangchengzhen",
+      "lon": 119.561,
+      "lat": 35.583,
+      "tipo": "cultural",
+      "resumen": "Liangchengzhen (273 ha) y Yaowangcheng (368 ha), a unos 35 km de distancia en la zona de Rizhao, son los mayores sitios de Longshan de Shandong. Cada uno estaba rodeado por una jerarquía de asentamientos integrados, con pocos asentamientos entre ambos, lo que sugiere que eran centros de unidades políticas rivales; se producían cerámica, herramientas de piedra y textiles, y hay indicios de fermentados y de objetos de prestigio de jade y metal.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "liu-chinese-neolithic",
+        "underhill-companion-chinese-archaeology",
+        "liu-chen-archaeology-of-china"
+      ],
+      "wikipedia": {
+        "es": "Cultura de Longshan",
+        "en": "Longshan culture"
+      }
+    },
+    {
+      "id": "xinzhai-eslabon-entre-longshan-y-erlitou",
+      "titulo": "Xinzhai, eslabón entre Longshan y Erlitou",
+      "anio": -1870,
+      "anio_hasta": -1720,
+      "aprox": true,
+      "lugar": "Xinzhai",
+      "lon": 113.556,
+      "lat": 34.442,
+      "tipo": "cultural",
+      "resumen": "El sitio de Xinzhai, en Henan, ocupado entre c. 1870 y 1720 a. C., muestra rasgos de las culturas de Longshan y de Erlitou, y por eso se lo toma como vínculo entre ambas; un centro amurallado de 70 ha en Xinzhai conduce, según Liu y Chen, tipológicamente al Erlitou temprano. Una tradición lo asocia con el rey Qi de Xia, sin pruebas contemporáneas.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "liu-chen-archaeology-of-china"
+      ],
+      "wikipedia": {
+        "en": "Xinzhai"
+      }
+    },
+    {
+      "id": "ciudad-shang-de-daxinzhuang",
+      "titulo": "Ciudad Shang de Daxinzhuang",
+      "anio": -1300,
+      "anio_hasta": -1046,
+      "aprox": true,
+      "lugar": "Daxinzhuang",
+      "lon": 117.106,
+      "lat": 36.711,
+      "tipo": "cultural",
+      "resumen": "Desde el siglo XIII a. C., en el Erligang tardío, Daxinzhuang se volvió un centro urbano de la expansión de Shang desde Henan hacia Shandong, sobre las rutas hacia la bahía de Bohai. En Shang tardío fue uno de los mayores asentamientos fuera de la Llanura Central; su cerámica muestra la influencia de la cultura local de Yueshi y se hallaron huesos oraculares con una variante regional de la escritura.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "thorp-china-early-bronze-age",
+        "underhill-companion-chinese-archaeology",
+        "liu-chen-archaeology-of-china"
+      ],
+      "wikipedia": {
+        "en": "Daxinzhuang"
+      }
+    },
+    {
+      "id": "aldea-shang-de-guandimiao",
+      "titulo": "Aldea Shang de Guandimiao",
+      "anio": -1250,
+      "anio_hasta": -1100,
+      "aprox": true,
+      "lugar": "Guandimiao",
+      "lon": 113.47,
+      "lat": 34.786,
+      "tipo": "cultural",
+      "resumen": "Pequeña aldea de Shang tardío, de unos 100 habitantes como máximo hacia el siglo XII a. C., con más de 200 tumbas, 23 hornos de cerámica, huesos oraculares de hechura local y grandes fosas de sacrificio, sobre todo de vacas. Aporta datos sobre la economía y los rituales rurales de Shang, menos conocidos que los de las capitales.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "li-campbell-hou-guandimiao-2018",
+        "campbell-archaeology-chinese-bronze-age"
+      ],
+      "wikipedia": {
+        "en": "Guandimiao"
+      }
+    },
+    {
+      "id": "caballo-y-carro-en-shang",
+      "titulo": "Aparición del caballo y del carro en Shang",
+      "anio": -1250,
+      "anio_hasta": -1200,
+      "aprox": true,
+      "lugar": "Anyang (Yin)",
+      "lon": 114.31,
+      "lat": 36.1,
+      "tipo": "cultural",
+      "resumen": "En Yinxu aparecen en tiempos de Wu Ding, junto con la escritura, las grandes tumbas y los sacrificios humanos a gran escala, los carros tirados por caballos; su forma es parecida a la de los de la estepa euroasiática, con toda la tecnología asociada, y se piensa que fueron una importación del noroeste. Los talleres de bronce de la capital hacían piezas de carro y hay enterramientos de carros.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "lu-liancheng-1993-carros",
+        "bagley-shang-archaeology",
+        "keightley-shang-first-historical-dynasty"
+      ],
+      "wikipedia": {
+        "en": "Late Shang"
+      }
+    },
+    {
+      "id": "eclipses-del-grupo-bin",
+      "titulo": "Eclipses lunares de los huesos oraculares del grupo Bin",
+      "anio": -1201,
+      "anio_hasta": -1180,
+      "aprox": true,
+      "lugar": "Anyang (Yin)",
+      "lon": 114.31,
+      "lat": 36.1,
+      "tipo": "cientifico",
+      "resumen": "Los huesos del grupo de adivinos Bin, activo a fines del reinado de Wu Ding y comienzos del de Zu Geng, mencionan cinco eclipses lunares. La mayoría de los especialistas los identifica con eclipses calculados entre 1201 y 1180 a. C., y uno de ellos con el de la tarde del 27 de diciembre de 1192 a. C., lo que da un final aproximado para el reinado de Wu Ding. Keightley, con reinados medios de unos 20 años, propone un comienzo hacia 1200 a. C. o antes, y el proyecto Xia-Shang-Zhou, 1250 a. C. a partir de los 59 años de reinado del Libro de los documentos.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "huesos-oraculares-de-shang",
+        "pankenier-1981-fechas-astronomicas",
+        "keightley-shang-first-historical-dynasty"
+      ],
+      "wikipedia": {
+        "en": "Late Shang"
+      }
+    },
+    {
+      "id": "campanas-de-fu-hao",
+      "titulo": "Campañas de Fu Hao",
+      "anio": -1250,
+      "anio_hasta": -1200,
+      "aprox": true,
+      "lugar": "Anyang (Yin)",
+      "lon": 114.31,
+      "lat": 36.1,
+      "tipo": "batalla",
+      "resumen": "Las inscripciones oraculares presentan a Fu Hao, consorte de Wu Ding, como jefa de campañas contra grupos al oeste del territorio Shang: se la cuenta como vencedora de los Tufang en una batalla decisiva y luego de los Yi, los Qiang y los Ba, con fuerzas de hasta 13 000 hombres. Las armas de su tumba, entre ellas grandes hachas de batalla, se citan como confirmación de su rango militar.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "huesos-oraculares-de-shang",
+        "bagley-shang-archaeology"
+      ],
+      "wikipedia": {
+        "es": "Fu Hao",
+        "en": "Fu Hao"
+      }
+    },
+    {
+      "id": "domesticacion-del-mijo",
+      "titulo": "Domesticación del mijo en el norte de China",
+      "anio": -8000,
+      "anio_hasta": -5000,
+      "aprox": true,
+      "lugar": "Cishan (Hebei)",
+      "lon": 114.2,
+      "lat": 36.7,
+      "tipo": "cientifico",
+      "resumen": "Los restos más antiguos de mijo común (Panicum miliaceum) del norte de China, de hace unos 10 000 años, vienen de Cishan (Hebei), donde también se cultiva el mijo cola de zorra desde hace unos 8700 años. Algunos arqueólogos cuestionan las fechas más tempranas por problemas de muestreo. El mijo fue la base agrícola de las culturas neolíticas del Huang He.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "lu-2009-mijo",
+        "liu-chinese-neolithic"
+      ],
+      "wikipedia": {
+        "es": "Cultura Cishan",
+        "en": "Cishan culture"
+      }
+    },
+    {
+      "id": "domesticacion-del-arroz-en-el-yangtse",
+      "titulo": "Domesticación del arroz en el Yangtsé",
+      "anio": -7000,
+      "anio_hasta": -3800,
+      "aprox": true,
+      "lugar": "Hangzhou",
+      "lon": 120.168,
+      "lat": 30.25,
+      "tipo": "cientifico",
+      "resumen": "El consenso científico actual sostiene que el arroz (Oryza sativa) se domesticó en la cuenca del Yangtsé hace unos 9000 años, con un centro en el curso bajo del río asociado con las culturas de Kuahuqiao, Hemudu y Liangzhu. Hacia 4000-3800 a. C. el arroz era un cultivo secundario regular entre los agricultores de mijo más meridionales del norte (Yangshao, Dawenkou), sin reemplazar al mijo.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "fuller-2009-arroz",
+        "liu-chinese-neolithic"
+      ],
+      "wikipedia": {
+        "en": "History of rice cultivation"
+      }
+    },
+    {
+      "id": "cultura-de-kamegaoka",
+      "titulo": "Cultura de Kamegaoka",
+      "anio": -1000,
+      "anio_hasta": -300,
+      "aprox": true,
+      "lugar": "Kamegaoka",
+      "lon": 140.34,
+      "lat": 40.885,
+      "tipo": "cultural",
+      "resumen": "Cultura del Jōmon final del norte de Honshū, cuyo sitio tipo es Kamegaoka, en Tsugaru (Aomori), con cerámica pintada de rojo y negro y laca de estilo propio. De allí viene el dogū de ojos de antiparras (shakōki), hallado en 1887. Sus fechas, 1000-300 a. C., son las del sitio y caen casi todas después de la caída de Shang.",
+      "regiones": [
+        "japon"
+      ],
+      "fuentes": [
+        "kobayashi-jomon-reflections",
+        "habu-ancient-jomon"
+      ],
+      "wikipedia": {
+        "en": "Kamegaoka Stone Age Site"
+      }
+    },
+    {
+      "id": "circulos-de-piedra-de-oyu",
+      "titulo": "Círculos de piedra de Ōyu",
+      "anio": -2000,
+      "anio_hasta": -1500,
+      "aprox": true,
+      "lugar": "Círculos de piedra de Ōyu",
+      "lon": 140.804,
+      "lat": 40.272,
+      "tipo": "construccion",
+      "resumen": "En el Jōmon tardío se levantaron en Ōyu, en Akita, dos círculos de piedras de río, de 46 y 42 m de diámetro, cada uno de dos anillos concéntricos; en su interior hay pilares y piedras alargadas dispuestas en radios, que se interpretan como un reloj de sol orientado al ocaso del solsticio de verano. No hay indicios de asentamiento permanente en el sitio.",
+      "regiones": [
+        "japon"
+      ],
+      "fuentes": [
+        "kobayashi-jomon-reflections",
+        "habu-ancient-jomon"
+      ],
+      "wikipedia": {
+        "en": "Ōyu Stone Circles"
+      }
+    },
+    {
+      "id": "ciudades-amuralladas-de-wangchenggang",
+      "titulo": "Ciudades amuralladas de Wangchenggang",
+      "anio": -2600,
+      "anio_hasta": -2000,
+      "aprox": true,
+      "lugar": "Wangchenggang",
+      "lon": 113.146,
+      "lat": 34.415,
+      "tipo": "construccion",
+      "resumen": "En Wangchenggang, en Henan, se excavó en 1977 una pequeña ciudad amurallada de Longshan y en 2002-2005 se descubrió otra mayor. Se las asoció con Yangcheng, primera capital de Xia según los Anales de bambú, pero se objetó que la pequeña era demasiado chica para una capital; Liu y Chen señalan que los cien años de diferencia entre ambas hacen inverosímil atribuir la menor a Gun, antecesor de Yu. Hay indicios de metalurgia, quizá de capas posteriores.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "liu-chinese-neolithic",
+        "underhill-companion-chinese-archaeology",
+        "liu-chen-archaeology-of-china"
+      ],
+      "wikipedia": {
+        "en": "Yangcheng (historical city)"
+      }
+    }
+  ],
+  "lugares": [
+    {
+      "id": "liangzhu-ciudad",
+      "nombre": "Liangzhu (ciudad)",
+      "lon": 119.985,
+      "lat": 30.397,
+      "fundacion": -3300,
+      "abandono": -2300,
+      "aprox": true,
+      "tipo": "sitio-arqueologico",
+      "importancia": 3,
+      "resumen": "Conjunto de sitios neolíticos de Yuhang, en Hangzhou, centro de la cultura de Liangzhu: una ciudad amurallada con complejos palaciegos, zonas ceremoniales y un sistema hidráulico. Shi Xingeng lo excavó por primera vez en 1936, se reconoció como cultura distinta en 1959 y las murallas se confirmaron en 2006; es patrimonio mundial de la Unesco desde 2019.",
+      "regiones": [
+        "china"
+      ],
+      "wikipedia": {
+        "en": "Archaeological ruins of Liangzhu City"
+      }
+    },
+    {
+      "id": "chengziya",
+      "nombre": "Chengziya",
+      "lon": 117.354,
+      "lat": 36.736,
+      "fundacion": -2600,
+      "abandono": null,
+      "aprox": true,
+      "tipo": "sitio-arqueologico",
+      "importancia": 3,
+      "resumen": "Sitio de Shandong, al este de Jinan, donde se reconoció por primera vez la cultura de Longshan en 1928. Su asentamiento, de unos 200 000 m², estaba rodeado por una muralla de tierra apisonada hacia 2600 a. C.; después lo ocuparon otros dos asentamientos amurallados, de la cultura Yueshi y de la época Zhou.",
+      "regiones": [
+        "china"
+      ],
+      "wikipedia": {
+        "es": "Chengziya",
+        "en": "Chengziya"
+      }
+    },
+    {
+      "id": "taosi-sitio",
+      "nombre": "Taosi",
+      "lon": 111.49,
+      "lat": 35.893,
+      "fundacion": -2300,
+      "abandono": -1900,
+      "aprox": true,
+      "tipo": "sitio-arqueologico",
+      "importancia": 3,
+      "resumen": "Sitio de Xiangfen, en el suroeste de Shanxi, de la fase tardía de Longshan en el sur de Shanxi (fase Taosi, c. 2300-1900 a. C.). Tuvo un recinto de tierra apisonada de 280 ha, descubierto en 1999-2001, con un muro interior que separaba la zona de la élite de la de la gente común.",
+      "regiones": [
+        "china"
+      ],
+      "wikipedia": {
+        "es": "Taosi",
+        "en": "Taosi"
+      }
+    },
+    {
+      "id": "shimao-sitio",
+      "nombre": "Shimao",
+      "lon": 110.307,
+      "lat": 38.562,
+      "fundacion": -2000,
+      "abandono": -1700,
+      "aprox": true,
+      "tipo": "sitio-arqueologico",
+      "importancia": 3,
+      "resumen": "Sitio de Shenmu, en Shaanxi, en el borde sur del desierto de Ordos, fechado hacia 2000 a. C.; con 400 ha es el mayor sitio amurallado conocido de su período. Sus murallas son de piedra y no de tierra apisonada, con puertas, torres y bastiones. Se lo ha relacionado con un cambio climático hacia un clima más frío y seco entre c. 2000 y 1700 a. C.",
+      "regiones": [
+        "china"
+      ],
+      "wikipedia": {
+        "es": "Shimao",
+        "en": "Shimao"
+      }
+    },
+    {
+      "id": "erlitou-sitio",
+      "nombre": "Erlitou",
+      "lon": 112.69,
+      "lat": 34.693,
+      "fundacion": -1750,
+      "abandono": -1300,
+      "aprox": true,
+      "tipo": "sitio-arqueologico",
+      "importancia": 3,
+      "resumen": "Sitio de Yanshi, en la cuenca de los ríos Yi y Luo, descubierto en 1959 por Xu Xusheng y sitio tipo de la cultura de Erlitou. La cultura de Erlitou va de c. 1750 a 1500 a. C. según el radiocarbono; el sitio llegó a unas 300 ha, y en el Erligang superior (c. 1450-1300 a. C.) se abandonaron los palacios y quedó como aldea de unas 30 ha. Tuvo un complejo palaciego de tierra apisonada y talleres de bronce, cerámica y turquesa; antes tuvo asentamientos de Yangshao y Longshan (c. 3500-2600 a. C.).",
+      "regiones": [
+        "china"
+      ],
+      "wikipedia": {
+        "en": "Erlitou"
+      }
+    },
+    {
+      "id": "yanshi-shang",
+      "nombre": "Ciudad Shang de Yanshi",
+      "lon": 112.765,
+      "lat": 34.724,
+      "fundacion": -1600,
+      "abandono": -1400,
+      "aprox": true,
+      "tipo": "ciudad",
+      "importancia": 2,
+      "resumen": "Ciudad amurallada de la cultura de Erligang, de unas 200 ha, hallada en 1983 a 6 km al noreste de Erlitou. El proyecto Xia-Shang-Zhou la identifica con la primera capital de Shang, la Bo occidental de la tradición, y la fecha hacia 1600 a. C.",
+      "regiones": [
+        "china"
+      ]
+    },
+    {
+      "id": "zhengzhou-shang",
+      "nombre": "Ciudad Shang de Zhengzhou",
+      "lon": 113.683,
+      "lat": 34.745,
+      "fundacion": -1630,
+      "abandono": -1400,
+      "aprox": true,
+      "tipo": "ciudad",
+      "importancia": 3,
+      "resumen": "Sitio sede de la cultura de Erligang, en Zhengzhou, con cuatro fases entre 1630 y 1400 a. C. Su muralla interior medía unos 6960 m de perímetro, y se descubrió en 1950. Se la considera probable capital de Shang, sin que se sepa cuál de las capitales de la tradición.",
+      "regiones": [
+        "china"
+      ],
+      "wikipedia": {
+        "es": "Ciudad Zhengzhou Shang",
+        "en": "Zhengzhou Shang City"
+      }
+    },
+    {
+      "id": "panlongcheng-sitio",
+      "nombre": "Panlongcheng",
+      "lon": 114.266,
+      "lat": 30.694,
+      "fundacion": -1500,
+      "abandono": -1300,
+      "aprox": true,
+      "tipo": "ciudad",
+      "importancia": 2,
+      "resumen": "Sitio de Huangpi, en Wuhan, al norte del Yangtsé, el mayor sitio de Erligang excavado fuera de la llanura central y su límite meridional. Creció rápidamente en el Erligang temprano hasta 1 km², con una ciudad central amurallada de 7,5 ha y dos palacios, y se interpreta como puesto para controlar recursos como las minas de cobre.",
+      "regiones": [
+        "china"
+      ],
+      "wikipedia": {
+        "es": "Panlongcheng",
+        "en": "Panlongcheng"
+      }
+    },
+    {
+      "id": "xiaoshuangqiao-sitio",
+      "nombre": "Xiaoshuangqiao",
+      "lon": 113.575,
+      "lat": 34.854,
+      "fundacion": -1400,
+      "abandono": -1300,
+      "aprox": true,
+      "tipo": "ciudad",
+      "importancia": 1,
+      "resumen": "Sitio de una ciudad de la Edad del Bronce a 20 km al noroeste de Zhengzhou, con cimientos de palacios de tierra apisonada y fosas de sacrificio con restos humanos y de ganado. Cronológicamente cae entre la ciudad Shang de Zhengzhou y Huanbei, y algunos especialistas lo identifican con Ao, capital de Shang según Sima Qian.",
+      "regiones": [
+        "china"
+      ],
+      "wikipedia": {
+        "en": "Xiaoshuangqiao"
+      }
+    },
+    {
+      "id": "huanbei-sitio",
+      "nombre": "Huanbei",
+      "lon": 114.34,
+      "lat": 36.13,
+      "fundacion": -1300,
+      "abandono": -1250,
+      "aprox": true,
+      "tipo": "ciudad",
+      "importancia": 2,
+      "resumen": "Ciudad amurallada de unas 470 ha al norte del río Huan, en las afueras de Anyang, hallada en 1999, con un complejo palacio-templo de 41 ha. Parece haberse quemado tras unos 50 años de ocupación, poco antes de construirse Yinxu al otro lado del río, y se la asigna al Shang medio.",
+      "regiones": [
+        "china"
+      ],
+      "wikipedia": {
+        "en": "Huanbei"
+      }
+    },
+    {
+      "id": "sanxingdui-sitio",
+      "nombre": "Sanxingdui",
+      "lon": 104.2,
+      "lat": 30.994,
+      "fundacion": -2700,
+      "abandono": -1000,
+      "aprox": true,
+      "tipo": "sitio-arqueologico",
+      "importancia": 3,
+      "resumen": "Sitio de Guanghan, en Sichuan, sitio tipo de una cultura del Bronce cuyos objetos se fechan por radiocarbono en los siglos XII-XI a. C. Con ocupación desde la cultura de Baodun y una ciudad amurallada fundada hacia 1600 a. C., tuvo además, desde 1986, fosas de ofrendas con miles de objetos de bronce, jade, oro y marfil rotos y enterrados; en 2020-2022 se hallaron seis fosas más.",
+      "regiones": [
+        "china"
+      ],
+      "wikipedia": {
+        "es": "Sanxingdui",
+        "en": "Sanxingdui"
+      }
+    },
+    {
+      "id": "jinsha-sitio",
+      "nombre": "Jinsha",
+      "lon": 104.011,
+      "lat": 30.683,
+      "fundacion": -1200,
+      "abandono": -500,
+      "aprox": true,
+      "tipo": "sitio-arqueologico",
+      "importancia": 2,
+      "resumen": "Sitio de Chengdu, hallado el 8 de febrero de 2001 al construirse un barrio, con objetos de bronce, jade, piedra y marfil, entre ellos el pájaro solar de oro. Se piensa que fue capital del reino de Shu tras el declive de Sanxingdui, durante Shang o Zhou occidental.",
+      "regiones": [
+        "china"
+      ],
+      "wikipedia": {
+        "es": "Jinsha (yacimiento arqueológico)",
+        "en": "Jinsha site"
+      }
+    },
+    {
+      "id": "dayangzhou-sitio",
+      "nombre": "Dayangzhou",
+      "lon": 115.451,
+      "lat": 27.919,
+      "fundacion": -1200,
+      "abandono": null,
+      "aprox": true,
+      "tipo": "sitio-arqueologico",
+      "importancia": 2,
+      "resumen": "Sitio del río Gan, en Xin'gan (Jiangxi), excavado en 1989 y fechado hacia 1200 a. C., con una estructura rectangular bajo un túmulo y más de 480 objetos de bronce y más de 1000 de jade. Se lo asocia con la cultura de Wucheng y es la segunda ofrenda más rica conocida después de la tumba de Fu Hao.",
+      "regiones": [
+        "china"
+      ],
+      "wikipedia": {
+        "en": "Dayangzhou site"
+      }
+    },
+    {
+      "id": "wucheng-sitio",
+      "nombre": "Wucheng (Jiangxi)",
+      "lon": 116.01,
+      "lat": 29.18,
+      "fundacion": -1600,
+      "abandono": null,
+      "aprox": true,
+      "tipo": "sitio-arqueologico",
+      "importancia": 2,
+      "resumen": "Sitio de unos 4 km² sobre el río Gan, excavado desde 1973 y epónimo de la cultura de Wucheng, centro regional de producción de protoporcelana. Sus niveles más antiguos, hacia 1600 a. C., dieron cerámica con series de signos grabados, demasiado pocas para descifrarse.",
+      "regiones": [
+        "china"
+      ],
+      "wikipedia": {
+        "en": "Wucheng culture"
+      }
+    },
+    {
+      "id": "zhukaigou-sitio",
+      "nombre": "Zhukaigou",
+      "lon": 110.317,
+      "lat": 39.608,
+      "fundacion": -2000,
+      "abandono": -1500,
+      "aprox": true,
+      "tipo": "sitio-arqueologico",
+      "importancia": 2,
+      "resumen": "Sitio de Ejin Horo, en la meseta de Ordos (Mongolia Interior), excavado entre 1977 y 1984, con unas 327 tumbas. Sus bronces tardíos, hacia 1500 a. C., mezclan armas de la «zona norte» con hachas-daga ge de tipo Shang.",
+      "regiones": [
+        "china"
+      ],
+      "wikipedia": {
+        "en": "Zhukaigou culture"
+      }
+    },
+    {
+      "id": "lajia-sitio",
+      "nombre": "Lajia",
+      "lon": 102.804,
+      "lat": 35.865,
+      "fundacion": -2000,
+      "abandono": -1900,
+      "aprox": true,
+      "tipo": "sitio-arqueologico",
+      "importancia": 2,
+      "resumen": "Sitio de la cultura de Qijia en el alto Huang He (Qinghai); en el año 2000 se halló allí una fosa con víctimas de un terremoto y un cuenco con los fideos más antiguos conocidos de China, de la última fase de Qijia.",
+      "regiones": [
+        "tibet"
+      ],
+      "wikipedia": {
+        "en": "Lajia"
+      }
+    },
+    {
+      "id": "niuheliang-sitio",
+      "nombre": "Niuheliang",
+      "lon": 119.528,
+      "lat": 41.334,
+      "fundacion": -3500,
+      "abandono": -3000,
+      "aprox": true,
+      "tipo": "sitio-arqueologico",
+      "importancia": 2,
+      "resumen": "Sitio de Liaoning, hallado en 1983, centro funerario y sacrificial de la cultura de Hongshan tardía (3500-3000 a. C.), con un templo sobre una plataforma de tierra, un altar y un túmulo de piedra en unos 5 km². No se han hallado asentamientos residenciales.",
+      "regiones": [
+        "manchuria"
+      ],
+      "wikipedia": {
+        "es": "Niuheliang",
+        "en": "Niuheliang"
+      }
+    },
+    {
+      "id": "sannai-maruyama",
+      "nombre": "Sannai-Maruyama",
+      "lon": 140.696,
+      "lat": 40.812,
+      "fundacion": -3900,
+      "abandono": -2200,
+      "aprox": true,
+      "tipo": "sitio-arqueologico",
+      "importancia": 3,
+      "resumen": "Sitio de Aomori, en el norte de Japón, el mayor asentamiento Jōmon conocido, con 648 viviendas semisubterráneas, ocupado entre el Jōmon temprano y el Jōmon medio tardío. Se descubrió en 1992 y forma parte del conjunto Jōmon del norte de Japón, patrimonio mundial desde 2021.",
+      "regiones": [
+        "japon"
+      ],
+      "wikipedia": {
+        "es": "Sannai-Maruyama",
+        "en": "Sannai-Maruyama Site"
+      }
+    },
+    {
+      "id": "daepyeong-sitio",
+      "nombre": "Daepyeong",
+      "lon": 127.963,
+      "lat": 35.224,
+      "fundacion": -3500,
+      "abandono": null,
+      "aprox": true,
+      "tipo": "sitio-arqueologico",
+      "importancia": 2,
+      "resumen": "Sitio del valle del río Nam, cerca de Jinju, en Corea del Sur, con ocupaciones desde c. 3500 a. C.; tiene uno de los asentamientos con foso más antiguos de Asia oriental, campos secos y la evidencia más antigua de especialización artesanal (adornos de piedra verde) de la Corea prehistórica.",
+      "regiones": [
+        "corea"
+      ],
+      "wikipedia": {
+        "en": "Daepyeong"
+      }
+    },
+    {
+      "id": "liangchengzhen",
+      "nombre": "Liangchengzhen",
+      "lon": 119.561,
+      "lat": 35.583,
+      "fundacion": -2600,
+      "abandono": -2000,
+      "aprox": true,
+      "tipo": "sitio-arqueologico",
+      "importancia": 2,
+      "resumen": "Sitio de la cultura de Longshan de Shandong, en la zona de Rizhao, cerca de la costa sudeste. Con 273 ha es, junto con Yaowangcheng (368 ha, a unos 35 km al sur), uno de los dos mayores sitios de Longshan de Shandong; cada uno estaba rodeado por una jerarquía de asentamientos integrados, lo que sugiere centros de unidades políticas rivales. Fechas estimadas por la fase (Longshan clásico de Shandong, 2600-2000 a. C.).",
+      "regiones": [
+        "china"
+      ],
+      "wikipedia": {
+        "es": "Cultura de Longshan",
+        "en": "Longshan culture"
+      }
+    },
+    {
+      "id": "wangchenggang",
+      "nombre": "Wangchenggang",
+      "lon": 113.146,
+      "lat": 34.415,
+      "fundacion": -2600,
+      "abandono": null,
+      "aprox": true,
+      "tipo": "sitio-arqueologico",
+      "importancia": 2,
+      "resumen": "Sitio de Dengfeng, en Henan, con una pequeña ciudad amurallada de Longshan que excavó An Jinhuai en 1977 y otra mayor, hallada en 2002-2005. An Jinhuai y Sun Zuoyun identificaron la pequeña con Yangcheng, la primera capital de Xia según los Anales de bambú, identificación objetada porque era demasiado chica; después se asoció con Yangcheng la mayor. Fecha de fundación estimada por la fase de Longshan tardío del Huang He medio (2600-2000 a. C.).",
+      "regiones": [
+        "china"
+      ],
+      "wikipedia": {
+        "en": "Yangcheng (historical city)"
+      }
+    },
+    {
+      "id": "xinzhai-sitio",
+      "nombre": "Xinzhai",
+      "lon": 113.556,
+      "lat": 34.442,
+      "fundacion": -1870,
+      "abandono": -1720,
+      "aprox": true,
+      "tipo": "sitio-arqueologico",
+      "importancia": 2,
+      "resumen": "Sitio del Bronce temprano hallado en 1979 en Henan, a unos 20 km al sudeste de Xinmi, con ocupación de c. 1870 a 1720 a. C. Muestra rasgos de las culturas de Longshan y de Erlitou y se lo toma como eslabón entre ambas; una tradición lo asocia con el rey Qi de Xia, sin pruebas contemporáneas.",
+      "regiones": [
+        "china"
+      ],
+      "wikipedia": {
+        "en": "Xinzhai"
+      }
+    },
+    {
+      "id": "linjia-sitio",
+      "nombre": "Linjia",
+      "lon": 103.267,
+      "lat": 35.658,
+      "fundacion": -2900,
+      "abandono": null,
+      "aprox": true,
+      "tipo": "sitio-arqueologico",
+      "importancia": 2,
+      "resumen": "Sitio de la cultura de Majiayao en Dongxiang (Gansu), de donde viene el cuchillo de bronce que se cita como el objeto de bronce más antiguo hallado en China, fechado hacia 3000 a. C. (2900-2740 a. C. en otra datación). Fecha de fundación estimada por la del cuchillo.",
+      "regiones": [
+        "china"
+      ],
+      "wikipedia": {
+        "en": "History of metallurgy in China"
+      }
+    },
+    {
+      "id": "daxinzhuang-sitio",
+      "nombre": "Daxinzhuang",
+      "lon": 117.106,
+      "lat": 36.711,
+      "fundacion": -3000,
+      "abandono": null,
+      "aprox": true,
+      "tipo": "sitio-arqueologico",
+      "importancia": 2,
+      "resumen": "Sitio de Licheng (Jinan, Shandong), ocupado en el Longshan y en la cultura de Yueshi y convertido en centro urbano en el Erligang tardío, cuando Shang se expandió desde Henan hacia Shandong. En Shang tardío fue uno de los mayores asentamientos fuera de la Llanura Central, aunque Anyang era más de diez veces mayor; se hallaron huesos oraculares con una variante regional de la escritura.",
+      "regiones": [
+        "china"
+      ],
+      "wikipedia": {
+        "en": "Daxinzhuang"
+      }
+    },
+    {
+      "id": "guandimiao-sitio",
+      "nombre": "Guandimiao",
+      "lon": 113.47,
+      "lat": 34.786,
+      "fundacion": -1250,
+      "abandono": -1100,
+      "aprox": true,
+      "tipo": "sitio-arqueologico",
+      "importancia": 1,
+      "resumen": "Aldea de Shang tardío en Xingyang (Henan), a unos 200 km de Yinxu, habitada entre c. 1250 y 1100 a. C. y excavada en 2006-2008. Tuvo más de 200 tumbas casi sin ajuar, 23 hornos de cerámica y fosas de sacrificio de ganado, y da una imagen rara de la economía y los rituales rurales de Shang.",
+      "regiones": [
+        "china"
+      ],
+      "wikipedia": {
+        "en": "Guandimiao"
+      }
+    },
+    {
+      "id": "muye",
+      "nombre": "Muye",
+      "lon": 113.896,
+      "lat": 35.316,
+      "fundacion": -1046,
+      "abandono": null,
+      "aprox": true,
+      "tipo": "sitio-historico",
+      "importancia": 2,
+      "resumen": "Lugar de la batalla en que Zhou derrotó a Shang hacia 1046 a. C. No se sabe dónde estaba: no aparecieron restos del combate y Zhaoge, la otra capital de la tradición, tampoco se halló.",
+      "regiones": [
+        "china"
+      ],
+      "ubicacion": {
+        "precision": "estimada",
+        "radio_km": 30,
+        "nota": "Se lo busca en la zona del distrito actual de Muye, en Xinxiang (Henan), que conserva el nombre, a unos 95 km de Yinxu; en las excavaciones no aparecieron restos del combate, de modo que la identificación del lugar es conjetural.",
+        "candidatos": [
+          {
+            "nombre": "Mengzhuang",
+            "lon": 113.833,
+            "lat": 35.425,
+            "autor": "Sun Yingmin"
+          }
+        ]
+      },
+      "wikipedia": {
+        "es": "Batalla de Muye",
+        "en": "Battle of Muye"
+      }
+    },
+    {
+      "id": "oyu-stone-circles",
+      "nombre": "Círculos de piedra de Ōyu",
+      "lon": 140.804,
+      "lat": 40.272,
+      "fundacion": -2000,
+      "abandono": -1500,
+      "aprox": true,
+      "tipo": "sitio-arqueologico",
+      "importancia": 2,
+      "resumen": "Sitio del Jōmon tardío en Kazuno (Akita) con dos círculos de piedras de río traídas de unos 7 km: el Manza, de 46 m, el mayor de Japón, y el Nonakadō, de 42 m. No hay indicios de asentamiento permanente en el sitio; forma parte del conjunto Jōmon del norte de Japón, patrimonio mundial.",
+      "regiones": [
+        "japon"
+      ],
+      "wikipedia": {
+        "en": "Ōyu Stone Circles"
+      }
+    },
+    {
+      "id": "omori",
+      "nombre": "Concheros de Ōmori",
+      "lon": 139.729,
+      "lat": 35.591,
+      "fundacion": -2000,
+      "abandono": -1000,
+      "aprox": true,
+      "tipo": "sitio-arqueologico",
+      "importancia": 1,
+      "resumen": "Conchero del Jōmon tardío en Tokio; las fechas son las de esa fase, porque el artículo no da números.",
+      "regiones": [
+        "japon"
+      ],
+      "wikipedia": {
+        "en": "Ōmori Shell Mounds"
+      }
+    },
+    {
+      "id": "kasori",
+      "nombre": "Conchero de Kasori",
+      "lon": 140.165,
+      "lat": 35.623,
+      "fundacion": -5000,
+      "abandono": -500,
+      "aprox": true,
+      "tipo": "sitio-arqueologico",
+      "importancia": 2,
+      "resumen": "Conjunto de concheros de Chiba ocupado desde hace unos 7000 años, con los grandes concheros desde el Jōmon medio; el mayor de los más de 2000 concheros conocidos de Japón. Las fechas del artículo son en años atrás y se redondean.",
+      "regiones": [
+        "japon"
+      ],
+      "wikipedia": {
+        "en": "Kasori Shell Mound"
+      }
+    },
+    {
+      "id": "korekawa",
+      "nombre": "Korekawa",
+      "lon": 141.491,
+      "lat": 40.475,
+      "fundacion": -3000,
+      "abandono": -1000,
+      "aprox": true,
+      "tipo": "sitio-arqueologico",
+      "importancia": 1,
+      "resumen": "Sitio del Jōmon medio al final en Hachinohe (Aomori), ocupado entre c. 3000 y 1000 a. C.",
+      "regiones": [
+        "japon"
+      ],
+      "wikipedia": {
+        "en": "Korekawa Site"
+      }
+    },
+    {
+      "id": "goshono",
+      "nombre": "Goshono",
+      "lon": 141.306,
+      "lat": 40.198,
+      "fundacion": -2500,
+      "abandono": -2000,
+      "aprox": true,
+      "tipo": "sitio-arqueologico",
+      "importancia": 2,
+      "resumen": "Sitio del Jōmon medio en Ichinohe (Iwate), con más de 800 viviendas, ocupado entre c. 2500 y 2000 a. C.",
+      "regiones": [
+        "japon"
+      ],
+      "wikipedia": {
+        "en": "Goshono site"
+      }
+    },
+    {
+      "id": "kiusu",
+      "nombre": "Círculos funerarios de Kiusu",
+      "lon": 141.716,
+      "lat": 42.885,
+      "fundacion": -1200,
+      "abandono": -1000,
+      "aprox": true,
+      "tipo": "sitio-arqueologico",
+      "importancia": 2,
+      "resumen": "Catorce terraplenes circulares funerarios del Jōmon tardío, de hace unos 3200 años, en Chitose (Hokkaidō); forman parte del conjunto Jōmon del norte de Japón, patrimonio mundial desde 2021.",
+      "regiones": [
+        "japon"
+      ],
+      "wikipedia": {
+        "en": "Kiusu Earthwork Burial Circles"
+      }
+    },
+    {
+      "id": "komakino",
+      "nombre": "Komakino",
+      "lon": 140.728,
+      "lat": 40.737,
+      "fundacion": -2000,
+      "abandono": -1500,
+      "aprox": true,
+      "tipo": "sitio-arqueologico",
+      "importancia": 2,
+      "resumen": "Sitio del Jōmon tardío en Aomori, con círculos de piedra, más de 100 tumbas y viviendas; forma parte del conjunto Jōmon del norte de Japón, patrimonio mundial.",
+      "regiones": [
+        "japon"
+      ],
+      "wikipedia": {
+        "en": "Komakino Site"
+      }
+    },
+    {
+      "id": "kamegaoka-sitio",
+      "nombre": "Kamegaoka",
+      "lon": 140.34,
+      "lat": 40.885,
+      "fundacion": -1000,
+      "abandono": -300,
+      "aprox": true,
+      "tipo": "sitio-arqueologico",
+      "importancia": 2,
+      "resumen": "Sitio del Jōmon final en Tsugaru (Aomori), con viviendas, un cementerio con túmulos y objetos de cerámica pintada, laca, figurillas de arcilla y cuentas de jade; es el sitio tipo de la cultura de Kamegaoka. De allí viene un dogū de ojos de antiparras (shakōki), hallado en 1887. Fechas del artículo para el Jōmon final (1000-300 a. C.).",
+      "regiones": [
+        "japon"
+      ],
+      "wikipedia": {
+        "en": "Kamegaoka Stone Age Site"
+      }
+    }
+  ]
+}
