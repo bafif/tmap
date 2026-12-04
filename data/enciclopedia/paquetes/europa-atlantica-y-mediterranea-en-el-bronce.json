@@ -317,39 +317,6 @@
       "confianza": "alta"
     },
     {
-      "id": "genomic-history-of-the-iberian-peninsula-olalde-2019",
-      "titulo": "La historia genómica de la península ibérica en los últimos 8000 años",
-      "titulo_original": "The genomic history of the Iberian Peninsula over the past 8000 years",
-      "autor": "Iñigo Olalde, David Reich y otros",
-      "autor_id": null,
-      "tipo": "secundaria",
-      "genero": "ciencia",
-      "escrita": {
-        "anio": 2019,
-        "aprox": false,
-        "lugar": "Cambridge (Massachusetts)",
-        "lon": -71.106,
-        "lat": 42.375
-      },
-      "trata": {
-        "regiones": [
-          "iberia"
-        ],
-        "desde": -6000,
-        "hasta": -1
-      },
-      "idioma_original": "Inglés",
-      "soporte": "Artículo de revista (Science)",
-      "resumen": "Estudio con ADN antiguo de 271 individuos de la península ibérica, de entre c. 6000 a. C. y época histórica. Muestra la llegada de ascendencia de la estepa hacia 2500 a. C., asociada al campaniforme y a la Edad del Bronce, y su impacto en la ascendencia de las poblaciones locales.",
-      "por_que_importa": "Es el estudio de referencia del ADN antiguo de la península ibérica, ligado a los cambios de la Edad del Cobre y el Bronce.",
-      "leer": [],
-      "wikipedia": {
-        "es": "Historia genética de la península ibérica",
-        "en": "Genetic history of the Iberian Peninsula"
-      },
-      "confianza": "alta"
-    },
-    {
       "id": "the-beaker-people-parker-pearson-2019",
       "titulo": "El pueblo campaniforme: isótopos, movilidad y dieta en la Britania prehistórica",
       "titulo_original": "The Beaker People: Isotopes, Mobility and Diet in Prehistoric Britain",
@@ -703,39 +670,6 @@
           "dominio_publico": true
         }
       ],
-      "confianza": "alta"
-    },
-    {
-      "id": "facing-the-ocean-cunliffe-2001",
-      "titulo": "Facing the Ocean: The Atlantic and Its Peoples, 8000 BC-AD 1500",
-      "titulo_original": "Facing the Ocean: The Atlantic and Its Peoples, 8000 BC-AD 1500",
-      "autor": "Barry Cunliffe",
-      "autor_id": null,
-      "tipo": "secundaria",
-      "genero": "arqueologia",
-      "escrita": {
-        "anio": 2001,
-        "aprox": false,
-        "lugar": "Oxford",
-        "lon": -1.258,
-        "lat": 51.752
-      },
-      "trata": {
-        "regiones": [
-          "britania",
-          "irlanda",
-          "francia",
-          "iberia",
-          "armorica"
-        ],
-        "desde": -8000,
-        "hasta": -800
-      },
-      "idioma_original": "Inglés",
-      "soporte": "Libro",
-      "resumen": "Historia de las comunidades de la fachada atlántica de Europa, de Barry Cunliffe, con atención al megalitismo, el metal y los intercambios marítimos. Trata cómo las costas conectaron pueblos distantes.",
-      "por_que_importa": "Es una de las referencias académicas del Atlántico prehistórico.",
-      "leer": [],
       "confianza": "alta"
     },
     {
@@ -2157,7 +2091,7 @@
       "fuentes": [
         "britain-begins-cunliffe-2012",
         "europe-between-the-oceans-cunliffe-2008",
-        "facing-the-ocean-cunliffe-2001"
+        "facing-the-ocean"
       ],
       "wikipedia": {
         "en": "Dover Bronze Age Boat"
@@ -2247,7 +2181,7 @@
       "fuentes": [
         "britain-begins-cunliffe-2012",
         "europe-between-the-oceans-cunliffe-2008",
-        "facing-the-ocean-cunliffe-2001"
+        "facing-the-ocean"
       ],
       "wikipedia": {
         "en": "Erme Ingot site"
@@ -2919,7 +2853,7 @@
       "lon": -2.522,
       "lat": 36.963,
       "tipo": "fundacion",
-      "resumen": "Poblado de la Edad del Cobre al norte de Almería, en uso desde c. 3025 hasta c. 2000 a. C., con unos 1000 habitantes estimados entre 3200 y 2300 a. C. El radiocarbono muestra que una muralla se derrumbó y se rehízo hacia 3025 a. C.",
+      "resumen": "Poblado amurallado de la Edad del Cobre al norte de Almería, ocupado desde c. 3200 hasta c. 2200-2000 a. C., con unos 1000 habitantes estimados en su apogeo. El radiocarbono muestra que una muralla se derrumbó y se rehízo hacia 3025 a. C.",
       "regiones": [
         "iberia"
       ],
@@ -3244,14 +3178,14 @@
     {
       "id": "dolmenes-de-antequera",
       "titulo": "Dólmenes y tholos de Antequera",
-      "anio": -3800,
+      "anio": -3700,
       "anio_hasta": -1800,
       "aprox": true,
       "lugar": "Dolmen de Menga",
       "lon": -4.548,
       "lat": 37.024,
       "tipo": "construccion",
-      "resumen": "Menga y Viera se datan hacia 3800 a. C. y el tholos de El Romeral hacia 1800 a. C., con siglos entre ellos. Los tres forman el conjunto de Antequera.",
+      "resumen": "El dolmen de Menga se data hacia 3700 a. C., el de Viera algo después y el tholos de El Romeral hacia 1800 a. C., con siglos entre ellos. Los tres forman el conjunto de Antequera.",
       "regiones": [
         "iberia"
       ],
@@ -3279,7 +3213,7 @@
         "iberia"
       ],
       "fuentes": [
-        "genomic-history-of-the-iberian-peninsula-olalde-2019",
+        "historia-genomica-de-iberia-olalde-2019",
         "el-fenomeno-campaniforme-olalde-2018"
       ],
       "wikipedia": {
@@ -3325,7 +3259,7 @@
       ],
       "fuentes": [
         "la-europa-atlantica-en-la-edad-del-bronce-ruiz-galvez-1998",
-        "facing-the-ocean-cunliffe-2001"
+        "facing-the-ocean"
       ],
       "wikipedia": {
         "es": "Estela de Solana de Cabañas"
@@ -3348,7 +3282,7 @@
       "fuentes": [
         "la-europa-atlantica-en-la-edad-del-bronce-ruiz-galvez-1998",
         "europe-between-the-oceans-cunliffe-2008",
-        "facing-the-ocean-cunliffe-2001"
+        "facing-the-ocean"
       ],
       "wikipedia": {
         "es": "Depósito de la ría de Huelva"
@@ -4630,7 +4564,7 @@
       ],
       "fuentes": [
         "el-fenomeno-campaniforme-olalde-2018",
-        "genomic-history-of-the-iberian-peninsula-olalde-2019"
+        "historia-genomica-de-iberia-olalde-2019"
       ],
       "wikipedia": {
         "es": "Cultura del vaso campaniforme",
@@ -4825,7 +4759,7 @@
       ],
       "fuentes": [
         "genomic-transformation-southern-iberia-villalba-mouco-2021",
-        "genomic-history-of-the-iberian-peninsula-olalde-2019"
+        "historia-genomica-de-iberia-olalde-2019"
       ],
       "wikipedia": {
         "es": "Cultura argárica",

@@ -1316,8 +1316,8 @@
       "tipo": "primaria",
       "genero": "sabiduria",
       "escrita": {
-        "anio": -2400,
-        "anio_hasta": -2200,
+        "anio": -1985,
+        "anio_hasta": -1773,
         "aprox": true,
         "lugar": "Menfis",
         "lon": 31.255,
@@ -1330,9 +1330,9 @@
         "desde": -2400,
         "hasta": -2200
       },
-      "idioma_original": "Egipcio antiguo",
+      "idioma_original": "Egipcio medio",
       "soporte": "Papiros (Papiro Prisse, Imperio Medio)",
-      "resumen": "Colección de máximas atribuida al visir Ptahhotep, que habría servido bajo el rey Isesi (dinastía V). Los manuscritos conservados son del Imperio Medio; la datación de la composición es discutida.",
+      "resumen": "Colección de máximas atribuida al visir Ptahhotep, que habría servido bajo el rey Isesi (dinastía V). Los manuscritos conservados, como el Papiro Prisse, son del Imperio Medio, y la mayoría de los egiptólogos cree que el texto se compuso entonces, probablemente en la dinastía XII, y se puso bajo el nombre de un sabio antiguo.",
       "por_que_importa": "Es un ejemplo temprano de literatura sapiencial sobre conducta, autoridad y trato con superiores e inferiores.",
       "leer": [
         {
@@ -3126,7 +3126,7 @@
       "roles": [
         "faraona"
       ],
-      "resumen": "Reina de la dinastía XVIII que gobernó como rey de c. 1479 a 1458 a. C., con una célebre expedición a Punt y su templo de Deir el-Bahari.",
+      "resumen": "Reina de la dinastía XVIII, regente de Tutmosis III desde c. 1479 a. C., que se coronó rey hacia 1473 y gobernó hasta c. 1458 (cronología de Shaw), con una célebre expedición a Punt y su templo de Deir el-Bahari.",
       "obras": [
         "inscripcion-del-speos-artemidos"
       ],
@@ -3190,7 +3190,7 @@
         "faraón",
         "reformador religioso"
       ],
-      "resumen": "Faraón de la dinastía XVIII (c. 1353-1336 a. C.) que promovió el culto exclusivo a Atón y fundó Ajetatón (Amarna).",
+      "resumen": "Faraón de la dinastía XVIII (c. 1352-1336 a. C. en la cronología de Shaw) que promovió el culto exclusivo a Atón y fundó Ajetatón (Amarna).",
       "obras": [
         "gran-himno-a-aton",
         "cartas-de-amarna"
@@ -3677,18 +3677,19 @@
     {
       "id": "gran-piramide-de-giza",
       "titulo": "Construcción de la Gran Pirámide",
-      "anio": -2560,
-      "anio_hasta": -2540,
+      "anio": -2589,
+      "anio_hasta": -2566,
       "aprox": true,
       "lugar": "Giza",
       "lon": 31.134,
       "lat": 29.979,
       "tipo": "construccion",
-      "resumen": "Keops (dinastía IV) levanta la mayor de las pirámides de Giza en unos 20 años, según las estimaciones habituales.",
+      "resumen": "Keops (dinastía IV, c. 2589-2566 a. C. en la cronología de Shaw) levanta la mayor de las pirámides de Giza. Los papiros de Merer, de los últimos años de su reinado, registran el traslado de caliza de Tura para el revestimiento. Los «veinte años» de obra que se suelen repetir vienen de Heródoto y Diodoro, que escribieron unos dos mil años después.",
       "regiones": [
         "egipto"
       ],
       "fuentes": [
+        "diario-de-merer",
         "historias-de-herodoto-libros-ii-iii",
         "biblioteca-historica-diodoro-libro-i",
         "papiro-westcar"
@@ -3748,14 +3749,14 @@
     {
       "id": "reinado-de-hatshepsut",
       "titulo": "Reinado de Hatshepsut",
-      "anio": -1479,
+      "anio": -1473,
       "anio_hasta": -1458,
       "aprox": true,
       "lugar": "Deir el-Bahari",
       "lon": 32.607,
       "lat": 25.738,
       "tipo": "politico",
-      "resumen": "Hatshepsut gobierna como rey; construye su templo funerario de Deir el-Bahari y envía una expedición a Punt.",
+      "resumen": "Hatshepsut, regente de Tutmosis III desde que él subió al trono (c. 1479 a. C.), se hace coronar rey hacia el año 7 de ese reinado (c. 1473 a. C. en la cronología de Shaw) y gobierna junto a él hasta su muerte, hacia 1458, contando sus años desde 1479. Construye su templo funerario de Deir el-Bahari y envía una expedición a Punt.",
       "regiones": [
         "egipto"
       ],
@@ -4672,14 +4673,14 @@
     {
       "id": "entierro-de-tutankamon",
       "titulo": "Entierro de Tutankamón en el Valle de los Reyes",
-      "anio": -1323,
+      "anio": -1327,
       "anio_hasta": null,
       "aprox": true,
       "lugar": "Valle de los Reyes (Tebas)",
       "lon": 32.601,
       "lat": 25.74,
       "tipo": "cultural",
-      "resumen": "Tutankamón, que reinó hacia 1332-1323 a. C., fue enterrado en la tumba KV62 del Valle de los Reyes, pequeña y poco decorada, que parece haberse hecho en un origen para un personaje no real. Su ajuar intacto, hallado por Howard Carter en 1922, es el testimonio de ese entierro.",
+      "resumen": "Tutankamón, que reinó hacia 1336-1327 a. C. en la cronología de Shaw (otros autores bajan su reinado a 1332-1323), fue enterrado en la tumba KV62 del Valle de los Reyes, pequeña y poco decorada, que parece haberse hecho en un origen para un personaje no real. Su ajuar intacto, hallado por Howard Carter en 1922, es el testimonio de ese entierro.",
       "regiones": [
         "alto-egipto",
         "egipto"
@@ -4697,7 +4698,7 @@
       "titulo": "Templos de Abu Simbel",
       "anio": -1264,
       "anio_hasta": -1244,
-      "aprox": false,
+      "aprox": true,
       "lugar": "Abu Simbel",
       "lon": 31.626,
       "lat": 22.337,
@@ -4836,7 +4837,7 @@
       "nombre": "Giza",
       "lon": 31.134,
       "lat": 29.979,
-      "fundacion": -2560,
+      "fundacion": -2589,
       "abandono": null,
       "aprox": true,
       "tipo": "sitio-arqueologico",
