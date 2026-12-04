@@ -49,6 +49,12 @@ What's covered and what's missing, region by region, is in [the coverage report]
       checks about fifty a day and, of the hundred checked, only returned reviews), and about 45 on sites that reject
       programs (Argentine court rulings and censuses, Gallica, HathiTrust, eScholarship, Science). It is filled in rounds
       until each package's report shows nothing but decided gaps.
+- [ ] **What is still missing from the Bronze Age.** Cultures and sites that the online detection flags and that have
+      no entry (Véraza, Elp, Věteřov, Noua, Glasinac, Milavce, Deverel-Rimbury, Brnjica, the nuraghi of Sardinia, the
+      Amarna period as a whole and the Theban necropolis), the cultures left out for lack of a source (Lola,
+      Begazy-Dandybai, Chust, Glazkovo, Ymyyakhtakh, Samus) and the minor sites of the Indus and Iran. Also check against
+      their source what the African eras say about Oued Beht, Kach Kouch and Urewe, and the king entries without a
+      Wikidata link, which the series detection therefore thinks are missing (Hammurabi, Adasi, Erishum III).
 - [ ] **The contemporary era outside Europe, the United States and Argentina.** Still missing are the 20th-century
       political history of Brazil, Mexico, Chile and the rest of Latin America, China after Mao, independent India,
       Africa after decolonization and Southeast Asia, with their own sources.
@@ -249,6 +255,11 @@ New packages reach installed copies as data updates, without waiting for an app 
   to Kerma, Punt, the drying Sahara, Tichitt, Kintampo and the Bantu expansion as a hypothesis; Caral-Supe, Valdivia,
   the U-shaped centers, San Lorenzo, Paso de la Amada, Poverty Point and the Paleo-Eskimo Arctic. Dates are calibrated
   radiocarbon, and what is disputed comes with who holds what.
+- **Eras and layers for the whole world up to 1200 BC**: every region has, year by year, who lived there or ruled it,
+  its beliefs, culture and language, with the named archaeological phases where there was no state. What has no texts
+  is said to be so (beliefs known only from tombs and sanctuaries, undocumented languages with their hypothesis in the
+  note), and lands still uninhabited carry only an era that says so. The entries that already existed for the period
+  were aligned with the chronology of the new topics.
 - **What's uncertain looks different**: for someone with no known years, the narrowest span the sources allow is
   given ("at some point between 2200 and 2150 BC"), without sharing out years among the kings of a list; what only
   tradition knows says so, and an event told only by later texts is marked as weakly sourced. Each case carries a seal

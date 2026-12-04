@@ -49,6 +49,12 @@ Lo cubierto y lo que falta, región por región, está en [el informe de cobertu
       de las cien revisadas, solo devolvió reseñas), y unas 45 en sitios que rechazan programas (fallos y censos
       argentinos, Gallica, HathiTrust, eScholarship, Science). Se rellena por rondas hasta que el informe de cada paquete
       no muestre nada más que lo decidido.
+- [ ] **Lo que falta de la Edad del Bronce.** Culturas y sitios que la detección con red marca y no tienen ficha
+      (Véraza, Elp, Věteřov, Noua, Glasinac, Milavce, Deverel-Rimbury, Brnjica, los nuragas de Cerdeña, el período de
+      Amarna como conjunto y la necrópolis tebana), las culturas que salieron por falta de fuente (Lola, Begazy-Dandybai,
+      Chust, Glazkovo, Ymyyakhtakh, Samus) y los sitios menores del Indo y de Irán. También cotejar con su fuente lo que
+      las eras de África dicen de Oued Beht, Kach Kouch y Urewe, y las fichas de reyes que no tienen enlace a Wikidata y
+      por eso la detección de series cree que faltan (Hammurabi, Adasi, Erishum III).
 - [ ] **La época contemporánea fuera de Europa, los Estados Unidos y la Argentina.** Faltan la historia política del
       siglo XX de Brasil, México, Chile y el resto de América Latina, China después de Mao, la India independiente,
       África después de la descolonización y el sudeste asiático, con sus fuentes propias.
@@ -249,6 +255,11 @@ trae cada uno está en [la enciclopedia](docs/es/enciclopedia.md#qué-hay-hoy).
   Grupo A a Kerma, Punt, el Sahara que se seca, Tichitt, Kintampo y la expansión bantú como hipótesis; Caral-Supe,
   Valdivia, los centros en U, San Lorenzo, Paso de la Amada, Poverty Point y el Ártico paleoesquimal. Las fechas son
   de radiocarbono calibrado y lo disputado va con quién sostiene qué.
+- **Eras y capas de todo el mundo hasta el 1200 a. C.**: cada región tiene, año por año, quién la ocupaba, sus
+  creencias, su cultura y su idioma, con las fases arqueológicas con nombre donde no hay Estado. Lo que no tiene textos
+  se dice así (creencias conocidas solo por tumbas y santuarios, lenguas sin documentar con su hipótesis en la nota), y
+  las tierras todavía deshabitadas solo llevan una era que lo dice. Las fichas que ya existían del tramo se alinearon
+  con la cronología de los temas nuevos.
 - **Lo incierto se ve distinto**: de quien no tiene años conocidos se da el tramo más estrecho que permiten las
   fuentes («en algún punto entre 2200 y 2150 a. C.»), sin repartir años entre los reyes de una lista; lo que conoce
   solo la tradición lo dice, y un hecho que cuentan solo textos posteriores va como de fuente débil. Cada caso lleva un
