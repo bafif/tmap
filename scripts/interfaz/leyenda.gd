@@ -100,7 +100,7 @@ func _actualizar() -> void:
 			_leyenda.add_child(mas)
 		_nota(tr("Rayado del color: zona sin entidad política registrada ese año. Rayado gris: regiones todavía sin datos."))
 	elif Estado.modo == "politico":
-		_nota(tr("Fronteras de Cliopatria (Seshat, CC BY 4.0). Click en un lugar para estudiarlo."))
+		_nota(tr("Fronteras de Cliopatria (Seshat, CC BY 4.0) y, donde no llega, propias de TellMAP. Click en un lugar para estudiarlo."))
 	else:
 		_nota(tr("Relieve, ríos y costas. Las fronteras quedan tenues."))
 
