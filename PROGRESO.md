@@ -156,6 +156,11 @@ Lo cubierto y lo que falta, región por región, está en [el informe de cobertu
       seguridad, las personas podrían ir a su institución (una universidad, un diario) y las fuentes al lugar donde se
       escribieron; mientras tanto, la lista del grupo las muestra.
 
+- [ ] **Contornos de las entidades propias contra un atlas.** Los de `data/mapa/entidades_propias.json` salen de
+      los sitios atestiguados y de las obras citadas, sin el mapa de cada atlas a la vista: varios tienen pocos
+      vértices y las citas de libros van sin página. Cotejarlos con TAVO, Wilkinson o el atlas de cada región, y
+      sumar las etapas que faltan (Alepo entre Mursili I y Mitani, Siquem antes de Amarna, Dilmún temprano).
+
 ### Almacenamiento y descargas
 
 El plan, con umbrales y dónde se aloja cada cosa, está en [Almacenamiento y descargas](docs/es/almacenamiento.md).
@@ -231,6 +236,12 @@ trae cada uno está en [la enciclopedia](docs/es/enciclopedia.md#qué-hay-hoy).
   regiones americanas tienen capas de cultura, idioma y religión. Las fichas americanas que ya estaban siguen el
   mismo criterio (Mesoamérica se define también por el sacrificio, las eras de los virreinatos cuentan la caída
   demográfica y el Grito de Dolores, que se dio en nombre de Fernando VII).
+- **Fronteras propias donde Cliopatria no llega**: antes del 1200 a. C. el mapa político suma 84 entidades revisadas
+  a mano, en 159 etapas con su contorno, su fuente y qué tan seguro es (las ciudades-estado de Sumer, Ur III, la
+  Babilonia de Hammurabi, Elam y sus reinos, Ebla, Mari, Yamhad, Qatna, Ugarit, las ciudades de Canaán, los reinos
+  de la época de los karum, Arzawa, Alashiya, Kerma, Dilmún, los palacios de Creta, Pilos, Erlitou y Liangzhu,
+  entre otras). Donde se pisan con Cliopatria gana la propia, y el contorno se queda corto donde el control es
+  dudoso; la ficha de la entidad muestra cada etapa con su fuente y su nota.
 - **La Edad del Bronce en Egipto y Mesopotamia**: cuatro paquetes, del comienzo de la línea de tiempo (3400 a. C.) al
   fin del Reino Nuevo y de los casitas, con cada rey atestiguado de cada dinastía (los menores, con la lista de su
   dinastía como respaldo), sus funcionarios, campañas, archivos y sitios. Egipto sigue la cronología de Shaw (2000) y

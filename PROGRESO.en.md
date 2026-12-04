@@ -154,6 +154,11 @@ What's covered and what's missing, region by region, is in [the coverage report]
       known for sure, people could go to their institution (a university, a newspaper) and sources to the place where
       they were written; meanwhile, the group list shows them.
 
+- [ ] **Own entity outlines against an atlas.** Those in `data/mapa/entidades_propias.json` come from the attested
+      sites and the cited works, without each atlas's map at hand: several have few vertices and the book citations
+      have no page. Check them against TAVO, Wilkinson or each region's atlas, and add the missing stages (Aleppo
+      between Mursili I and Mitanni, Shechem before Amarna, early Dilmun).
+
 ### Storage and downloads
 
 The plan, with thresholds and where each thing is hosted, is in [Storage and downloads](docs/en/storage.md). Each step
@@ -230,6 +235,12 @@ New packages reach installed copies as data updates, without waiting for an app 
   culture, language and religion layers. The American entries that were already there follow the same criteria
   (Mesoamerica is also defined by sacrifice, the viceroyalty eras tell the demographic collapse, and the Cry of
   Dolores was given in the name of Ferdinand VII).
+- **Own borders where Cliopatria falls short**: before 1200 BC the political map adds 84 entities reviewed by hand,
+  in 159 stages with their outline, their source and how certain it is (the city-states of Sumer, Ur III,
+  Hammurabi's Babylon, Elam and its kingdoms, Ebla, Mari, Yamhad, Qatna, Ugarit, the cities of Canaan, the kingdoms
+  of the karum period, Arzawa, Alashiya, Kerma, Dilmun, the palaces of Crete, Pylos, Erlitou and Liangzhu, among
+  others). Where they overlap with Cliopatria the own entity wins, and the outline falls short where control is
+  doubtful; the entity card shows each stage with its source and note.
 - **The Bronze Age in Egypt and Mesopotamia**: four packages, from the start of the timeline (3400 BC) to the end of
   the New Kingdom and of the Kassites, with every attested king of every dynasty (the minor ones backed by their
   dynasty's list), their officials, campaigns, archives and sites. Egypt follows Shaw's chronology (2000) and
