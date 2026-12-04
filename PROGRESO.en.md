@@ -242,6 +242,13 @@ New packages reach installed copies as data updates, without waiting for an app 
   Únětice, the Nordic Bronze Age, the Tollense, Yamnaya, Sintashta and Andronovo; Elam with its series of kings,
   Jiroft, Bactria-Margiana and the Indus civilization down to early Vedic India. Dates are calibrated radiocarbon, and
   languages and migrations are told with what ancient DNA shows and, attributed, who reads it how.
+- **East Asia, Oceania, Africa and the Americas from 3400 to 1200 BC**: four packages, mostly archaeology: Liangzhu,
+  Longshan, Taosi, Shimao, Erlitou with Xia as a separate tradition, Erligang and Shang at Anyang with its kings (those
+  of the oracle-bone inscriptions told apart from those only the Shiji gives), Sanxingdui, Jōmon, Mumun and the deer
+  stones; Ban Chiang with its disputed dates, the Austronesian departure from Taiwan and Lapita; Nubia from the A-Group
+  to Kerma, Punt, the drying Sahara, Tichitt, Kintampo and the Bantu expansion as a hypothesis; Caral-Supe, Valdivia,
+  the U-shaped centers, San Lorenzo, Paso de la Amada, Poverty Point and the Paleo-Eskimo Arctic. Dates are calibrated
+  radiocarbon, and what is disputed comes with who holds what.
 - **What's uncertain looks different**: for someone with no known years, the narrowest span the sources allow is
   given ("at some point between 2200 and 2150 BC"), without sharing out years among the kings of a list; what only
   tradition knows says so, and an event told only by later texts is marked as weakly sourced. Each case carries a seal

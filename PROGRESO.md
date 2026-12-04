@@ -242,6 +242,13 @@ trae cada uno está en [la enciclopedia](docs/es/enciclopedia.md#qué-hay-hoy).
   Bronce nórdico, el Tollense, Yamna, Sintashta y Andronovo; Elam con sus series de reyes, Jiroft, Bactria-Margiana y
   la civilización del Indo hasta la India védica temprana. Las fechas son de radiocarbono calibrado, y las lenguas y
   migraciones se cuentan con lo que muestra el ADN antiguo y, atribuido, quién lo interpreta cómo.
+- **Asia oriental, Oceanía, África y América del 3400 al 1200 a. C.**: cuatro paquetes, casi todos de arqueología:
+  Liangzhu, Longshan, Taosi, Shimao, Erlitou con Xia como tradición aparte, Erligang y Shang en Anyang con sus reyes
+  (los de las inscripciones oraculares distinguidos de los que solo da el Shiji), Sanxingdui, Jōmon, Mumun y las
+  piedras de ciervo; Ban Chiang con la disputa de sus fechas, la salida austronesia desde Taiwán y Lapita; Nubia del
+  Grupo A a Kerma, Punt, el Sahara que se seca, Tichitt, Kintampo y la expansión bantú como hipótesis; Caral-Supe,
+  Valdivia, los centros en U, San Lorenzo, Paso de la Amada, Poverty Point y el Ártico paleoesquimal. Las fechas son
+  de radiocarbono calibrado y lo disputado va con quién sostiene qué.
 - **Lo incierto se ve distinto**: de quien no tiene años conocidos se da el tramo más estrecho que permiten las
   fuentes («en algún punto entre 2200 y 2150 a. C.»), sin repartir años entre los reyes de una lista; lo que conoce
   solo la tradición lo dice, y un hecho que cuentan solo textos posteriores va como de fuente débil. Cada caso lleva un
