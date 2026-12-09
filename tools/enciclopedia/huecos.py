@@ -71,6 +71,9 @@ DECISIONES = DIR / "decisiones.json"
 UA = "TellMAP/0.4 (https://bafif.github.io/tmap; datos de la enciclopedia)"
 QLEVER = "https://qlever.dev/api/wikidata"
 HOY = date.today().year
+# El primer año que muestra la app: antes de ese año el mapa no pinta capas, así que no hay huecos que llenar.
+ANIO_MIN = int(re.search(r"const ANIO_MIN := (-?\d+)",
+                         (RAIZ / "scripts" / "nucleo" / "estado.gd").read_text(encoding="utf-8")).group(1))
 SECCIONES = ("regiones", "fuentes", "personas", "hechos", "lugares")
 CAPAS = ("religiones", "culturas", "idiomas")
 PRIORIDADES = ("alta", "media", "baja")
@@ -494,11 +497,14 @@ def hueco(detector: str, clave: str, prioridad: str, paquete: str | None, que: s
 
 
 def ventanas_de_regiones(als: dict[str, dict]) -> dict[str, list[tuple[int, int]]]:
-    """Los años investigados de cada región (en la recta de lin): la unión de los alcances que la incluyen."""
+    """Los años investigados de cada región (en la recta de lin): la unión de los alcances que la incluyen, desde el
+    primer año que muestra la app."""
     v: dict[str, list[tuple[int, int]]] = defaultdict(list)
     for al in als.values():
+        if al["hasta"] < ANIO_MIN:
+            continue
         for r in al["regiones"]:
-            v[r].append((lin(al["desde"]), lin(al["hasta"])))
+            v[r].append((lin(max(al["desde"], ANIO_MIN)), lin(al["hasta"])))
     res = {}
     for r, iv in v.items():
         unidos: list[list[int]] = []

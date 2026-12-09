@@ -1,4 +1,131 @@
 {
+  "africa-en-el-bronce": {
+    "desde": -3400,
+    "hasta": -1200,
+    "regiones": [
+      "africa-central",
+      "africa-occidental",
+      "africa-oriental",
+      "cuerno-de-africa",
+      "egipto",
+      "magreb",
+      "nubia",
+      "sahara",
+      "sudan"
+    ],
+    "nucleo": [
+      "africa-occidental",
+      "africa-oriental",
+      "egipto",
+      "nubia",
+      "sahara"
+    ],
+    "hechos": [],
+    "ocupaciones": [],
+    "profundidad": {
+      "hechos": 6,
+      "hechos_mediana": 14,
+      "fuentes": 5,
+      "fuentes_mediana": 9,
+      "personas": 8,
+      "personas_mediana": 3
+    }
+  },
+  "america-en-el-bronce": {
+    "desde": -3400,
+    "hasta": -1200,
+    "regiones": [
+      "andes",
+      "artico-norteamericano",
+      "mesoamerica",
+      "norte-de-sudamerica",
+      "norteamerica",
+      "sudeste-norteamericano",
+      "suroeste-norteamericano"
+    ],
+    "nucleo": [
+      "andes",
+      "mesoamerica",
+      "norteamerica",
+      "sudeste-norteamericano"
+    ],
+    "hechos": [],
+    "ocupaciones": [],
+    "profundidad": {
+      "hechos": 5,
+      "hechos_mediana": 7,
+      "fuentes": 5,
+      "fuentes_mediana": 5,
+      "personas": 8,
+      "personas_mediana": 8
+    }
+  },
+  "anatolia-egipto-e-iran-en-la-edad-del-hierro": {
+    "desde": -1200,
+    "hasta": -539,
+    "regiones": [
+      "alto-egipto",
+      "anatolia",
+      "arabia",
+      "armenia",
+      "bajo-egipto",
+      "egipto",
+      "nubia",
+      "persia",
+      "siria"
+    ],
+    "nucleo": [
+      "anatolia",
+      "armenia",
+      "bajo-egipto",
+      "egipto",
+      "nubia"
+    ],
+    "hechos": [
+      "batalla",
+      "desastre",
+      "tratado"
+    ],
+    "ocupaciones": [],
+    "profundidad": {
+      "hechos": 17,
+      "hechos_mediana": 30,
+      "fuentes": 7,
+      "fuentes_mediana": 14,
+      "personas": 11,
+      "personas_mediana": 18
+    }
+  },
+  "anatolia-y-el-caucaso-en-el-bronce": {
+    "desde": -3400,
+    "hasta": -1180,
+    "regiones": [
+      "anatolia",
+      "armenia",
+      "cilicia",
+      "galacia",
+      "siria"
+    ],
+    "nucleo": [
+      "anatolia",
+      "galacia"
+    ],
+    "hechos": [
+      "batalla",
+      "desastre",
+      "religioso",
+      "tratado"
+    ],
+    "ocupaciones": [],
+    "profundidad": {
+      "hechos": 9,
+      "hechos_mediana": 20,
+      "fuentes": 7,
+      "fuentes_mediana": 12,
+      "personas": 9,
+      "personas_mediana": 20
+    }
+  },
   "andes-antiguos-e-incas": {
     "desde": -3000,
     "hasta": 1540,
@@ -107,6 +234,38 @@
       "fuentes_mediana": 3,
       "personas": 9,
       "personas_mediana": 23
+    }
+  },
+  "asiria-y-babilonia-en-la-edad-del-hierro": {
+    "desde": -1200,
+    "hasta": -539,
+    "regiones": [
+      "anatolia",
+      "armenia",
+      "levante",
+      "mesopotamia",
+      "persia",
+      "siria"
+    ],
+    "nucleo": [
+      "levante",
+      "mesopotamia",
+      "siria"
+    ],
+    "hechos": [
+      "batalla",
+      "desastre",
+      "religioso",
+      "tratado"
+    ],
+    "ocupaciones": [],
+    "profundidad": {
+      "hechos": 26,
+      "hechos_mediana": 47,
+      "fuentes": 5,
+      "fuentes_mediana": 8,
+      "personas": 13,
+      "personas_mediana": 21
     }
   },
   "brasil-colonial-y-amazonia": {
@@ -393,6 +552,33 @@
       "personas_mediana": 7
     }
   },
+  "china-y-asia-oriental-en-el-bronce": {
+    "desde": -3400,
+    "hasta": -1046,
+    "regiones": [
+      "china",
+      "china-meridional",
+      "corea",
+      "japon"
+    ],
+    "nucleo": [
+      "china"
+    ],
+    "hechos": [
+      "batalla",
+      "desastre",
+      "religioso"
+    ],
+    "ocupaciones": [],
+    "profundidad": {
+      "hechos": 8,
+      "hechos_mediana": 13,
+      "fuentes": 9,
+      "fuentes_mediana": 15,
+      "personas": 24,
+      "personas_mediana": 26
+    }
+  },
   "ciencia-y-tecnologia": {
     "desde": 1900,
     "hasta": 2026,
@@ -615,6 +801,191 @@
       "personas_mediana": 87
     }
   },
+  "egipto-arcaico-y-reino-antiguo": {
+    "desde": -3300,
+    "hasta": -2050,
+    "regiones": [
+      "alto-egipto",
+      "bajo-egipto",
+      "egipto"
+    ],
+    "nucleo": [
+      "alto-egipto",
+      "egipto"
+    ],
+    "hechos": [
+      "batalla",
+      "exploracion"
+    ],
+    "ocupaciones": [
+      "general"
+    ],
+    "profundidad": {
+      "hechos": 11,
+      "hechos_mediana": 21,
+      "fuentes": 6,
+      "fuentes_mediana": 12,
+      "personas": 14,
+      "personas_mediana": 23
+    }
+  },
+  "egipto-reino-medio-y-nuevo": {
+    "desde": -2055,
+    "hasta": -1070,
+    "regiones": [
+      "alto-egipto",
+      "bajo-egipto",
+      "egipto",
+      "levante",
+      "nubia"
+    ],
+    "nucleo": [
+      "alto-egipto",
+      "egipto"
+    ],
+    "hechos": [
+      "batalla",
+      "exploracion"
+    ],
+    "ocupaciones": [
+      "arquitecto",
+      "gobernador",
+      "militar",
+      "sacerdote"
+    ],
+    "profundidad": {
+      "hechos": 12,
+      "hechos_mediana": 23,
+      "fuentes": 7,
+      "fuentes_mediana": 11,
+      "personas": 13,
+      "personas_mediana": 20
+    }
+  },
+  "el-egeo-en-el-bronce": {
+    "desde": -3400,
+    "hasta": -1100,
+    "regiones": [
+      "grecia"
+    ],
+    "nucleo": [
+      "grecia"
+    ],
+    "hechos": [
+      "desastre",
+      "religioso"
+    ],
+    "ocupaciones": [
+      "filologo"
+    ],
+    "profundidad": {
+      "hechos": 7,
+      "hechos_mediana": 17,
+      "fuentes": 6,
+      "fuentes_mediana": 11,
+      "personas": 8,
+      "personas_mediana": 9
+    }
+  },
+  "el-levante-en-la-edad-del-hierro": {
+    "desde": -1200,
+    "hasta": -539,
+    "regiones": [
+      "levante",
+      "libano",
+      "magreb",
+      "siria",
+      "tierra-santa",
+      "transjordania"
+    ],
+    "nucleo": [
+      "levante",
+      "tierra-santa"
+    ],
+    "hechos": [
+      "batalla",
+      "desastre",
+      "religioso"
+    ],
+    "ocupaciones": [
+      "sacerdote"
+    ],
+    "profundidad": {
+      "hechos": 11,
+      "hechos_mediana": 29,
+      "fuentes": 5,
+      "fuentes_mediana": 8,
+      "personas": 9,
+      "personas_mediana": 22
+    }
+  },
+  "europa-atlantica-y-mediterranea-en-el-bronce": {
+    "desde": -3400,
+    "hasta": -800,
+    "regiones": [
+      "britania",
+      "caledonia",
+      "cerdena-corcega",
+      "iberia",
+      "irlanda",
+      "italia",
+      "sicilia"
+    ],
+    "nucleo": [
+      "britania",
+      "iberia",
+      "irlanda"
+    ],
+    "hechos": [
+      "desastre"
+    ],
+    "ocupaciones": [],
+    "profundidad": {
+      "hechos": 5,
+      "hechos_mediana": 10,
+      "fuentes": 5,
+      "fuentes_mediana": 15,
+      "personas": 8,
+      "personas_mediana": 8
+    }
+  },
+  "europa-central-nordica-y-la-estepa-en-el-bronce": {
+    "desde": -3400,
+    "hasta": -540,
+    "regiones": [
+      "alemania",
+      "asia-central",
+      "balcanes",
+      "escandinavia",
+      "estepa-pontica",
+      "hungria",
+      "polonia",
+      "rumania",
+      "rus",
+      "siberia",
+      "turquestan-oriental",
+      "volga-urales"
+    ],
+    "nucleo": [
+      "alemania",
+      "asia-central",
+      "balcanes",
+      "escandinavia",
+      "estepa-pontica",
+      "hungria",
+      "volga-urales"
+    ],
+    "hechos": [],
+    "ocupaciones": [],
+    "profundidad": {
+      "hechos": 6,
+      "hechos_mediana": 12,
+      "fuentes": 9,
+      "fuentes_mediana": 12,
+      "personas": 8,
+      "personas_mediana": 8
+    }
+  },
   "galos-y-galia": {
     "desde": -390,
     "hasta": 260,
@@ -794,6 +1165,38 @@
       "personas_mediana": 90
     }
   },
+  "iran-asia-central-y-el-indo-en-el-bronce": {
+    "desde": -3400,
+    "hasta": -1100,
+    "regiones": [
+      "afganistan",
+      "asia-central",
+      "india",
+      "mesopotamia",
+      "persia",
+      "sur-de-la-india"
+    ],
+    "nucleo": [
+      "india",
+      "persia"
+    ],
+    "hechos": [
+      "batalla",
+      "desastre",
+      "religioso"
+    ],
+    "ocupaciones": [
+      "sacerdote"
+    ],
+    "profundidad": {
+      "hechos": 10,
+      "hechos_mediana": 21,
+      "fuentes": 13,
+      "fuentes_mediana": 26,
+      "personas": 9,
+      "personas_mediana": 14
+    }
+  },
   "letras-y-pensamiento-del-siglo-xx": {
     "desde": 1900,
     "hasta": 2026,
@@ -828,6 +1231,39 @@
       "personas_mediana": 130
     }
   },
+  "levante-chipre-y-arabia-en-el-bronce": {
+    "desde": -3400,
+    "hasta": -1150,
+    "regiones": [
+      "arabia",
+      "chipre",
+      "egipto",
+      "levante",
+      "libano",
+      "siria",
+      "tierra-santa"
+    ],
+    "nucleo": [
+      "levante",
+      "siria",
+      "tierra-santa"
+    ],
+    "hechos": [
+      "batalla",
+      "desastre",
+      "religioso",
+      "tratado"
+    ],
+    "ocupaciones": [],
+    "profundidad": {
+      "hechos": 7,
+      "hechos_mediana": 18,
+      "fuentes": 5,
+      "fuentes_mediana": 6,
+      "personas": 8,
+      "personas_mediana": 5
+    }
+  },
   "mesoamerica-antigua": {
     "desde": -1600,
     "hasta": 1600,
@@ -852,6 +1288,32 @@
       "fuentes_mediana": 13,
       "personas": 8,
       "personas_mediana": 11
+    }
+  },
+  "mesopotamia-del-segundo-milenio": {
+    "desde": -2004,
+    "hasta": -1020,
+    "regiones": [
+      "egipto",
+      "mesopotamia",
+      "persia",
+      "siria"
+    ],
+    "nucleo": [
+      "mesopotamia"
+    ],
+    "hechos": [
+      "batalla",
+      "desastre"
+    ],
+    "ocupaciones": [],
+    "profundidad": {
+      "hechos": 16,
+      "hechos_mediana": 25,
+      "fuentes": 5,
+      "fuentes_mediana": 4,
+      "personas": 16,
+      "personas_mediana": 19
     }
   },
   "mexica-y-conquista-de-mexico": {
@@ -1294,6 +1756,64 @@
       "fuentes_mediana": 3,
       "personas": 8,
       "personas_mediana": 5
+    }
+  },
+  "sudeste-asiatico-y-oceania-en-el-bronce": {
+    "desde": -3400,
+    "hasta": -1000,
+    "regiones": [
+      "australia",
+      "insulindia",
+      "melanesia",
+      "micronesia",
+      "polinesia",
+      "sudeste-asiatico",
+      "taiwan"
+    ],
+    "nucleo": [
+      "insulindia",
+      "melanesia",
+      "sudeste-asiatico"
+    ],
+    "hechos": [
+      "exploracion"
+    ],
+    "ocupaciones": [],
+    "profundidad": {
+      "hechos": 5,
+      "hechos_mediana": 18,
+      "fuentes": 5,
+      "fuentes_mediana": 5,
+      "personas": 8,
+      "personas_mediana": 8
+    }
+  },
+  "sumer-y-acad": {
+    "desde": -3400,
+    "hasta": -2004,
+    "regiones": [
+      "mesopotamia",
+      "persia",
+      "siria"
+    ],
+    "nucleo": [
+      "mesopotamia"
+    ],
+    "hechos": [
+      "batalla",
+      "desastre",
+      "tratado"
+    ],
+    "ocupaciones": [
+      "gobernador"
+    ],
+    "profundidad": {
+      "hechos": 17,
+      "hechos_mediana": 33,
+      "fuentes": 6,
+      "fuentes_mediana": 11,
+      "personas": 8,
+      "personas_mediana": 10
     }
   },
   "tierra-santa": {
