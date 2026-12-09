@@ -35,7 +35,7 @@
 :root {
   --fondo: #1a1e24; --fondo2: #232931; --fondo3: #2c333d; --noche: #111418;
   --borde: #a8875a; --borde-suave: #4f4639;
-  --texto: #ece3cf; --suave: #a99e88; --titulo: #e2c48a; --acento: #d4ab62;
+  --texto: #f0e8d6; --suave: #c2b69d; --titulo: #e2c48a; --acento: #d4ab62;
   --oro: #c9a04a; --oro-claro: #f0d9a6; --bronce: #a8875a;
   --primaria: #c9a04a; --secundaria: #7b9cc2; --persona: #a77bb8; --hecho: #c0583f;
   --ancho: 1180px;
@@ -44,7 +44,7 @@
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; background: var(--noche); }
 body {
-  margin: 0; color: var(--texto); font: 400 1.18rem/1.65 "EB Garamond", Georgia, serif; overflow-x: hidden;
+  margin: 0; color: var(--texto); font: 500 1.3rem/1.7 "EB Garamond", Georgia, serif; overflow-x: hidden;
   background:
     radial-gradient(1400px 800px at 50% 0%, #232a33 0%, transparent 70%),
     radial-gradient(1000px 700px at 100% 55%, #241f19 0%, transparent 60%),
@@ -155,7 +155,7 @@ header.barra.solida .regla b { opacity: .9; }
   background-size: 250% 100%; -webkit-background-clip: text; background-clip: text; color: transparent;
   animation: brillo 9s ease-in-out infinite; filter: drop-shadow(0 4px 24px #0009); }
 @keyframes brillo { 0%, 100% { background-position: 0% 0; } 50% { background-position: 100% 0; } }
-.cine .lema { font-size: clamp(1.15rem, 1.6vw, 1.4rem); margin: 1.3rem 0 2rem; max-width: 620px; color: #efe6d3; text-shadow: 0 2px 12px #000; }
+.cine .lema { font-size: clamp(1.25rem, 1.75vw, 1.6rem); line-height: 1.55; margin: 1.4rem 0 2.1rem; max-width: 660px; color: #f6efe0; text-shadow: 0 2px 14px #000, 0 0 30px #000; }
 .cine .lema em { color: var(--titulo); }
 .cine .entra { opacity: 0; transform: translateY(26px); filter: blur(8px); transition: opacity 1.1s var(--curva), transform 1.1s var(--curva), filter 1.1s; }
 .cine.vista .entra { opacity: 1; transform: none; filter: none; }
@@ -205,9 +205,10 @@ header.barra.solida .regla b { opacity: .9; }
 /* ───── Secciones ───── */
 section { padding: 7rem 0; position: relative; }
 h2 { font: 700 clamp(1.75rem, 3.3vw, 2.7rem)/1.15 "Cinzel", serif; letter-spacing: .05em; color: var(--titulo); margin: 0 0 1rem; }
-.intro { color: #d8cfbb; margin: 0 0 1.8rem; font-size: 1.22rem; }
+.intro { color: var(--texto); margin: 0 0 1.8rem; font-size: clamp(1.3rem, 1.55vw, 1.5rem); line-height: 1.72; }
+.intro em { color: var(--titulo); }
 .centrado { text-align: center; }
-.centrado .intro { max-width: 760px; margin-left: auto; margin-right: auto; color: var(--suave); }
+.centrado .intro { max-width: 46rem; margin-left: auto; margin-right: auto; }
 .etiqueta { font: 600 .74rem "Cinzel", serif; letter-spacing: .28em; text-transform: uppercase; color: var(--acento); margin: 0 0 .7rem; display: block; }
 
 /* Revelado al hacer scroll */
@@ -221,15 +222,21 @@ h2.revelar.visto { letter-spacing: .05em; transition-property: opacity, transfor
 .marco.revelar { transform: perspective(1200px) translateY(60px) scale(.94) rotateX(8deg); }
 .marco.revelar.visto { transform: none; }
 
-.escena .contenedor { display: grid; grid-template-columns: .9fr 1.25fr; gap: 4.5rem; align-items: center; }
-.escena.invertida .contenedor { grid-template-columns: 1.25fr .9fr; }
-.escena.invertida .texto { order: 2; }
+.escena .texto { display: grid; grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr); gap: 1rem 4.5rem; align-items: start; margin-bottom: 4rem; }
+.escena .cabeza h2 { font-size: clamp(2rem, 3.4vw, 3rem); margin: 0; }
+.escena .cuerpo { padding-top: 2.1rem; max-width: 40rem; }
+.escena .cuerpo .intro:last-child { margin-bottom: 0; }
+.escena figure { max-width: 1080px; margin: 0 auto; }
+.escena.invertida .texto { grid-template-columns: minmax(0, 1.18fr) minmax(0, .82fr); }
+.escena.invertida .cabeza { order: 2; text-align: right; }
+.escena.invertida .cabeza .divisor { margin-left: auto; }
+.escena.invertida .cuerpo { justify-self: end; }
 figure { margin: 0; }
-figcaption { font-style: italic; color: var(--suave); font-size: 1rem; margin-top: 1.4rem; padding-left: 1.1rem; border-left: 1px solid var(--borde-suave); }
+figcaption { font-style: italic; color: var(--suave); font-size: 1.18rem; line-height: 1.55; margin: 1.6rem auto 0; max-width: 46rem; text-align: center; }
 
-.coordenadas { list-style: none; padding: 0; margin: 0; }
-.coordenadas li { padding: .85rem 0 .85rem 2.2rem; border-bottom: 1px solid #4f463988; position: relative; }
-.coordenadas li::before { content: ""; position: absolute; left: .4rem; top: 1.3rem; width: 9px; height: 9px; transform: rotate(45deg); }
+.coordenadas { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 2.4rem; }
+.coordenadas li { padding: 1rem 0 1rem 2rem; border-top: 1px solid #4f463988; position: relative; font-size: 1.2rem; line-height: 1.55; }
+.coordenadas li::before { content: ""; position: absolute; left: .3rem; top: 1.5rem; width: 9px; height: 9px; transform: rotate(45deg); }
 .coordenadas li.p::before { background: var(--primaria); box-shadow: 0 0 10px var(--primaria); }
 .coordenadas li.s::before { background: var(--secundaria); box-shadow: 0 0 10px var(--secundaria); }
 .coordenadas li.g::before { background: var(--persona); box-shadow: 0 0 10px var(--persona); }
@@ -255,15 +262,15 @@ figcaption { font-style: italic; color: var(--suave); font-size: 1rem; margin-to
 .tarjeta.visto:hover { transform: translateY(-6px); border-color: var(--borde); box-shadow: 0 20px 50px #0008, 0 0 30px #c9a04a1a; transition-delay: 0s; }
 .tarjeta:hover::after { opacity: 1; }
 .tarjeta .numero { font: 700 .8rem "Cinzel", serif; color: var(--bronce); letter-spacing: .2em; display: block; margin-bottom: 1rem; }
-.tarjeta h3 { font: 700 1.08rem "Cinzel", serif; letter-spacing: .08em; color: var(--titulo); margin: 0 0 .7rem; }
-.tarjeta p { margin: 0; color: var(--texto); }
+.tarjeta h3 { font: 700 1.2rem/1.3 "Cinzel", serif; letter-spacing: .08em; color: var(--titulo); margin: 0 0 .7rem; }
+.tarjeta p { margin: 0; color: var(--texto); font-size: 1.2rem; line-height: 1.6; }
 
 .cifras { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 1.5rem; text-align: center; margin-top: 4.5rem;
   border-top: 1px solid var(--borde-suave); border-bottom: 1px solid var(--borde-suave); padding: 2.6rem 0; position: relative; }
 .cifras::before, .cifras::after { content: ""; position: absolute; left: 50%; width: 9px; height: 9px; background: var(--acento); transform: translateX(-50%) rotate(45deg); }
 .cifras::before { top: -5px; } .cifras::after { bottom: -5px; }
 .cifra b { display: block; font: 700 clamp(2rem, 3.4vw, 2.9rem) "Cinzel", serif; color: var(--acento); text-shadow: 0 0 30px #c9a04a55; font-variant-numeric: tabular-nums; }
-.cifra span { color: var(--suave); font-size: 1rem; }
+.cifra span { color: var(--suave); font-size: 1.15rem; line-height: 1.45; display: block; max-width: 15rem; margin: .3rem auto 0; }
 
 /* Hoja de ruta */
 .hoja { position: relative; display: grid; grid-template-columns: repeat(5, 1fr); gap: 1.2rem; margin-top: 3.5rem; padding-top: 2.4rem; text-align: left; }
@@ -277,11 +284,11 @@ figcaption { font-style: italic; color: var(--suave); font-size: 1rem; margin-to
 .fase.hecha::before { background: var(--acento); border-color: var(--oro-claro); box-shadow: 0 0 12px var(--oro); }
 .fase.ahora::before { background: var(--secundaria); border-color: #b6cbe3; animation: pulso 2.2s infinite; }
 @keyframes pulso { 0% { box-shadow: 0 0 0 0 #7b9cc2aa; } 100% { box-shadow: 0 0 0 16px #7b9cc200; } }
-.fase b { font: 700 .95rem "Cinzel", serif; letter-spacing: .08em; color: var(--titulo); display: block; margin-bottom: .3rem; }
-.fase span { color: var(--suave); font-size: 1rem; }
+.fase b { font: 700 1.02rem "Cinzel", serif; letter-spacing: .08em; color: var(--titulo); display: block; margin-bottom: .3rem; }
+.fase span { color: var(--suave); font-size: 1.15rem; line-height: 1.5; }
 
 .datos { display: flex; flex-wrap: wrap; gap: .8rem; justify-content: center; margin-top: 1rem; }
-.datos a { color: var(--texto); text-decoration: none; border: 1px solid var(--borde-suave); padding: .45rem 1rem; font-size: 1rem;
+.datos a { color: var(--texto); text-decoration: none; border: 1px solid var(--borde-suave); padding: .5rem 1.1rem; font-size: 1.12rem;
   background: #232931aa; transition: border-color .3s, color .3s, transform .3s; }
 .datos a:hover { border-color: var(--borde); color: var(--titulo); transform: translateY(-2px); }
 
@@ -292,7 +299,7 @@ figcaption { font-style: italic; color: var(--suave); font-size: 1rem; margin-to
 .final h2 { font-size: clamp(2.2rem, 4.6vw, 3.8rem); }
 .final .botones { justify-content: center; margin-top: 2.2rem; }
 
-footer { border-top: 1px solid var(--borde-suave); padding: 2.6rem 0 3rem; color: var(--suave); font-size: 1rem; text-align: center; background: #111418cc; }
+footer { border-top: 1px solid var(--borde-suave); padding: 2.6rem 0 3rem; color: var(--suave); font-size: 1.08rem; text-align: center; background: #111418cc; }
 footer .marca { font-size: 1.1rem; display: inline; }
 
 /* ───── Pantallas chicas ───── */
@@ -303,8 +310,12 @@ footer .marca { font-size: 1.1rem; display: inline; }
   .cine .velo { background: linear-gradient(0deg, var(--fondo) 0%, transparent 40%); }
   .cine .texto { position: relative; left: auto; top: auto; transform: none; width: auto; padding: 0 5vw; margin-top: -3rem; }
   .bajar { display: none; }
-  .escena .contenedor, .escena.invertida .contenedor { grid-template-columns: 1fr; gap: 2.6rem; }
-  .escena.invertida .texto { order: 0; }
+  body { font-size: 1.2rem; }
+  .escena .texto, .escena.invertida .texto { grid-template-columns: 1fr; gap: 0; margin-bottom: 2.6rem; }
+  .escena.invertida .cabeza { order: 0; text-align: left; }
+  .escena.invertida .cabeza .divisor { margin-left: 0; }
+  .escena .cuerpo { padding-top: 1.4rem; }
+  .coordenadas { grid-template-columns: 1fr; }
   .hoja { grid-template-columns: 1fr; padding-top: 0; padding-left: 2rem; }
   .hoja::before, .hoja::after { top: 0; bottom: 0; left: 0; right: auto; width: 2px; height: auto; }
   .hoja::after { height: 70%; transform-origin: top; transform: scaleY(0); background: linear-gradient(var(--bronce), var(--oro-claro)); }
@@ -417,9 +428,12 @@ footer .marca { font-size: 1.1rem; display: inline; }
   <section id="biblioteca" class="escena">
     <div class="contenedor">
       <div class="texto">
+        <div class="cabeza">
         <span class="etiqueta revelar" data-t="et_biblioteca">I · La biblioteca</span>
         <div class="divisor revelar"><span></span></div>
         <h2 class="revelar" data-t="biblioteca">Una biblioteca ordenada en el espacio y el tiempo</h2>
+        </div>
+        <div class="cuerpo">
         <p class="intro revelar" style="--i:1" data-t="biblioteca_intro">Cada texto tiene dos coordenadas: dónde y cuándo se escribió, y de qué lugar y época trata.
           Si vas a Egipto en 1350 a. C., encontrás el <em>Gran Himno a Atón</em>, escrito en Amarna en ese momento,
           junto a Heródoto, que recorrió Egipto y lo describió novecientos años después, y a los egiptólogos que lo estudiaron.</p>
@@ -430,6 +444,7 @@ footer .marca { font-size: 1.1rem; display: inline; }
           <li class="g revelar" style="--i:4" data-t="li_personas"><b>Personas</b>: pensadores, gobernantes y autores que aparecen mientras viven.</li>
           <li class="h revelar" style="--i:5" data-t="li_hechos"><b>Hechos</b>: batallas, fundaciones y tratados que destellan en su fecha.</li>
         </ul>
+        </div>
       </div>
       <figure>
         <div class="marco revelar"><span class="r1"></span><span class="r2"></span><span class="reflejo"></span>
@@ -450,12 +465,16 @@ footer .marca { font-size: 1.1rem; display: inline; }
   <section class="escena invertida">
     <div class="contenedor">
       <div class="texto">
+        <div class="cabeza">
         <span class="etiqueta revelar" data-t="et_tiempo">II · El tiempo</span>
         <div class="divisor revelar"><span></span></div>
         <h2 class="revelar" data-t="tiempo">Cinco mil años que se mueven</h2>
+        </div>
+        <div class="cuerpo">
         <p class="intro revelar" style="--i:1" data-t="tiempo_intro">Las fronteras de 1637 entidades políticas, año por año, desde Cliopatria (Seshat Global History
           Databank): 13 400 registros revisados por historiadores. Apretá reproducir y mirá a Atenas, Cartago y Roma crecer,
           chocar y caer.</p>
+        </div>
       </div>
       <figure>
         <div class="marco revelar"><span class="r1"></span><span class="r2"></span><span class="reflejo"></span>
@@ -499,11 +518,15 @@ footer .marca { font-size: 1.1rem; display: inline; }
   <section id="miradas" class="escena">
     <div class="contenedor">
       <div class="texto">
+        <div class="cabeza">
         <span class="etiqueta revelar" data-t="et_miradas">IV · Las miradas</span>
         <div class="divisor revelar"><span></span></div>
         <h2 class="revelar" data-t="miradas">Cinco miradas sobre el mismo mundo</h2>
+        </div>
+        <div class="cuerpo">
         <p class="intro revelar" style="--i:1" data-t="miradas_intro">Político, terreno, religión, cultura e idioma: cada modo pinta el mapa con otra pregunta,
           y todo se puede tocar para ver su desglose.</p>
+        </div>
       </div>
       <figure>
         <div class="marco revelar"><span class="r1"></span><span class="r2"></span><span class="reflejo"></span>
@@ -518,11 +541,15 @@ footer .marca { font-size: 1.1rem; display: inline; }
   <section class="escena invertida">
     <div class="contenedor">
       <div class="texto">
+        <div class="cabeza">
         <span class="etiqueta revelar" data-t="et_temas">V · Los temas</span>
         <div class="divisor revelar"><span></span></div>
         <h2 class="revelar" data-t="temas">Tres temas, el mismo mundo</h2>
+        </div>
+        <div class="cuerpo">
         <p class="intro revelar" style="--i:1" data-t="temas_intro">Mármol y bronce, Pergamino iluminado, y Tinta y latón. Cuatro niveles de calidad gráfica,
           para que ande bien desde una notebook vieja hasta una computadora de juegos.</p>
+        </div>
       </div>
       <figure>
         <div class="marco revelar"><span class="r1"></span><span class="r2"></span><span class="reflejo"></span>
