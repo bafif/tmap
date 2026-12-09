@@ -10,7 +10,7 @@
 - **Land inside some region:** 99.6% of the map's 135.4 million km² (excluding Antarctica), measured over the map's 58,214 units.
 - **Population:** 64 regions have their own series and 43 are counted within another; 26 also have curated estimates from specialists.
 - **Layers:** 105 regions with eras and 105 with religions, cultures or languages.
-- **Items:** 4,710 sources (296 with no place of writing), 4,798 people, 5,003 events and 1,930 places.
+- **Items:** 4,738 sources (245 with no place of writing), 4,807 people, 5,067 events and 1,939 places.
 
 ## Population: how much of the world each period covers
 
@@ -54,44 +54,44 @@ Eras: count and period. Population: curated estimates and the countries the seri
 | Northeastern Woodlands (in North America (United States and Canada)) | areas-culturales-de-america | 7 (14000 BC to today) | curated: Ubelaker (1500–1500); no series of its own; counted in North America (United States and Canada) | 11 · 21 · 11 | 63 · 150 · 30 |
 | Northwest Coast (in North America (United States and Canada)) | areas-culturales-de-america | 5 (11800 BC to today) | curated: Ubelaker (1500–1500); no series of its own; counted in North America (United States and Canada) | 5 · 7 · 9 | 9 · 15 · 3 |
 | Southeastern North America (in North America (United States and Canada)) | areas-culturales-de-america | 8 (12550 BC to today) | curated: Ubelaker (1500–1500); no series of its own; counted in North America (United States and Canada) | 8 · 19 · 11 | 27 · 57 · 18 |
-| Balkans | edad-media | 12 (6500 BC to today) | by country: SRB, HRV, BIH, MNE, MKD, ALB, BGR, SVN, OWID_KOS | 14 · 25 · 18 | 81 · 56 · 5 |
+| Balkans | edad-media | 12 (6500 BC to today) | by country: SRB, HRV, BIH, MNE, MKD, ALB, BGR, SVN, OWID_KOS | 14 · 25 · 18 | 83 · 57 · 5 |
 | Bohemia and Moravia | edad-media | 18 (5500 BC to today) | by country: CZE | 19 · 15 · 8 | 43 · 33 · 4 |
-| Britain | edad-media | 15 (5500 BC to today) | curated: Alcock, Harper, Urlanis (150–1500); by country: GBR, IMN, GGY, JEY | 18 · 18 · 15 | 403 · 349 · 94 |
+| Britain | edad-media | 15 (5500 BC to today) | curated: Alcock, Harper, Urlanis (150–1500); by country: GBR, IMN, GGY, JEY | 18 · 18 · 15 | 403 · 352 · 95 |
 | Finland | edad-media | 8 (3400 BC to today) | by country: FIN | 10 · 10 · 8 | 12 · 7 · 2 |
 | France | edad-media | 17 (5800 BC to today) | curated: Frier, Harper, Russell (14–1450); by country: FRA, MCO | 21 · 21 · 22 | 382 · 300 · 55 |
-| Germany and the Low Countries | edad-media | 19 (5500 BC to today) | curated: Urlanis (1000–1500); by country: DEU, AUT, NLD, BEL, CHE, LUX, LIE | 24 · 18 · 15 | 257 · 206 · 40 |
+| Germany and the Low Countries | edad-media | 19 (5500 BC to today) | curated: Urlanis (1000–1500); by country: DEU, AUT, NLD, BEL, CHE, LUX, LIE | 24 · 18 · 15 | 257 · 207 · 40 |
 | Hungary | edad-media | 17 (6000 BC to today) | curated: Russell (500–1450); by country: HUN, SVK | 24 · 29 · 16 | 40 · 44 · 9 |
 | Iberian Peninsula | edad-media | 16 (5600 BC to today) | curated: Frier, Harper, Russell (14–1450); by country: ESP, PRT, AND, GIB | 23 · 27 · 23 | 243 · 239 · 77 |
 | Iceland | edad-media | 7 (3400 BC to today) | curated: Censo de Islandia de 1703 (1703–1703); by country: ISL | 8 · 4 · 4 | 11 · 6 · 2 |
 | Ireland | edad-media | 12 (5500 BC to today) | curated: Urlanis (1000–1500); by country: IRL | 10 · 8 · 10 | 136 · 72 · 35 |
 | Poland | edad-media | 16 (5500 BC to today) | curated: Russell (1000–1450); by country: POL | 12 · 16 · 10 | 48 · 46 · 8 |
-| Pontic steppe | edad-media | 13 (3400 BC to today) | no series of its own; counted in Rus' | 18 · 24 · 12 | 68 · 44 · 3 |
+| Pontic steppe | edad-media | 13 (3400 BC to today) | no series of its own; counted in Rus' | 18 · 24 · 12 | 68 · 46 · 3 |
 | Prussia, Lithuania and Livonia | edad-media | 9 (3400 BC to today) | by country: EST, LVA, LTU | 14 · 13 · 11 | 23 · 13 · 3 |
-| Rus' | edad-media | 13 (3400 BC to today) | curated: Russell (1000–1450); by country: RUS, UKR, BLR | 18 · 25 · 21 | 122 · 69 · 9 |
-| Sardinia and Corsica | edad-media | 9 (3400 BC to today) | no series of its own; counted in Italy | 8 · 17 · 10 | 13 · 20 · 8 |
+| Rus' | edad-media | 13 (3400 BC to today) | curated: Russell (1000–1450); by country: RUS, UKR, BLR | 18 · 25 · 21 | 125 · 72 · 9 |
+| Sardinia and Corsica | edad-media | 9 (3400 BC to today) | no series of its own; counted in Italy | 8 · 17 · 10 | 13 · 25 · 12 |
 | Scandinavia | edad-media | 10 (3400 BC to today) | curated: Urlanis (1000–1500); by country: SWE, NOR, DNK, FRO, SJM | 12 · 9 · 7 | 70 · 60 · 17 |
-| Sicily and Malta | edad-media | 16 (3400 BC to today) | no series of its own; counted in Italy | 12 · 16 · 14 | 23 · 22 · 15 |
+| Sicily and Malta | edad-media | 16 (3400 BC to today) | no series of its own; counted in Italy | 12 · 16 · 14 | 23 · 23 · 15 |
 | Wallachia and Moldavia | edad-media | 10 (6000 BC to today) | by country: ROU, MDA | 15 · 30 · 21 | 31 · 21 · 0 |
-| Egypt | egipto | 27 (5300 BC to today) | curated: Butzer (3000 BC–150 BC); by country: EGY | 12 · 13 · 10 | 285 · 333 · 168 |
-| Lower Egypt (in Egypt) | egipto | — | no series of its own; counted in Egypt | — · — · — | 8 · 156 · 25 |
-| Nubia | egipto | 17 (3400 BC to today) | no series of its own; counted in Sudan and South Sudan | 11 · 13 · 14 | 31 · 55 · 34 |
-| Upper Egypt (in Egypt) | egipto | — | no series of its own; counted in Egypt | — · — · — | 10 · 166 · 99 |
-| Anatolia | mundo | 13 (3400 BC to today) | curated: Frier, Harper (14–164); by country: TUR | 17 · 17 · 20 | 204 · 276 · 82 |
+| Egypt | egipto | 27 (5300 BC to today) | curated: Butzer (3000 BC–150 BC); by country: EGY | 12 · 13 · 10 | 292 · 353 · 172 |
+| Lower Egypt (in Egypt) | egipto | — | no series of its own; counted in Egypt | — · — · — | 8 · 163 · 25 |
+| Nubia | egipto | 17 (3400 BC to today) | no series of its own; counted in Sudan and South Sudan | 11 · 13 · 14 | 33 · 59 · 34 |
+| Upper Egypt (in Egypt) | egipto | — | no series of its own; counted in Egypt | — · — · — | 10 · 172 · 103 |
+| Anatolia | mundo | 13 (3400 BC to today) | curated: Frier, Harper (14–164); by country: TUR | 17 · 17 · 20 | 209 · 291 · 82 |
 | Central Andes | mundo | 10 (3400 BC to today) | by country: PER, BOL | 10 · 25 · 10 | 268 · 224 · 74 |
-| China (Yellow River and Yangtze basins) | mundo | 15 (3400 BC to today) | curated: Hanshu, Sima Biao (2–140); by country: CHN, HKG, MAC | 10 · 11 · 6 | 62 · 86 · 26 |
-| Greece | mundo | 12 (3400 BC to today) | by country: GRC | 13 · 17 · 14 | 138 · 174 · 123 |
+| China (Yellow River and Yangtze basins) | mundo | 15 (3400 BC to today) | curated: Hanshu, Sima Biao (2–140); by country: CHN, HKG, MAC | 10 · 11 · 6 | 62 · 87 · 26 |
+| Greece | mundo | 12 (3400 BC to today) | by country: GRC | 13 · 17 · 14 | 138 · 175 · 123 |
 | India (Indus and Ganges basins) | mundo | 11 (3400 BC to today) | by country: IND, PAK, BGD, NPL, BTN | 7 · 10 · 5 | 56 · 78 · 38 |
-| Italy | mundo | 17 (6000 BC to today) | curated: Frier, Harper, Russell, Scheidel (14–1450); by country: ITA, SMR, VAT, MLT | 13 · 20 · 20 | 198 · 147 · 26 |
-| Levant | mundo | 16 (3500 BC to today) | sum of its subregions: ISR, PSE, LBN, SYR, JOR | 17 · 14 · 14 | 100 · 381 · 174 |
+| Italy | mundo | 17 (6000 BC to today) | curated: Frier, Harper, Russell, Scheidel (14–1450); by country: ITA, SMR, VAT, MLT | 13 · 20 · 20 | 199 · 149 · 26 |
+| Levant | mundo | 16 (3500 BC to today) | sum of its subregions: ISR, PSE, LBN, SYR, JOR | 17 · 14 · 14 | 104 · 391 · 174 |
 | Mesoamerica | mundo | 9 (3400 BC to today) | by country: MEX, GTM, BLZ, SLV | 8 · 24 · 10 | 303 · 227 · 98 |
-| Mesopotamia | mundo | 22 (4000 BC to today) | by country: IRQ | 9 · 11 · 12 | 244 · 339 · 103 |
-| Persia (Iranian Plateau) | mundo | 16 (3400 BC to today) | by country: IRN | 14 · 11 · 17 | 96 · 146 · 32 |
+| Mesopotamia | mundo | 22 (4000 BC to today) | by country: IRQ | 9 · 11 · 12 | 246 · 346 · 103 |
+| Persia (Iranian Plateau) | mundo | 16 (3400 BC to today) | by country: IRN | 14 · 11 · 17 | 96 · 149 · 32 |
 | Río de la Plata | mundo | 7 (10000 BC to today) | by country: ARG, URY, PRY | 6 · 14 · 6 | 511 · 588 · 94 |
 | Armorica (Brittany) (in France) | mundo-celta | 8 (5000 BC to today) | no series of its own; counted in France | 7 · 11 · 10 | 9 · 16 · 5 |
-| Caledonia (in Britain) | mundo-celta | 8 (4000 BC to today) | no series of its own; counted in Britain | 10 · 10 · 11 | 10 · 30 · 17 |
+| Caledonia (in Britain) | mundo-celta | 8 (4000 BC to today) | no series of its own; counted in Britain | 10 · 10 · 11 | 10 · 31 · 17 |
 | Celtiberia (in Iberian Peninsula) | mundo-celta | 9 (5500 BC to today) | no series of its own; counted in Iberian Peninsula | 13 · 8 · 9 | 15 · 35 · 8 |
 | Cisalpine Gaul (in Italy) | mundo-celta | 15 (5500 BC to today) | no series of its own; counted in Italy | 13 · 18 · 13 | 10 · 35 · 4 |
-| Galatia (in Anatolia) | mundo-celta | 8 (1650 BC to today) | no series of its own; counted in Anatolia | 9 · 7 · 7 | 12 · 76 · 18 |
+| Galatia (in Anatolia) | mundo-celta | 8 (1650 BC to today) | no series of its own; counted in Anatolia | 9 · 7 · 7 | 12 · 77 · 18 |
 | Gallaecia (Galicia) (in Iberian Peninsula) | mundo-celta | 9 (4800 BC to today) | no series of its own; counted in Iberian Peninsula | 9 · 10 · 10 | 7 · 16 · 7 |
 | Noricum (in Germany and the Low Countries) | mundo-celta | 12 (5500 BC to today) | no series of its own; counted in Germany and the Low Countries | 16 · 11 · 10 | 9 · 13 · 3 |
 | Afghanistan | regiones-del-mundo | 15 (3400 BC to today) | by country: AFG | 19 · 18 · 15 | 11 · 14 · 5 |
@@ -104,7 +104,7 @@ Eras: count and period. Population: curated estimates and the countries the seri
 | Caucasus | regiones-del-mundo | 13 (3400 BC to today) | by country: GEO, AZE | 17 · 24 · 20 | 9 · 15 · 7 |
 | Central Africa | regiones-del-mundo | 7 (3400 BC to today) | by country: TCD, CMR, CAF, GNQ, GAB, COG, COD, AGO, STP | 11 · 23 · 16 | 10 · 6 · 2 |
 | Central America (Honduras to Panama) | regiones-del-mundo | 4 (1502 to today) | by country: HND, NIC, CRI, PAN | 7 · 11 · 8 | 33 · 41 · 8 |
-| Central Asia | regiones-del-mundo | 17 (3400 BC to today) | by country: KAZ, UZB, TKM, KGZ, TJK | 24 · 27 · 18 | 18 · 29 · 9 |
+| Central Asia | regiones-del-mundo | 17 (3400 BC to today) | by country: KAZ, UZB, TKM, KGZ, TJK | 24 · 27 · 18 | 19 · 30 · 9 |
 | Chile | regiones-del-mundo | 5 (7000 BC to today) | by country: CHL | 13 · 18 · 12 | 87 · 119 · 19 |
 | East Africa (Great Lakes and Swahili coast) | regiones-del-mundo | 7 (3200 BC to today) | by country: KEN, UGA, TZA, RWA, BDI | 14 · 17 · 14 | 14 · 10 · 6 |
 | East Turkestan (Xinjiang) | regiones-del-mundo | 16 (3400 BC to today) | no series of its own; counted in China (Yellow River and Yangtze basins) | 21 · 19 · 15 | 4 · 9 · 1 |
@@ -138,17 +138,17 @@ Eras: count and period. Population: curated estimates and the countries the seri
 | Sudan and South Sudan | regiones-del-mundo | 15 (3400 BC to today) | by country: SDN, SSD | 16 · 21 · 15 | 11 · 10 · 2 |
 | Taiwan | regiones-del-mundo | 7 (1624 to today) | by country: TWN | 12 · 12 · 10 | 4 · 8 · 0 |
 | Tibet | regiones-del-mundo | 8 (499 BC to today) | no series of its own; counted in China (Yellow River and Yangtze basins) | 7 · 8 · 6 | 1 · 3 · 1 |
-| Volga and Urals | regiones-del-mundo | 13 (3400 BC to today) | no series of its own; counted in Rus' | 16 · 24 · 17 | 33 · 16 · 3 |
+| Volga and Urals | regiones-del-mundo | 13 (3400 BC to today) | no series of its own; counted in Rus' | 16 · 24 · 17 | 33 · 17 · 3 |
 | West Africa | regiones-del-mundo | 10 (3400 BC to today) | by country: SEN, GMB, GNB, GIN, SLE, LBR, CIV, GHA, TGO, BEN, NGA, BFA, MLI, NER, MRT, CPV | 9 · 31 · 14 | 14 · 11 · 9 |
 | Arabia | tierra-santa | 14 (3400 BC to today) | by country: SAU, YEM, OMN, ARE, QAT, BHR, KWT | 12 · 7 · 8 | 54 · 54 · 32 |
-| Armenia (Armenian Highlands) | tierra-santa | 14 (3400 BC to today) | by country: ARM | 12 · 11 · 12 | 18 · 29 · 15 |
+| Armenia (Armenian Highlands) | tierra-santa | 14 (3400 BC to today) | by country: ARM | 12 · 11 · 12 | 20 · 35 · 15 |
 | Cilicia (in Anatolia) | tierra-santa | 8 (1500 BC to today) | no series of its own; counted in Anatolia | 6 · 4 · 4 | 7 · 18 · 10 |
-| Cyprus | tierra-santa | 15 (3400 BC to today) | by country: CYP | 8 · 7 · 8 | 14 · 31 · 16 |
-| Holy Land (in Levant) | tierra-santa | 26 (12500 BC to today) | curated: Censos del Mandato británico de Palestina, DellaPergola, Oficina Central de Estadística de Israel, Village Statistics del gobierno del Mandato (1–2023); by country: ISR, PSE | 20 · 14 · 16 | 252 · 258 · 101 |
-| Lebanon (in Levant) | tierra-santa | 9 (3000 BC to today) | by country: LBN | 5 · 5 · 4 | 49 · 53 · 10 |
-| Maghreb | tierra-santa | 15 (3400 BC to today) | by country: MAR, DZA, TUN, LBY, ESH | 10 · 8 · 8 | 26 · 35 · 18 |
-| Syria (in Levant) | tierra-santa | 22 (3500 BC to today) | by country: SYR | 13 · 11 · 18 | 155 · 200 · 49 |
-| Transjordan (in Levant) | tierra-santa | 11 (1200 BC to today) | by country: JOR | 4 · 4 · 3 | 17 · 21 · 23 |
+| Cyprus | tierra-santa | 15 (3400 BC to today) | by country: CYP | 8 · 7 · 8 | 14 · 32 · 16 |
+| Holy Land (in Levant) | tierra-santa | 26 (12500 BC to today) | curated: Censos del Mandato británico de Palestina, DellaPergola, Oficina Central de Estadística de Israel, Village Statistics del gobierno del Mandato (1–2023); by country: ISR, PSE | 20 · 14 · 16 | 255 · 259 · 101 |
+| Lebanon (in Levant) | tierra-santa | 9 (3000 BC to today) | by country: LBN | 5 · 5 · 4 | 55 · 59 · 10 |
+| Maghreb | tierra-santa | 15 (3400 BC to today) | by country: MAR, DZA, TUN, LBY, ESH | 10 · 8 · 8 | 26 · 37 · 18 |
+| Syria (in Levant) | tierra-santa | 22 (3500 BC to today) | by country: SYR | 13 · 11 · 18 | 161 · 208 · 49 |
+| Transjordan (in Levant) | tierra-santa | 11 (1200 BC to today) | by country: JOR | 4 · 4 · 3 | 22 · 24 · 23 |
 
 ## What's missing
 

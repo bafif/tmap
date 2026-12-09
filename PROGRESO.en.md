@@ -47,13 +47,15 @@ What's covered and what's missing, region by region, is in [the coverage report]
       filled in. The low priority is also still to do: about 840 sources without a reading link, almost all modern works
       still under copyright that have to be checked one by one for a legal open-access edition (OpenAlex without a key
       checks about fifty a day and, of the hundred checked, only returned reviews), and about 45 on sites that reject
-      programs (Argentine court rulings and censuses, Gallica, HathiTrust, eScholarship, Science). It is filled in rounds
+      programs (Argentine court rulings and censuses, Gallica, HathiTrust, eScholarship, Science). From the Bronze and Iron
+      Ages, 58 sources were searched while ORACC was not responding and the CDLI search was failing, and the online
+      candidate detection fails with the ancient dates of those packages. It is filled in rounds
       until each package's report shows nothing but decided gaps.
 - [ ] **What is still missing from the Bronze Age.** Cultures and sites that the online detection flags and that have
       no entry (Véraza, Elp, Věteřov, Noua, Glasinac, Milavce, Deverel-Rimbury, Brnjica, the nuraghi of Sardinia, the
       Amarna period as a whole and the Theban necropolis), the cultures left out for lack of a source (Lola,
-      Begazy-Dandybai, Chust, Glazkovo, Ymyyakhtakh, Samus) and the minor sites of the Indus and Iran. Also the king entries
-      without a Wikidata link, which the series detection therefore thinks are missing (Hammurabi, Adasi, Erishum III).
+      Begazy-Dandybai, Chust, Glazkovo, Ymyyakhtakh, Samus) and the minor sites of the Indus and Iran. Bogodiatar and Brogitaro
+      are the same person in two entries.
 - [ ] **The contemporary era outside Europe, the United States and Argentina.** Still missing are the 20th-century
       political history of Brazil, Mexico, Chile and the rest of Latin America, China after Mao, independent India,
       Africa after decolonization and Southeast Asia, with their own sources.
@@ -338,7 +340,9 @@ New packages reach installed copies as data updates, without waiting for an app 
   toquis of Chile, the Incas of the chroniclers' tradition, the kings of Portugal for what they meant to Brazil, the
   Haitian Revolution with the massacres on each side, and the explorers of the Arctic. Then came the missing viceroys
   of New Spain, the presidents of the Continental Congress, the monarchs of Navarre and the caliphs and cabinet chiefs
-  that completed their series.
+  that completed their series. The Bronze and Iron Age packages also have their scope fixed, and each person carries
+  their own Wikidata item rather than that of the list, dynasty or kingdom they appear in, because with the other one
+  the series detection counted them as missing.
 - **Every event, with its source**: every event cites at least one source that documents it: one tmap already had
   when it really deals with that event (not just because it falls in the same region and period) or, if not, the
   document itself, the testimony of someone who lived through it or the standard study. An event that no verifiable

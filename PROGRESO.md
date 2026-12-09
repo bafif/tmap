@@ -47,13 +47,15 @@ Lo cubierto y lo que falta, región por región, está en [el informe de cobertu
       baja: unas 840 fuentes sin enlace de lectura, casi todas obras modernas con derechos vigentes que hay que revisar
       una por una por si tienen una edición legal de acceso abierto (OpenAlex sin clave revisa unas cincuenta por día y,
       de las cien revisadas, solo devolvió reseñas), y unas 45 en sitios que rechazan programas (fallos y censos
-      argentinos, Gallica, HathiTrust, eScholarship, Science). Se rellena por rondas hasta que el informe de cada paquete
+      argentinos, Gallica, HathiTrust, eScholarship, Science). De la Edad del Bronce y del Hierro quedan 58 fuentes que se
+      buscaron cuando ORACC no respondía y la búsqueda de CDLI fallaba, y la detección de candidatos con red falla con las
+      fechas antiguas de esos paquetes. Se rellena por rondas hasta que el informe de cada paquete
       no muestre nada más que lo decidido.
 - [ ] **Lo que falta de la Edad del Bronce.** Culturas y sitios que la detección con red marca y no tienen ficha
       (Véraza, Elp, Věteřov, Noua, Glasinac, Milavce, Deverel-Rimbury, Brnjica, los nuragas de Cerdeña, el período de
       Amarna como conjunto y la necrópolis tebana), las culturas que salieron por falta de fuente (Lola, Begazy-Dandybai,
-      Chust, Glazkovo, Ymyyakhtakh, Samus) y los sitios menores del Indo y de Irán. También las fichas de reyes que no
-      tienen enlace a Wikidata y por eso la detección de series cree que faltan (Hammurabi, Adasi, Erishum III).
+      Chust, Glazkovo, Ymyyakhtakh, Samus) y los sitios menores del Indo y de Irán. Bogodiatar y Brogitaro son
+      la misma persona en dos fichas.
 - [ ] **La época contemporánea fuera de Europa, los Estados Unidos y la Argentina.** Faltan la historia política del
       siglo XX de Brasil, México, Chile y el resto de América Latina, China después de Mao, la India independiente,
       África después de la descolonización y el sudeste asiático, con sus fuentes propias.
@@ -337,7 +339,9 @@ trae cada uno está en [la enciclopedia](docs/es/enciclopedia.md#qué-hay-hoy).
   Incas de la tradición de los cronistas, los reyes de Portugal por lo que significaron para el Brasil, la revolución
   haitiana con las matanzas de cada lado y los exploradores del Ártico. Después entraron los virreyes de Nueva España
   que faltaban, los presidentes del Congreso Continental, los monarcas de Navarra y los califas y jefes de gabinete que
-  completaban sus series.
+  completaban sus series. Los paquetes de la Edad del Bronce y del Hierro también tienen su alcance fijado, y cada
+  persona lleva el ítem de Wikidata que es suyo y no el de la lista, la dinastía o el reino en que aparece, porque con
+  ese otro la detección de series la daba por faltante.
 - **Cada hecho, con su fuente**: todos los hechos citan al menos una fuente que los documenta: una que tmap ya tenía
   cuando de verdad trata ese hecho (no solo porque cae en la misma región y época) o, si no, el documento mismo, el
   testimonio de quien lo vivió o el estudio de referencia. Un hecho que ninguna fuente verificable sostiene no entra.
