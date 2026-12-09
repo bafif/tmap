@@ -5486,11 +5486,11 @@
         },
         {
           "desde": -1500,
-          "hasta": 1540,
-          "nombre": "Religión mesoamericana (calendario ritual, juego de pelota, culto a Quetzalcóatl, Tláloc y Huitzilopochtli, autosacrificio y sacrificio humano)",
+          "hasta": 250,
+          "nombre": "Religión mesoamericana del Formativo (iconografía olmeca de seres con rasgos de jaguar, ofrendas en El Manatí, juego de pelota y primeros calendarios)",
           "familia": "religion-mesoamericana",
           "peso": "mayoritaria",
-          "nota": "El sacrificio humano está documentado por la arqueología —el Templo Mayor y el Huey Tzompantli de Tenochtitlan, Teotihuacan— y por las fuentes de los dos lados; el número de víctimas se discute."
+          "nota": "Las ofrendas de El Manatí incluyen pelotas de hule y bustos de madera, y las pelotas de hule son anteriores al 1200 a. C.; los significados religiosos de la iconografía olmeca son interpretaciones."
         },
         {
           "desde": 1521,
@@ -5519,6 +5519,22 @@
           "nombre": "Iglesias evangélicas y pentecostales",
           "familia": "pentecostalismo",
           "peso": "minoritaria"
+        },
+        {
+          "desde": 250,
+          "hasta": 900,
+          "nombre": "Religión mesoamericana del Clásico (Teotihuacan, Monte Albán, ciudades mayas): calendario ritual, juego de pelota, culto de la tormenta y de la serpiente emplumada, autosacrificio y sacrificio humano",
+          "familia": "religion-mesoamericana",
+          "peso": "mayoritaria",
+          "nota": "El sacrificio humano en Teotihuacan está documentado por la arqueología (ficha sacrificio-humano-en-america); los nombres de los dioses teotihuacanos se conocen solo por su iconografía."
+        },
+        {
+          "desde": 900,
+          "hasta": 1540,
+          "nombre": "Religión mesoamericana del Posclásico (Quetzalcóatl en Tula y Chichén Itzá; Tláloc y Huitzilopochtli en Tenochtitlan): calendario ritual, juego de pelota, autosacrificio y sacrificio humano",
+          "familia": "religion-mesoamericana",
+          "peso": "mayoritaria",
+          "nota": "El sacrificio humano está documentado por la arqueología —el Templo Mayor y el Huey Tzompantli de Tenochtitlan, Teotihuacan— y por las fuentes de los dos lados; el número de víctimas se discute."
         }
       ],
       "culturas": [
@@ -5540,8 +5556,8 @@
         },
         {
           "desde": -1500,
-          "hasta": 1200,
-          "nombre": "Pueblos mesoamericanos: olmecas, zapotecos de Monte Albán, Teotihuacan, Xochicalco, El Tajín, toltecas",
+          "hasta": -1200,
+          "nombre": "Formativo temprano: aldeas de agricultores con cerámica (Soconusco, Oaxaca, centro de México) y ofrendas de El Manatí",
           "familia": "mesoamericana",
           "peso": "mayoritaria"
         },
@@ -5631,6 +5647,76 @@
           "nombre": "Afrodescendientes (Veracruz, Costa Chica)",
           "familia": "afrodescendiente",
           "peso": "minoritaria"
+        },
+        {
+          "desde": -1400,
+          "hasta": -400,
+          "nombre": "Olmecas (sur de Veracruz y Tabasco): San Lorenzo y, desde hacia 900 a. C., La Venta",
+          "familia": "olmeca",
+          "peso": "importante",
+          "nota": "San Lorenzo toma rasgos olmecas hacia 1400 a. C. (la ficha cultura-olmeca da 1600) y se abandona hacia 900 a. C.; La Venta dura hasta hacia 400 a. C. Si fue una «cultura madre» o una entre varias contemporáneas es un debate abierto."
+        },
+        {
+          "desde": -400,
+          "hasta": 250,
+          "nombre": "Formativo tardío: zapotecos de Monte Albán, epiolmecas de Tres Zapotes, Cuicuilco y el crecimiento de Teotihuacan en el valle de México",
+          "familia": "mesoamericana",
+          "peso": "mayoritaria"
+        },
+        {
+          "desde": -100,
+          "hasta": 650,
+          "nombre": "Teotihuacan (valle de México) y su esfera de influencia",
+          "familia": "teotihuacana",
+          "peso": "importante",
+          "nota": "La ciudad se funda hacia 100 a. C., llega a su mayor influencia entre 350 y 550, con unos 100 000 habitantes según las estimaciones, y hacia 550 se queman los edificios de la Calzada de los Muertos; decae en el siglo VII."
+        },
+        {
+          "desde": 650,
+          "hasta": 900,
+          "nombre": "Epiclásico: Xochicalco, Cacaxtla, El Tajín y Cantona, tras la caída de Teotihuacan",
+          "familia": "mesoamericana",
+          "peso": "mayoritaria",
+          "nota": "Fechas aproximadas."
+        },
+        {
+          "desde": 900,
+          "hasta": 1150,
+          "nombre": "Toltecas: Tula, en Hidalgo, y su red, con lazos con Chichén Itzá en Yucatán",
+          "familia": "mesoamericana",
+          "peso": "importante",
+          "nota": "La ficha cultura-tolteca da el dominio de Tula entre 900 y 1150; Tula se incendia hacia 1150-1200. Hasta dónde llegó su poder y la relación con Chichén Itzá se discuten, y lo que cuentan las crónicas mexicas de los toltecas mezcla historia y leyenda."
+        },
+        {
+          "desde": 1325,
+          "hasta": 1521,
+          "nombre": "Mexicas de Tenochtitlan y la Triple Alianza, con sus tributarios, junto a Tlaxcala, los purépechas, los mixtecos y otros pueblos",
+          "familia": "nahua",
+          "peso": "importante",
+          "nota": "Los mexicas fundan Tenochtitlan en 1325 según su tradición, como tributarios de Azcapotzalco; desde 1428 encabezan la Triple Alianza (con Texcoco y Tlacopan), que cobra tributo a buena parte de Mesoamérica. La mayoría de los pueblos del área siguió con sus lenguas y costumbres: la entrada mayoritaria es la de los pueblos del Posclásico."
+        },
+        {
+          "desde": -1200,
+          "hasta": -400,
+          "nombre": "Formativo medio: aldeas y centros regionales (San José Mogote en Oaxaca, Tlatilco y Chalcatzingo en el centro de México), con el estilo olmeca difundido desde la costa del Golfo",
+          "familia": "mesoamericana",
+          "peso": "mayoritaria",
+          "nota": "Los objetos de estilo olmeca fuera de la costa del Golfo se interpretan como intercambio e influencia, no como asentamiento olmeca."
+        },
+        {
+          "desde": 250,
+          "hasta": 650,
+          "nombre": "Clásico: Teotihuacan en el centro de México, zapotecos de Monte Albán en Oaxaca y culturas de la costa del Golfo y del occidente",
+          "familia": "mesoamericana",
+          "peso": "mayoritaria",
+          "nota": "El área maya, que es una región aparte, tiene sus propias entradas."
+        },
+        {
+          "desde": 900,
+          "hasta": 1200,
+          "nombre": "Posclásico temprano: Tula en el centro de México, mixtecos y zapotecos en Oaxaca, El Tajín y los huastecos en la costa del Golfo",
+          "familia": "mesoamericana",
+          "peso": "mayoritaria"
         }
       ],
       "idiomas": [
@@ -6155,6 +6241,30 @@
           "nombre": "Iglesias evangélicas y pentecostales",
           "familia": "pentecostalismo",
           "peso": "importante"
+        },
+        {
+          "desde": -900,
+          "hasta": -200,
+          "nombre": "Culto de Chavín de Huántar (oráculo del Lanzón, galerías subterráneas y peregrinaje)",
+          "familia": "religion-andina",
+          "peso": "importante",
+          "nota": "La función oracular y de peregrinaje se infiere de la arquitectura y la iconografía."
+        },
+        {
+          "desde": 100,
+          "hasta": 800,
+          "nombre": "Culto moche con sacrificio humano ritual (Huaca de la Luna) y entierros de élite",
+          "familia": "religion-andina",
+          "peso": "importante",
+          "nota": "La arqueología confirma el sacrificio de guerreros cautivos en la plaza 3A de la Huaca de la Luna."
+        },
+        {
+          "desde": 1438,
+          "hasta": 1532,
+          "nombre": "Religión de Estado inca: culto al Sol (Inti) en el Cusco, huacas del ceque y capacocha",
+          "familia": "religion-andina",
+          "peso": "importante",
+          "nota": "Se conoce por los cronistas del siglo XVI (Betanzos, Molina, Cobo) y por los hallazgos de capacocha."
         }
       ],
       "culturas": [
@@ -6178,7 +6288,7 @@
           "hasta": 1532,
           "nombre": "Andina: Caral, Chavín, Paracas, Nazca, Moche, Tiwanaku, Wari, Chimú, incas y otros",
           "familia": "andina",
-          "peso": "mayoritaria"
+          "peso": "importante"
         },
         {
           "desde": 1532,
@@ -6231,6 +6341,122 @@
           "nombre": "Descendientes de chinos, llegados como culíes desde 1849",
           "familia": "china",
           "peso": "minoritaria"
+        },
+        {
+          "desde": -3000,
+          "hasta": -1800,
+          "nombre": "Caral-Supe y Kotosh: ciudades monumentales sin cerámica del Arcaico tardío",
+          "familia": "andina",
+          "peso": "mayoritaria"
+        },
+        {
+          "desde": -1800,
+          "hasta": -900,
+          "nombre": "Período Inicial: templos en U de Casma y Cupisnique, Sechín Alto y Kotosh (Waira-jirca)",
+          "familia": "andina",
+          "peso": "mayoritaria"
+        },
+        {
+          "desde": -900,
+          "hasta": -200,
+          "nombre": "Chavín",
+          "familia": "chavin",
+          "peso": "mayoritaria",
+          "nota": "Horizonte Temprano: Chavín de Huántar difunde su iconografía; en el sur se desarrolla Paracas y, en el altiplano, Pucará."
+        },
+        {
+          "desde": -200,
+          "hasta": 600,
+          "nombre": "Intermedio Temprano: culturas regionales (Moche en la costa norte, Nazca en la costa sur, Lima, Recuay y Pucará)",
+          "familia": "andina",
+          "peso": "mayoritaria",
+          "nota": "Época de culturas regionales sin un centro común; Moche y Nazca, las más conocidas, dominan cada una su sector de la costa y no la región entera."
+        },
+        {
+          "desde": 600,
+          "hasta": 1000,
+          "nombre": "Wari en la sierra central y sur",
+          "familia": "wari",
+          "peso": "importante",
+          "nota": "Fechas habituales c. 500 o 600 a 1000; aquí desde 600, el comienzo del Horizonte Medio."
+        },
+        {
+          "desde": 500,
+          "hasta": 1100,
+          "nombre": "Tiwanaku en el altiplano del Titicaca",
+          "familia": "tiwanaku",
+          "peso": "importante",
+          "nota": "Fechas de la ficha cultura-tiwanaku (c. 500-1100)."
+        },
+        {
+          "desde": 1000,
+          "hasta": 1438,
+          "nombre": "Señoríos del Intermedio tardío (Chimú en la costa norte, chinchas, chachapoyas, collas y lupacas, y el Cusco en la sierra sur)",
+          "familia": "andina",
+          "peso": "mayoritaria"
+        },
+        {
+          "desde": 1438,
+          "hasta": 1532,
+          "nombre": "Imperio inca (Tawantinsuyu)",
+          "familia": "inca",
+          "peso": "mayoritaria"
+        },
+        {
+          "desde": -1400,
+          "hasta": 600,
+          "nombre": "Wankarani en el altiplano de Oruro",
+          "familia": "andina",
+          "peso": "importante",
+          "nota": "Primera sociedad sedentaria conocida del altiplano boliviano; contemporánea de Chiripa."
+        },
+        {
+          "desde": -500,
+          "hasta": 400,
+          "nombre": "Pucará en la cuenca norte del Titicaca",
+          "familia": "andina",
+          "peso": "importante",
+          "nota": "Fase de Pucará como centro regional (Formativo tardío, c. 500 a. C.-400 d. C.); declina cuando crece Tiwanaku."
+        },
+        {
+          "desde": 900,
+          "hasta": 1470,
+          "nombre": "Reino chimú, con capital en Chan Chan",
+          "familia": "andina",
+          "peso": "importante",
+          "nota": "Surge hacia 900, tras Moche; conquistado por los incas hacia 1470."
+        },
+        {
+          "desde": 1200,
+          "hasta": 1438,
+          "nombre": "Reino del Cusco, antes de la expansión imperial",
+          "familia": "inca",
+          "peso": "importante",
+          "nota": "Fecha aproximada del origen del Cusco como Estado regional; según las crónicas la expansión empieza con Pachacútec en 1438."
+        },
+        {
+          "desde": -100,
+          "hasta": 800,
+          "nombre": "Nazca en la costa sur (Cahuachi, líneas y acueductos)",
+          "familia": "andina",
+          "peso": "importante",
+          "nota": "Sucede a Paracas en Ica y el río Grande de Nazca; desde c. 600 bajo influencia wari."
+        },
+        {
+          "desde": 100,
+          "hasta": 800,
+          "nombre": "Moche en la costa norte (Huaca de la Luna, Sipán)",
+          "familia": "andina",
+          "peso": "importante",
+          "nota": "Varias entidades políticas con una cultura común, no un Estado único."
+        },
+        {
+          "desde": 600,
+          "hasta": 1000,
+          "nombre": "Horizonte Medio: Wari en la sierra y la costa del Perú y Tiwanaku en el altiplano",
+          "familia": "andina",
+          "peso": "mayoritaria",
+          "nota": "Los dos Estados expansivos del período, cada uno en su sector; ninguno abarcó la región entera."
         }
       ],
       "idiomas": [
@@ -6298,6 +6524,14 @@
           "nombre": "Quechua",
           "familia": "andinas",
           "peso": "importante"
+        },
+        {
+          "desde": 500,
+          "hasta": 1100,
+          "nombre": "Puquina (hipótesis: lengua de Tiwanaku y de la cuenca del Titicaca)",
+          "familia": "andinas",
+          "peso": "importante",
+          "nota": "La relación del puquina con Tiwanaku se discute (Torero, Cerrón-Palomino, Heggarty); la lengua se conoce solo por documentos coloniales."
         }
       ],
       "demografia": [
@@ -6724,12 +6958,12 @@
       ],
       "culturas": [
         {
-          "desde": -10000,
+          "desde": 1000,
           "hasta": 1580,
           "nombre": "Pueblos originarios (querandíes, charrúas, chanás, timbúes, comechingones, sanavirones, tonocotés)",
           "familia": "pueblos-originarios",
           "peso": "mayoritaria",
-          "nota": "Incluye a los constructores de cerritos del litoral, desde hace unos 5000 años."
+          "nota": "Los pueblos nombrados son los que registraron los españoles en el siglo XVI; los constructores de cerritos del litoral, desde hace unos 5000 años, van en su propia entrada."
         },
         {
           "desde": 1000,
@@ -6812,6 +7046,21 @@
           "nombre": "Judíos (colonias agrícolas desde 1889 y Buenos Aires)",
           "familia": "judia",
           "peso": "minoritaria"
+        },
+        {
+          "desde": -10000,
+          "hasta": -3000,
+          "nombre": "Cazadores-recolectores de la pampa y del litoral (Arroyo Seco 2)",
+          "familia": "pueblos-originarios",
+          "peso": "mayoritaria"
+        },
+        {
+          "desde": -3000,
+          "hasta": 1000,
+          "nombre": "Cazadores, pescadores y horticultores; constructores de cerritos del litoral y del delta",
+          "familia": "pueblos-originarios",
+          "peso": "mayoritaria",
+          "nota": "Los cerritos del este del Uruguay, el sur del Brasil y el delta del Paraná datan de hace unos 5000 años; la alfarería Goya-Malabrigo se asocia a los antepasados de chanás y timbúes."
         }
       ],
       "idiomas": [

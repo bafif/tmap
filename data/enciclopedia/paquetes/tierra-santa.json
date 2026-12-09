@@ -3317,6 +3317,13 @@
           "nombre": "Bronce del Magreb: pueblos libios",
           "resumen": "Pastores y agricultores con túmulos y grabados rupestres, que los textos egipcios llaman tjehenu, libu y meshwesh en el este; en el oeste hay contactos con Iberia por el estrecho.",
           "nota": "Las fuentes escritas solo describen a los libios de la frontera egipcia: los tjehenu desde fines del IV milenio, los meshwesh desde la dinastía XVIII y los libu, que atacan Egipto con los Pueblos del Mar en 1208 a. C.; el resto del Magreb se conoce por la arqueología, como el asentamiento de Kach Kouch (norte de Marruecos, desde hacia 2200 a. C.)."
+        },
+        {
+          "desde": -1200,
+          "hasta": -814,
+          "nombre": "Bronce final y primer Hierro en el Magreb: pueblos libios y primeras escalas fenicias",
+          "resumen": "Pastores y agricultores con túmulos y grabados rupestres, sin Estados conocidos; los textos egipcios mencionan a libu y meshwesh en el este, y hacia 900 a. C. llegan los primeros mercaderes fenicios a la costa de Túnez.",
+          "nota": "Útica se funda hacia 1100 a. C. según autores clásicos (Veleyo, Plinio), pero la arqueología no lo confirma y fecha la presencia fenicia desde hacia 900-800 a. C.; la fundación de Cartago (814 a. C.) abre la era siguiente."
         }
       ],
       "religiones": [
@@ -3379,6 +3386,22 @@
           "familia": "religiones-prehistoricas",
           "peso": "mayoritaria",
           "nota": "Sin textos ni nombres de dioses: se conoce por las tumbas de piedra, los megalitos del norte de Marruecos y los grabados del Alto Atlas, de fecha discutida."
+        },
+        {
+          "desde": -1200,
+          "hasta": -814,
+          "nombre": "Culto funerario de túmulos y grabados rupestres",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Sin textos ni nombres de dioses: se conoce por las tumbas de piedra y los grabados rupestres; continúa lo de la era anterior."
+        },
+        {
+          "desde": -900,
+          "hasta": -814,
+          "nombre": "Religión fenicia en las escalas de la costa",
+          "familia": "politeismo-cananeo",
+          "peso": "minoritaria",
+          "nota": "Solo en los puertos y escalas fenicios de la costa; antes de Cartago las fuentes no describen el culto."
         }
       ],
       "culturas": [
@@ -3427,6 +3450,22 @@
           "familia": "neolitica-africana",
           "peso": "mayoritaria",
           "nota": "Se conocen por túmulos, grabados y pocos asentamientos excavados. Que sean antepasados de los bereberes históricos se infiere por la lengua y los datos genéticos, no se prueba para cada período."
+        },
+        {
+          "desde": -1200,
+          "hasta": -814,
+          "nombre": "Pastores y agricultores libio-bereberes del Bronce final",
+          "familia": "neolitica-africana",
+          "peso": "mayoritaria",
+          "nota": "Se conocen por túmulos, grabados y pocos asentamientos excavados; que sean antepasados de los bereberes históricos se infiere por la lengua y los datos genéticos. Los textos egipcios solo describen a los libios de la frontera oriental (libu, meshwesh)."
+        },
+        {
+          "desde": -900,
+          "hasta": -814,
+          "nombre": "Fenicios de las escalas costeras",
+          "familia": "fenicia",
+          "peso": "minoritaria",
+          "nota": "Mercaderes de Tiro y Sidón en Útica y otros puertos; su fecha exacta es discutida."
         }
       ],
       "idiomas": [
@@ -3473,6 +3512,22 @@
           "familia": "afroasiaticas",
           "peso": "mayoritaria",
           "nota": "Probablemente: el protobereber del que salen las lenguas bereberes actuales parece reciente, de una antigüedad comparable a la del germánico o el romance, así que en el tramo se hablaban lenguas de las que desciende, quizá ya de la rama bereber. Los nombres libios de los textos egipcios son pocos y las inscripciones líbico-bereberes son muy posteriores."
+        },
+        {
+          "desde": -1200,
+          "hasta": -814,
+          "nombre": "Lenguas sin documentar, probablemente afroasiáticas",
+          "familia": "afroasiaticas",
+          "peso": "mayoritaria",
+          "nota": "Probablemente: continúa lo de la era anterior; no hay textos del Magreb en este tramo, y los nombres libios de los textos egipcios son pocos."
+        },
+        {
+          "desde": -900,
+          "hasta": -814,
+          "nombre": "Fenicio (escalas costeras)",
+          "familia": "fenicio",
+          "peso": "minoritaria",
+          "nota": "Lengua de los mercaderes de las escalas de la costa."
         }
       ],
       "demografia": [

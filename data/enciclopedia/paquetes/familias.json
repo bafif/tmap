@@ -4375,6 +4375,531 @@
       "wikipedia": {
         "en": "Ancient North Arabian"
       }
+    },
+    {
+      "capa": "religiones",
+      "id": "sin-poblacion",
+      "nombre": "Sin población humana",
+      "padre": null,
+      "color": "#c8c8c8",
+      "nota": "Tierras a las que todavía no había llegado nadie: el mapa las marca para que no se lean como un hueco de la enciclopedia."
+    },
+    {
+      "capa": "culturas",
+      "id": "sin-poblacion",
+      "nombre": "Sin población humana",
+      "padre": null,
+      "color": "#c8c8c8",
+      "nota": "Tierras a las que todavía no había llegado nadie: el mapa las marca para que no se lean como un hueco de la enciclopedia."
+    },
+    {
+      "capa": "idiomas",
+      "id": "sin-poblacion",
+      "nombre": "Sin población humana",
+      "padre": null,
+      "color": "#c8c8c8",
+      "nota": "Tierras a las que todavía no había llegado nadie: el mapa las marca para que no se lean como un hueco de la enciclopedia."
+    },
+    {
+      "capa": "religiones",
+      "id": "religiones-tradicionales-africanas",
+      "nombre": "Religiones tradicionales africanas",
+      "padre": null,
+      "color": "#8a6d3b",
+      "nota": "Cultos locales de los pueblos de África al sur del Sahara y del Sahel, transmitidos de forma oral, muy distintos entre sí.",
+      "wikipedia": {
+        "es": "Religiones tradicionales africanas",
+        "en": "African traditional religions"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "garamantes",
+      "nombre": "Garamantes",
+      "padre": null,
+      "color": "#b5894a",
+      "nota": "Pueblo del Fezán, en el Sahara libio, con Garama como capital, que irrigaba con galerías subterráneas (foggaras).",
+      "wikipedia": {
+        "es": "Garamantes",
+        "en": "Garamantes"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "tuareg",
+      "nombre": "Tuaregs",
+      "padre": "bereber",
+      "color": "#3f6f8f",
+      "nota": "Pueblo bereber nómada del Sahara central y del Sahel (Hoggar, Aïr, Adrar de los Ifoghas).",
+      "wikipedia": {
+        "es": "Tuareg",
+        "en": "Tuareg people"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "beja",
+      "nombre": "Beja",
+      "padre": "cusita",
+      "color": "#9c7a3c",
+      "nota": "Pastores del desierto oriental entre el Nilo y el mar Rojo, de lengua cusita; se los identifica con los blemios de las fuentes antiguas.",
+      "wikipedia": {
+        "es": "Pueblo beja",
+        "en": "Beja people"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "fur",
+      "nombre": "Fur y pueblos de Darfur",
+      "padre": null,
+      "color": "#7a5a8a",
+      "nota": "Pueblos del oeste de Sudán, entre ellos los fur, que dieron su nombre a Darfur.",
+      "wikipedia": {
+        "en": "Fur people"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "cusita",
+      "nombre": "Pueblos cusitas",
+      "padre": null,
+      "color": "#c2703d",
+      "nota": "Pueblos de lengua cusita del Cuerno de África, el valle del Nilo y el este del continente: oromos, somalíes, afar, agaw, sidama y otros.",
+      "wikipedia": {
+        "es": "Cusitas",
+        "en": "Cushitic-speaking peoples"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "nilotas",
+      "nombre": "Pueblos nilóticos",
+      "padre": null,
+      "color": "#5a7d4a",
+      "nota": "Pueblos ganaderos de lenguas nilóticas del sur de Sudán y de África oriental (dinka, nuer, shilluk).",
+      "wikipedia": {
+        "en": "Nilotic peoples"
+      }
+    },
+    {
+      "capa": "idiomas",
+      "id": "bantues",
+      "nombre": "Lenguas bantúes",
+      "padre": "niger-congo",
+      "color": "#7a4a2a",
+      "nota": "Más de 500 lenguas emparentadas del África central, oriental y austral (kikongo, lingala, suajili, zulú…), que descienden de una lengua reconstruida hablada hacia el noroeste de Camerún.",
+      "wikipedia": {
+        "es": "Lenguas bantúes",
+        "en": "Bantu languages"
+      }
+    },
+    {
+      "capa": "idiomas",
+      "id": "mande",
+      "nombre": "Lenguas mandé",
+      "padre": "niger-congo",
+      "color": "#a06a3a",
+      "nota": "Lenguas del Sahel y de la sabana occidental (soninké, bambara, malinké, mende…); se supone que de aquí salieron las de los imperios de Ghana y de Malí.",
+      "wikipedia": {
+        "es": "Lenguas mandé",
+        "en": "Mande languages"
+      }
+    },
+    {
+      "capa": "idiomas",
+      "id": "chadicas",
+      "nombre": "Lenguas chádicas",
+      "padre": "afroasiaticas",
+      "color": "#c08a5a",
+      "nota": "Unas 150 lenguas afroasiáticas del lago Chad y el norte de Nigeria; la más hablada es el hausa.",
+      "wikipedia": {
+        "es": "Lenguas chádicas",
+        "en": "Chadic languages"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "bantu",
+      "nombre": "Pueblos bantúes",
+      "padre": null,
+      "color": "#8a5a2a",
+      "nota": "Los pueblos que hablan lenguas bantúes, desde el África central hasta el sur del continente; su expansión empezó hace unos 4000 años.",
+      "wikipedia": {
+        "es": "Bantú",
+        "en": "Bantu peoples"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "edad-del-hierro-africana",
+      "nombre": "Edad del Hierro africana",
+      "padre": null,
+      "color": "#9c7a4d",
+      "nota": "Las sociedades agrícolas y ganaderas de África al sur del Sahara que trabajan el hierro (Nok, Djenné-Djeno y otras). Los nombres son etiquetas de los arqueólogos, no de los pueblos."
+    },
+    {
+      "capa": "culturas",
+      "id": "pueblos-de-africa-occidental",
+      "nombre": "Pueblos de África occidental y del Sahel central",
+      "padre": null,
+      "color": "#b0793a",
+      "nota": "Los pueblos de la sabana, el Sahel y la costa del golfo de Guinea, hasta el lago Chad: mandé, akan, yoruba, igbo, hausa, fulani, songhay, kanuri, baguirmi, maba y muchos otros, con sus reinos e imperios."
+    },
+    {
+      "capa": "culturas",
+      "id": "belga",
+      "nombre": "Belgas",
+      "padre": null,
+      "color": "#4a6fa5",
+      "nota": "Colonos, funcionarios y misioneros de Bélgica, que gobernó el Congo desde 1885 hasta 1960.",
+      "wikipedia": {
+        "es": "Belgas",
+        "en": "Belgians"
+      }
+    },
+    {
+      "capa": "idiomas",
+      "id": "omoticas",
+      "nombre": "Lenguas omóticas",
+      "padre": "afroasiaticas",
+      "color": "#c98a52",
+      "nota": "Lenguas afroasiáticas del sudoeste de Etiopía; su pertenencia a la familia es discutida por algunos autores.",
+      "wikipedia": {
+        "es": "Lenguas omóticas",
+        "en": "Omotic languages"
+      }
+    },
+    {
+      "capa": "idiomas",
+      "id": "semiticas-etiopes",
+      "nombre": "Lenguas semíticas de Etiopía",
+      "padre": "semiticas",
+      "color": "#b0603a",
+      "nota": "Rama meridional de las lenguas semíticas: ge'ez, tigriña, amárico y otras.",
+      "wikipedia": {
+        "en": "Ethio-Semitic languages"
+      }
+    },
+    {
+      "capa": "idiomas",
+      "id": "afrikaans",
+      "nombre": "Afrikáans",
+      "padre": "germanicas",
+      "color": "#d08a2e",
+      "nota": "Lengua germánica surgida en el Cabo a partir del neerlandés, con aportes del malayo, el portugués y lenguas africanas; es lengua oficial de Sudáfrica desde 1925.",
+      "wikipedia": {
+        "es": "Afrikáans",
+        "en": "Afrikaans"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "habesha",
+      "nombre": "Pueblos habesha",
+      "padre": null,
+      "color": "#a8572f",
+      "nota": "Pueblos de lengua semítica de las tierras altas de Etiopía y Eritrea (amhara, tigray, tigriñas), herederos del reino de Aksum.",
+      "wikipedia": {
+        "en": "Habesha peoples"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "suajili",
+      "nombre": "Pueblo suajili",
+      "padre": "bantu",
+      "color": "#2f8a8a",
+      "nota": "Pueblo de la costa de África oriental y las islas, de lengua bantú con muchos préstamos del árabe, musulmán y comerciante.",
+      "wikipedia": {
+        "es": "Suajili",
+        "en": "Swahili people"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "joisana",
+      "nombre": "Pueblos joisanes (san y khoekhoe)",
+      "padre": null,
+      "color": "#b5894a",
+      "nota": "Pueblos de lenguas con chasquidos del sur de África: cazadores-recolectores san y pastores khoekhoe.",
+      "wikipedia": {
+        "es": "Joisán",
+        "en": "Khoisan"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "malgache",
+      "nombre": "Pueblo malgache",
+      "padre": "austronesia",
+      "color": "#3fa7a0",
+      "nota": "Población de Madagascar, de ascendencia austronesia y africana oriental, de lengua malgache.",
+      "wikipedia": {
+        "en": "Malagasy peoples"
+      }
+    },
+    {
+      "capa": "religiones",
+      "id": "religion-aborigen-australiana",
+      "nombre": "Religiones aborígenes australianas",
+      "padre": null,
+      "color": "#a8603c",
+      "nota": "Creencias y ritos de los pueblos aborígenes de Australia (el Sueño y las tradiciones locales); se conocen por la etnografía desde el contacto y por el arte rupestre, y no puede proyectarse todo hacia atrás.",
+      "wikipedia": {
+        "es": "Mitología aborigen australiana",
+        "en": "Australian Aboriginal religion and mythology"
+      }
+    },
+    {
+      "capa": "religiones",
+      "id": "religion-polinesia",
+      "nombre": "Religión polinesia tradicional",
+      "padre": null,
+      "color": "#2e8b8b",
+      "nota": "Culto a los antepasados y a los atua, con las nociones de tapu y mana, comunes a las lenguas polinesias; se conoce por la etnografía y la lingüística comparada.",
+      "wikipedia": {
+        "es": "Mitología polinesia",
+        "en": "Polynesian mythology"
+      }
+    },
+    {
+      "capa": "religiones",
+      "id": "religion-maori",
+      "nombre": "Religión maorí",
+      "padre": "religion-polinesia",
+      "color": "#4a7c59",
+      "nota": "Creencias maoríes: Ranginui y Papatūānuku, los atua, el tapu y el mana; Ringatū y Rātana son movimientos posteriores al contacto.",
+      "wikipedia": {
+        "es": "Religión maorí",
+        "en": "Religion of Māori people"
+      }
+    },
+    {
+      "capa": "religiones",
+      "id": "religion-melanesia",
+      "nombre": "Religiones tradicionales melanesias",
+      "padre": null,
+      "color": "#8c5a2b",
+      "nota": "Cultos a los antepasados, ritos de iniciación y de intercambio de las sociedades de Nueva Guinea y las islas; muy diversos de un pueblo a otro, conocidos por la etnografía.",
+      "wikipedia": {
+        "es": "Mitología melanesia",
+        "en": "Melanesian mythology"
+      }
+    },
+    {
+      "capa": "religiones",
+      "id": "religion-micronesia",
+      "nombre": "Religiones tradicionales de Micronesia",
+      "padre": null,
+      "color": "#3f6fa0",
+      "nota": "Culto a los antepasados y a los espíritus (como los taotaomo'na de los chamorros) y cultos locales; Modekngei, en Palaos, es un movimiento del siglo XX.",
+      "wikipedia": {
+        "en": "Micronesian mythology"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "polinesios",
+      "nombre": "Pueblos polinesios",
+      "padre": "austronesia",
+      "color": "#1f9a8a",
+      "nota": "Descendientes de los navegantes que, desde Tonga y Samoa, poblaron Polinesia; hablan lenguas polinesias.",
+      "wikipedia": {
+        "en": "Polynesians"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "maori",
+      "nombre": "Maorí",
+      "padre": "polinesios",
+      "color": "#3d7a4a",
+      "nota": "Pueblo polinesio de Aotearoa (Nueva Zelanda), llegado hacia 1250-1300.",
+      "wikipedia": {
+        "es": "Pueblo maorí",
+        "en": "Māori people"
+      }
+    },
+    {
+      "capa": "idiomas",
+      "id": "oceanicas",
+      "nombre": "Lenguas oceánicas",
+      "padre": "austronesias",
+      "color": "#2a9d9d",
+      "nota": "Rama austronesia que se habla en Melanesia, Micronesia y Polinesia; el protooceánico es una reconstrucción.",
+      "wikipedia": {
+        "es": "Lenguas oceánicas",
+        "en": "Oceanic languages"
+      }
+    },
+    {
+      "capa": "idiomas",
+      "id": "polinesias",
+      "nombre": "Lenguas polinesias",
+      "padre": "oceanicas",
+      "color": "#1f8f80",
+      "nota": "Subgrupo de las lenguas oceánicas (maorí, hawaiano, tahitiano, samoano, tongano, rapanui y otras).",
+      "wikipedia": {
+        "es": "Lenguas polinesias",
+        "en": "Polynesian languages"
+      }
+    },
+    {
+      "capa": "idiomas",
+      "id": "maori",
+      "nombre": "Maorí",
+      "padre": "polinesias",
+      "color": "#3d7a4a",
+      "nota": "Lengua polinesia de Nueva Zelanda; lengua oficial desde 1987.",
+      "wikipedia": {
+        "es": "Idioma maorí",
+        "en": "Māori language"
+      }
+    },
+    {
+      "capa": "idiomas",
+      "id": "micronesias",
+      "nombre": "Lenguas micronesias",
+      "padre": "oceanicas",
+      "color": "#4d86c0",
+      "nota": "Lenguas oceánicas de Micronesia (gilbertés, marshalés, chuuqués, pohnpeiano y otras); el chamorro y el palauano son austronesios pero no oceánicos.",
+      "wikipedia": {
+        "es": "Lenguas micronesias",
+        "en": "Micronesian languages"
+      }
+    },
+    {
+      "capa": "idiomas",
+      "id": "japonicas",
+      "nombre": "Lenguas japónicas",
+      "padre": null,
+      "color": "#d35400",
+      "nota": "Japonés y lenguas ryukyuenses.",
+      "wikipedia": {
+        "es": "Lenguas japónicas",
+        "en": "Japonic languages"
+      }
+    },
+    {
+      "capa": "idiomas",
+      "id": "japones",
+      "nombre": "Japonés",
+      "padre": "japonicas",
+      "color": "#c0392b",
+      "nota": "El idioma de Japón.",
+      "wikipedia": {
+        "es": "Idioma japonés",
+        "en": "Japanese language"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "hopewell",
+      "nombre": "Tradición hopewell",
+      "padre": "woodland",
+      "color": "#6a6a3c",
+      "nota": "Red de pueblos del Medio Oeste y el valle del Ohio, entre hacia 100 a. C. y 500, con recintos de tierra y una amplia red de intercambio.",
+      "wikipedia": {
+        "es": "Cultura Hopewell",
+        "en": "Hopewell tradition"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "hohokam",
+      "nombre": "Cultura hohokam",
+      "padre": "oasisamericana",
+      "color": "#b85a3c",
+      "nota": "Agricultores del desierto de Sonora, en Arizona, con grandes canales de riego, entre hacia 300 y 1450.",
+      "wikipedia": {
+        "es": "Hohokam",
+        "en": "Hohokam"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "mogollon",
+      "nombre": "Cultura mogollón",
+      "padre": "oasisamericana",
+      "color": "#d89a5a",
+      "nota": "Pueblos de las montañas del sudoeste de Nuevo México, el sudeste de Arizona y el norte de Chihuahua, entre hacia 200 y 1450.",
+      "wikipedia": {
+        "es": "Cultura mogollón",
+        "en": "Mogollon culture"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "olmeca",
+      "nombre": "Cultura olmeca",
+      "padre": "mesoamericana",
+      "color": "#2a7a6a",
+      "nota": "San Lorenzo y La Venta, en la costa del Golfo de México, entre hacia 1600 y 400 a. C.",
+      "wikipedia": {
+        "es": "Cultura olmeca",
+        "en": "Olmecs"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "teotihuacana",
+      "nombre": "Teotihuacana",
+      "padre": "mesoamericana",
+      "color": "#5ab0a0",
+      "nota": "Teotihuacan, en el valle de México, y su esfera de influencia, entre el siglo I a. C. y el siglo VII.",
+      "wikipedia": {
+        "es": "Teotihuacán",
+        "en": "Teotihuacan"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "chavin",
+      "nombre": "Chavín",
+      "padre": "andina",
+      "color": "#8a6d3b",
+      "nota": "Cultura del Horizonte Temprano con centro ceremonial en Chavín de Huántar (Áncash), cuya iconografía y cuyo culto se difundieron por buena parte de los Andes centrales entre c. 900 y 200 a. C.",
+      "wikipedia": {
+        "es": "Cultura chavín",
+        "en": "Chavín culture"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "wari",
+      "nombre": "Wari",
+      "padre": "andina",
+      "color": "#7b5e57",
+      "nota": "Estado expansivo de la sierra central y sur del Perú (c. 600-1000), con capital cerca de Ayacucho y centros administrativos en provincias lejanas.",
+      "wikipedia": {
+        "es": "Cultura wari",
+        "en": "Wari culture"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "tiwanaku",
+      "nombre": "Tiwanaku",
+      "padre": "andina",
+      "color": "#6b8e8e",
+      "nota": "Sociedad con capital en Tiahuanaco, al sur del Titicaca (c. 500-1100), que extendió su influencia por el altiplano, el norte de Chile y los valles de Moquegua y Cochabamba.",
+      "wikipedia": {
+        "es": "Cultura tiahuanaco",
+        "en": "Tiwanaku"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "inca",
+      "nombre": "Inca",
+      "padre": "andina",
+      "color": "#c0392b",
+      "nota": "Reino del Cusco desde c. 1200 y Estado imperial del Tawantinsuyu desde 1438, hasta la conquista española.",
+      "wikipedia": {
+        "es": "Imperio incaico",
+        "en": "Inca Empire"
+      }
     }
   ]
 }

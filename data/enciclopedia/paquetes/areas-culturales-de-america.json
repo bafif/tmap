@@ -294,11 +294,11 @@
       "religiones": [
         {
           "desde": -11000,
-          "hasta": 1250,
-          "nombre": "Creencias de los paleoárticos y los paleoesquimales",
+          "hasta": -2500,
+          "nombre": "Creencias de los cazadores paleoárticos de Alaska (se conocen por los enterramientos, como los de Upward Sun River)",
           "familia": "religiones-de-america",
           "peso": "mayoritaria",
-          "nota": "Se conocen por el arte dorset (tallas de marfil, máscaras) y por los enterramientos."
+          "nota": "Solo en Alaska y las Aleutianas; el resto del Ártico norteamericano estaba deshabitado."
         },
         {
           "desde": 1250,
@@ -335,6 +335,14 @@
           "nombre": "Creencias y prácticas tradicionales",
           "familia": "religion-inuit",
           "peso": "minoritaria"
+        },
+        {
+          "desde": -2500,
+          "hasta": 1250,
+          "nombre": "Creencias de los paleoesquimales (chamanismo inferido del arte dorset: máscaras y tallas de marfil; enterramientos)",
+          "familia": "religiones-de-america",
+          "peso": "mayoritaria",
+          "nota": "Inferencia de los arqueólogos a partir del arte y de los enterramientos; no hay fuentes escritas ni nombres de espíritus atestiguados."
         }
       ],
       "culturas": [
@@ -348,8 +356,8 @@
         },
         {
           "desde": -2500,
-          "hasta": 1250,
-          "nombre": "Paleoesquimales: Pre-Dorset, Independencia y Dorset en el este; Denbigh y Choris en Alaska",
+          "hasta": -500,
+          "nombre": "Paleoesquimales antiguos: Pre-Dorset e Independencia en el Ártico oriental; Denbigh y Choris en Alaska",
           "familia": "paleoesquimal",
           "peso": "mayoritaria"
         },
@@ -405,6 +413,14 @@
           "nombre": "Estadounidenses y canadienses no indígenas (bases militares, petróleo, pesca, administración)",
           "familia": "estadounidense",
           "peso": "importante"
+        },
+        {
+          "desde": -500,
+          "hasta": 1250,
+          "nombre": "Cultura Dorset (Ártico oriental, de Terranova a Groenlandia)",
+          "familia": "paleoesquimal",
+          "peso": "mayoritaria",
+          "nota": "En Alaska, en el mismo tramo, siguen las culturas del estrecho de Bering (entrada propia, importante). Los dorset desaparecen hacia 1300-1500, poco después de la llegada de los thule."
         }
       ],
       "idiomas": [
@@ -2361,8 +2377,8 @@
       "religiones": [
         {
           "desde": -21000,
-          "hasta": 1850,
-          "nombre": "Religiones del Suroeste (kivas y, desde el siglo XIV, culto de las kachinas entre los pueblos; ceremonias navajas y apaches)",
+          "hasta": 1300,
+          "nombre": "Religiones del Suroeste antes de las kachinas (kivas de los ancestrales pueblo; canchas de juego de pelota de los hohokam)",
           "familia": "religiones-de-america",
           "peso": "mayoritaria"
         },
@@ -2394,6 +2410,14 @@
           "nombre": "Iglesia Nativa Americana entre los navajos",
           "familia": "iglesia-nativa-americana",
           "peso": "minoritaria"
+        },
+        {
+          "desde": 1300,
+          "hasta": 1850,
+          "nombre": "Religiones de los pueblos (culto de las kachinas, desde el siglo XIV, entre hopis, zuñis y pueblos del Río Grande), navajos y apaches",
+          "familia": "religiones-de-america",
+          "peso": "mayoritaria",
+          "nota": "La difusión del culto de las kachinas se fecha hacia 1300-1325 (Adams, 1991); antes del siglo XIV no hay prueba del culto."
         }
       ],
       "culturas": [
@@ -2414,8 +2438,8 @@
         },
         {
           "desde": -2100,
-          "hasta": 1850,
-          "nombre": "Agricultores de Oasisamérica: hohokam, mogollón y ancestrales pueblo; después, pueblos, o'odham y yumanos",
+          "hasta": 500,
+          "nombre": "Primeros agricultores del Suroeste: cultivadores del maíz de la tradición Cochise tardía (San Pedro, Las Capas) y cesteros ancestrales pueblo (Basketmaker II)",
           "familia": "oasisamericana",
           "peso": "mayoritaria"
         },
@@ -2491,6 +2515,37 @@
           "nombre": "Hispanos y mexicanos",
           "familia": "criolla",
           "peso": "importante"
+        },
+        {
+          "desde": 500,
+          "hasta": 1300,
+          "nombre": "Ancestrales pueblo (Cuatro Esquinas): aldeas de casas semienterradas con cerámica desde hacia 500 y, desde hacia 750, pueblos de piedra y adobe con kivas (Chaco, Mesa Verde)",
+          "familia": "pueblo",
+          "peso": "mayoritaria",
+          "nota": "Es la mayor población del Suroeste en el tramo; hohokam y mogollón conviven como importantes. Las fechas siguen la clasificación de Pecos (cesteros III desde 500, Pueblo I desde 750). Dejan las Cuatro Esquinas a fines del siglo XIII."
+        },
+        {
+          "desde": 300,
+          "hasta": 1450,
+          "nombre": "Hohokam (centro y sur de Arizona): canales de riego, canchas de juego de pelota y montículos de plataforma",
+          "familia": "hohokam",
+          "peso": "importante",
+          "nota": "La ficha y el artículo de Wikipedia la fechan entre hacia 300 y 1450; su período pionero se cuenta desde el comienzo de la era."
+        },
+        {
+          "desde": 200,
+          "hasta": 1450,
+          "nombre": "Mogollón (montañas del sudoeste de Nuevo México, sudeste de Arizona y norte de Chihuahua)",
+          "familia": "mogollon",
+          "peso": "importante"
+        },
+        {
+          "desde": 1300,
+          "hasta": 1850,
+          "nombre": "Pueblos (hopi, zuñi y pueblos del Río Grande), con los o'odham y los yumanos",
+          "familia": "oasisamericana",
+          "peso": "mayoritaria",
+          "nota": "Tras el abandono de las Cuatro Esquinas los ancestrales pueblo se concentran en el Río Grande, Zuñi y Hopi; los hohokam decaen hacia 1450 y les suceden los o'odham."
         }
       ],
       "idiomas": [
@@ -2876,8 +2931,8 @@
         },
         {
           "desde": -6500,
-          "hasta": 1000,
-          "nombre": "Cazadores de bisontes y, en el este, agricultores del Woodland de las Llanuras",
+          "hasta": -500,
+          "nombre": "Cazadores de bisontes del Arcaico de las Llanuras (despeñaderos como Head-Smashed-In)",
           "familia": "pueblos-originarios",
           "peso": "mayoritaria"
         },
@@ -2958,6 +3013,13 @@
           "nombre": "Hispanos",
           "familia": "criolla",
           "peso": "importante"
+        },
+        {
+          "desde": -500,
+          "hasta": 1000,
+          "nombre": "Woodland de las Llanuras: cerámica, montículos funerarios y primeros cultivos en el este; cazadores de bisontes en el oeste",
+          "familia": "woodland",
+          "peso": "mayoritaria"
         }
       ],
       "idiomas": [
@@ -3309,8 +3371,8 @@
         },
         {
           "desde": -1000,
-          "hasta": 1000,
-          "nombre": "Culturas del Woodland (Adena, Hopewell y otras)",
+          "hasta": -200,
+          "nombre": "Woodland temprano: cerámica, aldeas y primeros túmulos (Adena en el valle del Ohio, desde hacia 800 a. C.)",
           "familia": "woodland",
           "peso": "mayoritaria"
         },
@@ -3412,6 +3474,38 @@
           "nombre": "Pueblos algonquinos e iroqueses",
           "familia": "algonquina",
           "peso": "minoritaria"
+        },
+        {
+          "desde": -800,
+          "hasta": 100,
+          "nombre": "Cultura Adena (valle del Ohio y áreas vecinas): montículos funerarios cónicos, cobre, mica y tablillas grabadas",
+          "familia": "woodland",
+          "peso": "importante",
+          "nota": "La ficha cultura-adena la fecha desde hacia 800 a. C.; otras síntesis (Wikipedia en inglés, «Adena culture») la ubican entre hacia 500 a. C. y 100."
+        },
+        {
+          "desde": -100,
+          "hasta": 500,
+          "nombre": "Tradición hopewell (sur de Ohio e Illinois): recintos geométricos de tierra, montículos funerarios e intercambio de obsidiana, cobre, mica y conchas",
+          "familia": "hopewell",
+          "peso": "importante",
+          "nota": "El centro está en el sur de Ohio y en Illinois; la red de intercambio llega más lejos, pero la mayor parte de la región no era hopewell."
+        },
+        {
+          "desde": 500,
+          "hasta": 1000,
+          "nombre": "Woodland tardío: aldeas pequeñas de cazadores-recolectores y agricultores; el maíz se generaliza hacia 800-1000",
+          "familia": "woodland",
+          "peso": "mayoritaria",
+          "nota": "Fechas aproximadas: el maíz llega en momentos distintos según la zona. De estos pueblos descienden los algonquinos y los iroqueses históricos."
+        },
+        {
+          "desde": -200,
+          "hasta": 500,
+          "nombre": "Woodland medio: aldeas de cazadores-recolectores y horticultores con cerámica; red hopewell en Ohio e Illinois y Point Peninsula en Nueva York y Ontario",
+          "familia": "woodland",
+          "peso": "mayoritaria",
+          "nota": "Fechas del Woodland medio según el artículo «Woodland period» (200 a. C.-500); varían según la zona."
         }
       ],
       "idiomas": [
@@ -3678,7 +3772,7 @@
           "nombre": "Religión misisipiana (Complejo Ceremonial del Sudeste)",
           "familia": "complejo-ceremonial-del-sudeste",
           "peso": "mayoritaria",
-          "nota": "Sus símbolos —el hombre halcón, la cruz en el círculo, el ojo en la mano— se documentan sobre todo entre 1200 y 1650."
+          "nota": "El Complejo Ceremonial del Sudeste, con su iconografía de halcones, serpientes y danzantes en cobre y conchas grabadas, se fecha entre hacia 1200 y 1650; antes de 1200, la religión de los primeros cacicazgos misisipianos se conoce por los montículos y los templos."
         },
         {
           "desde": 1600,
@@ -3733,15 +3827,15 @@
         },
         {
           "desde": -8000,
-          "hasta": -1000,
-          "nombre": "Cazadores-recolectores y constructores de montículos del Arcaico",
+          "hasta": -1700,
+          "nombre": "Cazadores-recolectores y constructores de montículos del Arcaico (Watson Brake desde hacia 3500 a. C.; cerámica de Stallings)",
           "familia": "pueblos-originarios",
           "peso": "mayoritaria"
         },
         {
           "desde": -1000,
-          "hasta": 800,
-          "nombre": "Culturas del Woodland",
+          "hasta": -200,
+          "nombre": "Woodland temprano (Tchefuncte y otras): cerámica, aldeas y primeros túmulos",
           "familia": "woodland",
           "peso": "mayoritaria"
         },
@@ -3821,6 +3915,44 @@
           "hasta": null,
           "nombre": "Hispanos (cubanos en Florida desde 1959, mexicanos y centroamericanos)",
           "familia": "criolla",
+          "peso": "importante"
+        },
+        {
+          "desde": -1700,
+          "hasta": -1000,
+          "nombre": "Poverty Point (valle bajo del Misisipi) y otros pueblos del Arcaico final del sudeste: terraplenes, montículos y objetos de piedra traídos de lejos",
+          "familia": "pueblos-originarios",
+          "peso": "mayoritaria"
+        },
+        {
+          "desde": -200,
+          "hasta": 500,
+          "nombre": "Woodland medio: Marksville en el bajo Misisipi y Swift Creek en Georgia y Florida, en contacto con la red hopewell",
+          "familia": "woodland",
+          "peso": "mayoritaria",
+          "nota": "Fechas aproximadas (Woodland medio, 200 a. C.-500); Marksville se fecha entre hacia 100 a. C. y 400."
+        },
+        {
+          "desde": 500,
+          "hasta": 800,
+          "nombre": "Woodland tardío: Weeden Island en Florida y Georgia; Troyville y, desde hacia 700, Coles Creek en el bajo Misisipi",
+          "familia": "woodland",
+          "peso": "mayoritaria",
+          "nota": "Fechas aproximadas: Weeden Island empieza hacia 200 y Troyville antes de 500. Coles Creek sigue después de 800 en el bajo Misisipi (entrada propia)."
+        },
+        {
+          "desde": 700,
+          "hasta": 1200,
+          "nombre": "Coles Creek (bajo Misisipi: Luisiana, Misisipi y Arkansas): montículos de plataforma alrededor de plazas, antes de la agricultura intensiva del maíz",
+          "familia": "woodland",
+          "peso": "importante",
+          "nota": "Cultura del Woodland tardío que convive con los primeros cacicazgos misisipianos del norte; es antecesora de Plaquemine."
+        },
+        {
+          "desde": 1200,
+          "hasta": 1700,
+          "nombre": "Plaquemine (bajo Misisipi): variante de la cultura misisipiana, antecesora de los natchez y los taensa",
+          "familia": "misisipiana",
           "peso": "importante"
         }
       ],
@@ -4123,11 +4255,11 @@
         },
         {
           "desde": -2000,
-          "hasta": 1600,
-          "nombre": "Religión maya (dioses del maíz y de la lluvia, culto a los antepasados, reyes sagrados, autosacrificio y sacrificio humano)",
+          "hasta": 250,
+          "nombre": "Religión maya del Preclásico (reyes sagrados y mito del dios del maíz, como en los murales de San Bartolo)",
           "familia": "religion-maya",
           "peso": "mayoritaria",
-          "nota": "Las estelas y los murales de Bonampak muestran la captura y el sacrificio de prisioneros; en el cenote sagrado de Chichén Itzá se hallaron restos de más de cien personas, muchas de ellas niños."
+          "nota": "Los murales de San Bartolo, de hacia 100 a. C., muestran el mito del dios del maíz y la realeza sagrada."
         },
         {
           "desde": 1524,
@@ -4164,6 +4296,22 @@
           "nombre": "Iglesias evangélicas y pentecostales",
           "familia": "pentecostalismo",
           "peso": "importante"
+        },
+        {
+          "desde": 250,
+          "hasta": 900,
+          "nombre": "Religión maya del Clásico (reyes sagrados «k'uhul ajaw», culto a los antepasados, autosacrificio y sacrificio humano de cautivos)",
+          "familia": "religion-maya",
+          "peso": "mayoritaria",
+          "nota": "Las estelas y los murales (Bonampak) muestran la captura y el sacrificio de prisioneros."
+        },
+        {
+          "desde": 900,
+          "hasta": 1600,
+          "nombre": "Religión maya (dioses del maíz y de la lluvia, culto a los antepasados, reyes sagrados, autosacrificio y sacrificio humano)",
+          "familia": "religion-maya",
+          "peso": "mayoritaria",
+          "nota": "En el cenote sagrado de Chichén Itzá se hallaron restos de más de cien personas, muchas de ellas niños. Era el contenido de la entrada original, que pasa a este tramo."
         }
       ],
       "culturas": [
@@ -4183,11 +4331,11 @@
         },
         {
           "desde": -2000,
-          "hasta": 1960,
-          "nombre": "Maya (yucatecos, chontales, choles, tzeltales, tzotziles, k'iche's, kaqchikeles, q'eqchi's, mames y otros)",
+          "hasta": 250,
+          "nombre": "Mayas del Preclásico: aldeas agrícolas y primeros centros (Nakbé, El Mirador, San Bartolo, Kaminaljuyú)",
           "familia": "maya",
           "peso": "mayoritaria",
-          "nota": "En el oeste de Chiapas vivían zoques, de lengua mixe-zoque; en el sureste de Guatemala, xincas, y desde el Posclásico, pipiles de lengua nahua en el Pacífico de Guatemala y el oeste de El Salvador."
+          "nota": "El maíz se extiende por las tierras bajas entre 3000 y 2000 a. C."
         },
         {
           "desde": 1524,
@@ -4225,6 +4373,28 @@
           "nombre": "Afrodescendientes, criollos beliceños y garífunas",
           "familia": "afrodescendiente",
           "peso": "minoritaria"
+        },
+        {
+          "desde": 250,
+          "hasta": 900,
+          "nombre": "Mayas del Clásico: decenas de reinos con dinastías (Tikal, Calakmul, Copán, Palenque, Caracol, Yaxchilán)",
+          "familia": "maya",
+          "peso": "mayoritaria"
+        },
+        {
+          "desde": 900,
+          "hasta": 1524,
+          "nombre": "Mayas del Posclásico: Chichén Itzá y Mayapán en Yucatán; reinos k'iche' y kaqchikel en los altos de Guatemala; itzaes en el Petén",
+          "familia": "maya",
+          "peso": "mayoritaria"
+        },
+        {
+          "desde": 1524,
+          "hasta": 1960,
+          "nombre": "Maya (yucatecos, chontales, choles, tzeltales, tzotziles, k'iche's, kaqchikeles, q'eqchi's, mames y otros)",
+          "familia": "maya",
+          "peso": "mayoritaria",
+          "nota": "En el oeste de Chiapas vivían zoques, de lengua mixe-zoque; en el sureste de Guatemala, xincas, y desde el Posclásico, pipiles de lengua nahua en el Pacífico de Guatemala y el oeste de El Salvador. Contenido de la entrada original, que pasa a este tramo sin cambios."
         }
       ],
       "idiomas": [
@@ -4277,6 +4447,14 @@
           "nombre": "Criollo beliceño e inglés",
           "familia": "criollas-inglesas",
           "peso": "minoritaria"
+        },
+        {
+          "desde": -300,
+          "hasta": 900,
+          "nombre": "Cholano clásico, lengua de las inscripciones mayas (escritura desde hacia 300 a. C.)",
+          "familia": "mayenses",
+          "peso": "importante",
+          "nota": "Las inscripciones registran sobre todo una lengua de prestigio emparentada con el chol (Houston, Robertson y Stuart, 2000); la gente hablaba además otras lenguas mayenses."
         }
       ]
     },
@@ -4571,7 +4749,7 @@
           "peso": "mayoritaria"
         },
         {
-          "desde": -5000,
+          "desde": 1500,
           "hasta": 1850,
           "nombre": "Pueblos amazónicos (marajoaras, tapajó, arahuacos, tupíes, caribes, ye, panos, tucanos y muchos otros)",
           "familia": "amazonica",
@@ -4613,6 +4791,53 @@
           "nombre": "Quilombolas y afrobrasileños",
           "familia": "afrodescendiente",
           "peso": "minoritaria"
+        },
+        {
+          "desde": -5000,
+          "hasta": 1,
+          "nombre": "Pescadores-recolectores con cerámica temprana (Taperinha) y primeros cultivos (mandioca)",
+          "familia": "amazonica",
+          "peso": "mayoritaria",
+          "nota": "En el conchal de Taperinha hay cerámica de hace 8000 a 7000 años, la más antigua de las Américas; la mandioca se domesticó en el borde sur de la cuenca."
+        },
+        {
+          "desde": 1,
+          "hasta": 1500,
+          "nombre": "Pueblos amazónicos de los grandes ríos y de la tierra firme, con tierras negras y obras de tierra (geoglifos del Acre)",
+          "familia": "amazonica",
+          "peso": "mayoritaria",
+          "nota": "Pocos sitios excavados: la distribución de pueblos y lenguas antes de las crónicas del siglo XVI no se conoce con detalle."
+        },
+        {
+          "desde": 1,
+          "hasta": 1250,
+          "nombre": "Constructores de geoglifos del Acre",
+          "familia": "amazonica",
+          "peso": "importante",
+          "nota": "Fecha aproximada: los fechados indican más de un milenio de construcción y uso antes de la llegada europea."
+        },
+        {
+          "desde": 400,
+          "hasta": 1400,
+          "nombre": "Marajoara, en la isla de Marajó",
+          "familia": "amazonica",
+          "peso": "importante"
+        },
+        {
+          "desde": 1000,
+          "hasta": 1700,
+          "nombre": "Santarém o tapajó, en la confluencia del Tapajós con el Amazonas",
+          "familia": "amazonica",
+          "peso": "importante",
+          "nota": "Descritos como pueblo populoso por viajeros del siglo XVII y desaparecidos como pueblo en el XVIII."
+        },
+        {
+          "desde": 1250,
+          "hasta": 1650,
+          "nombre": "Aldeas del alto Xingú (antepasados de los kuikuro y otros pueblos)",
+          "familia": "amazonica",
+          "peso": "importante",
+          "nota": "Aldeas con plazas circulares, fosos y caminos rectos; decayeron probablemente por las epidemias llegadas con los europeos."
         }
       ],
       "idiomas": [

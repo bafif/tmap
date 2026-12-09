@@ -8830,7 +8830,7 @@
           "resumen": "Lagos y sabanas; cazadores y luego pastores dejan el arte rupestre del Tassili y el Acacus."
         },
         {
-          "desde": -1000,
+          "desde": -600,
           "hasta": 700,
           "nombre": "Garamantes",
           "resumen": "Reino del Fezán con riego por galerías subterráneas y comercio con Cartago y Roma."
@@ -8860,6 +8860,13 @@
           "nombre": "Sahara árido",
           "resumen": "Desierto casi continuo con pastores trashumantes en macizos y oasis, que siguen pintando y grabando; todavía no hay garamantes: el Fezán se organiza más tarde.",
           "nota": "Poco excavado; la sucesión del arte rupestre y sus fechas son discutidas."
+        },
+        {
+          "desde": -1000,
+          "hasta": -600,
+          "nombre": "Primeros garamantes en el Fezán",
+          "resumen": "Pastores y agricultores se asientan en el Fezán al menos desde hacia 1000 a. C., con una primera capital en Zinkekra, cerca de la futura Garama; en el resto del desierto, pastores libios nómadas. El Estado garamante se forma después.",
+          "nota": "Wikipedia en, «Garamantes»: asentados en el Fezán «al menos desde 1000 a. C.» y una entidad política poderosa «desde el siglo VI a. C.»."
         }
       ],
       "religiones": [
@@ -8870,6 +8877,46 @@
           "familia": "religiones-prehistoricas",
           "peso": "mayoritaria",
           "nota": "Sin textos: las pinturas y los grabados de ganado y de figuras humanas del Tassili y el Acacus, y los túmulos y otros monumentos de piedra. Qué significaban es interpretación de los arqueólogos."
+        },
+        {
+          "desde": -1000,
+          "hasta": 700,
+          "nombre": "Cultos locales de los garamantes y de los pastores del Sahara",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Sin textos propios: se conoce por las tumbas (túmulos y mausoleos de los garamantes) y por el arte rupestre posterior; las fuentes grecolatinas no describen su culto."
+        },
+        {
+          "desde": 700,
+          "hasta": 1050,
+          "nombre": "Cultos locales sin registro, en retroceso ante el islam",
+          "familia": "religiones-tradicionales-africanas",
+          "peso": "mayoritaria",
+          "nota": "Las fuentes son escasas; la islamización de los pueblos saharianos fue gradual."
+        },
+        {
+          "desde": 700,
+          "hasta": 1050,
+          "nombre": "Islam sunita",
+          "familia": "islam-sunni",
+          "peso": "importante",
+          "nota": "La conquista árabe llega al Fezán en 666-667 (Uqba ibn Nafi); el islam se asienta en oasis y rutas comerciales."
+        },
+        {
+          "desde": 1050,
+          "hasta": 2026,
+          "nombre": "Islam sunita (escuela malikí)",
+          "familia": "islam-sunni",
+          "peso": "mayoritaria",
+          "nota": "Con los almorávides, salidos de los sanhaya saharianos, el islam malikí se vuelve la religión de los pueblos del desierto."
+        },
+        {
+          "desde": 800,
+          "hasta": 2026,
+          "nombre": "Ibadismo",
+          "familia": "ibadismo",
+          "peso": "minoritaria",
+          "nota": "Comunidades ibadíes de los oasis del Sahara argelino (Mzab) y libio, herederas del imanato rustemí."
         }
       ],
       "culturas": [
@@ -8888,6 +8935,54 @@
           "familia": "neolitica-africana",
           "peso": "mayoritaria",
           "nota": "Pocas poblaciones y mal conocidas; los garamantes, que dan nombre a la era siguiente, aparecen en las fuentes mucho después."
+        },
+        {
+          "desde": -1000,
+          "hasta": 700,
+          "nombre": "Garamantes",
+          "familia": "garamantes",
+          "peso": "importante",
+          "nota": "Pueblo del Fezán: asentado allí al menos desde 1000 a. C. y con un Estado poderoso desde el siglo VI a. C. (Wikipedia en, «Garamantes»); fuera del Fezán son una minoría de la población del desierto."
+        },
+        {
+          "desde": 700,
+          "hasta": 1500,
+          "nombre": "Bereberes del Sahara (sanhaya y zenata; luego tuaregs)",
+          "familia": "bereber",
+          "peso": "mayoritaria",
+          "nota": "Los tuaregs forman un pueblo reconocible más tarde, entre los siglos XI y XV."
+        },
+        {
+          "desde": 1050,
+          "hasta": 1500,
+          "nombre": "Árabe",
+          "familia": "arabe",
+          "peso": "importante",
+          "nota": "Con las migraciones árabes del siglo XI (banu hilal y banu sulaym) en el norte del desierto."
+        },
+        {
+          "desde": 1500,
+          "hasta": 2026,
+          "nombre": "Árabe y arabizados (hasaníes, awlad sulayman, chaamba)",
+          "familia": "arabe",
+          "peso": "mayoritaria",
+          "nota": "Dudoso como corte único: los árabes de la costa y los oasis son mayoría en todo el desierto, pero el interior sigue habitado por bereberes y tebu."
+        },
+        {
+          "desde": 1500,
+          "hasta": 2026,
+          "nombre": "Tuaregs y otros bereberes saharianos (mozabitas, zenata)",
+          "familia": "tuareg",
+          "peso": "importante",
+          "nota": "Tuaregs en el Hoggar y el Aïr, mozabitas en el Mzab; los tebu (Tibesti) completan el Sahara central."
+        },
+        {
+          "desde": -1000,
+          "hasta": 700,
+          "nombre": "Pastores nómadas libio-bereberes del Sahara (gétulos y otros)",
+          "familia": "bereber",
+          "peso": "mayoritaria",
+          "nota": "Los autores grecolatinos ubican a los gétulos, nómadas que vivían de la carne y la leche, al sur del Atlas, en el borde del Sahara (Wikipedia en, «Gaetuli»); cuántos eran frente a los garamantes no se sabe."
         }
       ],
       "idiomas": [
@@ -8906,6 +9001,68 @@
           "familia": "nilosaharianas",
           "peso": "minoritaria",
           "nota": "Probablemente: la hipótesis para el este del Sahara, hacia el Wadi Howar y el Chad, es de lenguas nilosaharianas; no hay textos."
+        },
+        {
+          "desde": -1000,
+          "hasta": 700,
+          "nombre": "Lenguas sin documentar, probablemente afroasiáticas (libio-bereberes)",
+          "familia": "afroasiaticas",
+          "peso": "mayoritaria",
+          "nota": "Probablemente: la lengua de los garamantes no tiene textos; hay inscripciones líbico-bereberes en el norte del Sahara, de fecha discutida."
+        },
+        {
+          "desde": -1000,
+          "hasta": 700,
+          "nombre": "Lenguas sin documentar, quizá nilosaharianas (Sahara oriental)",
+          "familia": "nilosaharianas",
+          "peso": "minoritaria",
+          "nota": "Quizá: algunos identifican a los «etíopes trogloditas» de Heródoto con antepasados de los tebu, de lengua sahariana; es una hipótesis. Roger Blench propone que los garamantes hablaban una lengua nilosahariana y no bereber; también es una hipótesis (Wikipedia en, «Garamantes»)."
+        },
+        {
+          "desde": 700,
+          "hasta": 1500,
+          "nombre": "Lenguas bereberes",
+          "familia": "bereberes",
+          "peso": "mayoritaria",
+          "nota": "Zenata y sanhaya; el tuareg y las lenguas bereberes del Sahara actuales vienen de ellas."
+        },
+        {
+          "desde": 1050,
+          "hasta": 1500,
+          "nombre": "Árabe",
+          "familia": "arabe",
+          "peso": "importante"
+        },
+        {
+          "desde": 1500,
+          "hasta": 2026,
+          "nombre": "Árabe (incluido el hasanía)",
+          "familia": "arabe",
+          "peso": "mayoritaria",
+          "nota": "Dudoso: no hay censos de lenguas de todo el desierto; el hasanía en el oeste y el árabe de Libia y Argelia dominan en oasis y ciudades."
+        },
+        {
+          "desde": 1500,
+          "hasta": 2026,
+          "nombre": "Lenguas bereberes (tamasheq, mozabita)",
+          "familia": "bereberes",
+          "peso": "importante"
+        },
+        {
+          "desde": 700,
+          "hasta": 2026,
+          "nombre": "Lenguas saharianas (tebu)",
+          "familia": "nilosaharianas",
+          "peso": "minoritaria",
+          "nota": "Teda y daza, en el Tibesti y alrededores."
+        },
+        {
+          "desde": 1900,
+          "hasta": 2026,
+          "nombre": "Francés",
+          "familia": "frances",
+          "peso": "minoritaria",
+          "nota": "Lengua de la administración colonial en el Sahara francés; sigue en uso en Argelia y Mauritania."
         }
       ]
     },
@@ -9435,6 +9592,70 @@
           "familia": "religiones-prehistoricas",
           "peso": "mayoritaria",
           "nota": "Sin textos: los túmulos de los pastores saharianos, los numerosos sepulcros y el arte rupestre de Tichitt y las figuras de Kintampo; qué creían no se sabe."
+        },
+        {
+          "desde": -1000,
+          "hasta": 1950,
+          "nombre": "Religiones tradicionales (cultos de antepasados, de la tierra y del agua)",
+          "familia": "religiones-tradicionales-africanas",
+          "peso": "mayoritaria",
+          "nota": "Sin textos antes de las fuentes árabes (siglos IX-XI); lo que se sabe de los tramos antiguos viene de la arqueología (Nok, Djenné-Djeno) y de la etnografía. El islam fue durante siglos cosa de mercaderes, clérigos y cortes; los yihads del siglo XIX (Sokoto, 1804; Masina, 1818; Tukulor, 1850) lo hicieron mayoritario en el Sahel. Los cortes son aproximados: no hay censos. El corte de 1950 es una estimación: en 1900 la gran mayoría del África subsahariana seguía las religiones tradicionales (Pew, 2010), y hacia 1960 el islam ya era la primera religión de la región (Nigeria, censo de 1963: 47 % musulmanes; mayorías musulmanas en el Sahel)."
+        },
+        {
+          "desde": 1950,
+          "hasta": 1990,
+          "nombre": "Religiones tradicionales (cultos de antepasados, de la tierra y del agua)",
+          "familia": "religiones-tradicionales-africanas",
+          "peso": "importante",
+          "nota": "Retroceden ante el islam y el cristianismo; en el censo nigeriano de 1963, «otras» (sobre todo tradicionales) eran el 18,5 %. Corte aproximado."
+        },
+        {
+          "desde": 1990,
+          "hasta": null,
+          "nombre": "Religiones tradicionales (cultos de antepasados, de la tierra y del agua)",
+          "familia": "religiones-tradicionales-africanas",
+          "peso": "minoritaria",
+          "nota": "Pocas personas se declaran hoy sobre todo de una religión tradicional, aunque sus prácticas siguen junto al islam y el cristianismo (Pew, 2010)."
+        },
+        {
+          "desde": 800,
+          "hasta": 1050,
+          "nombre": "Islam sunita de los mercaderes transaharianos",
+          "familia": "islam-sunni",
+          "peso": "minoritaria",
+          "nota": "Mercaderes bereberes y árabes lo llevan a Ghana, Gao y Tadmekka; al-Bakrī (1068) describe un barrio musulmán en la capital de Ghana junto a la ciudad del rey, que seguía los cultos locales."
+        },
+        {
+          "desde": 1050,
+          "hasta": 1950,
+          "nombre": "Islam sunita malikí de cortes, ciudades y clérigos",
+          "familia": "islam-sunni",
+          "peso": "importante",
+          "nota": "Se islamiza Takrur (hacia 1040), los almorávides presionan a Ghana, los reyes de Malí y de Songhai lo adoptan (Mansa Musa peregrina en 1324; Askia Muhammad, en 1496-1497) y Tombuctú se hace centro de estudios; el campo sigue en gran parte con los cultos locales."
+        },
+        {
+          "desde": 1950,
+          "hasta": null,
+          "nombre": "Islam sunita (malikí y cofradías sufíes)",
+          "familia": "islam-sunni",
+          "peso": "mayoritaria",
+          "nota": "Primera religión de la región desde mediados del siglo XX (corte estimado): mayoritario en el Sahel y el norte de Nigeria (Nigeria, censo de 1963: 47 %); el sur, sobre todo la costa, es mayormente cristiano. Las yihads del siglo XIX y la época colonial lo extienden, pero en 1900 los musulmanes eran todavía una minoría del África subsahariana."
+        },
+        {
+          "desde": 1482,
+          "hasta": 1950,
+          "nombre": "Cristianismo de factorías, misiones y criollos",
+          "familia": "cristianismo",
+          "peso": "minoritaria",
+          "nota": "Portugueses (Elmina, 1482; Cabo Verde, Guinea) y luego misiones protestantes y católicas en la costa: Sierra Leona (1787), Costa de Oro, Lagos (hacia 1842)."
+        },
+        {
+          "desde": 1950,
+          "hasta": null,
+          "nombre": "Cristianismo (protestante, católico, pentecostal e iglesias africanas independientes)",
+          "familia": "cristianismo",
+          "peso": "importante",
+          "nota": "Mayoría en el sur de Nigeria, Ghana, Costa de Marfil y Togo; crece rápido con las iglesias pentecostales y las iglesias africanas independientes."
         }
       ],
       "culturas": [
@@ -9464,11 +9685,227 @@
         },
         {
           "desde": -2200,
-          "hasta": -1000,
+          "hasta": -200,
           "nombre": "Tradición de Tichitt",
           "familia": "neolitica-africana",
           "peso": "importante",
           "nota": "Recintos de piedra seca del sur de Mauritania, con graneros y sepulcros, de agricultores de mijo y pastores; la fase de arquitectura de piedra es de hacia 1400-300 a. C. y la tradición sigue hasta hacia 200 a. C. Suele asociarse con los antepasados de los soninké, algo que no se puede probar."
+        },
+        {
+          "desde": -1000,
+          "hasta": -500,
+          "nombre": "Agricultores y pastores de la sabana y el Sahel, antes del hierro",
+          "familia": "neolitica-africana",
+          "peso": "mayoritaria",
+          "nota": "Aldeas de agricultores de mijo y pastores (Tichitt, el delta interior del Níger) junto a cazadores-recolectores en la selva; el hierro aparece entre hacia 800 y 400 a. C. (Nok, Tichitt, Dia Shoma) y se generaliza después. El corte de 500 a. C. es aproximado."
+        },
+        {
+          "desde": -500,
+          "hasta": 800,
+          "nombre": "Agricultores, pastores y pescadores de la Edad del Hierro",
+          "familia": "edad-del-hierro-africana",
+          "peso": "mayoritaria",
+          "nota": "Sociedades agrícolas y pastoriles de la sabana y la selva con hierro, sin Estados conocidos; el hierro aparece en la región hacia 800-400 a. C. (Termit, en Níger; Taruga, con Nok); lo que se sabe es arqueológico."
+        },
+        {
+          "desde": -1500,
+          "hasta": -1,
+          "nombre": "Cultura Nok",
+          "familia": "edad-del-hierro-africana",
+          "peso": "importante",
+          "nota": "Centro de Nigeria: terracotas (desde hacia 900 a. C.) y hierro (hacia 750-550 a. C.); la cultura se fecha de hacia 1500 a. C. a hacia el 1 a. C. (proyecto Nok de Frankfurt), y otras propuestas la llevan hasta el 500 d. C."
+        },
+        {
+          "desde": -250,
+          "hasta": 1400,
+          "nombre": "Djenné-Djeno",
+          "familia": "edad-del-hierro-africana",
+          "peso": "importante",
+          "nota": "Ciudad del delta interior del Níger (Malí), con hierro y comercio de larga distancia; ocupada desde hacia 250 a. C. hasta hacia 1400."
+        },
+        {
+          "desde": 300,
+          "hasta": 1235,
+          "nombre": "Soninké de Wagadu (Ghana)",
+          "familia": "pueblos-de-africa-occidental",
+          "peso": "importante",
+          "nota": "El imperio de Ghana, entre el Sahel y el Senegal; el origen (hacia 300) es incierto y su fin se sitúa hacia 1235, con la derrota ante el Sosso y Malí."
+        },
+        {
+          "desde": 800,
+          "hasta": null,
+          "nombre": "Pueblos mandé, akan, yoruba, igbo, hausa, fulani, songhay y otros de la sabana y la selva",
+          "familia": "pueblos-de-africa-occidental",
+          "peso": "mayoritaria",
+          "nota": "Pueblos de la región con sus reinos; los nombres se documentan desde las crónicas árabes (siglos IX-XIV) y las locales (siglo XVII en adelante)."
+        },
+        {
+          "desde": 1000,
+          "hasta": 1900,
+          "nombre": "Pueblos yoruba (Ifé y Oyó)",
+          "familia": "pueblos-de-africa-occidental",
+          "peso": "importante",
+          "nota": "Ciudades-Estado yoruba, con Ifé (arte de bronce y terracota de los siglos XII-XV) y el imperio de Oyó (hasta hacia 1835)."
+        },
+        {
+          "desde": 1000,
+          "hasta": 1808,
+          "nombre": "Ciudades-Estado hausa",
+          "familia": "pueblos-de-africa-occidental",
+          "peso": "importante",
+          "nota": "Kano, Katsina y otras ciudades del norte de Nigeria; la fecha de fundación se desconoce (quizá las menciona al-Yaʿqūbī en el siglo IX; el relato de Bayajidda es leyenda) y 1000 es convencional. Usman dan Fodio las conquista hacia 1808."
+        },
+        {
+          "desde": 1180,
+          "hasta": 1897,
+          "nombre": "Reino de Benín (edo)",
+          "familia": "pueblos-de-africa-occidental",
+          "peso": "importante",
+          "nota": "Reino edo del sur de Nigeria, conocido por sus bronces; la dinastía de los oba reemplaza a la de los ogiso hacia 1180 (antes, Igodomigodo) y dura hasta la expedición británica de 1897."
+        },
+        {
+          "desde": 1235,
+          "hasta": 1610,
+          "nombre": "Imperio de Malí y mandingas",
+          "familia": "pueblos-de-africa-occidental",
+          "peso": "importante",
+          "nota": "Expansión mandinga desde Sundiata (Kirina, hacia 1235); decae desde el siglo XV, pierde Jenne ante Marruecos en 1599 y deja de ser un imperio hacia 1610, con la muerte de Mahmud IV."
+        },
+        {
+          "desde": 1380,
+          "hasta": 1893,
+          "nombre": "Imperio de Bornu",
+          "familia": "pueblos-de-africa-occidental",
+          "peso": "importante",
+          "nota": "Estado kanurí al oeste del lago Chad, que sucede a Kanem."
+        },
+        {
+          "desde": 1400,
+          "hasta": 1896,
+          "nombre": "Reinos mossi",
+          "familia": "pueblos-de-africa-occidental",
+          "peso": "importante",
+          "nota": "Reinos de Uagadugú, Yatenga y otros, en el actual Burkina Faso; su origen se fecha entre los siglos XI y XV."
+        },
+        {
+          "desde": 1468,
+          "hasta": 1591,
+          "nombre": "Imperio songhai",
+          "familia": "pueblos-de-africa-occidental",
+          "peso": "importante",
+          "nota": "Con Gao y Tombuctú; cae ante los marroquíes en Tondibi."
+        },
+        {
+          "desde": 1600,
+          "hasta": 1904,
+          "nombre": "Reino de Dahomey (fon)",
+          "familia": "pueblos-de-africa-occidental",
+          "peso": "importante",
+          "nota": "Reino fon del actual Benín, con la trata y un ejército de mujeres; cae ante Francia."
+        },
+        {
+          "desde": 1701,
+          "hasta": 1901,
+          "nombre": "Imperio asante (akan)",
+          "familia": "pueblos-de-africa-occidental",
+          "peso": "importante",
+          "nota": "Confederación akan de Kumasi, en Ghana, con el oro y la trata."
+        },
+        {
+          "desde": 1804,
+          "hasta": 1903,
+          "nombre": "Califato de Sokoto (fulani y hausa)",
+          "familia": "pueblos-de-africa-occidental",
+          "peso": "importante",
+          "nota": "Fundado por Usman dan Fodio; el mayor Estado africano del siglo XIX en la región."
+        },
+        {
+          "desde": 1885,
+          "hasta": 1960,
+          "nombre": "Francesa",
+          "familia": "francesa",
+          "peso": "importante",
+          "nota": "Administradores y comerciantes de la África Occidental Francesa."
+        },
+        {
+          "desde": 1885,
+          "hasta": 1960,
+          "nombre": "Inglesa",
+          "familia": "inglesa",
+          "peso": "importante",
+          "nota": "Administradores y comerciantes de Nigeria, Costa de Oro, Sierra Leona y Gambia."
+        },
+        {
+          "desde": 1446,
+          "hasta": 1975,
+          "nombre": "Portuguesa de la costa",
+          "familia": "portuguesa",
+          "peso": "minoritaria",
+          "nota": "Cabo Verde y Guinea-Bisáu, con factorías desde 1446."
+        },
+        {
+          "desde": 1787,
+          "hasta": null,
+          "nombre": "Criollos de Sierra Leona y de Liberia (afroamericanos libertos)",
+          "familia": "afrodescendiente",
+          "peso": "minoritaria",
+          "nota": "Freetown (1787) y Monrovia (1822): libertos de América y de África."
+        },
+        {
+          "desde": 700,
+          "hasta": null,
+          "nombre": "Moros, tuaregs y otros pueblos bereberes y árabes del Sahara",
+          "familia": "bereber",
+          "peso": "minoritaria",
+          "nota": "Saharianos de Mauritania, Malí y Níger: los sanhaya (lamtuna, masufa) los nombran las fuentes árabes desde el siglo VIII, y los árabes beni hassán llegan desde el siglo XIV. Antes pudo haber pastores de lengua bereber en el Sahara occidental, sin registro."
+        },
+        {
+          "desde": 800,
+          "hasta": 1000,
+          "nombre": "Igbo-Ukwu",
+          "familia": "edad-del-hierro-africana",
+          "peso": "importante",
+          "nota": "Sitio del sureste de Nigeria con bronces fundidos a la cera perdida y un enterramiento de élite, fechados por radiocarbono hacia el siglo IX (hacia 850); la población eran antepasados de los igbo."
+        },
+        {
+          "desde": 1360,
+          "hasta": 1549,
+          "nombre": "Imperio jolof (wolof)",
+          "familia": "pueblos-de-africa-occidental",
+          "peso": "importante",
+          "nota": "Imperio wolof de Senegal, desde hacia 1360 (o antes); Kayor se separa en la batalla de Danki (1549) y Jolof queda como un reino menor."
+        },
+        {
+          "desde": 1712,
+          "hasta": 1861,
+          "nombre": "Imperio bambara de Ségou",
+          "familia": "pueblos-de-africa-occidental",
+          "peso": "importante",
+          "nota": "Reino bambara del Níger medio desde Biton Coulibaly (1712); cae ante el Imperio tucolor de El Hadj Umar Tall (1861)."
+        },
+        {
+          "desde": 1725,
+          "hasta": 1896,
+          "nombre": "Imamato del Futa Yallon (fulani)",
+          "familia": "pueblos-de-africa-occidental",
+          "peso": "importante",
+          "nota": "Estado musulmán fulani de las tierras altas de Guinea, con capital en Timbo; protectorado francés desde 1896 (formalmente disuelto en 1912)."
+        },
+        {
+          "desde": 1852,
+          "hasta": 1893,
+          "nombre": "Imperio tucolor de El Hadj Umar Tall",
+          "familia": "pueblos-de-africa-occidental",
+          "peso": "importante",
+          "nota": "Estado de la yihad de Umar Tall (Tiyaniyya) entre Senegal y el Níger; Francia toma el control en 1893 y lo anexa formalmente en 1903."
+        },
+        {
+          "desde": 1878,
+          "hasta": 1898,
+          "nombre": "Imperio de Wassoulou (Samori Ture)",
+          "familia": "pueblos-de-africa-occidental",
+          "peso": "importante",
+          "nota": "Estado de Samori Ture en el alto Níger, que resiste a Francia hasta su captura en 1898."
         }
       ],
       "idiomas": [
@@ -9495,6 +9932,94 @@
           "familia": "afroasiaticas",
           "peso": "minoritaria",
           "nota": "Quizá: las lenguas chádicas del lago Chad son afroasiáticas; su antigüedad en la región se discute."
+        },
+        {
+          "desde": -1000,
+          "hasta": null,
+          "nombre": "Lenguas nigerocongolesas (atlánticas, kwa, gur, benue-congo)",
+          "familia": "niger-congo",
+          "peso": "mayoritaria",
+          "nota": "Yoruba, igbo, akan, ewe, fon, wolof, fula, mossi y otras; la antigüedad de cada una se infiere por la lingüística: sin textos hasta el siglo XIX para la mayoría."
+        },
+        {
+          "desde": -1000,
+          "hasta": null,
+          "nombre": "Lenguas mandé",
+          "familia": "mande",
+          "peso": "importante",
+          "nota": "Soninké, mandinga, bambara, diula; se atribuyen a la tradición de Tichitt (hipótesis sin textos)."
+        },
+        {
+          "desde": -1000,
+          "hasta": 1000,
+          "nombre": "Lenguas chádicas (hausa)",
+          "familia": "chadicas",
+          "peso": "minoritaria",
+          "nota": "Su antigüedad en la región se infiere por la lingüística; sin textos."
+        },
+        {
+          "desde": 1000,
+          "hasta": null,
+          "nombre": "Lenguas chádicas (hausa)",
+          "familia": "chadicas",
+          "peso": "importante",
+          "nota": "El hausa se difunde con las ciudades-Estado hausa y su comercio y es hoy la lengua más hablada de la región (como primera o segunda lengua); textos en escritura ajami desde el siglo XVII. El corte de 1000 es aproximado."
+        },
+        {
+          "desde": -1000,
+          "hasta": null,
+          "nombre": "Lenguas nilosaharianas (songhay, kanurí, zarma)",
+          "familia": "nilosaharianas",
+          "peso": "minoritaria",
+          "nota": "La clasificación del songhay se discute; el kanurí se documenta desde Bornu."
+        },
+        {
+          "desde": 700,
+          "hasta": null,
+          "nombre": "Lenguas bereberes (tuareg)",
+          "familia": "bereberes",
+          "peso": "minoritaria",
+          "nota": "Tamasheq (tuareg) y zenaga en el Sahara y el Sahel; atestiguadas por los nombres de pueblos sanhaya en las fuentes árabes desde el siglo VIII. Antes pudieron hablarse en el Sahara occidental, sin registro."
+        },
+        {
+          "desde": 800,
+          "hasta": null,
+          "nombre": "Árabe (lengua de religión y comercio; hasanía en Mauritania)",
+          "familia": "arabe",
+          "peso": "minoritaria",
+          "nota": "Lengua escrita de clérigos y mercaderes; la hasanía se habla desde el siglo XV."
+        },
+        {
+          "desde": 1446,
+          "hasta": null,
+          "nombre": "Portugués y criollos portugueses",
+          "familia": "galaicoportugues",
+          "peso": "minoritaria",
+          "nota": "Guinea-Bisáu y Cabo Verde, con criollos de base portuguesa."
+        },
+        {
+          "desde": 1787,
+          "hasta": null,
+          "nombre": "Krio y otras lenguas criollas de base inglesa",
+          "familia": "criollas-inglesas",
+          "peso": "minoritaria",
+          "nota": "Sierra Leona, Liberia, Nigeria (pidgin)."
+        },
+        {
+          "desde": 1885,
+          "hasta": null,
+          "nombre": "Francés (lengua oficial de los Estados francófonos)",
+          "familia": "frances",
+          "peso": "importante",
+          "nota": "Lengua de la administración y la escuela en Senegal, Malí, Costa de Marfil y otros."
+        },
+        {
+          "desde": 1885,
+          "hasta": null,
+          "nombre": "Inglés (lengua oficial de los Estados anglófonos)",
+          "familia": "ingles",
+          "peso": "importante",
+          "nota": "Nigeria, Ghana, Sierra Leona, Liberia y Gambia."
         }
       ]
     },
@@ -9774,6 +10299,43 @@
           "nombre": "Grupo Jebel Mokram y los pastores del Sudán central",
           "resumen": "En el este continúa el Grupo Jebel Mokram, de pastores con cerámica parecida a la de Kerma y de los pan-grave; al norte, Kerma y luego Egipto dominan el Nilo (ver Nubia).",
           "nota": "Poco investigado; el límite con Nubia es aproximado."
+        },
+        {
+          "desde": -1200,
+          "hasta": -1070,
+          "nombre": "Kush bajo el virreinato egipcio y pastores del interior",
+          "resumen": "El norte del actual Sudán, hasta Napata, forma parte del virreinato egipcio de Kush; en el resto del territorio hay pastores y pescadores sin Estados conocidos."
+        },
+        {
+          "desde": -1070,
+          "hasta": -785,
+          "nombre": "Kush tras el virreinato egipcio",
+          "resumen": "Al terminar el dominio egipcio, el valle del Nilo sale de las fuentes escritas; las tumbas de El Kurru muestran a los antepasados de la dinastía kushita."
+        },
+        {
+          "desde": -785,
+          "hasta": -656,
+          "nombre": "Kush de Napata y la dinastía XXV",
+          "resumen": "Alara y Kashta unifican Kush desde Napata; Piye, Shabaka, Shebitku, Taharqa y Tantamani gobiernan también Egipto."
+        },
+        {
+          "desde": -655,
+          "hasta": -270,
+          "nombre": "Kush: Napata y Meroe",
+          "resumen": "Expulsados de Egipto, los reyes kushitas siguen en Napata y desde el siglo VI a. C. se desplazan hacia Meroe, mientras Napata sigue siendo la sede religiosa."
+        },
+        {
+          "desde": -270,
+          "hasta": 350,
+          "nombre": "Reino meroítico de Kush",
+          "resumen": "La capital está en Meroe y el reino, que los griegos llaman Etiopía, escribe en meroítico; decae en el siglo IV con los noba, los blemios y la invasión de Axum."
+        },
+        {
+          "desde": 350,
+          "hasta": 550,
+          "nombre": "Período postmeroítico: noba, blemios y primeros reinos nubios",
+          "resumen": "Tras la caída de Kush, los noba y los blemios se reparten el valle; surgen Nobatia, Makuria y Alodia, que se convierten al cristianismo.",
+          "nota": "Las fuentes son escasas."
         }
       ],
       "demografia": [
@@ -9887,6 +10449,126 @@
           "familia": "religiones-prehistoricas",
           "peso": "mayoritaria",
           "nota": "Sin textos: se conoce por las tumbas con adornos, estelas de piedra como marcas de tumbas y banquetes funerarios; algunos entierros dobles sugieren un posible sacrificio, solo una hipótesis."
+        },
+        {
+          "desde": -1200,
+          "hasta": -1070,
+          "nombre": "Culto egipcio oficial en el norte de Kush",
+          "familia": "politeismo-egipcio",
+          "peso": "importante",
+          "nota": "Templos y culto de Amón de la administración egipcia en Napata y el norte; cuánto lo adoptó la población nubia es poco claro."
+        },
+        {
+          "desde": -1200,
+          "hasta": -785,
+          "nombre": "Cultos locales sin registro",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Sin textos: continúa lo de la era anterior; en el interior y el sur no hay registro del tramo."
+        },
+        {
+          "desde": -1070,
+          "hasta": -785,
+          "nombre": "Religión kushita: Amón de Jebel Barkal y dioses nubios",
+          "familia": "religion-nubia-antigua",
+          "peso": "importante",
+          "nota": "Los antepasados de la dinastía kushita se entierran en El Kurru; la religión se conoce poco hasta Napata."
+        },
+        {
+          "desde": -785,
+          "hasta": 350,
+          "nombre": "Religión kushita y meroítica (Amón, Apedemak, Isis)",
+          "familia": "religion-nubia-antigua",
+          "peso": "mayoritaria",
+          "nota": "Con Napata y Meroe los reyes veneran a Amón del Jebel Barkal; con Meroe cobran peso dioses nubios como el león Apedemak, sin que desaparezcan Amón e Isis."
+        },
+        {
+          "desde": -785,
+          "hasta": -270,
+          "nombre": "Culto de Amón en Napata",
+          "familia": "politeismo-egipcio",
+          "peso": "importante",
+          "nota": "Los reyes kushitas veneran a Amón con formas egipcias; se funden dioses egipcios y nubios."
+        },
+        {
+          "desde": 350,
+          "hasta": 580,
+          "nombre": "Religión kushita tardía y cultos locales",
+          "familia": "religion-nubia-antigua",
+          "peso": "mayoritaria",
+          "nota": "Las fuentes son escasas; el culto de Isis en Filae sigue hasta que Justiniano cierra el templo (535-537)."
+        },
+        {
+          "desde": -785,
+          "hasta": 350,
+          "nombre": "Cultos locales del interior y del sur",
+          "familia": "religiones-prehistoricas",
+          "peso": "minoritaria",
+          "nota": "Sin registro del interior ni del sur."
+        },
+        {
+          "desde": 580,
+          "hasta": 1504,
+          "nombre": "Cristianismo nubio",
+          "familia": "cristianismo",
+          "peso": "mayoritaria",
+          "nota": "Alodia, el reino que ocupa la mayor parte de la región, se convierte en 580; Makuria a mediados del siglo VI. Nobatia y Alodia fueron miafisitas según Juan de Éfeso, Makuria calcedoniana. Mayoritaria en el valle del Nilo; el oeste y el sur no tienen registro."
+        },
+        {
+          "desde": 543,
+          "hasta": 1504,
+          "nombre": "Religiones tradicionales fuera del valle del Nilo",
+          "familia": "religiones-tradicionales-africanas",
+          "peso": "importante",
+          "nota": "Sin registro: se supone que siguieron los cultos locales del interior, el oeste y el sur."
+        },
+        {
+          "desde": 1317,
+          "hasta": 1504,
+          "nombre": "Islam sunita",
+          "familia": "islam-sunni",
+          "peso": "importante",
+          "nota": "Con los mamelucos y las tribus árabes, Makuria tiene reyes musulmanes en 1310-1320; la islamización fue gradual."
+        },
+        {
+          "desde": 1504,
+          "hasta": 2026,
+          "nombre": "Islam sunita",
+          "familia": "islam-sunni",
+          "peso": "mayoritaria",
+          "nota": "Los funj de Sennar atraen a sufíes y favorecen el islam; Darfur y Kordofán se islamizan; el cristianismo nubio se apaga."
+        },
+        {
+          "desde": 1504,
+          "hasta": 2026,
+          "nombre": "Religiones tradicionales africanas",
+          "familia": "religiones-tradicionales-africanas",
+          "peso": "importante",
+          "nota": "Entre nilotas (dinka, nuer, shilluk), nuba y otros pueblos del sur y de los montes Nuba; sin cifras para cada siglo."
+        },
+        {
+          "desde": 1842,
+          "hasta": 1956,
+          "nombre": "Misiones cristianas en el sur",
+          "familia": "cristianismo",
+          "peso": "minoritaria",
+          "nota": "Misiones católicas desde 1842 (Wikipedia en, «Christianity in Sudan») y protestantes (anglicanas y presbiterianas) desde 1899; interrumpidas durante la Mahdía (1885-1898)."
+        },
+        {
+          "desde": 1956,
+          "hasta": 2026,
+          "nombre": "Cristianismo en el sur",
+          "familia": "cristianismo",
+          "peso": "importante",
+          "nota": "Católicos y protestantes: en 2022 el 5,4 % de Sudán y más del 60 % de Sudán del Sur (Wikipedia en, «Christianity in Sudan»); con la independencia del sur (2011), mayoritario allí."
+        },
+        {
+          "desde": 543,
+          "hasta": 580,
+          "nombre": "Cristianismo nubio (primeras conversiones)",
+          "familia": "cristianismo",
+          "peso": "importante",
+          "nota": "Nobatia se convierte en 543 y Makuria a mediados del siglo VI; Alodia, con capital en Soba, recién en 580."
         }
       ],
       "culturas": [
@@ -9921,6 +10603,142 @@
           "familia": "neolitica-africana",
           "peso": "mayoritaria",
           "nota": "Poblaciones muy poco conocidas del interior y del sur del actual Sudán del Sur."
+        },
+        {
+          "desde": -1200,
+          "hasta": -1070,
+          "nombre": "Nubia bajo el virreinato egipcio",
+          "familia": "nubia",
+          "peso": "importante",
+          "nota": "Fuerte egiptización de las élites del valle."
+        },
+        {
+          "desde": -1200,
+          "hasta": -1070,
+          "nombre": "Egipcia (virreinato y guarniciones)",
+          "familia": "egipcia",
+          "peso": "minoritaria",
+          "nota": "Funcionarios, soldados y sacerdotes en los templos y fortalezas del norte."
+        },
+        {
+          "desde": -1200,
+          "hasta": -785,
+          "nombre": "Pastores, pescadores y cazadores del Sudán central, oriental y del sur",
+          "familia": "neolitica-africana",
+          "peso": "mayoritaria",
+          "nota": "Poco conocidos: la etiqueta es de la familia; en este tramo son agricultores y ganaderos de la Edad del Hierro inicial sin registro."
+        },
+        {
+          "desde": -1070,
+          "hasta": -785,
+          "nombre": "Kush antes de Napata (El Kurru)",
+          "familia": "nubia",
+          "peso": "importante",
+          "nota": "Los antepasados de la dinastía kushita; se conoce por sus tumbas."
+        },
+        {
+          "desde": -785,
+          "hasta": 350,
+          "nombre": "Kushita (Napata y Meroe)",
+          "familia": "nubia",
+          "peso": "mayoritaria",
+          "nota": "Muy afín a Egipto, pero distinta en cultura, lengua y etnia."
+        },
+        {
+          "desde": -760,
+          "hasta": -270,
+          "nombre": "Egipcia (corte y templos kushitas)",
+          "familia": "egipcia",
+          "peso": "importante",
+          "nota": "La realeza kushita adopta títulos, escritura, pirámides y cultos egipcios."
+        },
+        {
+          "desde": -785,
+          "hasta": 1500,
+          "nombre": "Pueblos del interior y del sur sin registro",
+          "familia": "neolitica-africana",
+          "peso": "importante",
+          "nota": "Sin registro escrito; la etiqueta de la familia es arqueológica. Desde el siglo V conviven con los pueblos nilóticos, que se cargan aparte."
+        },
+        {
+          "desde": 350,
+          "hasta": 543,
+          "nombre": "Noba y blemios",
+          "familia": "nubia",
+          "peso": "mayoritaria",
+          "nota": "Los noba dieron su nombre a Nubia; los blemios dominaban el norte. Las fuentes son escasas."
+        },
+        {
+          "desde": 350,
+          "hasta": 2026,
+          "nombre": "Beja",
+          "familia": "beja",
+          "peso": "minoritaria",
+          "nota": "Pastores del desierto oriental; los textos antiguos llaman medjay y luego blemios a sus antepasados, que ya estaban antes de 350 (cubiertos por las entradas de pastores del este). Cristianos en parte en el siglo X, musulmanes hacia el siglo XV (Wikipedia en, «Beja people»)."
+        },
+        {
+          "desde": 543,
+          "hasta": 1504,
+          "nombre": "Nubia cristiana (makurios y alodios)",
+          "familia": "nubia",
+          "peso": "mayoritaria",
+          "nota": "Literatura en nubio, griego y copto."
+        },
+        {
+          "desde": 1317,
+          "hasta": 1504,
+          "nombre": "Árabe",
+          "familia": "arabe",
+          "peso": "importante",
+          "nota": "Migración de tribus árabes al valle del Nilo desde el siglo XIV."
+        },
+        {
+          "desde": 500,
+          "hasta": 2026,
+          "nombre": "Pueblos nilóticos (dinka, nuer, shilluk)",
+          "familia": "nilotas",
+          "peso": "importante",
+          "nota": "La unidad protonilótica se reconstruye al este del Nilo, en el actual Sudán del Sur, y ya hacia el III milenio a. C.; entre los siglos V y XI d. C. los pueblos nilóticos se expanden hacia el sur desde el Sudán central (Wikipedia en, «Nilotic peoples»). El reino shilluk se funda en 1490 según su tradición («Shilluk Kingdom»). Fechas de reconstrucción lingüística y arqueológica, discutidas."
+        },
+        {
+          "desde": 1500,
+          "hasta": 2026,
+          "nombre": "Fur y pueblos de Darfur y Kordofán",
+          "familia": "fur",
+          "peso": "importante",
+          "nota": "Antes del sultanato keira gobernaron Darfur los tunjur (su último rey cae hacia mediados del siglo XVI); el sultanato se funda a mediados del siglo XVI o en el XVII según los autores (Nachtigal: Sulaymán Solongdungo, 1596-1637; O'Fahey: c. 1660-1680) (Wikipedia en, «Sultanate of Darfur»)."
+        },
+        {
+          "desde": 1504,
+          "hasta": 2026,
+          "nombre": "Nubios del Nilo",
+          "familia": "nubia",
+          "peso": "importante",
+          "nota": "Mantienen su lengua y su identidad en el norte."
+        },
+        {
+          "desde": 1504,
+          "hasta": 2026,
+          "nombre": "Árabe y arabizados (funj, jaalíes, shaiquíes)",
+          "familia": "arabe",
+          "peso": "mayoritaria",
+          "nota": "La arabización del Nilo central se acelera con los funj; los funj, de origen incierto, gobernaban una población diversa."
+        },
+        {
+          "desde": 1821,
+          "hasta": 1885,
+          "nombre": "Turco-egipcia (administración y soldados)",
+          "familia": "egipcia",
+          "peso": "minoritaria",
+          "nota": "Mehmet Alí conquista el Sudán en 1820-1821."
+        },
+        {
+          "desde": 1899,
+          "hasta": 1956,
+          "nombre": "Británica (administración colonial)",
+          "familia": "inglesa",
+          "peso": "minoritaria",
+          "nota": "Condominio angloegipcio; gobierno británico en la práctica."
         }
       ],
       "idiomas": [
@@ -9939,6 +10757,110 @@
           "familia": "cusiticas",
           "peso": "minoritaria",
           "nota": "Quizá: algunos autores proponen que el Grupo Gash hablaba lenguas afroasiáticas del grupo cusita, antecesoras de las de los beja; es solo una hipótesis."
+        },
+        {
+          "desde": -1200,
+          "hasta": -785,
+          "nombre": "Lenguas sin documentar, probablemente nilosaharianas",
+          "familia": "nilosaharianas",
+          "peso": "mayoritaria",
+          "nota": "Probablemente: continúa lo de la era anterior; sin textos, es una reconstrucción lingüística."
+        },
+        {
+          "desde": -1200,
+          "hasta": -1070,
+          "nombre": "Egipcio (administración del virreinato)",
+          "familia": "egipcio",
+          "peso": "importante",
+          "nota": "Lengua de los funcionarios del virreinato; no tiene por qué ser la de la población."
+        },
+        {
+          "desde": -785,
+          "hasta": 350,
+          "nombre": "Meroítico y lenguas nilosaharianas",
+          "familia": "meroitico",
+          "peso": "mayoritaria",
+          "nota": "Según Claude Rilly, hay nombres y palabras meroíticas en textos egipcios desde el Imperio Medio; se escribe desde hacia el siglo II a. C., y la escritura se lee pero la lengua se entiende poco."
+        },
+        {
+          "desde": -785,
+          "hasta": -270,
+          "nombre": "Egipcio (escritura real)",
+          "familia": "egipcio",
+          "peso": "importante",
+          "nota": "Los reyes de Kush usaron jeroglíficos egipcios hasta que apareció la escritura meroítica."
+        },
+        {
+          "desde": -785,
+          "hasta": 1500,
+          "nombre": "Otras lenguas nilosaharianas del interior y del sur (sin registro)",
+          "familia": "nilosaharianas",
+          "peso": "importante",
+          "nota": "Probablemente: lenguas nilosaharianas del interior y del sur, sin textos."
+        },
+        {
+          "desde": 350,
+          "hasta": 543,
+          "nombre": "Lenguas nubias (noba)",
+          "familia": "nubio",
+          "peso": "mayoritaria",
+          "nota": "Las introdujeron los noba tras la caída de Kush."
+        },
+        {
+          "desde": 543,
+          "hasta": 1504,
+          "nombre": "Lenguas nubias (nubio antiguo desde el siglo VIII)",
+          "familia": "nubio",
+          "peso": "mayoritaria",
+          "nota": "El nubio antiguo se escribió del siglo VIII al XV; la lengua de Alodia es incierta y se discute si era nubia."
+        },
+        {
+          "desde": 350,
+          "hasta": 2026,
+          "nombre": "Beja (cusita)",
+          "familia": "cusiticas",
+          "peso": "minoritaria",
+          "nota": "Los blemios suelen identificarse con los antepasados de los beja."
+        },
+        {
+          "desde": 543,
+          "hasta": 1200,
+          "nombre": "Griego (Iglesia y corte)",
+          "familia": "griego",
+          "peso": "minoritaria",
+          "nota": "Lengua escrita de la Iglesia junto al nubio y el copto."
+        },
+        {
+          "desde": 1317,
+          "hasta": 1504,
+          "nombre": "Árabe",
+          "familia": "arabe",
+          "peso": "importante",
+          "nota": "Se extiende con las tribus árabes y con el islam."
+        },
+        {
+          "desde": 1504,
+          "hasta": 2026,
+          "nombre": "Lenguas nubias, fur y nilóticas",
+          "familia": "nilosaharianas",
+          "peso": "importante",
+          "nota": "Lenguas nubias en el Nilo del norte, fur y zagawa en Darfur, y las lenguas nilóticas del sur (dinka, nuer)."
+        },
+        {
+          "desde": 1504,
+          "hasta": 2026,
+          "nombre": "Árabe",
+          "familia": "arabe",
+          "peso": "mayoritaria",
+          "nota": "Dudoso como corte: con los funj la arabización del Nilo central se acelera y el árabe sudanés es hoy la lengua dominante, pero el proceso fue gradual y es menor en el oeste y el sur."
+        },
+        {
+          "desde": 1899,
+          "hasta": 2026,
+          "nombre": "Inglés",
+          "familia": "ingles",
+          "peso": "minoritaria",
+          "nota": "Lengua de la administración colonial; luego, de uso oficial en Sudán del Sur."
         }
       ]
     },
@@ -10154,12 +11076,12 @@
         },
         {
           "desde": 100,
-          "hasta": 940,
+          "hasta": 960,
           "nombre": "Reino de Aksum",
           "resumen": "Potencia comercial del mar Rojo que acuña moneda y adopta el cristianismo con Ezana, hacia 330."
         },
         {
-          "desde": 940,
+          "desde": 1137,
           "hasta": 1270,
           "nombre": "Zagwe",
           "resumen": "La dinastía zagwe y las iglesias excavadas en la roca de Lalibela."
@@ -10195,6 +11117,13 @@
           "nombre": "Pastores del Cuerno y el comercio egipcio con Punt",
           "resumen": "Pastores y cazadores sin Estado conocido; desde la expedición de Sahure (hacia 2480 a. C.) los egipcios comercian por el mar Rojo con Punt, una tierra del sur de ubicación discutida.",
           "nota": "Los textos egipcios no dicen dónde estaba Punt: Dominy y otros (2020), por los papiones momificados, lo sitúan en Eritrea y Etiopía oriental; Fattovich lo vio en el Grupo Gash, al este de Sudán; Meeks, en la costa occidental de Arabia."
+        },
+        {
+          "desde": 960,
+          "hasta": 1137,
+          "nombre": "Fin de Aksum y reinos sucesores",
+          "resumen": "Aksum, ya debilitado y con su centro corrido hacia el sur, se derrumba hacia 960; la tradición lo atribuye a una reina, Gudit, que arrasó sus iglesias. En la costa y el este crecen los puertos musulmanes, como Zeila.",
+          "nota": "Siglos con muy pocas fuentes: Gudit se conoce por una mención de Ibn Hawqal y por tradiciones etíopes posteriores, y su nombre, su origen y su religión se discuten."
         }
       ],
       "demografia": [
@@ -10443,6 +11372,102 @@
           "familia": "religiones-prehistoricas",
           "peso": "mayoritaria",
           "nota": "Sin textos ni nombres de dioses: las pinturas rupestres de ganado (Laas Geel) y las tumbas. Los egipcios llamaban a Punt «Tierra del Dios», pero eso dice la fuente egipcia, no las creencias de sus habitantes."
+        },
+        {
+          "desde": -980,
+          "hasta": 500,
+          "nombre": "Cultos locales de los pueblos del Cuerno",
+          "familia": "religiones-tradicionales-africanas",
+          "peso": "mayoritaria",
+          "nota": "Sin textos para casi toda la región: se conocen por la arqueología y por la etnografía posterior. En el norte, los textos de Dʿmt y de Aksum nombran divinidades de tipo sudarábigo (véase la entrada siguiente)."
+        },
+        {
+          "desde": -800,
+          "hasta": 330,
+          "nombre": "Culto a Almaqah, ʿAstar y otras divinidades de Dʿmt y de Aksum",
+          "familia": "religion-arabe-preislamica",
+          "peso": "importante",
+          "nota": "Las inscripciones de Dʿmt (templo de Yeha, hacia 700 a. C.) honran a Almaqah y otras divinidades sabeas, y las de los primeros reyes de Aksum a ʿAstar, Beher, Meder y Mahrem; es la religión de las élites y de las tierras altas del norte, cuyo alcance sobre la población no se conoce."
+        },
+        {
+          "desde": 330,
+          "hasta": 500,
+          "nombre": "Cristianismo de la corte de Aksum",
+          "familia": "miafisismo",
+          "peso": "importante",
+          "nota": "El rey Ezana se convierte hacia 330; la conversión del campo fue gradual (siglos V y VI). Hasta fines del siglo V (los «Nueve Santos») es sobre todo la fe de la corte y de las ciudades."
+        },
+        {
+          "desde": 500,
+          "hasta": null,
+          "nombre": "Iglesia ortodoxa etíope y eritrea (Tewahedo)",
+          "familia": "miafisismo",
+          "peso": "mayoritaria",
+          "nota": "Mayoría relativa por la población de las tierras altas, que concentran la mayor parte de la gente de la región (la iglesia depende del patriarca copto hasta 1959); no hay censos antes de 1984 y la proporción antes del siglo XX es una estimación. Hoy no es mayoría en el conjunto: en el censo etíope de 2007 es el 43,5 % de Etiopía, y Somalia y Yibuti son musulmanas; por eso desde 1900 comparte el peso con el islam."
+        },
+        {
+          "desde": 700,
+          "hasta": 1900,
+          "nombre": "Islam sunní en la costa, las tierras bajas y el este",
+          "familia": "islam-sunni",
+          "peso": "importante",
+          "nota": "Los primeros musulmanes, perseguidos en La Meca, se refugian en el reino de Aksum hacia 615; el islam se extiende por Zeila y la costa (sultanatos de Ifat y Adal desde el siglo XIII) y es la religión de casi todos los somalíes y afar y de cerca de un tercio de Etiopía."
+        },
+        {
+          "desde": 500,
+          "hasta": 1960,
+          "nombre": "Religiones tradicionales (waaqeffanna oromo y otras)",
+          "familia": "religiones-tradicionales-africanas",
+          "peso": "importante",
+          "nota": "Culto de los oromos, los pueblos del sudoeste y los del oeste; se conoce por la etnografía y las crónicas etíopes."
+        },
+        {
+          "desde": 1960,
+          "hasta": null,
+          "nombre": "Religiones tradicionales (waaqeffanna oromo y otras)",
+          "familia": "religiones-tradicionales-africanas",
+          "peso": "minoritaria",
+          "nota": "Siguen entre los oromos y los pueblos del sudoeste y del oeste; el censo etíope de 1994 cuenta un 4,6 % de seguidores y el de 2007, un 2,6 %."
+        },
+        {
+          "desde": 1300,
+          "hasta": 1991,
+          "nombre": "Judaísmo de los beta Israel",
+          "familia": "judaismo",
+          "peso": "minoritaria",
+          "nota": "Comunidad de las tierras altas del noroeste, citada en las crónicas desde el siglo XIV; su origen es discutido. Casi todos emigran a Israel en las operaciones Moisés (1984) y Salomón (1991)."
+        },
+        {
+          "desde": 1839,
+          "hasta": null,
+          "nombre": "Catolicismo en Eritrea y Etiopía",
+          "familia": "catolicismo",
+          "peso": "minoritaria",
+          "nota": "Antes hubo una misión jesuita en la corte (1557-1632), que terminó con la expulsión de los jesuitas; la misión actual, de los lazaristas, empieza en 1839."
+        },
+        {
+          "desde": 1950,
+          "hasta": null,
+          "nombre": "Protestantismo evangélico y pentecostal",
+          "familia": "protestantismo",
+          "peso": "importante",
+          "nota": "La Iglesia Evangélica Mekane Yesus se funda en 1959; crece mucho desde 1974, cerca de una quinta parte de Etiopía según el censo de 2007."
+        },
+        {
+          "desde": 1900,
+          "hasta": null,
+          "nombre": "Islam sunní",
+          "familia": "islam-sunni",
+          "peso": "mayoritaria",
+          "nota": "Hoy es la religión más extendida del conjunto: casi todos los somalíes (Somalia y el este de Etiopía), Yibuti, cerca de la mitad de Eritrea y un tercio de Etiopía (33,9 % en el censo de 2007). Desde cuándo pesa tanto como el cristianismo ortodoxo no se puede fechar: 1900 marca la islamización de buena parte de los oromos en el siglo XIX y la población somalí."
+        },
+        {
+          "desde": 1557,
+          "hasta": 1633,
+          "nombre": "Catolicismo de la misión jesuita",
+          "familia": "catolicismo",
+          "peso": "minoritaria",
+          "nota": "Los jesuitas llegan con los portugueses que ayudaron contra Adal; el emperador Susenyos se convierte en 1622 y hace del catolicismo la religión oficial, lo que provoca revueltas; muere en 1632 y su hijo Fasilides restaura la Iglesia ortodoxa y expulsa a los jesuitas."
         }
       ],
       "culturas": [
@@ -10461,6 +11486,70 @@
           "familia": "neolitica-africana",
           "peso": "minoritaria",
           "nota": "Parte del Grupo Gash, cultura del este de Sudán y de Eritrea occidental."
+        },
+        {
+          "desde": -980,
+          "hasta": null,
+          "nombre": "Pueblos cusitas (agaw, afar, saho, somalíes, oromos, sidamas)",
+          "familia": "cusita",
+          "peso": "mayoritaria",
+          "nota": "Continúa la capa anterior: las lenguas cusitas son las que más se hablan en el conjunto del Cuerno hoy, y no hay registro de otra distribución antes del primer milenio; los somalíes y los oromos aparecen como pueblos en fuentes de los siglos XIV a XVI, y los oromos se expanden hacia el norte desde 1530."
+        },
+        {
+          "desde": -980,
+          "hasta": 100,
+          "nombre": "Dʿmt y reinos preaksumitas",
+          "familia": "habesha",
+          "peso": "importante",
+          "nota": "Reino de las tierras altas del norte, conocido por inscripciones y por el templo de Yeha; el peso de lo sabeo frente a lo local se discute."
+        },
+        {
+          "desde": -800,
+          "hasta": -400,
+          "nombre": "Influencia sabea en las tierras altas del norte",
+          "familia": "sudarabiga",
+          "peso": "minoritaria",
+          "nota": "Inscripciones en sabeo, el templo de Yeha y su arquitectura de sillares; los especialistas discuten si hubo colonos o solo contactos de élite."
+        },
+        {
+          "desde": 100,
+          "hasta": 940,
+          "nombre": "Reino de Aksum",
+          "familia": "habesha",
+          "peso": "importante",
+          "nota": "Potencia comercial del mar Rojo con moneda, obeliscos y escritura ge'ez."
+        },
+        {
+          "desde": 940,
+          "hasta": null,
+          "nombre": "Amhara y tigray de las tierras altas",
+          "familia": "habesha",
+          "peso": "importante",
+          "nota": "Los reinos zagwe y salomónico y la Etiopía moderna los tuvieron como núcleo; hoy son amhara, tigray y tigriñas de Eritrea."
+        },
+        {
+          "desde": 900,
+          "hasta": 1900,
+          "nombre": "Mercaderes árabes y persas de la costa (Zeila, Berbera, Mogadiscio)",
+          "familia": "arabe",
+          "peso": "minoritaria",
+          "nota": "Ciudades costeras de la ruta del mar Rojo y del Índico; los sultanatos de Ifat y Adal combinan élites de origen árabe con población local."
+        },
+        {
+          "desde": 1800,
+          "hasta": null,
+          "nombre": "Pueblos nilóticos del oeste y el sudoeste",
+          "familia": "nilotas",
+          "peso": "minoritaria",
+          "nota": "Anuak, nuer y otros pueblos nilóticos de la frontera con Sudán; no hay registro antes del siglo XIX y su antigüedad en la zona se infiere de las lenguas (la capa de idiomas lleva las nilosaharianas desde antes). Los kunama, nara, berta y gumuz son nilosaharianos pero no nilóticos."
+        },
+        {
+          "desde": 1885,
+          "hasta": 1960,
+          "nombre": "Colonos italianos de Eritrea y Somalia",
+          "familia": "italiana",
+          "peso": "minoritaria",
+          "nota": "Italia ocupa Massaua en 1885 (Asab desde 1882), forma la colonia de Eritrea en 1890 y la Somalia italiana desde 1889; ocupa Etiopía de 1936 a 1941. En el censo de Eritrea de 1939 hay más de 76 000 italianos; la comunidad decae desde 1941 y sobre todo desde 1952, e Italia administra Somalia hasta su independencia (1960)."
         }
       ],
       "idiomas": [
@@ -10487,6 +11576,86 @@
           "familia": "nilosaharianas",
           "peso": "minoritaria",
           "nota": "Quizá: hoy se hablan lenguas nilosaharianas en el oeste; no se sabe desde cuándo."
+        },
+        {
+          "desde": -980,
+          "hasta": null,
+          "nombre": "Lenguas cusitas (oromo, somalí, afar, sidama, agaw)",
+          "familia": "cusiticas",
+          "peso": "mayoritaria",
+          "nota": "El somalí y el oromo se escriben con regularidad recién en el siglo XX; para épocas anteriores la presencia cusita se infiere por el reparto de las lenguas actuales."
+        },
+        {
+          "desde": -800,
+          "hasta": -400,
+          "nombre": "Sabeo en las inscripciones de Dʿmt",
+          "familia": "sudarabigo",
+          "peso": "minoritaria",
+          "nota": "Las inscripciones de Yeha y de otros sitios usan una escritura sabea y también una variante local."
+        },
+        {
+          "desde": -980,
+          "hasta": 1270,
+          "nombre": "Ge'ez y las lenguas semíticas del norte",
+          "familia": "semiticas-etiopes",
+          "peso": "importante",
+          "nota": "No se sabe cuándo llegaron las lenguas semíticas a Etiopía; el ge'ez se escribe desde el siglo IV d. C. (inscripciones de Ezana) y queda como lengua litúrgica."
+        },
+        {
+          "desde": 1270,
+          "hasta": null,
+          "nombre": "Amárico, tigriña y otras lenguas semíticas de Etiopía",
+          "familia": "semiticas-etiopes",
+          "peso": "importante",
+          "nota": "El amárico es la lengua de la corte desde la dinastía salomónica y lengua de trabajo de Etiopía; el tigriña se habla en Tigray y en Eritrea."
+        },
+        {
+          "desde": -980,
+          "hasta": null,
+          "nombre": "Lenguas omóticas del sudoeste",
+          "familia": "omoticas",
+          "peso": "minoritaria",
+          "nota": "Wolayta, gamo y otras, habladas en torno al río Omo; su clasificación es discutida."
+        },
+        {
+          "desde": -980,
+          "hasta": null,
+          "nombre": "Lenguas nilosaharianas del oeste",
+          "familia": "nilosaharianas",
+          "peso": "minoritaria",
+          "nota": "Nilóticas (anuak, nuer), surmas y otras en la frontera con Sudán."
+        },
+        {
+          "desde": 700,
+          "hasta": null,
+          "nombre": "Árabe",
+          "familia": "arabe",
+          "peso": "minoritaria",
+          "nota": "Lengua religiosa y de comercio de la costa; oficial en Somalia y Yibuti hoy."
+        },
+        {
+          "desde": 1885,
+          "hasta": 1975,
+          "nombre": "Italiano",
+          "familia": "italiano",
+          "peso": "minoritaria",
+          "nota": "Lengua de la administración colonial de Eritrea y Somalia; en Somalia sigue en la administración y la enseñanza después de 1960, y en Asmara hay escuelas italianas hasta 1975."
+        },
+        {
+          "desde": 1884,
+          "hasta": null,
+          "nombre": "Francés",
+          "familia": "frances",
+          "peso": "minoritaria",
+          "nota": "Somalia francesa (Yibuti) desde 1884; es lengua oficial de Yibuti, junto con el árabe, desde la independencia (1977)."
+        },
+        {
+          "desde": 1884,
+          "hasta": null,
+          "nombre": "Inglés",
+          "familia": "ingles",
+          "peso": "minoritaria",
+          "nota": "Somalilandia británica (1884-1960) y administración británica de Eritrea (1941-1952); hoy es la lengua de la enseñanza secundaria y universitaria en Etiopía."
         }
       ]
     },
@@ -11017,6 +12186,78 @@
           "familia": "religiones-prehistoricas",
           "peso": "minoritaria",
           "nota": "Sin textos: escenas de ganado y de personas pintadas en abrigos de la meseta; qué significaban es interpretación."
+        },
+        {
+          "desde": -1000,
+          "hasta": 1960,
+          "nombre": "Religiones tradicionales (antepasados, espíritus y sociedades rituales)",
+          "familia": "religiones-tradicionales-africanas",
+          "peso": "mayoritaria",
+          "nota": "Sin textos hasta las crónicas europeas de fines del siglo XV; lo anterior es arqueología y etnografía. Los cortes son aproximados: no hay censos."
+        },
+        {
+          "desde": 1960,
+          "hasta": 1990,
+          "nombre": "Religiones tradicionales (antepasados, espíritus y sociedades rituales)",
+          "familia": "religiones-tradicionales-africanas",
+          "peso": "importante",
+          "nota": "Retroceso ante el cristianismo."
+        },
+        {
+          "desde": 1990,
+          "hasta": null,
+          "nombre": "Religiones tradicionales (antepasados, espíritus y sociedades rituales)",
+          "familia": "religiones-tradicionales-africanas",
+          "peso": "minoritaria",
+          "nota": "Siguen vivas, a menudo mezcladas con el cristianismo y el islam."
+        },
+        {
+          "desde": 1070,
+          "hasta": null,
+          "nombre": "Islam sunita (Kanem-Bornu, Chad y comunidades comerciales)",
+          "familia": "islam-sunni",
+          "peso": "minoritaria",
+          "nota": "Hacia 1070 el primer rey musulmán de Kanem (Hu o Hawwa; islam ibadí) y desde hacia 1085 la dinastía sunita sayfawa de Hummay; luego Baguirmi (corte musulmana desde 1568-1608) y Uadai. Hoy es la religión de la mayoría en Chad y de una minoría en el resto de la región."
+        },
+        {
+          "desde": 1491,
+          "hasta": 1960,
+          "nombre": "Catolicismo del Congo y de Angola",
+          "familia": "catolicismo",
+          "peso": "minoritaria",
+          "nota": "Nzinga a Nkuwu se bautiza en 1491 y Afonso I (1509-1542) lo hace religión de la corte; Kimpa Vita lo reinterpreta (1704); desde 1880 vuelven las misiones."
+        },
+        {
+          "desde": 1960,
+          "hasta": null,
+          "nombre": "Catolicismo",
+          "familia": "catolicismo",
+          "peso": "mayoritaria",
+          "nota": "Mayor confesión de la República Democrática del Congo, Angola, Gabón y Camerún; sumados los cristianos de todas las confesiones son la mayoría de la región. El corte de 1960 es una estimación: en el siglo XX las iglesias llegaban a más de la mitad de la población del Congo, pero no hay censos de religión de la época colonial."
+        },
+        {
+          "desde": 1845,
+          "hasta": 1920,
+          "nombre": "Protestantismo de las misiones bautistas, metodistas y presbiterianas",
+          "familia": "protestantismo",
+          "peso": "minoritaria",
+          "nota": "Misión bautista de Alfred Saker en Duala (Camerún) desde 1845; en el Congo, la Baptist Missionary Society desde 1878."
+        },
+        {
+          "desde": 1920,
+          "hasta": null,
+          "nombre": "Protestantismo y kimbanguismo",
+          "familia": "protestantismo",
+          "peso": "importante",
+          "nota": "Hacia 1921 Simon Kimbangu inicia el kimbanguismo, la mayor iglesia africana independiente."
+        },
+        {
+          "desde": 1980,
+          "hasta": null,
+          "nombre": "Pentecostalismo y cristianismo de despertar",
+          "familia": "pentecostalismo",
+          "peso": "importante",
+          "nota": "Iglesias de despertar en Kinshasa, Luanda y Brazzaville."
         }
       ],
       "culturas": [
@@ -11043,6 +12284,166 @@
           "familia": "neolitica-africana",
           "peso": "importante",
           "nota": "Pastores de ganado conocidos por el arte rupestre de la meseta del Ennedi, que sigue con la desecación; la cronología de las pinturas es aproximada."
+        },
+        {
+          "desde": -1000,
+          "hasta": -400,
+          "nombre": "Cazadores-recolectores de la selva y aldeas con cerámica (Okala, Camerún-Gabón)",
+          "familia": "piedra-tardia-africana",
+          "peso": "mayoritaria",
+          "nota": "Los hablantes de lenguas bantúes aún no se han difundido por la selva; lo que se sabe es arqueológico."
+        },
+        {
+          "desde": -1000,
+          "hasta": -400,
+          "nombre": "Primeros agricultores de lengua bantú del borde de la selva",
+          "familia": "bantu",
+          "peso": "importante",
+          "nota": "Los sitios con cerámica (Okala, Obobogo) y hierro (Oveng) se fechan desde hacia 800-400 a. C."
+        },
+        {
+          "desde": -400,
+          "hasta": null,
+          "nombre": "Agricultores bantúes de la Edad del Hierro y sus reinos",
+          "familia": "bantu",
+          "peso": "mayoritaria",
+          "nota": "Se extienden por la selva y la sabana del sur con hierro, ñame, banana y mijo; muchos pueblos y reinos."
+        },
+        {
+          "desde": -500,
+          "hasta": 1600,
+          "nombre": "Civilización sao (Chad y Camerún)",
+          "familia": "edad-del-hierro-africana",
+          "peso": "importante",
+          "nota": "Pueblos con ciudades amuralladas y cerámica en el delta del Chari; sus raíces se remontan a la cultura de Gajiganna (ficha cultura-de-gajiganna) y su apogeo es de los siglos IX a XV. Las fechas se discuten; el comienzo en 500 a. C. es convencional."
+        },
+        {
+          "desde": 700,
+          "hasta": 1380,
+          "nombre": "Imperio de Kanem",
+          "familia": "pueblos-de-africa-occidental",
+          "peso": "importante",
+          "nota": "Kanem, al este del lago Chad, fundado hacia 700 (también se proponen 600 o 900), con el islam desde hacia 1070; lo pierde ante los bulala hacia 1380."
+        },
+        {
+          "desde": 1380,
+          "hasta": 1893,
+          "nombre": "Imperio de Bornu",
+          "familia": "pueblos-de-africa-occidental",
+          "peso": "importante",
+          "nota": "Los kanurí se trasladan al oeste del lago."
+        },
+        {
+          "desde": 1390,
+          "hasta": 1914,
+          "nombre": "Reino del Congo",
+          "familia": "bantu",
+          "peso": "importante",
+          "nota": "El manikongo en Mbanza Kongo, hasta la colonización portuguesa."
+        },
+        {
+          "desde": 1550,
+          "hasta": 1883,
+          "nombre": "Reino de Loango",
+          "familia": "bantu",
+          "peso": "importante",
+          "nota": "Costa atlántica al norte del Congo, con la trata y el comercio; se fecha de hacia 1550 a hacia 1883."
+        },
+        {
+          "desde": 1518,
+          "hasta": 1744,
+          "nombre": "Ndongo y Matamba (Nzinga)",
+          "familia": "bantu",
+          "peso": "importante",
+          "nota": "Reinos mbundu en el interior de Luanda: Ndongo (desde hacia 1518; Portugal lo vence en 1671) y Matamba, donde reina Nzinga, hasta 1744."
+        },
+        {
+          "desde": 1585,
+          "hasta": 1889,
+          "nombre": "Reino y Estado luba",
+          "familia": "bantu",
+          "peso": "importante",
+          "nota": "Reino de las sabanas del sureste del actual Congo; la fecha de fundación se discute (las propuestas van del siglo VIII al XVIII) y 1585 es convencional. Se divide en 1889 por una disputa sucesoria."
+        },
+        {
+          "desde": 1625,
+          "hasta": 1884,
+          "nombre": "Reino kuba",
+          "familia": "bantu",
+          "peso": "importante",
+          "nota": "Confederación del Kasái, con su arte textil y escultórico; se fecha de 1625 a 1884."
+        },
+        {
+          "desde": 1665,
+          "hasta": 1887,
+          "nombre": "Imperio lunda",
+          "familia": "bantu",
+          "peso": "importante",
+          "nota": "Se extiende desde el Congo hasta Angola y Zambia; nace en el siglo XVII (la fecha exacta no se conoce) y lo quiebran los chokwe en 1887."
+        },
+        {
+          "desde": 1400,
+          "hasta": null,
+          "nombre": "Árabes shuwa y árabes del Chad",
+          "familia": "arabe",
+          "peso": "minoritaria",
+          "nota": "Llegan al lago Chad entre los siglos XIV y XVI."
+        },
+        {
+          "desde": 1575,
+          "hasta": 1975,
+          "nombre": "Portuguesa de Angola",
+          "familia": "portuguesa",
+          "peso": "minoritaria",
+          "nota": "Luanda desde 1576; colonia hasta 1975."
+        },
+        {
+          "desde": 1884,
+          "hasta": 1916,
+          "nombre": "Alemana del Camerún",
+          "familia": "alemana",
+          "peso": "minoritaria",
+          "nota": "Colonia hasta la Primera Guerra Mundial."
+        },
+        {
+          "desde": 1885,
+          "hasta": 1960,
+          "nombre": "Belga del Congo",
+          "familia": "belga",
+          "peso": "minoritaria",
+          "nota": "Estado Libre del Congo (1885-1908) y Congo Belga (1908-1960)."
+        },
+        {
+          "desde": 1880,
+          "hasta": 1960,
+          "nombre": "Francesa de África Ecuatorial",
+          "familia": "francesa",
+          "peso": "minoritaria",
+          "nota": "Gabón, Congo, Chad y Ubangui-Chari."
+        },
+        {
+          "desde": -400,
+          "hasta": null,
+          "nombre": "Pueblos cazadores-recolectores de la selva (baka, aka, mbuti, twa)",
+          "familia": "piedra-tardia-africana",
+          "peso": "minoritaria",
+          "nota": "Los llamados pigmeos siguen en la selva junto a los agricultores bantúes y ubanguianos, con cuyos vecinos intercambian y cuyas lenguas hablan; la continuidad con los cazadores-recolectores antiguos se infiere."
+        },
+        {
+          "desde": 1522,
+          "hasta": 1897,
+          "nombre": "Sultanato de Baguirmi",
+          "familia": "pueblos-de-africa-occidental",
+          "peso": "importante",
+          "nota": "Al sureste del lago Chad, con capital en Massenya; la corte se hace musulmana entre 1568 y 1608; Rabih az-Zubayr lo saquea en 1893 y en 1897 pasa a protectorado francés."
+        },
+        {
+          "desde": 1635,
+          "hasta": 1912,
+          "nombre": "Sultanato de Uadai (maba)",
+          "familia": "pueblos-de-africa-occidental",
+          "peso": "importante",
+          "nota": "Al este del lago Chad; Abd al-Karim derroca a los tunjur en 1635 (otras fuentes dan 1501) y Francia lo conquista entre 1909 y 1912."
         }
       ],
       "idiomas": [
@@ -11069,6 +12470,110 @@
           "familia": "nilosaharianas",
           "peso": "minoritaria",
           "nota": "Quizá: las lenguas sudánicas centrales del Chad y el norte son nilosaharianas; su antigüedad no está medida."
+        },
+        {
+          "desde": -1000,
+          "hasta": -400,
+          "nombre": "Lenguas de cazadores-recolectores sin documentar",
+          "familia": "sin-clasificar",
+          "peso": "mayoritaria",
+          "nota": "Sin registro."
+        },
+        {
+          "desde": -1000,
+          "hasta": -400,
+          "nombre": "Protobantú y primeras lenguas bantúes",
+          "familia": "bantues",
+          "peso": "importante",
+          "nota": "Reconstrucción lingüística."
+        },
+        {
+          "desde": -400,
+          "hasta": null,
+          "nombre": "Lenguas bantúes (kikongo, lingala, tshiluba, kimbundu, umbundu y otras)",
+          "familia": "bantues",
+          "peso": "mayoritaria",
+          "nota": "Kikongo se escribe desde el siglo XVI; el lingala y el suajili, desde el siglo XIX."
+        },
+        {
+          "desde": -1000,
+          "hasta": null,
+          "nombre": "Lenguas adamawa-ubangianas (sango) y bantoides",
+          "familia": "niger-congo",
+          "peso": "minoritaria",
+          "nota": "Camerún y República Centroafricana."
+        },
+        {
+          "desde": -1000,
+          "hasta": null,
+          "nombre": "Lenguas nilosaharianas (sara, kanurí, tubu)",
+          "familia": "nilosaharianas",
+          "peso": "minoritaria",
+          "nota": "Chad."
+        },
+        {
+          "desde": -1000,
+          "hasta": null,
+          "nombre": "Lenguas chádicas",
+          "familia": "chadicas",
+          "peso": "minoritaria",
+          "nota": "Lago Chad."
+        },
+        {
+          "desde": 1400,
+          "hasta": null,
+          "nombre": "Árabe chadiano",
+          "familia": "arabe",
+          "peso": "minoritaria",
+          "nota": "Lengua franca de Chad."
+        },
+        {
+          "desde": 1575,
+          "hasta": 1975,
+          "nombre": "Portugués",
+          "familia": "galaicoportugues",
+          "peso": "minoritaria",
+          "nota": "Luanda."
+        },
+        {
+          "desde": 1975,
+          "hasta": null,
+          "nombre": "Portugués",
+          "familia": "galaicoportugues",
+          "peso": "importante",
+          "nota": "Lengua oficial de Angola."
+        },
+        {
+          "desde": 1880,
+          "hasta": null,
+          "nombre": "Francés",
+          "familia": "frances",
+          "peso": "importante",
+          "nota": "Lengua oficial en Chad, RCA, Camerún, Gabón, Congo y RDC."
+        },
+        {
+          "desde": 1884,
+          "hasta": 1916,
+          "nombre": "Alemán",
+          "familia": "aleman",
+          "peso": "minoritaria",
+          "nota": "Camerún."
+        },
+        {
+          "desde": 1844,
+          "hasta": null,
+          "nombre": "Español",
+          "familia": "espanol",
+          "peso": "minoritaria",
+          "nota": "Guinea Ecuatorial: España reafirma su soberanía en Fernando Poo en 1844 y es lengua oficial desde la independencia (1968)."
+        },
+        {
+          "desde": 1916,
+          "hasta": null,
+          "nombre": "Inglés (Camerún anglófono)",
+          "familia": "ingles",
+          "peso": "minoritaria",
+          "nota": "Las regiones del oeste de Camerún bajo mandato británico desde 1916; es lengua oficial de Camerún junto con el francés."
         }
       ]
     },
@@ -11547,6 +13052,94 @@
           "familia": "religiones-prehistoricas",
           "peso": "importante",
           "nota": "Sin textos: hay cazadores-recolectores junto a los pastores."
+        },
+        {
+          "desde": -1200,
+          "hasta": -500,
+          "nombre": "Cultos funerarios y creencias de pastores y cazadores-recolectores",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Sin textos: túmulos y pilares de piedra del lago Turkana (Lothagam Norte, Namoratunga) y arte rupestre."
+        },
+        {
+          "desde": -500,
+          "hasta": 1960,
+          "nombre": "Religiones tradicionales de agricultores, pastores y cazadores-recolectores",
+          "familia": "religiones-tradicionales-africanas",
+          "peso": "mayoritaria",
+          "nota": "Culto a los antepasados y a espíritus, con cultos de posesión en los reinos de los Grandes Lagos; se conocen por la etnografía y los relatos de viajeros árabes, portugueses y europeos."
+        },
+        {
+          "desde": 800,
+          "hasta": null,
+          "nombre": "Islam sunní en la costa y las islas",
+          "familia": "islam-sunni",
+          "peso": "importante",
+          "nota": "Mezquitas en la costa desde el siglo VIII (Shanga) y las ciudades suajilis de Kilwa, Mombasa, Zanzíbar y Lamu; en el interior crece en el siglo XIX con las caravanas."
+        },
+        {
+          "desde": 1844,
+          "hasta": 1960,
+          "nombre": "Catolicismo de las misiones",
+          "familia": "catolicismo",
+          "peso": "importante",
+          "nota": "Misiones desde 1844 (Krapf, Church Missionary Society) y, en Uganda, desde 1877 (anglicanos) y 1879 (Padres Blancos); mártires de Uganda en 1885-1887."
+        },
+        {
+          "desde": 1844,
+          "hasta": 1960,
+          "nombre": "Protestantismo de las misiones (anglicanos, presbiterianos, luteranos)",
+          "familia": "protestantismo",
+          "peso": "importante",
+          "nota": "Johann Ludwig Krapf, de la Sociedad Misionera de la Iglesia (CMS), llega a Mombasa en 1844; la CMS entra en Buganda en 1877."
+        },
+        {
+          "desde": 1960,
+          "hasta": null,
+          "nombre": "Catolicismo",
+          "familia": "catolicismo",
+          "peso": "mayoritaria",
+          "nota": "En Kenia, Uganda, Tanzania, Ruanda y Burundi, los cristianos son la mayoría (entre dos tercios y nueve décimos según el país), repartidos entre católicos y protestantes; ninguna rama llega sola a la mayoría en todo el conjunto."
+        },
+        {
+          "desde": 1960,
+          "hasta": null,
+          "nombre": "Protestantismo (anglicanos, luteranos y otros)",
+          "familia": "protestantismo",
+          "peso": "mayoritaria",
+          "nota": "Ver la entrada de catolicismo: protestantes y católicos son las dos ramas mayores del cristianismo, que es mayoría en los cinco países; las dos van como mayoritarias porque ninguna llega sola a la mitad."
+        },
+        {
+          "desde": 1980,
+          "hasta": null,
+          "nombre": "Pentecostalismo y movimientos carismáticos",
+          "familia": "pentecostalismo",
+          "peso": "importante",
+          "nota": "Gran crecimiento desde la década de 1980 en Kenia y Uganda."
+        },
+        {
+          "desde": 1960,
+          "hasta": null,
+          "nombre": "Religiones tradicionales",
+          "familia": "religiones-tradicionales-africanas",
+          "peso": "importante",
+          "nota": "Siguen, a menudo mezcladas con el cristianismo o el islam."
+        },
+        {
+          "desde": 1850,
+          "hasta": null,
+          "nombre": "Hinduismo de las comunidades indias",
+          "familia": "hinduismo",
+          "peso": "minoritaria",
+          "nota": "Comerciantes desde mediados del siglo XIX y trabajadores del ferrocarril de Uganda (1896-1901)."
+        },
+        {
+          "desde": 1498,
+          "hasta": 1698,
+          "nombre": "Catolicismo de los portugueses de la costa",
+          "familia": "catolicismo",
+          "peso": "minoritaria",
+          "nota": "Clérigos y frailes de los fuertes y factorías portuguesas (Mombasa, Malindi, Kilwa); termina con la caída del Fuerte Jesús (1698)."
         }
       ],
       "culturas": [
@@ -11576,11 +13169,115 @@
         },
         {
           "desde": -1350,
-          "hasta": -1200,
+          "hasta": 750,
           "nombre": "Elmenteitan",
           "familia": "neolitica-africana",
           "peso": "minoritaria",
           "nota": "Tradición pastoral de las llanuras occidentales de Kenia, con obsidiana del monte Eburu y cremaciones, de hace unos 3300 a 1200 años (hasta hacia el 750 d. C.); el ADN antiguo indica que su población era la del Neolítico pastoral de la sabana."
+        },
+        {
+          "desde": -1200,
+          "hasta": 400,
+          "nombre": "Neolítico pastoral de la sabana",
+          "familia": "neolitica-africana",
+          "peso": "mayoritaria",
+          "nota": "Pastores de ganado, ovejas y cabras de Kenia y Tanzania, con cementerios de túmulos; la tradición elmenteitana es una de sus variantes."
+        },
+        {
+          "desde": 400,
+          "hasta": 800,
+          "nombre": "Últimos pastores del Neolítico pastoral",
+          "familia": "neolitica-africana",
+          "peso": "importante",
+          "nota": "La tradición elmenteitana sigue hasta hacia 750 d. C. y el Neolítico pastoral cede hacia 800 a los pastores de la Edad del Hierro; se pierde en la población posterior."
+        },
+        {
+          "desde": -1200,
+          "hasta": 1000,
+          "nombre": "Cazadores-recolectores de la Edad de Piedra tardía",
+          "familia": "piedra-tardia-africana",
+          "peso": "minoritaria",
+          "nota": "Continúan junto a pastores y agricultores; hoy quedan los hadza, los sandawe y los okiek en pequeñas comunidades."
+        },
+        {
+          "desde": -500,
+          "hasta": 400,
+          "nombre": "Agricultores del hierro: cultura de Urewe",
+          "familia": "bantu",
+          "peso": "importante",
+          "nota": "Cerámica de Urewe y fundición de hierro desde mediados del primer milenio a. C. en los Grandes Lagos, asociada a los primeros agricultores bantúes."
+        },
+        {
+          "desde": 400,
+          "hasta": null,
+          "nombre": "Pueblos bantúes (kikuyu, luhya, baganda, banyarwanda, sukuma y otros)",
+          "familia": "bantu",
+          "peso": "mayoritaria",
+          "nota": "Agricultores y pastores desde la Edad del Hierro temprana; en la Edad del Hierro tardía surgen los reinos de Kitara-Bunyoro, Buganda, Ruanda y Burundi. Sin censos antiguos: se infiere por la arqueología y la distribución actual de las lenguas."
+        },
+        {
+          "desde": 800,
+          "hasta": null,
+          "nombre": "Cultura suajili de la costa y las islas",
+          "familia": "suajili",
+          "peso": "importante",
+          "nota": "Ciudades de piedra y coral de Shanga, Kilwa, Mombasa, Lamu y Zanzíbar."
+        },
+        {
+          "desde": 1000,
+          "hasta": null,
+          "nombre": "Pueblos nilóticos (maasái, kalenjin, luo, turkana)",
+          "familia": "nilotas",
+          "peso": "importante",
+          "nota": "Los nilotas del sur (antepasados de los kalenjin) llegan hacia 1000 d. C.; los luo, hacia 1500, y los maasái se extienden en los siglos XVII y XVIII."
+        },
+        {
+          "desde": 800,
+          "hasta": null,
+          "nombre": "Comunidades árabes de la costa",
+          "familia": "arabe",
+          "peso": "minoritaria",
+          "nota": "Mercaderes del Índico desde el siglo VIII y la dinastía omaní de Zanzíbar (1698-1964); la revolución de Zanzíbar (1964) termina con su dominio y mata o expulsa a muchos, pero las comunidades de origen árabe siguen en la costa."
+        },
+        {
+          "desde": 1498,
+          "hasta": 1698,
+          "nombre": "Portugueses en la costa",
+          "familia": "portuguesa",
+          "peso": "minoritaria",
+          "nota": "Mombasa, con Fuerte Jesús desde 1593, hasta la toma por Omán en 1698."
+        },
+        {
+          "desde": 1850,
+          "hasta": null,
+          "nombre": "Comunidades de origen indio",
+          "familia": "india",
+          "peso": "minoritaria",
+          "nota": "Comerciantes desde mediados del siglo XIX y trabajadores del ferrocarril de Uganda (1896-1901)."
+        },
+        {
+          "desde": 1885,
+          "hasta": 1919,
+          "nombre": "Colonos alemanes del Tanganica",
+          "familia": "alemana",
+          "peso": "minoritaria",
+          "nota": "África Oriental Alemana, hasta 1919."
+        },
+        {
+          "desde": 1895,
+          "hasta": 1963,
+          "nombre": "Colonos y administradores británicos",
+          "familia": "inglesa",
+          "peso": "minoritaria",
+          "nota": "Protectorado de África Oriental (Kenia) desde 1895 y las tierras altas reservadas a europeos; Tanganica y Uganda bajo mandato o protectorado británico."
+        },
+        {
+          "desde": 1000,
+          "hasta": null,
+          "nombre": "Cazadores-recolectores (hadza, okiek y otros)",
+          "familia": "piedra-tardia-africana",
+          "peso": "minoritaria",
+          "nota": "Siguen viviendo de la caza y la recolección en pequeñas comunidades junto a pastores y agricultores; la familia agrupa a los cazadores-recolectores africanos y no implica que conserven la cultura material de la Edad de Piedra."
         }
       ],
       "idiomas": [
@@ -11607,6 +13304,94 @@
           "familia": "nilosaharianas",
           "peso": "minoritaria",
           "nota": "Quizá: los pastores del lago Turkana pudieron hablar lenguas nilóticas; la fecha de su llegada es discutida."
+        },
+        {
+          "desde": -1200,
+          "hasta": 400,
+          "nombre": "Lenguas cusitas meridionales",
+          "familia": "cusiticas",
+          "peso": "mayoritaria",
+          "nota": "Probablemente: los pastores del Neolítico pastoral de la sabana; sin textos. Hoy quedan el iraqw y lenguas afines en Tanzania."
+        },
+        {
+          "desde": 400,
+          "hasta": null,
+          "nombre": "Lenguas cusitas (iraqw, rendille, somalí y oromo del norte de Kenia)",
+          "familia": "cusiticas",
+          "peso": "minoritaria",
+          "nota": "Restos de las cusitas meridionales (iraqw, en Tanzania) y cusitas orientales llegadas al norte y la costa de Kenia hacia el año 1000 (somalí, oromo, rendille)."
+        },
+        {
+          "desde": -1200,
+          "hasta": null,
+          "nombre": "Lenguas nilosaharianas (nilóticas)",
+          "familia": "nilosaharianas",
+          "peso": "importante",
+          "nota": "Las nilóticas meridionales (kalenjin), orientales (maasái, turkana) y occidentales (luo) llegan a distintas fechas, de una cronología discutida."
+        },
+        {
+          "desde": -500,
+          "hasta": 400,
+          "nombre": "Lenguas bantúes de los primeros agricultores",
+          "familia": "bantues",
+          "peso": "importante",
+          "nota": "Su presencia se infiere por la arqueología (Urewe) y la lingüística histórica; no hay textos."
+        },
+        {
+          "desde": 400,
+          "hasta": null,
+          "nombre": "Lenguas bantúes (suajili, kikuyu, luganda, kinyarwanda, kirundi y otras)",
+          "familia": "bantues",
+          "peso": "mayoritaria",
+          "nota": "El suajili tiene textos en escritura árabe desde el siglo XVIII y es lengua franca de la región hoy."
+        },
+        {
+          "desde": -1200,
+          "hasta": null,
+          "nombre": "Hadza y sandawe (lenguas con chasquidos)",
+          "familia": "khoisan",
+          "peso": "minoritaria",
+          "nota": "Hablantes de lenguas aisladas de Tanzania, sin parentesco demostrado con las joisanas del sur."
+        },
+        {
+          "desde": 800,
+          "hasta": null,
+          "nombre": "Árabe",
+          "familia": "arabe",
+          "peso": "minoritaria",
+          "nota": "Lengua religiosa y de comercio de la costa."
+        },
+        {
+          "desde": 1498,
+          "hasta": 1698,
+          "nombre": "Portugués",
+          "familia": "galaicoportugues",
+          "peso": "minoritaria",
+          "nota": "Lengua de los portugueses de la costa, entre la llegada de Vasco da Gama (1498) y la caída del Fuerte Jesús de Mombasa (1698)."
+        },
+        {
+          "desde": 1895,
+          "hasta": null,
+          "nombre": "Inglés",
+          "familia": "ingles",
+          "peso": "importante",
+          "nota": "Oficial en Kenia, Uganda y Tanzania, y desde 2009 en Ruanda."
+        },
+        {
+          "desde": 1916,
+          "hasta": null,
+          "nombre": "Francés",
+          "familia": "frances",
+          "peso": "minoritaria",
+          "nota": "Lengua oficial en Ruanda y Burundi desde el mandato belga."
+        },
+        {
+          "desde": 1885,
+          "hasta": 1919,
+          "nombre": "Alemán",
+          "familia": "aleman",
+          "peso": "minoritaria",
+          "nota": "Lengua de la administración del África Oriental Alemana (1885-1919)."
         }
       ]
     },
@@ -12116,6 +13901,94 @@
           "familia": "religiones-prehistoricas",
           "peso": "mayoritaria",
           "nota": "Sin textos de la época: el arte rupestre del sur de África se interpreta, por las costumbres san documentadas después, como arte de trance; es una interpretación y no una prueba."
+        },
+        {
+          "desde": -1200,
+          "hasta": 400,
+          "nombre": "Arte rupestre y creencias de cazadores-recolectores y pastores",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Sin textos: arte rupestre y entierros; el trance se interpreta por la etnografía san del siglo XIX, y es una interpretación."
+        },
+        {
+          "desde": 400,
+          "hasta": 1950,
+          "nombre": "Religiones tradicionales bantúes",
+          "familia": "religiones-tradicionales-africanas",
+          "peso": "mayoritaria",
+          "nota": "Culto a los antepasados y a la lluvia, con adivinadores; se conocen por la arqueología (Mapungubwe, Gran Zimbabue), los relatos portugueses y la etnografía."
+        },
+        {
+          "desde": 1500,
+          "hasta": 1900,
+          "nombre": "Catolicismo de la misión portuguesa",
+          "familia": "catolicismo",
+          "peso": "minoritaria",
+          "nota": "Misión jesuita en el Mutapa desde 1561 y presencia portuguesa en Sofala y el Zambeze."
+        },
+        {
+          "desde": 1900,
+          "hasta": null,
+          "nombre": "Catolicismo",
+          "familia": "catolicismo",
+          "peso": "importante",
+          "nota": "Misiones en Mozambique, Namibia, Lesoto y Zimbabue."
+        },
+        {
+          "desde": 1800,
+          "hasta": 1950,
+          "nombre": "Protestantismo: iglesia reformada neerlandesa y misiones",
+          "familia": "protestantismo",
+          "peso": "importante",
+          "nota": "Desde 1799 llegan misiones de la Sociedad Misionera de Londres, metodistas y otras, y en el siglo XIX la iglesia reformada acompaña la expansión bóer."
+        },
+        {
+          "desde": 1950,
+          "hasta": null,
+          "nombre": "Protestantismo e iglesias independientes africanas",
+          "familia": "protestantismo",
+          "peso": "mayoritaria",
+          "nota": "Reformada neerlandesa, metodista, anglicana y las iglesias independientes africanas (Iglesia Cristiana de Sion y otras); los cristianos son la mayoría desde mediados del siglo XX según los censos sudafricanos."
+        },
+        {
+          "desde": 1980,
+          "hasta": null,
+          "nombre": "Pentecostalismo",
+          "familia": "pentecostalismo",
+          "peso": "importante",
+          "nota": "Iglesias pentecostales y carismáticas, que crecen desde los años ochenta junto a las iglesias independientes africanas (como la Iglesia Cristiana de Sion)."
+        },
+        {
+          "desde": 1950,
+          "hasta": null,
+          "nombre": "Religiones tradicionales",
+          "familia": "religiones-tradicionales-africanas",
+          "peso": "importante",
+          "nota": "Siguen, muchas veces mezcladas con el cristianismo."
+        },
+        {
+          "desde": 1100,
+          "hasta": null,
+          "nombre": "Islam sunní (costa de Mozambique y, desde 1658, malayos del Cabo)",
+          "familia": "islam-sunni",
+          "peso": "minoritaria",
+          "nota": "Los mercaderes suajilis llevan el islam a la costa de Mozambique: el norte desde el siglo XI y Sofala como parte del sultanato de Kilwa desde el siglo XII, con puestos en el Zambeze (Sena, Tete). En el Cabo, esclavos y deportados del archipiélago malayo desde 1658 (el jeque Yusuf llega en 1694). Hoy es cerca de un 20 % de Mozambique."
+        },
+        {
+          "desde": 1860,
+          "hasta": null,
+          "nombre": "Hinduismo de las comunidades indias",
+          "familia": "hinduismo",
+          "peso": "minoritaria",
+          "nota": "Trabajadores contratados en Natal desde 1860."
+        },
+        {
+          "desde": 1652,
+          "hasta": 1800,
+          "nombre": "Iglesia reformada neerlandesa de los colonos del Cabo",
+          "familia": "protestantismo",
+          "peso": "minoritaria",
+          "nota": "La Compañía Neerlandesa trae la iglesia reformada en 1652; en el siglo XVIII es la fe de unos pocos miles de colonos del Cabo y casi no hay misión entre los africanos (los moravos, desde 1737)."
         }
       ],
       "culturas": [
@@ -12126,6 +13999,134 @@
           "familia": "piedra-tardia-africana",
           "peso": "mayoritaria",
           "nota": "Etiqueta arqueológica de los cazadores-recolectores del sur de África, antepasados de los san; todavía no hay pastores."
+        },
+        {
+          "desde": -1200,
+          "hasta": -200,
+          "nombre": "Cazadores-recolectores san (Wilton)",
+          "familia": "piedra-tardia-africana",
+          "peso": "mayoritaria",
+          "nota": "Etiqueta arqueológica; antepasados de los san."
+        },
+        {
+          "desde": -200,
+          "hasta": 400,
+          "nombre": "San y khoekhoe",
+          "familia": "joisana",
+          "peso": "mayoritaria",
+          "nota": "Las primeras ovejas llegan al sur hace unos 2000 años, con pastores khoekhoe."
+        },
+        {
+          "desde": 400,
+          "hasta": 1700,
+          "nombre": "San y khoekhoe",
+          "familia": "joisana",
+          "peso": "importante",
+          "nota": "Los khoekhoe ocupan la costa suroeste hasta la llegada de los europeos, y los san, el interior y las montañas."
+        },
+        {
+          "desde": 1700,
+          "hasta": null,
+          "nombre": "San, nama y griqua",
+          "familia": "joisana",
+          "peso": "minoritaria",
+          "nota": "Los khoekhoe pierden tierras y población (la viruela de 1713 los diezma) y se mezclan con colonos y esclavos."
+        },
+        {
+          "desde": 200,
+          "hasta": 400,
+          "nombre": "Primeros agricultores bantúes del hierro",
+          "familia": "bantu",
+          "peso": "importante",
+          "nota": "Cerámica de la Edad del Hierro temprana en el Limpopo y el este; llegada de los bantúes con una fecha discutida."
+        },
+        {
+          "desde": 400,
+          "hasta": null,
+          "nombre": "Pueblos bantúes (shona, nguni, sotho-tswana, tsonga y otros)",
+          "familia": "bantu",
+          "peso": "mayoritaria",
+          "nota": "Agricultores y ganaderos; en el último milenio surgen Mapungubwe, el Gran Zimbabue, el Mutapa y los reinos nguni, sotho y zulú."
+        },
+        {
+          "desde": 1075,
+          "hasta": 1220,
+          "nombre": "Mapungubwe",
+          "familia": "bantu",
+          "peso": "importante",
+          "nota": "Capital comercial del valle del Limpopo, con oro y marfil."
+        },
+        {
+          "desde": 1100,
+          "hasta": 1450,
+          "nombre": "Gran Zimbabue",
+          "familia": "bantu",
+          "peso": "importante",
+          "nota": "Ciudad de piedra del altiplano, que comercia con la costa del Índico."
+        },
+        {
+          "desde": 1430,
+          "hasta": 1760,
+          "nombre": "Reino de Mutapa",
+          "familia": "bantu",
+          "peso": "importante",
+          "nota": "Reino shona del valle del Zambeze, con el que comercian los portugueses."
+        },
+        {
+          "desde": 1816,
+          "hasta": 1897,
+          "nombre": "Reino zulú",
+          "familia": "bantu",
+          "peso": "importante",
+          "nota": "Reino nguni fundado por Shaka; anexado por el Reino Unido en 1897."
+        },
+        {
+          "desde": 1505,
+          "hasta": 1975,
+          "nombre": "Portugueses de Mozambique",
+          "familia": "portuguesa",
+          "peso": "minoritaria",
+          "nota": "Factorías en Sofala y el Zambeze desde 1505; colonia hasta 1975."
+        },
+        {
+          "desde": 1652,
+          "hasta": 1707,
+          "nombre": "Colonos neerlandeses del Cabo",
+          "familia": "neerlandesa",
+          "peso": "minoritaria",
+          "nota": "Compañía Neerlandesa de las Indias Orientales."
+        },
+        {
+          "desde": 1707,
+          "hasta": null,
+          "nombre": "Afrikáneres",
+          "familia": "neerlandesa",
+          "peso": "minoritaria",
+          "nota": "Descendientes de neerlandeses, alemanes y hugonotes; el primer colono que se llama a sí mismo «afrikaander» es Hendrik Biebouw, en Stellenbosch, en 1707. Unos 2,7 millones hoy. Va con la familia neerlandesa."
+        },
+        {
+          "desde": 1806,
+          "hasta": null,
+          "nombre": "Sudafricanos de origen británico",
+          "familia": "inglesa",
+          "peso": "minoritaria",
+          "nota": "Colonos desde 1806 (colonia del Cabo) y, en 1820, los de Algoa."
+        },
+        {
+          "desde": 1860,
+          "hasta": null,
+          "nombre": "Comunidades de origen indio",
+          "familia": "india",
+          "peso": "minoritaria",
+          "nota": "Trabajadores contratados en Natal desde 1860 y comerciantes; cerca de 1,5 millones en Sudáfrica."
+        },
+        {
+          "desde": 1884,
+          "hasta": null,
+          "nombre": "Alemanes de Namibia",
+          "familia": "alemana",
+          "peso": "minoritaria",
+          "nota": "África del Sudoeste Alemana de 1884 a 1915; sigue una comunidad pequeña."
         }
       ],
       "idiomas": [
@@ -12136,6 +14137,86 @@
           "familia": "khoisan",
           "peso": "mayoritaria",
           "nota": "Probablemente: los cazadores-recolectores del sur de África hablaban lenguas ancestrales de las joisanas actuales; es una agrupación tipológica y no una familia demostrada."
+        },
+        {
+          "desde": -1200,
+          "hasta": 400,
+          "nombre": "Lenguas joisanas",
+          "familia": "khoisan",
+          "peso": "mayoritaria",
+          "nota": "Probablemente las de los cazadores-recolectores y de los pastores khoekhoe; no hay textos."
+        },
+        {
+          "desde": 400,
+          "hasta": 1700,
+          "nombre": "Lenguas joisanas (san y khoekhoe)",
+          "familia": "khoisan",
+          "peso": "importante",
+          "nota": "Khoekhoe en la costa y el suroeste; san en el interior; de las lenguas con chasquidos se tomaron los chasquidos del xhosa y el zulú."
+        },
+        {
+          "desde": 1700,
+          "hasta": null,
+          "nombre": "Lenguas joisanas (nama, san)",
+          "familia": "khoisan",
+          "peso": "minoritaria",
+          "nota": "Nama en Namibia; las lenguas san sobreviven en Botsuana y Namibia."
+        },
+        {
+          "desde": 200,
+          "hasta": 400,
+          "nombre": "Lenguas bantúes de los primeros agricultores",
+          "familia": "bantues",
+          "peso": "importante",
+          "nota": "Su presencia se infiere por la arqueología y la lingüística histórica; no hay textos."
+        },
+        {
+          "desde": 400,
+          "hasta": null,
+          "nombre": "Lenguas bantúes (shona, nguni, sotho-tswana, tsonga y otras)",
+          "familia": "bantues",
+          "peso": "mayoritaria",
+          "nota": "Textos escritos desde el siglo XIX por los misioneros."
+        },
+        {
+          "desde": 1652,
+          "hasta": 1925,
+          "nombre": "Neerlandés",
+          "familia": "neerlandes",
+          "peso": "minoritaria",
+          "nota": "Lengua oficial de la colonia del Cabo hasta 1925."
+        },
+        {
+          "desde": 1700,
+          "hasta": null,
+          "nombre": "Afrikáans",
+          "familia": "afrikaans",
+          "peso": "importante",
+          "nota": "Surge en el Cabo a partir del neerlandés y se escribe desde el siglo XIX; lengua oficial desde 1925."
+        },
+        {
+          "desde": 1806,
+          "hasta": null,
+          "nombre": "Inglés",
+          "familia": "ingles",
+          "peso": "importante",
+          "nota": "Lengua de la administración desde 1806 y lengua franca de Sudáfrica hoy."
+        },
+        {
+          "desde": 1505,
+          "hasta": null,
+          "nombre": "Portugués",
+          "familia": "galaicoportugues",
+          "peso": "minoritaria",
+          "nota": "Lengua oficial de Mozambique."
+        },
+        {
+          "desde": 1884,
+          "hasta": null,
+          "nombre": "Alemán",
+          "familia": "aleman",
+          "peso": "minoritaria",
+          "nota": "Hablado por una comunidad pequeña de Namibia."
         }
       ]
     },
@@ -12273,10 +14354,17 @@
         },
         {
           "desde": -3400,
-          "hasta": -1200,
+          "hasta": -2000,
           "nombre": "Isla sin población estable conocida",
           "resumen": "No hay prueba de que hubiera una población estable en la isla, donde viven aves gigantes y lémures gigantes.",
           "nota": "Hansford y otros (2018) interpretaron cortes en huesos de aves gigantes, de hace unos 10 500 años, como señal de visitas muy antiguas, y Dewar y otros (2013) atribuyeron herramientas de piedra del norte de la isla a recolectores de hace unos 4000 años; las dos propuestas se discuten y no cambian que la ocupación estable comprobada sea mucho posterior."
+        },
+        {
+          "desde": -2000,
+          "hasta": 500,
+          "nombre": "Forrajeros del norte y visitas dispersas",
+          "resumen": "Forrajeros con herramientas de piedra pequeñas en el abrigo de Lakaton'i Anja, cerca de Antsiranana, y pocos rastros más; no hay aldeas ni Estados. Las aldeas aparecen hacia 500 d. C.",
+          "nota": "Dewar y otros (2013) fechan la ocupación más antigua de Lakaton'i Anja antes de 2000 a. C. Hansford y otros (2018) proponen una presencia humana mucho más antigua por marcas de corte en huesos de aves elefante: se discute y no se toma como ocupación. No se sabe si la ocupación fue continua entre esos forrajeros y las aldeas."
         }
       ],
       "demografia": [
@@ -12375,6 +14463,180 @@
           "anio": 2023,
           "poblacion": 34638790,
           "fuente": "ONU, World Population Prospects 2024, vía Our World in Data"
+        }
+      ],
+      "religiones": [
+        {
+          "desde": -3400,
+          "hasta": -2000,
+          "nombre": "Sin población humana",
+          "familia": "sin-poblacion",
+          "peso": "mayoritaria",
+          "nota": "No hay rastros firmes de gente en Madagascar antes de los forrajeros de Lakaton'i Anja, hacia 2000 a. C. (Dewar y otros 2013); marcas de corte en huesos más antiguos se discuten."
+        },
+        {
+          "desde": -2000,
+          "hasta": 500,
+          "nombre": "Sin registro religioso",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Forrajeros del norte sin entierros ni arte conocidos; no hay nada que decir con respaldo."
+        },
+        {
+          "desde": 500,
+          "hasta": 1960,
+          "nombre": "Culto a los antepasados y prohibiciones (fady)",
+          "familia": "religiones-tradicionales-africanas",
+          "peso": "mayoritaria",
+          "nota": "Culto de los antepasados, con tumbas familiares, reentierros (famadihana) y prohibiciones; mezcla elementos austronesios y africanos. Se conoce por la etnografía y los relatos desde el siglo XVII."
+        },
+        {
+          "desde": 1000,
+          "hasta": null,
+          "nombre": "Islam sunní",
+          "familia": "islam-sunni",
+          "peso": "minoritaria",
+          "nota": "Mercaderes y comunidades de la costa nordeste y del noroeste desde alrededor del siglo X (fecha incierta), y los antemoro del sudeste."
+        },
+        {
+          "desde": 1820,
+          "hasta": 1960,
+          "nombre": "Protestantismo de las misiones",
+          "familia": "protestantismo",
+          "peso": "importante",
+          "nota": "La Sociedad Misionera de Londres llega en 1818 con Radama I; Ranavalona I prohíbe el cristianismo de 1835 a 1861; la reina Ranavalona II se bautiza en 1869 y lo vuelve religión de la corte."
+        },
+        {
+          "desde": 1861,
+          "hasta": 1960,
+          "nombre": "Catolicismo de las misiones",
+          "familia": "catolicismo",
+          "peso": "importante",
+          "nota": "Los jesuitas franceses llegan en 1861."
+        },
+        {
+          "desde": 1960,
+          "hasta": null,
+          "nombre": "Protestantismo",
+          "familia": "protestantismo",
+          "peso": "mayoritaria",
+          "nota": "Los cristianos son cerca de la mitad de la población ya hacia 1960 y hoy una gran mayoría, repartidos entre protestantes y católicos; ninguna rama llega sola a la mayoría de forma segura."
+        },
+        {
+          "desde": 1960,
+          "hasta": null,
+          "nombre": "Catolicismo",
+          "familia": "catolicismo",
+          "peso": "mayoritaria",
+          "nota": "Ver la entrada de protestantismo: católicos y protestantes son las dos ramas mayores del cristianismo malgache, y ninguna llega sola a la mitad; la fecha en que los cristianos pasan a ser mayoría es una estimación."
+        },
+        {
+          "desde": 1960,
+          "hasta": null,
+          "nombre": "Religiones tradicionales",
+          "familia": "religiones-tradicionales-africanas",
+          "peso": "importante",
+          "nota": "Muchos cristianos siguen practicándolas."
+        }
+      ],
+      "culturas": [
+        {
+          "desde": -3400,
+          "hasta": -2000,
+          "nombre": "Sin población humana",
+          "familia": "sin-poblacion",
+          "peso": "mayoritaria",
+          "nota": "No hay rastros firmes de gente en Madagascar antes de los forrajeros de Lakaton'i Anja, hacia 2000 a. C. (Dewar y otros 2013); marcas de corte en huesos más antiguos se discuten."
+        },
+        {
+          "desde": -2000,
+          "hasta": 500,
+          "nombre": "Forrajeros de Lakaton'i Anja y el norte",
+          "familia": "piedra-tardia-africana",
+          "peso": "mayoritaria",
+          "nota": "Etiqueta tipológica de un pueblo con herramientas microlíticas, sin relación probada con los pueblos posteriores; pocos sitios excavados."
+        },
+        {
+          "desde": 500,
+          "hasta": null,
+          "nombre": "Pueblo malgache (ascendencia austronesia y africana)",
+          "familia": "malgache",
+          "peso": "mayoritaria",
+          "nota": "Los estudios genéticos de Pierron y otros (2017) dan una población con ancestros de Borneo y de África oriental, que se mezclaron hace unos mil años."
+        },
+        {
+          "desde": 500,
+          "hasta": 1500,
+          "nombre": "Colonos austronesios del sudeste de Borneo",
+          "familia": "austronesia",
+          "peso": "importante",
+          "nota": "Llegan por el océano Índico; la fecha de la llegada se discute (Adelaar, Dahl, Anderson y otros) y va de los siglos III a VIII d. C."
+        },
+        {
+          "desde": 800,
+          "hasta": 1500,
+          "nombre": "Africanos orientales (bantúes)",
+          "familia": "bantu",
+          "peso": "importante",
+          "nota": "Llegan desde la costa de Mozambique y las Comoras con ganado; la fecha es discutida."
+        },
+        {
+          "desde": 900,
+          "hasta": 1500,
+          "nombre": "Mercaderes árabes y suajilis de la costa",
+          "familia": "arabe",
+          "peso": "minoritaria",
+          "nota": "Puertos del norte como Mahilaka (siglos IX a XIV)."
+        },
+        {
+          "desde": 1896,
+          "hasta": null,
+          "nombre": "Colonos y comunidad francesa",
+          "familia": "francesa",
+          "peso": "minoritaria",
+          "nota": "Colonia francesa de 1896 a 1960."
+        },
+        {
+          "desde": 1643,
+          "hasta": 1674,
+          "nombre": "Colonia francesa de Fort-Dauphin",
+          "familia": "francesa",
+          "peso": "minoritaria",
+          "nota": "Fuerte francés en Tôlanaro (Fort-Dauphin), en el sudeste, que dura unos treinta años hasta que los antanosy lo atacan y se abandona en 1674."
+        }
+      ],
+      "idiomas": [
+        {
+          "desde": -3400,
+          "hasta": -2000,
+          "nombre": "Sin población humana",
+          "familia": "sin-poblacion",
+          "peso": "mayoritaria",
+          "nota": "No hay rastros firmes de gente en Madagascar antes de los forrajeros de Lakaton'i Anja, hacia 2000 a. C. (Dewar y otros 2013); marcas de corte en huesos más antiguos se discuten."
+        },
+        {
+          "desde": -2000,
+          "hasta": 500,
+          "nombre": "Sin registro de las lenguas habladas",
+          "familia": "sin-clasificar",
+          "peso": "mayoritaria",
+          "nota": "Nada se sabe de las lenguas de los forrajeros del norte."
+        },
+        {
+          "desde": 500,
+          "hasta": null,
+          "nombre": "Malgache",
+          "familia": "austronesias",
+          "peso": "mayoritaria",
+          "nota": "Lengua austronesia del grupo barito del sudeste de Borneo (Adelaar), con muchos préstamos bantúes, árabes y malayos; se escribe con el alfabeto árabe (sorabe) y, desde 1820, con el latino."
+        },
+        {
+          "desde": 1896,
+          "hasta": null,
+          "nombre": "Francés",
+          "familia": "frances",
+          "peso": "importante",
+          "nota": "Lengua oficial junto con el malgache."
         }
       ]
     },
@@ -12923,8 +15185,8 @@
         },
         {
           "desde": -8000,
-          "hasta": 1750,
-          "nombre": "Pueblos originarios de Norteamérica (áreas culturales del Ártico, el Subártico, la costa noroeste, la Meseta, la Gran Cuenca, California, el Suroeste, las Llanuras, el Noreste y el Sudeste)",
+          "hasta": -1000,
+          "nombre": "Arcaico: cazadores-recolectores y pescadores, con primeros cultivos y montículos en el este, y paleoesquimales en el Ártico desde hacia 2500 a. C.",
           "familia": "pueblos-originarios",
           "peso": "mayoritaria"
         },
@@ -13070,6 +15332,22 @@
           "nombre": "Rusos y criollos de la América rusa (Alaska)",
           "familia": "rusa",
           "peso": "minoritaria"
+        },
+        {
+          "desde": -1000,
+          "hasta": 800,
+          "nombre": "Culturas del Woodland en el este (Adena, Hopewell), agricultores del maíz en el Suroeste y cazadores-recolectores en el resto del continente",
+          "familia": "pueblos-originarios",
+          "peso": "mayoritaria",
+          "nota": "Marco continental: el este, donde se concentraba la mayor parte de la población, tiene aquí su secuencia; cada área de la región (suroeste, llanuras, costa noroeste, Ártico…) tiene la suya en sus entradas propias, que son las que pinta el mapa."
+        },
+        {
+          "desde": 800,
+          "hasta": 1750,
+          "nombre": "Pueblos originarios de Norteamérica (misisipianos del este y el sudeste, iroqueses y algonquinos, pueblos del Suroeste y de las Llanuras, y los de la costa noroeste, el Ártico y el Subártico)",
+          "familia": "pueblos-originarios",
+          "peso": "mayoritaria",
+          "nota": "Marco continental; el detalle por área está en las regiones hijas."
         }
       ],
       "idiomas": [
@@ -13760,8 +16038,8 @@
       "culturas": [
         {
           "desde": -2500,
-          "hasta": 1200,
-          "nombre": "Paleoesquimales: Saqqaq, Independencia I y II y Dorset",
+          "hasta": -500,
+          "nombre": "Paleoesquimales: Saqqaq en el sur y el oeste (hasta hacia 800 a. C.); Independencia I y II en el norte",
           "familia": "paleoesquimal",
           "peso": "mayoritaria",
           "nota": "La ocupación fue discontinua: hubo siglos sin habitantes en buena parte de la isla. El genoma de un hombre saqqaq de hace unos 4000 años fue el primero de un humano antiguo en ser secuenciado (Rasmussen et al., 2010)."
@@ -13787,6 +16065,22 @@
           "nombre": "Daneses y noruegos",
           "familia": "danesa",
           "peso": "minoritaria"
+        },
+        {
+          "desde": -3400,
+          "hasta": -2500,
+          "nombre": "Sin población humana",
+          "familia": "sin-poblacion",
+          "peso": "mayoritaria",
+          "nota": "Groenlandia no tuvo población humana hasta la llegada de los primeros paleoesquimales (Saqqaq e Independence I), hacia 2500 a. C."
+        },
+        {
+          "desde": -500,
+          "hasta": 1200,
+          "nombre": "Independencia II en el norte (hasta hacia 80 a. C.) y Dorset (Groenlandia)",
+          "familia": "paleoesquimal",
+          "peso": "mayoritaria",
+          "nota": "La ocupación fue discontinua y hubo siglos sin habitantes en buena parte de la isla; los dorset del noroeste duran hasta hacia 1300, cuando los reemplazan los thule."
         }
       ],
       "idiomas": [
@@ -13825,6 +16119,14 @@
           "nombre": "Danés",
           "familia": "danes",
           "peso": "importante"
+        },
+        {
+          "desde": -3400,
+          "hasta": -2500,
+          "nombre": "Sin población humana",
+          "familia": "sin-poblacion",
+          "peso": "mayoritaria",
+          "nota": "Groenlandia no tuvo población humana hasta la llegada de los primeros paleoesquimales (Saqqaq e Independence I), hacia 2500 a. C."
         }
       ],
       "religiones": [
@@ -13884,6 +16186,14 @@
           "nombre": "Religión inuit",
           "familia": "religion-inuit",
           "peso": "minoritaria"
+        },
+        {
+          "desde": -3400,
+          "hasta": -2500,
+          "nombre": "Sin población humana",
+          "familia": "sin-poblacion",
+          "peso": "mayoritaria",
+          "nota": "Groenlandia no tuvo población humana hasta la llegada de los primeros paleoesquimales (Saqqaq e Independence I), hacia 2500 a. C."
         }
       ]
     },
@@ -14640,8 +16950,8 @@
       "culturas": [
         {
           "desde": -5000,
-          "hasta": -500,
-          "nombre": "Pueblos arcaicos (ortoiroides en Trinidad y las Antillas Menores, casimiroides en Cuba y La Española)",
+          "hasta": -2000,
+          "nombre": "Primeros pobladores arcaicos: casimiroides en Cuba y La Española (desde hacia 4000 a. C.) y cazadores de Trinidad (hacia 5000 a. C.)",
           "familia": "pueblos-originarios",
           "peso": "mayoritaria",
           "nota": "Banwari Trace, en Trinidad, tiene unos 7000 años; Cuba y La Española se poblaron hacia 4000 a. C."
@@ -14798,6 +17108,14 @@
           "nombre": "Neerlandeses",
           "familia": "neerlandesa",
           "peso": "minoritaria"
+        },
+        {
+          "desde": -2000,
+          "hasta": -500,
+          "nombre": "Ortoiroides (Trinidad y las Antillas Menores) y casimiroides tardíos en Cuba y La Española",
+          "familia": "pueblos-originarios",
+          "peso": "mayoritaria",
+          "nota": "Segunda oleada de pobladores, según Rouse; en San Cristóbal se los ubica entre 2000 y 400 a. C. y su fecha más antigua es de Trinidad (5230 a. C.)."
         }
       ],
       "idiomas": [
@@ -15549,8 +17867,8 @@
         },
         {
           "desde": -7000,
-          "hasta": 1550,
-          "nombre": "Pueblos del área istmo-colombiana y de la frontera sur de Mesoamérica",
+          "hasta": -1000,
+          "nombre": "Cazadores-recolectores y primeros agricultores del istmo y de Honduras (Arcaico)",
           "familia": "pueblos-originarios",
           "peso": "mayoritaria"
         },
@@ -15611,6 +17929,14 @@
           "nombre": "Afrodescendientes: mulatos coloniales, misquitos zambos, garífunas (desde 1797) y antillanos del Caribe y del canal de Panamá",
           "familia": "afrodescendiente",
           "peso": "minoritaria"
+        },
+        {
+          "desde": -1000,
+          "hasta": 1550,
+          "nombre": "Pueblos del área istmo-colombiana y de la frontera sur de Mesoamérica",
+          "familia": "pueblos-originarios",
+          "peso": "mayoritaria",
+          "nota": "Contenido de la entrada original, desde el comienzo de las aldeas agrícolas con cerámica y de los cacicazgos (Guayabo, en Costa Rica, desde hacia 1000 a. C.)."
         }
       ],
       "idiomas": [
@@ -16253,7 +18579,7 @@
           "nota": "La cerámica de San Jacinto (hacia 4000 a. C.) y la de Valdivia (desde hacia 3800 a. C.) están entre las más antiguas de América."
         },
         {
-          "desde": -1500,
+          "desde": 1500,
           "hasta": 1700,
           "nombre": "Pueblos del norte de Sudamérica",
           "familia": "pueblos-originarios",
@@ -16359,6 +18685,30 @@
           "nombre": "Indoguyaneses e indosurinameses",
           "familia": "india",
           "peso": "minoritaria"
+        },
+        {
+          "desde": -1500,
+          "hasta": -600,
+          "nombre": "Agricultores y alfareros del Formativo (Chorrera en el Ecuador desde c. 1300 a. C.)",
+          "familia": "pueblos-originarios",
+          "peso": "mayoritaria",
+          "nota": "Pocos sitios excavados en buena parte del norte; Valdivia termina hacia 1500 a. C. y Chorrera es la cultura más extendida del Formativo tardío ecuatoriano."
+        },
+        {
+          "desde": -600,
+          "hasta": 800,
+          "nombre": "Sociedades regionales con orfebrería y tumbas monumentales (Tumaco-La Tolita, San Agustín, Quimbaya, Tierradentro)",
+          "familia": "pueblos-originarios",
+          "peso": "mayoritaria",
+          "nota": "Cada una ocupa solo una parte del territorio: Tumaco-La Tolita (desde 600 a. C., abandonada hacia 400), Quimbaya temprano (primer milenio), Tierradentro (siglos VI a X)."
+        },
+        {
+          "desde": 800,
+          "hasta": 1500,
+          "nombre": "Cacicazgos del período tardío (muiscas, taironas, zenúes, quimbayas, caquetíos, cañaris y puruhaes)",
+          "familia": "pueblos-originarios",
+          "peso": "mayoritaria",
+          "nota": "Los muiscas se fechan desde c. 800; la sierra ecuatoriana pasa al dominio inca desde 1463."
         }
       ],
       "idiomas": [
@@ -16525,6 +18875,14 @@
           "nombre": "Iglesias evangélicas y pentecostales",
           "familia": "pentecostalismo",
           "peso": "importante"
+        },
+        {
+          "desde": 800,
+          "hasta": 1537,
+          "nombre": "Religión muisca: culto al Sol y a la Luna, lagunas sagradas (Guatavita) y santuario del iraca en Sogamoso",
+          "familia": "religiones-de-america",
+          "peso": "importante",
+          "nota": "Fecha aproximada: el período muisca se fecha desde c. 800 y el culto se conoce por las crónicas del siglo XVI; el santuario de Sogamoso fue incendiado en 1537."
         }
       ]
     },
@@ -17358,6 +19716,14 @@
           "nombre": "Judaísmo sefardí de Recife (sinagoga Kahal Zur Israel)",
           "familia": "judaismo",
           "peso": "minoritaria"
+        },
+        {
+          "desde": 700,
+          "hasta": 1500,
+          "nombre": "Religión tupí: pajés y karaí (profetas), ritos de los cautivos y antropofagia ritual",
+          "familia": "religiones-de-america",
+          "peso": "importante",
+          "nota": "Se conoce por testigos del siglo XVI (Staden, Léry); la expansión tupí a la costa se fecha desde c. 700."
         }
       ]
     },
@@ -18144,7 +20510,7 @@
       "culturas": [
         {
           "desde": -8600,
-          "hasta": 500,
+          "hasta": -500,
           "nombre": "Cazadores-recolectores y primeros cultivadores (calabaza y mandioca en los Llanos de Mojos)",
           "familia": "pueblos-originarios",
           "peso": "mayoritaria",
@@ -18193,6 +20559,14 @@
           "nombre": "Migrantes andinos (quechuas y aimaras en el Chapare, los Yungas y la selva central)",
           "familia": "andina",
           "peso": "importante"
+        },
+        {
+          "desde": -500,
+          "hasta": 500,
+          "nombre": "Horticultores con suelos de terra preta y obras de tierra incipientes en los Llanos de Mojos y la selva",
+          "familia": "amazonica",
+          "peso": "mayoritaria",
+          "nota": "Pocos sitios excavados; la mandioca se domesticó en el borde sur de la Amazonía mucho antes y los suelos negros se difunden desde c. 500 a. C."
         }
       ],
       "idiomas": [
@@ -18465,7 +20839,7 @@
           "hasta": 1480,
           "nombre": "Agricultores y pastores andinos del noroeste (Tafí, Condorhuasi, Ciénaga, La Aguada, Santa María, Belén) y huarpes en Cuyo",
           "familia": "andina",
-          "peso": "mayoritaria"
+          "peso": "importante"
         },
         {
           "desde": 1480,
@@ -18505,6 +20879,44 @@
           "familia": "andina",
           "peso": "importante",
           "nota": "Mayoritarias en la puna y la Quebrada de Humahuaca. Los kollas son un grupo en el que se fundieron buena parte de atacamas, omaguacas, calchaquíes y chichas, con fuerte influjo quechua. Parte de los aimaras y quechuas de la zona son inmigrantes recientes de Bolivia y Perú (desde las últimas décadas del siglo XX). En todo el país, el censo de 2022 contó 1.306.730 personas (2,83 %) que se reconocen indígenas."
+        },
+        {
+          "desde": -1000,
+          "hasta": -400,
+          "nombre": "Pastores y primeros agricultores de aldeas de la puna, las quebradas y los valles",
+          "familia": "pueblos-originarios",
+          "peso": "mayoritaria",
+          "nota": "Pocos sitios excavados: es el paso de los cazadores de la puna a las culturas agroalfareras de los valles."
+        },
+        {
+          "desde": -400,
+          "hasta": 600,
+          "nombre": "Culturas de aldeas agrícolas del Formativo: Condorhuasi, Tafí y Ciénaga",
+          "familia": "andina",
+          "peso": "mayoritaria",
+          "nota": "Condorhuasi (c. 400 a. C.-700), Tafí (c. 300 a. C.-600) y Ciénaga (primeros siglos de nuestra era) ocupan valles distintos."
+        },
+        {
+          "desde": 600,
+          "hasta": 900,
+          "nombre": "Cultura de La Aguada",
+          "familia": "andina",
+          "peso": "mayoritaria"
+        },
+        {
+          "desde": 900,
+          "hasta": 1480,
+          "nombre": "Santamariana (desde c. 850), Belén (desde 1100) y Humahuaca: grandes poblados de piedra, antecedentes de diaguitas, calchaquíes y omaguacas",
+          "familia": "andina",
+          "peso": "mayoritaria",
+          "nota": "La santamariana empieza hacia 850: entre 850 y 900 convive con La Aguada."
+        },
+        {
+          "desde": 1000,
+          "hasta": 1480,
+          "nombre": "Huarpes de Cuyo",
+          "familia": "pueblos-originarios",
+          "peso": "importante"
         }
       ],
       "idiomas": [
@@ -18617,6 +21029,22 @@
           "familia": "protestantismo",
           "peso": "importante",
           "nota": "En 2019, según la encuesta del CONICET, el 16,7 % en el Noroeste y el 14,5 % en Cuyo. Se los marca importantes desde 2019, el año de la encuesta que da esas cifras; antes solo hay la de 2008."
+        },
+        {
+          "desde": 600,
+          "hasta": 900,
+          "nombre": "Culto del felino de La Aguada, con centros ceremoniales compartidos por varios valles",
+          "familia": "religion-andina",
+          "peso": "importante",
+          "nota": "Se infiere de la iconografía y de las tumbas de la cultura de La Aguada."
+        },
+        {
+          "desde": 1471,
+          "hasta": 1536,
+          "nombre": "Religión de Estado inca: capacocha en las cumbres (Llullaillaco, Aconcagua)",
+          "familia": "religion-andina",
+          "peso": "importante",
+          "nota": "Fechas de la conquista inca según las crónicas; los niños del Llullaillaco y del Aconcagua son de hacia 1500."
         }
       ]
     },
@@ -19595,7 +22023,7 @@
         },
         {
           "desde": -7000,
-          "hasta": 1,
+          "hasta": -1500,
           "nombre": "Cazadores, recolectores y pescadores (chinchorro en el norte, canoeros del sur)",
           "familia": "pueblos-originarios",
           "peso": "mayoritaria",
@@ -19625,12 +22053,12 @@
           "nota": "Los chonos desaparecieron como pueblo en el siglo XVIII y los selk'nam fueron diezmados a fines del XIX; kawésqar y yaganes siguen existiendo, con muy pocos hablantes de sus lenguas."
         },
         {
-          "desde": -7000,
+          "desde": 1541,
           "hasta": 1810,
           "nombre": "Pueblos originarios (mapuches, atacameños, diaguitas, aimaras, changos y pueblos de los canales)",
           "familia": "pueblos-originarios",
           "peso": "mayoritaria",
-          "nota": "Esta capa empieza en -7000, el comienzo de la primera era de la región. José Bengoa estima entre 705.000 y 900.000 mapuches entre el Itata y el seno de Reloncaví a mediados del siglo XVI, y tras Curalaba (1598) el sur del Biobío, salvo Chiloé, quedó independiente hasta 1861-1883. Los censos coloniales contaban cerca del 79 % de población blanca hacia 1810, aunque las estimaciones actuales van de menos del 20 % a más del 60 %: el corte en 1810 es aproximado, porque es la primera cifra del conjunto. Hoy hay unas quince lenguas originarias, todas aisladas o de familias pequeñas."
+          "nota": "Desde 1541; antes de la conquista, cada pueblo va en su propia entrada. José Bengoa estima entre 705.000 y 900.000 mapuches entre el Itata y el seno de Reloncaví a mediados del siglo XVI, y tras Curalaba (1598) el sur del Biobío, salvo Chiloé, quedó independiente hasta 1861-1883. Los censos coloniales contaban cerca del 79 % de población blanca hacia 1810, aunque las estimaciones actuales van de menos del 20 % a más del 60 %: el corte en 1810 es aproximado, porque es la primera cifra del conjunto. Hoy hay unas quince lenguas originarias, todas aisladas o de familias pequeñas."
         },
         {
           "desde": 1470,
@@ -19693,6 +22121,37 @@
           "familia": "mapuche",
           "peso": "minoritaria",
           "nota": "El censo de 2002, que solo contó a quienes practicaban una cultura nativa o hablaban una lengua nativa, dio un 4,6 % (692.192 personas), de las cuales el 87,3 % se declaró mapuche; en el Latinobarómetro de 2011, el 8 % se identificó como indígena."
+        },
+        {
+          "desde": -1500,
+          "hasta": 1,
+          "nombre": "Cazadores-recolectores, pescadores y primeros agricultores y alfareros (El Molle en el norte chico)",
+          "familia": "pueblos-originarios",
+          "peso": "mayoritaria",
+          "nota": "Pocos sitios excavados; en el norte hay pastores y agricultores de oasis, y en el sur canoeros. El Molle se fecha desde el siglo III a. C. (Wikipedia) o hacia 300-700 d. C. (ficha cultura-el-molle); lo que sigue a 1 lo cubren las entradas existentes (mapuches desde 1, pueblos andinos del norte desde 500 a. C.)."
+        },
+        {
+          "desde": 500,
+          "hasta": 1100,
+          "nombre": "Tiwanaku en el norte (influencia en San Pedro de Atacama y el altiplano)",
+          "familia": "tiwanaku",
+          "peso": "importante",
+          "nota": "Influencia y colonias, no dominio sobre el conjunto de la región."
+        },
+        {
+          "desde": 1000,
+          "hasta": 1541,
+          "nombre": "Diaguitas chilenos del norte chico (cerámica pintada en blanco, negro y rojo)",
+          "familia": "andina",
+          "peso": "importante",
+          "nota": "Bajo dominio inca desde c. 1470."
+        },
+        {
+          "desde": 1000,
+          "hasta": 1541,
+          "nombre": "Atacamas (lickanantay): pastores de llamas, agricultores de oasis y caravaneros",
+          "familia": "andina",
+          "peso": "importante"
         }
       ],
       "idiomas": [
@@ -19718,12 +22177,12 @@
           "peso": "importante"
         },
         {
-          "desde": -7000,
+          "desde": 1541,
           "hasta": 1810,
           "nombre": "Lenguas originarias (mapudungun, cacán, kunza, aimara y otras)",
           "familia": "lenguas-indigenas-de-america",
           "peso": "mayoritaria",
-          "nota": "Esta capa empieza en -7000, el comienzo de la primera era de la región. Hay unas quince variedades que podrían considerarse lenguas distintas y, a diferencia de otros países de Sudamérica, ninguna gran familia: todas son aisladas o de familias de tres o cuatro lenguas. José Bengoa estima entre 705.000 y 900.000 mapuches entre el Itata y el seno de Reloncaví a mediados del siglo XVI, y tras Curalaba (1598) el sur del Biobío, salvo Chiloé, quedó independiente hasta 1861-1883. Los censos coloniales contaban cerca del 79 % de población blanca hacia 1810, aunque las estimaciones actuales van de menos del 20 % a más del 60 %: el corte en 1810 es aproximado, porque es la primera cifra del conjunto."
+          "nota": "Desde 1541; antes de la conquista, el mapudungun y las lenguas del norte van en sus propias entradas. Hay unas quince variedades que podrían considerarse lenguas distintas y, a diferencia de otros países de Sudamérica, ninguna gran familia: todas son aisladas o de familias de tres o cuatro lenguas. José Bengoa estima entre 705.000 y 900.000 mapuches entre el Itata y el seno de Reloncaví a mediados del siglo XVI, y tras Curalaba (1598) el sur del Biobío, salvo Chiloé, quedó independiente hasta 1861-1883. Los censos coloniales contaban cerca del 79 % de población blanca hacia 1810, aunque las estimaciones actuales van de menos del 20 % a más del 60 %: el corte en 1810 es aproximado, porque es la primera cifra del conjunto."
         },
         {
           "desde": 1470,
@@ -19810,12 +22269,12 @@
           "peso": "minoritaria"
         },
         {
-          "desde": -7000,
+          "desde": 1541,
           "hasta": 1810,
           "nombre": "Religiones originarias (mapuche, aimara, atacameña, diaguita y de los pueblos australes)",
           "familia": "religiones-de-america",
           "peso": "mayoritaria",
-          "nota": "Esta capa empieza en -7000, el comienzo de la primera era de la región; no hay registro de las religiones de esa época. Para los mapuches, los machis eran las principales autoridades espirituales, llamados por Ngenechén, el «Ser Supremo»; los aimaras tenían una religión politeísta ligada a la naturaleza (Mallku, los achachilas, la Pachamama). José Bengoa estima entre 705.000 y 900.000 mapuches entre el Itata y el seno de Reloncaví a mediados del siglo XVI, y tras Curalaba (1598) el sur del Biobío, salvo Chiloé, quedó independiente hasta 1861-1883. Los censos coloniales contaban cerca del 79 % de población blanca hacia 1810, aunque las estimaciones actuales van de menos del 20 % a más del 60 %: el corte en 1810 es aproximado, porque es la primera cifra del conjunto."
+          "nota": "Desde 1541; antes de la conquista, la religión mapuche y las de los pueblos del norte van en sus propias entradas. Para los mapuches, los machis eran las principales autoridades espirituales, llamados por Ngenechén, el «Ser Supremo»; los aimaras tenían una religión politeísta ligada a la naturaleza (Mallku, los achachilas, la Pachamama). José Bengoa estima entre 705.000 y 900.000 mapuches entre el Itata y el seno de Reloncaví a mediados del siglo XVI, y tras Curalaba (1598) el sur del Biobío, salvo Chiloé, quedó independiente hasta 1861-1883. Los censos coloniales contaban cerca del 79 % de población blanca hacia 1810, aunque las estimaciones actuales van de menos del 20 % a más del 60 %: el corte en 1810 es aproximado, porque es la primera cifra del conjunto."
         },
         {
           "desde": 1470,
@@ -19880,6 +22339,14 @@
           "familia": "sin-religion",
           "peso": "importante",
           "nota": "La Encuesta Nacional Bicentenario de 2019 dio un 32 % sin religión. Las cifras difieren mucho: el 25,7 % en el censo de 2024 (mayores de 15 años), cerca del 40 % sin afiliación en la encuesta AmericasBarometer de 2023 y el 10 % de no religiosos en una estimación de 2022. No hay una serie comparable."
+        },
+        {
+          "desde": -5000,
+          "hasta": -1500,
+          "nombre": "Culto a los muertos de los chinchorro: momificación artificial",
+          "familia": "religiones-prehistoricas",
+          "peso": "importante",
+          "nota": "Las momias chinchorro, desde c. 5000 a. C., son anteriores a las egipcias; no se conocen sus creencias, solo el tratamiento de los muertos."
         }
       ]
     },
@@ -20392,6 +22859,99 @@
           "familia": "religiones-prehistoricas",
           "peso": "mayoritaria",
           "nota": "El arte rupestre de Kakadu y de Arnhem Land es muy antiguo; la tradición del Sueño solo se conoce por documentación moderna, y no puede decirse cuánto se remonta."
+        },
+        {
+          "desde": -1200,
+          "hasta": 1788,
+          "nombre": "Arte rupestre (wandjina del Kimberley, Kakadu) y ritos aborígenes, conocidos solo por la arqueología",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "El Sueño y las creencias locales solo se conocen por documentación posterior al contacto; no se sabe cuánto se remontan."
+        },
+        {
+          "desde": 1788,
+          "hasta": 1850,
+          "nombre": "Religiones aborígenes y el Sueño, ya documentados por observadores europeos",
+          "familia": "religion-aborigen-australiana",
+          "peso": "mayoritaria",
+          "nota": "Corte aproximado: hacia 1850 la población no aborigen supera a la aborigen."
+        },
+        {
+          "desde": 1788,
+          "hasta": 1850,
+          "nombre": "Anglicanos y católicos (colonos y convictos)",
+          "familia": "cristianismo",
+          "peso": "importante"
+        },
+        {
+          "desde": 1850,
+          "hasta": 1971,
+          "nombre": "Protestantismo (anglicanos, metodistas, presbiterianos)",
+          "familia": "protestantismo",
+          "peso": "mayoritaria",
+          "nota": "Los cristianos son más de 85 % hasta 1966. En 1986 los protestantes (anglicanos 23,9 %, Iglesia Unida 7,6 %, presbiterianos y otros) ya suman cerca de 40 %, frente a 26 % de católicos: el corte de 1971 es aproximado."
+        },
+        {
+          "desde": 1850,
+          "hasta": null,
+          "nombre": "Católicos (mucha inmigración irlandesa)",
+          "familia": "catolicismo",
+          "peso": "importante"
+        },
+        {
+          "desde": 1971,
+          "hasta": null,
+          "nombre": "Cristianismo (católicos, anglicanos y otras Iglesias)",
+          "familia": "cristianismo",
+          "peso": "mayoritaria",
+          "nota": "73 % en 1986, 52 % en 2016 y 43,9 % en 2021: desde 2021 es el mayor grupo sin llegar a la mitad, frente a 38,9 % sin religión."
+        },
+        {
+          "desde": 1850,
+          "hasta": null,
+          "nombre": "Religión aborigen tradicional entre parte de los aborígenes",
+          "familia": "religion-aborigen-australiana",
+          "peso": "minoritaria"
+        },
+        {
+          "desde": 1860,
+          "hasta": null,
+          "nombre": "Islam (cameleros afganos desde 1860; inmigración desde 1970)",
+          "familia": "islam",
+          "peso": "minoritaria",
+          "nota": "0,7 % en 1986 y 3,2 % en 2021."
+        },
+        {
+          "desde": 1971,
+          "hasta": 1996,
+          "nombre": "Sin religión",
+          "familia": "sin-religion",
+          "peso": "minoritaria",
+          "nota": "En 1971 el censo agrega la instrucción «si no tiene religión, escriba ninguna» y la cifra se multiplica por siete; 12,7 % en 1986."
+        },
+        {
+          "desde": 1996,
+          "hasta": null,
+          "nombre": "Sin religión",
+          "familia": "sin-religion",
+          "peso": "importante",
+          "nota": "16,6 % en 1996; 38,9 % en 2021."
+        },
+        {
+          "desde": 1851,
+          "hasta": null,
+          "nombre": "Budismo (mineros chinos desde la fiebre del oro; inmigración asiática desde la década de 1970)",
+          "familia": "budismo",
+          "peso": "minoritaria",
+          "nota": "Pocos hasta la década de 1960; 2,4 % en 2021."
+        },
+        {
+          "desde": 1986,
+          "hasta": null,
+          "nombre": "Hinduismo",
+          "familia": "hinduismo",
+          "peso": "minoritaria",
+          "nota": "0,1 % en 1986 y 2,7 % en 2021."
         }
       ],
       "culturas": [
@@ -20402,6 +22962,60 @@
           "familia": "aborigen-australiana",
           "peso": "mayoritaria",
           "nota": "El dingo llega del sudeste asiático: los restos más antiguos fechados directamente, de la cueva Madura (Nullarbor), son de hacia 1400-1100 a. C.; la genética da fechas más antiguas. En el Holoceno medio aparecen herramientas de piedra más pequeñas."
+        },
+        {
+          "desde": -1200,
+          "hasta": 1850,
+          "nombre": "Pueblos aborígenes y de las islas del estrecho de Torres",
+          "familia": "aborigen-australiana",
+          "peso": "mayoritaria",
+          "nota": "Cientos de pueblos y lenguas; los isleños del estrecho de Torres, de origen papú y austronesio, son un pueblo distinto del continente."
+        },
+        {
+          "desde": 1788,
+          "hasta": 1850,
+          "nombre": "Colonos británicos e irlandeses y convictos",
+          "familia": "inglesa",
+          "peso": "importante",
+          "nota": "Se agrupa aquí a la población angloirlandesa."
+        },
+        {
+          "desde": 1850,
+          "hasta": null,
+          "nombre": "Australianos de origen británico e irlandés",
+          "familia": "inglesa",
+          "peso": "mayoritaria",
+          "nota": "Hacia 1850 los no aborígenes superan a los aborígenes; la población angloceltica es mayoría hasta fines del siglo XX y sigue siendo el mayor grupo de ascendencia en el censo."
+        },
+        {
+          "desde": 1850,
+          "hasta": null,
+          "nombre": "Pueblos aborígenes y de las islas del estrecho de Torres",
+          "familia": "aborigen-australiana",
+          "peso": "minoritaria",
+          "nota": "Cerca de 3,8 % en el censo de 2021."
+        },
+        {
+          "desde": 1851,
+          "hasta": null,
+          "nombre": "Comunidad china (fiebre del oro y migración posterior)",
+          "familia": "china",
+          "peso": "minoritaria",
+          "nota": "La política de la Australia blanca (1901-1973) frena la inmigración asiática, que crece después."
+        },
+        {
+          "desde": 1838,
+          "hasta": null,
+          "nombre": "Alemanes (Australia Meridional, desde 1838)",
+          "familia": "alemana",
+          "peso": "minoritaria"
+        },
+        {
+          "desde": 1947,
+          "hasta": null,
+          "nombre": "Italianos y otros inmigrantes europeos de posguerra",
+          "familia": "italiana",
+          "peso": "minoritaria"
         }
       ],
       "idiomas": [
@@ -20412,6 +23026,64 @@
           "familia": "australianas",
           "peso": "mayoritaria",
           "nota": "Sin textos; la familia pama-ñungana abarca la mayor parte del continente y su expansión se discute."
+        },
+        {
+          "desde": -1200,
+          "hasta": 1788,
+          "nombre": "Lenguas aborígenes (pama-ñunganas y otras familias)",
+          "familia": "australianas",
+          "peso": "mayoritaria",
+          "nota": "Sin textos antes del contacto; unas 250 lenguas al comienzo de la colonización."
+        },
+        {
+          "desde": 1788,
+          "hasta": 1850,
+          "nombre": "Lenguas aborígenes",
+          "familia": "australianas",
+          "peso": "mayoritaria"
+        },
+        {
+          "desde": 1788,
+          "hasta": 1850,
+          "nombre": "Inglés (colonos y convictos)",
+          "familia": "ingles",
+          "peso": "importante"
+        },
+        {
+          "desde": 1850,
+          "hasta": null,
+          "nombre": "Inglés",
+          "familia": "ingles",
+          "peso": "mayoritaria"
+        },
+        {
+          "desde": 1850,
+          "hasta": null,
+          "nombre": "Lenguas aborígenes (hoy unas 120, muchas en peligro)",
+          "familia": "australianas",
+          "peso": "minoritaria"
+        },
+        {
+          "desde": 1851,
+          "hasta": null,
+          "nombre": "Chino (cantonés y mandarín)",
+          "familia": "chino",
+          "peso": "minoritaria"
+        },
+        {
+          "desde": 1900,
+          "hasta": null,
+          "nombre": "Kriol y criollo del estrecho de Torres",
+          "familia": "criollas-inglesas",
+          "peso": "minoritaria",
+          "nota": "El kriol surge hacia 1900 en el norte del país."
+        },
+        {
+          "desde": 1947,
+          "hasta": null,
+          "nombre": "Italiano",
+          "familia": "italiano",
+          "peso": "minoritaria"
         }
       ]
     },
@@ -20711,6 +23383,258 @@
           "anio": 2023,
           "poblacion": 5172837,
           "fuente": "ONU, World Population Prospects 2024, vía Our World in Data"
+        }
+      ],
+      "religiones": [
+        {
+          "desde": -3400,
+          "hasta": 1250,
+          "nombre": "Sin población humana",
+          "familia": "sin-poblacion",
+          "peso": "mayoritaria",
+          "nota": "Nueva Zelanda fue la última gran tierra poblada: los antepasados polinesios de los maoríes llegaron hacia 1250-1300."
+        },
+        {
+          "desde": 1250,
+          "hasta": 1840,
+          "nombre": "Religión maorí (ancestros, atua, tapu y mana)",
+          "familia": "religion-maori",
+          "peso": "mayoritaria",
+          "nota": "Se conoce por la tradición oral recogida en el siglo XIX y por los relatos desde el contacto (1769); los entierros de Wairau Bar, de hacia 1280, muestran ofrendas funerarias."
+        },
+        {
+          "desde": 1840,
+          "hasta": 1900,
+          "nombre": "Religión maorí y movimientos maoríes (Pai Mārire, Ringatū)",
+          "familia": "religion-maori",
+          "peso": "importante"
+        },
+        {
+          "desde": 1900,
+          "hasta": null,
+          "nombre": "Religión maorí, Ringatū y Rātana",
+          "familia": "religion-maori",
+          "peso": "minoritaria",
+          "nota": "Ringatū (1868) y Rātana (1925) son iglesias maoríes de base cristiana."
+        },
+        {
+          "desde": 1814,
+          "hasta": 1840,
+          "nombre": "Misioneros anglicanos y metodistas (desde 1814)",
+          "familia": "protestantismo",
+          "peso": "importante"
+        },
+        {
+          "desde": 1840,
+          "hasta": 1960,
+          "nombre": "Protestantismo (anglicanos, presbiterianos y metodistas)",
+          "familia": "protestantismo",
+          "peso": "mayoritaria",
+          "nota": "Entre los maoríes la conversión se generaliza hacia 1850; entre los colonos, los protestantes son más del 70 % hasta mediados del siglo XX."
+        },
+        {
+          "desde": 1838,
+          "hasta": 1860,
+          "nombre": "Católicos (misión de Pompallier, 1838)",
+          "familia": "catolicismo",
+          "peso": "minoritaria"
+        },
+        {
+          "desde": 1860,
+          "hasta": null,
+          "nombre": "Católicos",
+          "familia": "catolicismo",
+          "peso": "importante"
+        },
+        {
+          "desde": 1960,
+          "hasta": 2018,
+          "nombre": "Cristianismo (anglicanos, católicos, presbiterianos y otros)",
+          "familia": "cristianismo",
+          "peso": "mayoritaria",
+          "nota": "Los cristianos bajan de más de 80 % hacia 1960 a menos de la mitad en 2013 (41,9 % sin religión). El corte de 1960 es aproximado: los protestantes siguen siendo el mayor bloque cristiano."
+        },
+        {
+          "desde": 2018,
+          "hasta": null,
+          "nombre": "Cristianismo",
+          "familia": "cristianismo",
+          "peso": "importante",
+          "nota": "37 % en el censo de 2018 y 32,3 % en el de 2023."
+        },
+        {
+          "desde": 1960,
+          "hasta": null,
+          "nombre": "Protestantismo",
+          "familia": "protestantismo",
+          "peso": "importante"
+        },
+        {
+          "desde": 1960,
+          "hasta": 1990,
+          "nombre": "Sin religión",
+          "familia": "sin-religion",
+          "peso": "minoritaria"
+        },
+        {
+          "desde": 1990,
+          "hasta": 2018,
+          "nombre": "Sin religión",
+          "familia": "sin-religion",
+          "peso": "importante"
+        },
+        {
+          "desde": 2018,
+          "hasta": null,
+          "nombre": "Sin religión",
+          "familia": "sin-religion",
+          "peso": "mayoritaria",
+          "nota": "48,6 % en el censo de 2018, el mayor grupo sin llegar a la mitad; 51,6 % en el de 2023."
+        },
+        {
+          "desde": 1990,
+          "hasta": null,
+          "nombre": "Hinduismo",
+          "familia": "hinduismo",
+          "peso": "minoritaria"
+        },
+        {
+          "desde": 1990,
+          "hasta": null,
+          "nombre": "Islam",
+          "familia": "islam",
+          "peso": "minoritaria"
+        }
+      ],
+      "culturas": [
+        {
+          "desde": -3400,
+          "hasta": 1250,
+          "nombre": "Sin población humana",
+          "familia": "sin-poblacion",
+          "peso": "mayoritaria",
+          "nota": "Nueva Zelanda fue la última gran tierra poblada: los antepasados polinesios de los maoríes llegaron hacia 1250-1300."
+        },
+        {
+          "desde": 1250,
+          "hasta": 1858,
+          "nombre": "Maorí",
+          "familia": "maori",
+          "peso": "mayoritaria",
+          "nota": "Incluye a los moriori de las islas Chatham, pueblo de la misma raíz polinesia."
+        },
+        {
+          "desde": 1858,
+          "hasta": null,
+          "nombre": "Maorí",
+          "familia": "maori",
+          "peso": "importante",
+          "nota": "Cerca de 17 % de la población en 2018."
+        },
+        {
+          "desde": 1792,
+          "hasta": 1840,
+          "nombre": "Loberos, balleneros y misioneros británicos",
+          "familia": "inglesa",
+          "peso": "minoritaria"
+        },
+        {
+          "desde": 1840,
+          "hasta": 1858,
+          "nombre": "Colonos británicos",
+          "familia": "inglesa",
+          "peso": "importante"
+        },
+        {
+          "desde": 1858,
+          "hasta": null,
+          "nombre": "Neozelandeses de origen europeo (pakeha), sobre todo británico e irlandés",
+          "familia": "inglesa",
+          "peso": "mayoritaria",
+          "nota": "En 1858 los colonos igualan y pasan a los maoríes; hoy cerca de 70 %."
+        },
+        {
+          "desde": 1866,
+          "hasta": null,
+          "nombre": "Comunidad china (minas de oro, desde 1866)",
+          "familia": "china",
+          "peso": "minoritaria"
+        },
+        {
+          "desde": 1950,
+          "hasta": null,
+          "nombre": "Pueblos del Pacífico (samoanos, cookianos, tonganos y otros)",
+          "familia": "polinesios",
+          "peso": "minoritaria"
+        },
+        {
+          "desde": 1990,
+          "hasta": null,
+          "nombre": "Comunidad india",
+          "familia": "india",
+          "peso": "minoritaria",
+          "nota": "Los neozelandeses de origen asiático (chinos, indios, filipinos y otros) son 15,3 % en 2018."
+        }
+      ],
+      "idiomas": [
+        {
+          "desde": -3400,
+          "hasta": 1250,
+          "nombre": "Sin población humana",
+          "familia": "sin-poblacion",
+          "peso": "mayoritaria",
+          "nota": "Nueva Zelanda fue la última gran tierra poblada: los antepasados polinesios de los maoríes llegaron hacia 1250-1300."
+        },
+        {
+          "desde": 1250,
+          "hasta": 1858,
+          "nombre": "Maorí",
+          "familia": "maori",
+          "peso": "mayoritaria",
+          "nota": "El maorí se conoce por listas de palabras desde 1769 y por libros impresos desde 1815; antes es la lengua polinesia de los colonos, sin textos."
+        },
+        {
+          "desde": 1858,
+          "hasta": 1900,
+          "nombre": "Maorí",
+          "familia": "maori",
+          "peso": "importante"
+        },
+        {
+          "desde": 1900,
+          "hasta": null,
+          "nombre": "Maorí",
+          "familia": "maori",
+          "peso": "minoritaria",
+          "nota": "Cerca de 4 % habla maorí; oficial desde 1987."
+        },
+        {
+          "desde": 1792,
+          "hasta": 1840,
+          "nombre": "Inglés (loberos, balleneros y misioneros)",
+          "familia": "ingles",
+          "peso": "minoritaria"
+        },
+        {
+          "desde": 1840,
+          "hasta": 1858,
+          "nombre": "Inglés",
+          "familia": "ingles",
+          "peso": "importante"
+        },
+        {
+          "desde": 1858,
+          "hasta": null,
+          "nombre": "Inglés",
+          "familia": "ingles",
+          "peso": "mayoritaria"
+        },
+        {
+          "desde": 1950,
+          "hasta": null,
+          "nombre": "Lenguas polinesias del Pacífico (samoano, tongano, cookiano)",
+          "familia": "polinesias",
+          "peso": "minoritaria"
         }
       ]
     },
@@ -21053,6 +23977,66 @@
           "familia": "religiones-prehistoricas",
           "peso": "mayoritaria",
           "nota": "La arqueología de las creencias de Nueva Guinea en estas épocas es escasa; los ritos de los pueblos actuales no pueden proyectarse hacia atrás."
+        },
+        {
+          "desde": -1200,
+          "hasta": 1568,
+          "nombre": "Ritos funerarios lapita y creencias de Nueva Guinea, poco conocidos",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "El cementerio lapita de Teouma (Vanuatu) tiene cráneos extraídos y reenterrados; no se pueden proyectar hacia atrás los ritos de los pueblos actuales."
+        },
+        {
+          "desde": 1568,
+          "hasta": 1960,
+          "nombre": "Religiones tradicionales melanesias (antepasados, iniciaciones, intercambios)",
+          "familia": "religion-melanesia",
+          "peso": "mayoritaria",
+          "nota": "Mendaña llega a las Salomón en 1568. Corte de 1960 aproximado: no hay un censo regional."
+        },
+        {
+          "desde": 1835,
+          "hasta": 1960,
+          "nombre": "Misiones protestantes (metodistas en Fiyi, presbiterianos en Vanuatu, luteranos en Nueva Guinea)",
+          "familia": "protestantismo",
+          "peso": "importante"
+        },
+        {
+          "desde": 1843,
+          "hasta": null,
+          "nombre": "Misiones católicas (maristas en Nueva Caledonia desde 1843 y en Salomón desde 1845)",
+          "familia": "catolicismo",
+          "peso": "importante"
+        },
+        {
+          "desde": 1960,
+          "hasta": null,
+          "nombre": "Protestantismo (luteranos, unidos, adventistas, anglicanos, metodistas y pentecostales)",
+          "familia": "protestantismo",
+          "peso": "mayoritaria",
+          "nota": "En Papúa Nueva Guinea, Fiyi, Salomón y Vanuatu los protestantes suman la mayor parte de los cristianos."
+        },
+        {
+          "desde": 1960,
+          "hasta": null,
+          "nombre": "Religiones tradicionales y sincretismos",
+          "familia": "religion-melanesia",
+          "peso": "importante"
+        },
+        {
+          "desde": 1885,
+          "hasta": null,
+          "nombre": "Cultos cargo",
+          "familia": "religion-melanesia",
+          "peso": "minoritaria",
+          "nota": "El movimiento Tuka de Fiyi (hacia 1885) es de los primeros; son más conocidos los de Nueva Guinea y Vanuatu en el siglo XX."
+        },
+        {
+          "desde": 1879,
+          "hasta": null,
+          "nombre": "Hinduismo (trabajadores indios llevados a Fiyi desde 1879)",
+          "familia": "hinduismo",
+          "peso": "minoritaria"
         }
       ],
       "culturas": [
@@ -21071,6 +24055,59 @@
           "familia": "lapita",
           "peso": "importante",
           "nota": "La cerámica lapita aparece hacia 1500-1300 a. C. en Mussau y hacia 1400-1300 a. C. en el resto del Bismarck (Denham, Bronk Ramsey y Specht, 2012); la fecha de 1600 a. C. sale de dataciones viejas sin modelar."
+        },
+        {
+          "desde": -1200,
+          "hasta": null,
+          "nombre": "Pueblos papúes de Nueva Guinea",
+          "familia": "papues",
+          "peso": "mayoritaria",
+          "nota": "Siguen siendo la mayor parte de la población de la región, por el peso de Nueva Guinea."
+        },
+        {
+          "desde": -1200,
+          "hasta": -500,
+          "nombre": "Lapita (Bismarck, Salomón, Vanuatu, Nueva Caledonia y Fiyi)",
+          "familia": "lapita",
+          "peso": "importante",
+          "nota": "La cerámica lapita llega a Vanuatu hacia 1300-1150 a. C. y a Fiyi hacia 1200-1050 a. C.; desaparece hacia 500 a. C."
+        },
+        {
+          "desde": -500,
+          "hasta": null,
+          "nombre": "Pueblos austronesios de las islas (fiyianos, ni-vanuatu, salomonenses, kanak y costeños de Nueva Guinea)",
+          "familia": "austronesia",
+          "peso": "importante",
+          "nota": "Descendientes de Lapita y de mezclas posteriores con pueblos papúes."
+        },
+        {
+          "desde": 1853,
+          "hasta": null,
+          "nombre": "Franceses (Nueva Caledonia, desde 1853, y Vanuatu)",
+          "familia": "francesa",
+          "peso": "minoritaria"
+        },
+        {
+          "desde": 1874,
+          "hasta": null,
+          "nombre": "Británicos y australianos (Fiyi desde 1874, Papúa, Salomón)",
+          "familia": "inglesa",
+          "peso": "minoritaria"
+        },
+        {
+          "desde": 1884,
+          "hasta": 1919,
+          "nombre": "Alemanes (Nueva Guinea Alemana)",
+          "familia": "alemana",
+          "peso": "minoritaria"
+        },
+        {
+          "desde": 1879,
+          "hasta": null,
+          "nombre": "Indofiyianos y otras comunidades indias",
+          "familia": "india",
+          "peso": "minoritaria",
+          "nota": "32,7 % de Fiyi en 2017."
         }
       ],
       "idiomas": [
@@ -21089,6 +24126,51 @@
           "familia": "austronesias",
           "peso": "importante",
           "nota": "Se las supone antecesoras de las lenguas oceánicas (el protooceánico es una reconstrucción)."
+        },
+        {
+          "desde": -1200,
+          "hasta": null,
+          "nombre": "Lenguas papúes (decenas de familias)",
+          "familia": "papues",
+          "peso": "mayoritaria",
+          "nota": "Más de 800 lenguas en Nueva Guinea; no forman una sola familia."
+        },
+        {
+          "desde": -1200,
+          "hasta": null,
+          "nombre": "Lenguas oceánicas (fiyiano, lenguas de Salomón, Vanuatu y Nueva Caledonia, costeras de Nueva Guinea)",
+          "familia": "oceanicas",
+          "peso": "importante",
+          "nota": "Continuación de las lenguas de los lapita."
+        },
+        {
+          "desde": 1863,
+          "hasta": null,
+          "nombre": "Pidgins y criollos de base inglesa (tok pisin, bislama, pijin)",
+          "familia": "criollas-inglesas",
+          "peso": "importante",
+          "nota": "Nacen del reclutamiento de trabajadores para Queensland (1863-1904) y Fiyi y de las plantaciones; el tok pisin es lengua común de Papúa Nueva Guinea."
+        },
+        {
+          "desde": 1853,
+          "hasta": null,
+          "nombre": "Francés",
+          "familia": "frances",
+          "peso": "minoritaria"
+        },
+        {
+          "desde": 1874,
+          "hasta": null,
+          "nombre": "Inglés",
+          "familia": "ingles",
+          "peso": "minoritaria"
+        },
+        {
+          "desde": 1879,
+          "hasta": null,
+          "nombre": "Hindi fiyiano y otras lenguas indoarias",
+          "familia": "indoarias",
+          "peso": "minoritaria"
         }
       ]
     },
@@ -21275,6 +24357,59 @@
           "familia": "religiones-prehistoricas",
           "peso": "mayoritaria",
           "nota": "Las piedras latte son posteriores (desde el siglo X d. C.)."
+        },
+        {
+          "desde": -3400,
+          "hasta": -1500,
+          "nombre": "Sin población humana",
+          "familia": "sin-poblacion",
+          "peso": "mayoritaria",
+          "nota": "Las Marianas, las primeras islas pobladas de Micronesia, recibieron a sus primeros habitantes hacia 1500 a. C."
+        },
+        {
+          "desde": -1200,
+          "hasta": 1521,
+          "nombre": "Entierros y ofrendas; casas latte (desde c. 1000) y Nan Madol (desde c. 1200) como centros rituales",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "No hay textos; lo que se sabe sale de la arqueología."
+        },
+        {
+          "desde": 1521,
+          "hasta": 1900,
+          "nombre": "Religiones tradicionales micronesias (culto a antepasados y espíritus)",
+          "familia": "religion-micronesia",
+          "peso": "mayoritaria",
+          "nota": "Descritas por viajeros y misioneros desde Magallanes (1521)."
+        },
+        {
+          "desde": 1668,
+          "hasta": null,
+          "nombre": "Católicos (jesuitas en las Marianas desde 1668; capuchinos en las Carolinas, 1886)",
+          "familia": "catolicismo",
+          "peso": "importante"
+        },
+        {
+          "desde": 1852,
+          "hasta": null,
+          "nombre": "Protestantes (misioneros estadounidenses en Pohnpei y Kosrae desde 1852; en Kiribati y Marshall, desde 1857)",
+          "familia": "protestantismo",
+          "peso": "importante"
+        },
+        {
+          "desde": 1900,
+          "hasta": null,
+          "nombre": "Cristianismo (católicos y protestantes)",
+          "familia": "cristianismo",
+          "peso": "mayoritaria",
+          "nota": "Casi toda la población es cristiana, con católicos mayoritarios en Marianas, Palaos y Kiribati y protestantes en Marshall, Nauru y Pohnpei."
+        },
+        {
+          "desde": 1900,
+          "hasta": null,
+          "nombre": "Creencias tradicionales y Modekngei (Palaos)",
+          "familia": "religion-micronesia",
+          "peso": "minoritaria"
         }
       ],
       "culturas": [
@@ -21285,6 +24420,59 @@
           "familia": "austronesia",
           "peso": "mayoritaria",
           "nota": "Llegan desde Filipinas en un viaje marino sin tierra a la vista."
+        },
+        {
+          "desde": -3400,
+          "hasta": -1500,
+          "nombre": "Sin población humana",
+          "familia": "sin-poblacion",
+          "peso": "mayoritaria",
+          "nota": "Las Marianas, las primeras islas pobladas de Micronesia, recibieron a sus primeros habitantes hacia 1500 a. C."
+        },
+        {
+          "desde": -1200,
+          "hasta": -100,
+          "nombre": "Pobladores de las Marianas y de Palaos (cerámica con engobe rojo)",
+          "familia": "austronesia",
+          "peso": "mayoritaria",
+          "nota": "Palaos se puebla hacia 1000 a. C.; las Carolinas centrales y orientales, las Marshall y Kiribati todavía no tienen población: se pueblan hacia el cambio de era."
+        },
+        {
+          "desde": -100,
+          "hasta": null,
+          "nombre": "Pueblos micronesios (chamorros, palauanos, yapeses, carolinos, pohnpeianos, chuukeses, marshaleses e i-Kiribati)",
+          "familia": "austronesia",
+          "peso": "mayoritaria",
+          "nota": "Las islas centrales y orientales se pueblan hace unos 2000 años, desde el sur (Salomón o Vanuatu), con lenguas oceánicas; los chamorros y los palauanos descienden de los primeros pobladores llegados de Filipinas."
+        },
+        {
+          "desde": 1668,
+          "hasta": 1899,
+          "nombre": "Colonos y misioneros españoles y filipinos",
+          "familia": "hispana",
+          "peso": "minoritaria"
+        },
+        {
+          "desde": 1885,
+          "hasta": 1914,
+          "nombre": "Alemanes (Marshall desde 1885, Nauru desde 1888, Carolinas y Marianas desde 1899)",
+          "familia": "alemana",
+          "peso": "minoritaria"
+        },
+        {
+          "desde": 1914,
+          "hasta": 1945,
+          "nombre": "Colonos japoneses (Mandato del Pacífico Sur)",
+          "familia": "japonesa",
+          "peso": "importante",
+          "nota": "En las islas bajo mandato japonés los colonos llegan a superar en número a los micronesios."
+        },
+        {
+          "desde": 1898,
+          "hasta": null,
+          "nombre": "Estadounidenses (Guam desde 1898; todo el fideicomiso desde 1945)",
+          "familia": "estadounidense",
+          "peso": "minoritaria"
         }
       ],
       "idiomas": [
@@ -21295,6 +24483,65 @@
           "familia": "austronesias",
           "peso": "mayoritaria",
           "nota": "El chamorro es austronesio, pero no oceánico: sus antepasados llegan directamente de Filipinas."
+        },
+        {
+          "desde": -3400,
+          "hasta": -1500,
+          "nombre": "Sin población humana",
+          "familia": "sin-poblacion",
+          "peso": "mayoritaria",
+          "nota": "Las Marianas, las primeras islas pobladas de Micronesia, recibieron a sus primeros habitantes hacia 1500 a. C."
+        },
+        {
+          "desde": -1200,
+          "hasta": -100,
+          "nombre": "Lenguas austronesias de las Marianas y Palaos (sin textos)",
+          "familia": "austronesias",
+          "peso": "mayoritaria",
+          "nota": "Chamorro y palauano descienden de lenguas llegadas de Filipinas; no son oceánicas."
+        },
+        {
+          "desde": -100,
+          "hasta": null,
+          "nombre": "Lenguas micronesias (gilbertés, marshalés, chuuqués, pohnpeiano, kosraeano, carolino)",
+          "familia": "micronesias",
+          "peso": "mayoritaria",
+          "nota": "Fecha aproximada: las lenguas oceánicas llegan a las Carolinas, Marshall y Kiribati hace unos 2000 años."
+        },
+        {
+          "desde": -100,
+          "hasta": null,
+          "nombre": "Chamorro y palauano (austronesios no oceánicos)",
+          "familia": "austronesias",
+          "peso": "importante"
+        },
+        {
+          "desde": 1668,
+          "hasta": 1899,
+          "nombre": "Español (Marianas)",
+          "familia": "espanol",
+          "peso": "minoritaria"
+        },
+        {
+          "desde": 1898,
+          "hasta": 1945,
+          "nombre": "Inglés (Guam)",
+          "familia": "ingles",
+          "peso": "minoritaria"
+        },
+        {
+          "desde": 1914,
+          "hasta": 1945,
+          "nombre": "Japonés (administración y escuelas del Mandato)",
+          "familia": "japones",
+          "peso": "importante"
+        },
+        {
+          "desde": 1945,
+          "hasta": null,
+          "nombre": "Inglés (lengua oficial o común en casi todos los Estados)",
+          "familia": "ingles",
+          "peso": "importante"
         }
       ]
     },
@@ -21488,6 +24735,191 @@
           "anio": 2023,
           "poblacion": 689695,
           "fuente": "ONU, World Population Prospects 2024, vía Our World in Data"
+        }
+      ],
+      "religiones": [
+        {
+          "desde": -3400,
+          "hasta": -900,
+          "nombre": "Sin población humana",
+          "familia": "sin-poblacion",
+          "peso": "mayoritaria",
+          "nota": "Las primeras islas de Polinesia, Tonga y Samoa, se poblaron hacia 900-850 a. C. con la cultura lapita; las del este, hacia 1000-1200."
+        },
+        {
+          "desde": -900,
+          "hasta": -500,
+          "nombre": "Sin registro religioso (Lapita de Tonga y Samoa)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Solo están poblados Tonga y Samoa (Nukuleka, hacia 900 a. C.); las creencias polinesias no pueden proyectarse a la época lapita. La Polinesia oriental se puebla hacia 1000-1200 d. C."
+        },
+        {
+          "desde": -500,
+          "hasta": 1840,
+          "nombre": "Religión polinesia tradicional (antepasados, atua, tapu y mana)",
+          "familia": "religion-polinesia",
+          "peso": "mayoritaria",
+          "nota": "Se reconstruye por la lingüística (tapu y mana vienen del protopolinesio) y por la etnografía desde el contacto; no se nombran dioses no atestiguados. La Polinesia oriental (islas de la Sociedad, Cook, Marquesas, Tuamotu) se puebla hacia 1000-1200 d. C. y Rapa Nui hacia 1150-1200."
+        },
+        {
+          "desde": 1797,
+          "hasta": 1820,
+          "nombre": "Misioneros protestantes en Tahití (Londres, desde 1797)",
+          "familia": "protestantismo",
+          "peso": "minoritaria"
+        },
+        {
+          "desde": 1820,
+          "hasta": null,
+          "nombre": "Protestantismo (Sociedad Misionera de Londres, metodistas, congregacionalistas)",
+          "familia": "protestantismo",
+          "peso": "importante"
+        },
+        {
+          "desde": 1834,
+          "hasta": 1850,
+          "nombre": "Misiones católicas (Mangareva desde 1834, Wallis y Futuna desde 1837)",
+          "familia": "catolicismo",
+          "peso": "minoritaria"
+        },
+        {
+          "desde": 1850,
+          "hasta": null,
+          "nombre": "Catolicismo (Polinesia Francesa, Wallis y Futuna, Samoa, Tonga)",
+          "familia": "catolicismo",
+          "peso": "importante"
+        },
+        {
+          "desde": 1840,
+          "hasta": null,
+          "nombre": "Cristianismo",
+          "familia": "cristianismo",
+          "peso": "mayoritaria",
+          "nota": "Tahití se convierte entre 1815 y 1819, las Cook en la década de 1820, Tonga en la de 1830 y Samoa (misión de Londres desde 1830) hacia 1840-1850; corte aproximado. Hoy lo es casi toda la región."
+        },
+        {
+          "desde": 1840,
+          "hasta": null,
+          "nombre": "Creencias tradicionales sincretizadas",
+          "familia": "religion-polinesia",
+          "peso": "minoritaria"
+        },
+        {
+          "desde": 1844,
+          "hasta": null,
+          "nombre": "Mormones (Tubuai desde 1844; fuertes en Tonga y Samoa)",
+          "familia": "mormonismo",
+          "peso": "minoritaria"
+        }
+      ],
+      "culturas": [
+        {
+          "desde": -3400,
+          "hasta": -900,
+          "nombre": "Sin población humana",
+          "familia": "sin-poblacion",
+          "peso": "mayoritaria",
+          "nota": "Las primeras islas de Polinesia, Tonga y Samoa, se poblaron hacia 900-850 a. C. con la cultura lapita; las del este, hacia 1000-1200."
+        },
+        {
+          "desde": -900,
+          "hasta": -500,
+          "nombre": "Lapita (Tonga y Samoa)",
+          "familia": "lapita",
+          "peso": "mayoritaria",
+          "nota": "Solo están poblados Tonga y Samoa (Nukuleka, hacia 900 a. C.); la cerámica lapita se abandona hacia 500-300 a. C. El resto de la región todavía no tiene población."
+        },
+        {
+          "desde": -500,
+          "hasta": null,
+          "nombre": "Pueblos polinesios",
+          "familia": "polinesios",
+          "peso": "mayoritaria",
+          "nota": "Tras Lapita se forma la cultura polinesia ancestral en Tonga y Samoa; desde allí se pueblan la Polinesia oriental (hacia 1000-1200 d. C.) y Rapa Nui (hacia 1150-1200). Son la mayoría de la población hasta hoy."
+        },
+        {
+          "desde": 1900,
+          "hasta": null,
+          "nombre": "Estadounidenses (Samoa Americana, desde 1900)",
+          "familia": "estadounidense",
+          "peso": "minoritaria"
+        },
+        {
+          "desde": 1842,
+          "hasta": null,
+          "nombre": "Franceses (protectorado de Tahití desde 1842)",
+          "familia": "francesa",
+          "peso": "minoritaria"
+        },
+        {
+          "desde": 1865,
+          "hasta": null,
+          "nombre": "Comunidad china (Tahití, desde los trabajadores de la plantación de Atimaono, 1865)",
+          "familia": "china",
+          "peso": "minoritaria"
+        },
+        {
+          "desde": 1888,
+          "hasta": null,
+          "nombre": "Chilenos continentales (Rapa Nui, chilena desde 1888)",
+          "familia": "hispana",
+          "peso": "minoritaria"
+        }
+      ],
+      "idiomas": [
+        {
+          "desde": -3400,
+          "hasta": -900,
+          "nombre": "Sin población humana",
+          "familia": "sin-poblacion",
+          "peso": "mayoritaria",
+          "nota": "Las primeras islas de Polinesia, Tonga y Samoa, se poblaron hacia 900-850 a. C. con la cultura lapita; las del este, hacia 1000-1200."
+        },
+        {
+          "desde": -900,
+          "hasta": -500,
+          "nombre": "Lenguas oceánicas de los lapita y protopolinesio (reconstrucción, sin textos)",
+          "familia": "oceanicas",
+          "peso": "mayoritaria",
+          "nota": "Fecha aproximada del paso al protopolinesio. Solo están poblados Tonga y Samoa; la Polinesia oriental se puebla hacia 1000-1200 d. C."
+        },
+        {
+          "desde": -500,
+          "hasta": null,
+          "nombre": "Lenguas polinesias (tongano, samoano, tahitiano, marquesano, hawaiano, rapanui y otras)",
+          "familia": "polinesias",
+          "peso": "mayoritaria",
+          "nota": "Siguen siendo la lengua de la mayor parte de la población; en la Polinesia Francesa el francés avanza desde la década de 1960."
+        },
+        {
+          "desde": 1797,
+          "hasta": null,
+          "nombre": "Inglés (misioneros, administración neozelandesa de Samoa y las Cook, Samoa Americana)",
+          "familia": "ingles",
+          "peso": "minoritaria"
+        },
+        {
+          "desde": 1842,
+          "hasta": 1960,
+          "nombre": "Francés (Polinesia Francesa, Wallis y Futuna)",
+          "familia": "frances",
+          "peso": "minoritaria"
+        },
+        {
+          "desde": 1960,
+          "hasta": null,
+          "nombre": "Francés (Polinesia Francesa, Wallis y Futuna)",
+          "familia": "frances",
+          "peso": "importante",
+          "nota": "En 2017, 73,9 % de los habitantes de la Polinesia Francesa habla sobre todo francés en su casa (20,2 % tahitiano). Corte aproximado."
+        },
+        {
+          "desde": 1888,
+          "hasta": null,
+          "nombre": "Español (Rapa Nui)",
+          "familia": "espanol",
+          "peso": "minoritaria"
         }
       ]
     }

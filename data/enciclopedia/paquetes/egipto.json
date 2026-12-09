@@ -217,6 +217,18 @@
           "hasta": -332,
           "nombre": "Dominio persa y últimas dinastías",
           "resumen": "Egipto es satrapía persa, con un intervalo independiente de las dinastías XXVIII a XXX."
+        },
+        {
+          "desde": 2011,
+          "hasta": 2014,
+          "nombre": "Revolución de 2011 y transición",
+          "resumen": "Las protestas de enero de 2011 derriban a Mubarak; gobierna el Consejo Supremo de las Fuerzas Armadas, en 2012 es elegido Mohamed Morsi, de los Hermanos Musulmanes, y en julio de 2013 el ejército lo depone."
+        },
+        {
+          "desde": 2014,
+          "hasta": null,
+          "nombre": "Presidencia de el-Sisi",
+          "resumen": "Abdelfatah el-Sisi, el general que encabezó el golpe de 2013, es elegido presidente en 2014 y gobierna con amplios poderes y fuerte represión de la oposición."
         }
       ],
       "demografia": [
@@ -1030,6 +1042,36 @@
           "hasta": -270,
           "nombre": "Kush entre Napata y Meroe",
           "resumen": "Tras la campaña de Psamético II (593) la residencia real se desplaza hacia Meroe, mientras Napata sigue siendo la sede religiosa."
+        },
+        {
+          "desde": 1821,
+          "hasta": 1885,
+          "nombre": "Nubia en el Egipto de Mehmet Alí y el Sudán egipcio",
+          "resumen": "La Baja Nubia queda en Egipto y la Alta Nubia en el Sudán egipcio, tras la conquista de 1820-1821; los nubios emigran a Egipto como sirvientes y porteros."
+        },
+        {
+          "desde": 1885,
+          "hasta": 1899,
+          "nombre": "Mahdía en la Alta Nubia y frontera egipcia",
+          "resumen": "El Estado mahdista toma la Alta Nubia mientras Egipto, con ayuda británica, defiende la frontera cerca de Wadi Halfa; en 1896-1898 la reconquista angloegipcia vuelve a unir el valle."
+        },
+        {
+          "desde": 1899,
+          "hasta": 1956,
+          "nombre": "Nubia angloegipcia y presas de Asuán",
+          "resumen": "Egipto y el condominio angloegipcio del Sudán reparten el valle; la presa de Asuán (1902, elevada en 1912 y 1933) inunda parte de la Baja Nubia y empuja a la emigración."
+        },
+        {
+          "desde": 1956,
+          "hasta": 1964,
+          "nombre": "Nubia entre el Egipto y el Sudán independientes",
+          "resumen": "La frontera de 1899 divide a los nubios entre dos países independientes, ya con la Alta Presa de Asuán en proyecto."
+        },
+        {
+          "desde": 1964,
+          "hasta": null,
+          "nombre": "Lago Nasser y Nubia desplazada",
+          "resumen": "La Alta Presa de Asuán inunda la Baja Nubia desde 1964: los nubios egipcios son reubicados en la «Nueva Nubia», cerca de Kom Ombo, y los de Wadi Halfa en Jashm el-Girba y Nueva Halfa; los templos se trasladan."
         }
       ],
       "religiones": [
@@ -1112,6 +1154,14 @@
           "familia": "islam-sunni",
           "peso": "mayoritaria",
           "nota": "Los funj atraen a sufíes y favorecen el islam; el cristianismo se apaga."
+        },
+        {
+          "desde": 1821,
+          "hasta": null,
+          "nombre": "Islam sunita",
+          "familia": "islam-sunni",
+          "peso": "mayoritaria",
+          "nota": "Continúa lo de la era anterior; sufismo muy extendido en el valle."
         }
       ],
       "culturas": [
@@ -1194,6 +1244,30 @@
           "familia": "egipcia",
           "peso": "importante",
           "nota": "La realeza kushita adopta títulos, escritura, pirámides y cultos egipcios."
+        },
+        {
+          "desde": 1821,
+          "hasta": null,
+          "nombre": "Nubios (mahas, sukkot, kenuz, fadicha, danagla)",
+          "familia": "nubia",
+          "peso": "importante",
+          "nota": "Los grupos que hablan lenguas nubias viven entre Asuán y al-Dabba, cerca de la cuarta catarata (Wikipedia en, «Nubians»); la identidad nubia se afirma en la diáspora a Egipto y tras el desplazamiento de los años sesenta."
+        },
+        {
+          "desde": 1821,
+          "hasta": null,
+          "nombre": "Árabe y arabizados (shaiquíes, jaalíes y otros)",
+          "familia": "arabe",
+          "peso": "mayoritaria",
+          "nota": "Juicio: la región llega al sur hasta Jartum, fundada en 1821 (Wikipedia en, «Khartoum»), y entre la cuarta catarata y Jartum viven grupos arabizados de lengua árabe; Jartum tiene unos 30 000 habitantes en 1859 y millones hoy. No hay censo del siglo XIX que fije el momento en que pasan a ser mayoría."
+        },
+        {
+          "desde": 1821,
+          "hasta": null,
+          "nombre": "Beja (bisharin y otros, desierto oriental)",
+          "familia": "beja",
+          "peso": "minoritaria",
+          "nota": "Pastores del desierto oriental entre el Nilo y el mar Rojo (Wikipedia en, «Beja people»)."
         }
       ],
       "idiomas": [
@@ -1284,6 +1358,30 @@
           "familia": "egipcio",
           "peso": "importante",
           "nota": "Lengua de las guarniciones y de los despachos de Semna; no de la población nubia."
+        },
+        {
+          "desde": 1821,
+          "hasta": null,
+          "nombre": "Lenguas nubias (nobiin, kenzi-dongolawi)",
+          "familia": "nubio",
+          "peso": "importante",
+          "nota": "El nobiin, el kenzi y el dongolawi se hablan de Asuán a al-Dabba y la mayoría de los nubios habla además árabe (Wikipedia en, «Nubians»); retroceden entre los desplazados a Egipto. Sin censo de hablantes."
+        },
+        {
+          "desde": 1821,
+          "hasta": null,
+          "nombre": "Árabe",
+          "familia": "arabe",
+          "peso": "mayoritaria",
+          "nota": "Juicio: es la lengua de la administración, la escuela y la religión, y la lengua materna de los grupos arabizados entre la cuarta catarata y Jartum (fundada en 1821) y de la mayoría de la población de la región; la segunda lengua de casi todos los nubios (Wikipedia en, «Nubians»)."
+        },
+        {
+          "desde": 1821,
+          "hasta": null,
+          "nombre": "Beja (cusita)",
+          "familia": "cusiticas",
+          "peso": "minoritaria",
+          "nota": "Lengua de los beja del desierto oriental."
         }
       ]
     }
