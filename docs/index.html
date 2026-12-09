@@ -2,9 +2,10 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>TellMAP · Atlas de la historia y sus fuentes</title>
 <meta name="description" content="La historia del mundo en un mapa vivo, con sus fuentes a mano: fronteras de 3400 a. C. a hoy, pensadores, hechos y los textos escritos en cada lugar y época.">
+<meta name="theme-color" content="#1a1e24">
 <meta property="og:title" content="TellMAP · Atlas de la historia y sus fuentes">
 <meta property="og:description" content="Mové la línea de tiempo y mirá cómo se corren las fronteras, nacen las ciudades y aparecen los textos que se escribieron en cada lugar.">
 <meta property="og:type" content="website">
@@ -23,120 +24,356 @@
 <meta name="twitter:image:alt" content="TellMAP en el año 1350 a. C.: el Imperio Nuevo de Egipto en el mapa, con sus fuentes escritas al lado y la línea de tiempo abajo">
 <link rel="canonical" href="https://bafif.github.io/tmap/">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fuentes/Cinzel.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="video/cine.webp" as="image">
 <style>
 @font-face { font-family: "Cinzel"; src: url("fuentes/Cinzel.woff2") format("woff2"); font-weight: 400 900; font-display: swap; }
 @font-face { font-family: "EB Garamond"; src: url("fuentes/EBGaramond.woff2") format("woff2"); font-weight: 400 800; font-display: swap; }
 @font-face { font-family: "EB Garamond"; src: url("fuentes/EBGaramond-Italic.woff2") format("woff2"); font-style: italic; font-display: swap; }
 
+/* La paleta es la del tema «Mármol y bronce» de la app y la del logo (la rosa de los vientos). */
 :root {
-  --fondo: #1a1e24; --fondo2: #232931; --fondo3: #2c333d;
+  --fondo: #1a1e24; --fondo2: #232931; --fondo3: #2c333d; --noche: #111418;
   --borde: #a8875a; --borde-suave: #4f4639;
   --texto: #ece3cf; --suave: #a99e88; --titulo: #e2c48a; --acento: #d4ab62;
+  --oro: #c9a04a; --oro-claro: #f0d9a6; --bronce: #a8875a;
   --primaria: #c9a04a; --secundaria: #7b9cc2; --persona: #a77bb8; --hecho: #c0583f;
-  --ancho: 1120px;
+  --ancho: 1180px;
+  --curva: cubic-bezier(.2, .7, .1, 1);
 }
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; background: var(--noche); }
 body {
-  margin: 0; color: var(--texto); font: 400 1.18rem/1.6 "EB Garamond", Georgia, serif;
+  margin: 0; color: var(--texto); font: 400 1.18rem/1.65 "EB Garamond", Georgia, serif; overflow-x: hidden;
   background:
-    radial-gradient(1200px 600px at 50% -10%, #2b323c 0%, transparent 70%),
-    radial-gradient(900px 500px at 100% 40%, #241f19 0%, transparent 60%),
+    radial-gradient(1400px 800px at 50% 0%, #232a33 0%, transparent 70%),
+    radial-gradient(1000px 700px at 100% 55%, #241f19 0%, transparent 60%),
+    radial-gradient(900px 700px at 0% 85%, #1d2129 0%, transparent 60%),
     var(--fondo);
 }
+body.con-telon { overflow: hidden; }
+body.con-telon header.barra { opacity: 0; }
 a { color: var(--titulo); }
 a:hover { color: var(--acento); }
-img { max-width: 100%; height: auto; display: block; }
-.contenedor { width: min(var(--ancho), 92vw); margin: 0 auto; }
+img, video { max-width: 100%; display: block; }
+.contenedor { width: min(var(--ancho), 92vw); margin: 0 auto; position: relative; }
+::selection { background: #c9a04a55; color: #fff; }
 
-/* Marco ornamental doble con rombos en las esquinas, como en la app */
-.marco { position: relative; border: 1px solid var(--borde); padding: 6px; background: var(--fondo2);
-  box-shadow: 0 0 0 4px var(--fondo), 0 0 0 5px var(--borde-suave), 0 18px 50px #0009; }
-.marco::before, .marco::after, .marco > .r1, .marco > .r2 { content: ""; position: absolute; width: 10px; height: 10px;
-  background: var(--acento); transform: rotate(45deg); border: 1px solid var(--fondo); z-index: 2; }
-.marco::before { top: -6px; left: -6px; } .marco::after { top: -6px; right: -6px; }
-.marco > .r1 { bottom: -6px; left: -6px; } .marco > .r2 { bottom: -6px; right: -6px; }
+/* Polvo dorado: un lienzo fijo detrás de todo */
+#polvo { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; }
+main, footer { position: relative; z-index: 1; }
 
-header.barra { position: sticky; top: 0; z-index: 10; background: #14171ccc; backdrop-filter: blur(8px);
-  border-bottom: 1px solid var(--borde-suave); }
-header.barra .contenedor { display: flex; align-items: center; justify-content: space-between; height: 64px; }
-.marca { font: 700 1.5rem "Cinzel", serif; letter-spacing: .08em; color: var(--titulo); text-decoration: none; }
-.marca small { display: block; font: italic 400 .8rem "EB Garamond", serif; letter-spacing: 0; color: var(--suave); margin-top: -4px; }
-nav a { font: 600 .82rem "Cinzel", serif; letter-spacing: .12em; text-transform: uppercase; color: var(--texto);
-  text-decoration: none; margin-left: 1.6rem; }
-nav a:hover { color: var(--acento); }
+/* ───── Telón de entrada ───── */
+#telon { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; cursor: pointer; }
+#telon .hoja { position: absolute; left: 0; right: 0; height: 50.5%; transition: transform 1.25s cubic-bezier(.75, 0, .2, 1); }
+#telon .hoja.arriba { top: 0; background: linear-gradient(#0d1013, var(--noche)); }
+#telon .hoja.abajo { bottom: 0; background: linear-gradient(var(--noche), #0d1013); }
+#telon .hoja::after { content: ""; position: absolute; left: 8%; right: 8%; height: 1px;
+  background: linear-gradient(90deg, transparent, var(--borde), transparent); opacity: 0; transition: opacity .6s; }
+#telon .hoja.arriba::after { bottom: 0; } #telon .hoja.abajo::after { top: 0; }
+#telon.listo .hoja::after { opacity: .7; }
+#telon .centro { position: relative; z-index: 2; text-align: center; transition: opacity .7s, transform 1.2s var(--curva), filter .7s; }
+#telon .rosa { width: min(34vmin, 260px); height: auto; overflow: visible; filter: drop-shadow(0 0 30px #c9a04a55); }
+#telon .rosa .aro { fill: none; stroke: var(--bronce); stroke-width: 5; stroke-dasharray: 1120; stroke-dashoffset: 1120;
+  animation: trazar 1.3s .15s var(--curva) forwards; }
+#telon .rosa .aro2 { fill: none; stroke: var(--bronce); stroke-width: 2; stroke-dasharray: 1050; stroke-dashoffset: 1050;
+  animation: trazar 1.3s .35s var(--curva) forwards; }
+#telon .rosa .puntas { transform-origin: 300px 250px; animation: abrir-rosa 1.4s .45s var(--curva) both; }
+#telon .rosa .menores { transform-origin: 300px 250px; animation: abrir-menores 1.2s .7s var(--curva) both; }
+#telon .rosa .giro { transform-origin: 300px 250px; animation: girar 30s linear infinite; }
+#telon .marca-telon { margin-top: 1.6rem; font: 700 clamp(1.8rem, 5vw, 3.2rem) "Cinzel", serif; color: var(--titulo);
+  letter-spacing: .5em; padding-left: .5em; white-space: nowrap; }
+#telon .marca-telon span { display: inline-block; opacity: 0; filter: blur(12px); transform: translateY(14px);
+  animation: letra .9s var(--curva) forwards; animation-delay: calc(1s + var(--i) * 70ms); }
+#telon .lema-telon { font-style: italic; color: var(--suave); margin-top: .3rem; opacity: 0; animation: aparecer 1s 1.7s forwards; }
+#telon .saltar { position: absolute; bottom: 4vh; left: 50%; transform: translateX(-50%); z-index: 3; font: 600 .72rem "Cinzel", serif;
+  letter-spacing: .2em; text-transform: uppercase; color: #a99e8899; transition: opacity .4s; }
+#telon.abierto { pointer-events: none; }
+#telon.abierto .hoja.arriba { transform: translateY(-101%); }
+#telon.abierto .hoja.abajo { transform: translateY(101%); }
+#telon.abierto .centro { opacity: 0; transform: scale(1.6); filter: blur(8px); }
+#telon.abierto .saltar { opacity: 0; }
+@keyframes trazar { to { stroke-dashoffset: 0; } }
+@keyframes abrir-rosa { from { transform: scale(.1) rotate(-135deg); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes abrir-menores { from { transform: scale(.2) rotate(90deg); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes girar { to { transform: rotate(360deg); } }
+@keyframes letra { to { opacity: 1; filter: none; transform: none; } }
+@keyframes aparecer { to { opacity: 1; } }
+
+/* ───── Barra superior ───── */
+header.barra { position: fixed; top: 0; left: 0; right: 0; z-index: 20; transition: background .4s, border-color .4s, opacity 1.2s .5s;
+  background: linear-gradient(#111418ee, #11141800); border-bottom: 1px solid transparent; }
+header.barra.solida { background: #14171cd9; backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom-color: var(--borde-suave); }
+header.barra .contenedor { display: flex; align-items: center; justify-content: space-between; height: 66px; width: min(1400px, 94vw); }
+.marca { display: flex; align-items: center; gap: .7rem; font: 700 1.45rem "Cinzel", serif; letter-spacing: .08em; color: var(--titulo); text-decoration: none; }
+.marca svg { width: 34px; height: 34px; flex: none; transition: transform 1.2s var(--curva); }
+.marca:hover svg { transform: rotate(90deg); }
+.marca small { display: block; font: italic 400 .8rem "EB Garamond", serif; letter-spacing: 0; color: var(--suave); margin-top: -5px; }
+nav a { font: 600 .8rem "Cinzel", serif; letter-spacing: .14em; text-transform: uppercase; color: var(--texto);
+  text-decoration: none; margin-left: 1.7rem; position: relative; }
+nav a::after { content: ""; position: absolute; left: 0; right: 0; bottom: -6px; height: 1px; background: var(--acento);
+  transform: scaleX(0); transition: transform .35s var(--curva); }
+nav a:hover { color: var(--acento); } nav a:hover::after { transform: scaleX(1); }
 .lado { display: flex; align-items: center; }
 .idiomas { display: flex; gap: .2rem; margin-left: 1.6rem; }
-.idiomas button { font: 600 .82rem "Cinzel", serif; letter-spacing: .12em; color: var(--suave); background: none;
+.idiomas button { font: 600 .8rem "Cinzel", serif; letter-spacing: .12em; color: var(--suave); background: none;
   border: 1px solid transparent; padding: .25rem .45rem; cursor: pointer; }
 .idiomas button:hover { color: var(--acento); }
 .idiomas button[aria-pressed="true"] { color: var(--titulo); border-color: var(--borde-suave); }
 
-.heroe { padding: 4.5rem 0 3rem; text-align: center; }
-.heroe h1 { font: 700 clamp(2.6rem, 6vw, 4.6rem)/1.05 "Cinzel", serif; letter-spacing: .06em; color: var(--titulo); margin: 0;
-  text-shadow: 0 2px 30px #d4ab6233; }
-.heroe .lema { font-size: clamp(1.25rem, 2.4vw, 1.6rem); max-width: 760px; margin: 1.2rem auto 2rem; }
-.heroe .lema em { color: var(--titulo); }
-.botones { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin-bottom: 3rem; }
-.boton { font: 700 .9rem "Cinzel", serif; letter-spacing: .1em; text-transform: uppercase; text-decoration: none;
-  padding: .85rem 1.5rem; border: 1px solid var(--borde); color: var(--texto); background: var(--fondo3);
-  box-shadow: inset 0 0 0 3px var(--fondo2), inset 0 0 0 4px var(--borde-suave); transition: .15s; }
-.boton:hover { background: #36404a; color: var(--titulo); }
-.boton.principal { background: linear-gradient(#d9b46c, #b98d45); color: #1a1e24; border-color: #f0d79a;
-  box-shadow: inset 0 0 0 3px #c9a04a, inset 0 0 0 4px #8c6a33; }
-.boton.principal:hover { background: linear-gradient(#e6c47e, #c99a50); color: #1a1e24; }
+/* La línea de tiempo de la página: el scroll la recorre de 3400 a. C. a 2024 */
+.regla { position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; pointer-events: none; }
+.regla i { position: absolute; inset: 0; transform-origin: left; transform: scaleX(var(--f, 0));
+  background: linear-gradient(90deg, #a8875a00, var(--bronce) 20%, var(--oro-claro)); box-shadow: 0 0 12px #e2c48a88; }
+.regla b { position: absolute; top: 9px; left: clamp(40px, calc(var(--f, 0) * 100%), calc(100% - 40px)); transform: translateX(-50%);
+  font: 600 .68rem "Cinzel", serif; letter-spacing: .1em; color: var(--titulo); white-space: nowrap; opacity: 0; transition: opacity .3s;
+  text-shadow: 0 1px 6px #000; }
+header.barra.solida .regla b { opacity: .9; }
 
-.divisor { display: flex; align-items: center; gap: 1rem; color: var(--borde); margin: 0 auto 1.4rem; width: min(520px, 80%); }
-.divisor::before, .divisor::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, transparent, var(--borde), transparent); }
-.divisor span { width: 8px; height: 8px; background: var(--acento); transform: rotate(45deg); }
+/* ───── Portada en modo cine ───── */
+.cine { position: relative; min-height: 100svh; display: flex; flex-direction: column; justify-content: center; padding: 74px 0 3.5rem; overflow: hidden; }
+.cine .escenario { position: relative; width: 100%; transform: scale(var(--escala, 1)); transform-origin: 50% 40%; will-change: transform; }
+.cine .ambiente { position: absolute; left: -4%; top: -12%; width: 108%; height: 124%; filter: blur(70px) saturate(1.4); opacity: .55; pointer-events: none; }
+.cine .pantalla { position: relative; width: 100%; aspect-ratio: 1440 / 648; max-height: calc(100svh - 150px); margin: 0 auto; overflow: hidden;
+  border-top: 1px solid #a8875a55; border-bottom: 1px solid #a8875a55; box-shadow: 0 40px 120px #000c; background: var(--noche); }
+.cine .pantalla video, .cine .pantalla img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 100%; }
+.cine .pantalla img { z-index: 1; transition: opacity 1s; }
+.cine .pantalla.reproduce img { opacity: 0; }
+.cine .velo { position: absolute; inset: 0; z-index: 2; pointer-events: none;
+  background:
+    linear-gradient(90deg, #111418f2 0%, #111418d0 28%, #11141888 48%, #11141833 60%, transparent 72%),
+    radial-gradient(120% 90% at 70% 40%, transparent 55%, #111418aa 100%); }
+.cine .rejilla { position: absolute; inset: 0; z-index: 2; pointer-events: none; opacity: .16; mix-blend-mode: overlay;
+  background: repeating-linear-gradient(0deg, #000 0 1px, transparent 1px 3px); }
+.cine .texto { position: absolute; z-index: 3; left: max(4vw, calc((100vw - 1400px) / 2)); top: 50%; transform: translateY(-56%); width: min(880px, 56vw);
+  opacity: var(--opacidad, 1); }
+.sobretitulo { font: 600 .78rem "Cinzel", serif; letter-spacing: .3em; text-transform: uppercase; color: var(--acento); margin: 0 0 1rem;
+  display: flex; align-items: center; gap: .8rem; }
+.sobretitulo::before { content: ""; width: 38px; height: 1px; background: var(--acento); }
+.cine h1 { font: 700 clamp(2.1rem, 3.3vw, 3.8rem)/1.08 "Cinzel", serif; letter-spacing: .04em; margin: 0;
+  background: linear-gradient(100deg, #e2c48a 0%, #f6e7c4 22%, #c9a04a 42%, #e2c48a 60%, #fff2d2 72%, #c9a04a 100%);
+  background-size: 250% 100%; -webkit-background-clip: text; background-clip: text; color: transparent;
+  animation: brillo 9s ease-in-out infinite; filter: drop-shadow(0 4px 24px #0009); }
+@keyframes brillo { 0%, 100% { background-position: 0% 0; } 50% { background-position: 100% 0; } }
+.cine .lema { font-size: clamp(1.15rem, 1.6vw, 1.4rem); margin: 1.3rem 0 2rem; max-width: 620px; color: #efe6d3; text-shadow: 0 2px 12px #000; }
+.cine .lema em { color: var(--titulo); }
+.cine .entra { opacity: 0; transform: translateY(26px); filter: blur(8px); transition: opacity 1.1s var(--curva), transform 1.1s var(--curva), filter 1.1s; }
+.cine.vista .entra { opacity: 1; transform: none; filter: none; }
+.cine.vista .entra:nth-child(2) { transition-delay: .15s; } .cine.vista .entra:nth-child(3) { transition-delay: .32s; }
+.cine.vista .entra:nth-child(4) { transition-delay: .5s; }
+.bajar { position: absolute; z-index: 3; left: 50%; bottom: 1.1rem; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: .4rem;
+  font: 600 .68rem "Cinzel", serif; letter-spacing: .25em; text-transform: uppercase; color: var(--suave); text-decoration: none; opacity: var(--opacidad, 1); }
+.bajar i { width: 1px; height: 34px; background: linear-gradient(var(--acento), transparent); position: relative; overflow: hidden; }
+.bajar i::after { content: ""; position: absolute; left: -2px; width: 5px; height: 5px; background: var(--oro-claro); transform: rotate(45deg);
+  animation: caer 2.2s ease-in-out infinite; }
+@keyframes caer { 0% { top: -6px; opacity: 0; } 30% { opacity: 1; } 100% { top: 36px; opacity: 0; } }
 
-section { padding: 4rem 0; }
-section h2 { font: 700 clamp(1.6rem, 3vw, 2.2rem) "Cinzel", serif; letter-spacing: .06em; color: var(--titulo); text-align: center; margin: 0 0 .6rem; }
-section .intro { text-align: center; color: var(--suave); max-width: 720px; margin: 0 auto 2.6rem; }
+.botones { display: flex; gap: 1rem; flex-wrap: wrap; }
+.boton { font: 700 .86rem "Cinzel", serif; letter-spacing: .12em; text-transform: uppercase; text-decoration: none; position: relative; overflow: hidden;
+  padding: .9rem 1.55rem; border: 1px solid var(--borde); color: var(--texto); background: #2c333dcc;
+  box-shadow: inset 0 0 0 3px #232931, inset 0 0 0 4px var(--borde-suave); transition: color .25s, background .25s, transform .25s, box-shadow .25s; }
+.boton:hover { background: #36404a; color: var(--titulo); transform: translateY(-2px); }
+.boton.principal { background: linear-gradient(#e0bd75, #b98d45); color: #1a1e24; border-color: #f0d79a;
+  box-shadow: inset 0 0 0 3px #c9a04a, inset 0 0 0 4px #8c6a33, 0 10px 40px #c9a04a44; }
+.boton.principal:hover { color: #1a1e24; box-shadow: inset 0 0 0 3px #d6ad55, inset 0 0 0 4px #8c6a33, 0 14px 50px #c9a04a77; }
+.boton::after { content: ""; position: absolute; top: 0; bottom: 0; width: 40%; left: -60%; transform: skewX(-20deg);
+  background: linear-gradient(90deg, transparent, #ffffff40, transparent); transition: left .7s var(--curva); }
+.boton:hover::after { left: 130%; }
 
-.tarjetas { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.6rem; }
-.tarjeta { background: var(--fondo2); border: 1px solid var(--borde-suave); padding: 1.6rem 1.5rem; position: relative; }
-.tarjeta::before { content: ""; position: absolute; inset: 5px; border: 1px solid #4f463966; pointer-events: none; }
-.tarjeta h3 { font: 700 1.05rem "Cinzel", serif; letter-spacing: .08em; color: var(--titulo); margin: 0 0 .6rem; }
-.tarjeta p { margin: 0; color: var(--texto); }
-.tarjeta .icono { width: 34px; height: 34px; margin-bottom: .8rem; }
+/* ───── Ornamentos de la marca: el marco doble con rombos, como en la app ───── */
+.marco { position: relative; border: 1px solid var(--borde); padding: 6px; background: var(--fondo2);
+  box-shadow: 0 0 0 4px var(--fondo), 0 0 0 5px var(--borde-suave), 0 30px 80px #000b; }
+.marco::before, .marco::after, .marco > .r1, .marco > .r2 { content: ""; position: absolute; width: 10px; height: 10px;
+  background: var(--acento); transform: rotate(45deg); border: 1px solid var(--fondo); z-index: 2; }
+.marco::before { top: -6px; left: -6px; } .marco::after { top: -6px; right: -6px; }
+.marco > .r1 { bottom: -6px; left: -6px; } .marco > .r2 { bottom: -6px; right: -6px; }
+.marco video { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: var(--fondo); }
+.marco .reflejo { position: absolute; inset: 6px; pointer-events: none; z-index: 1;
+  background: linear-gradient(115deg, transparent 35%, #ffffff14 48%, transparent 60%); background-size: 250% 100%; background-position: 120% 0;
+  transition: background-position 1.6s var(--curva); }
+.marco:hover .reflejo { background-position: -40% 0; }
 
-.dos { display: grid; grid-template-columns: .85fr 1.15fr; gap: 3rem; align-items: center; }
-.dos h2, .dos .intro { text-align: left; margin-left: 0; }
-@media (max-width: 860px) { .dos { grid-template-columns: 1fr; } nav { display: none; } }
+.divisor { display: flex; align-items: center; gap: 1rem; margin: 0 0 1.3rem; width: min(360px, 80%); }
+.divisor::before, .divisor::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, transparent, var(--borde), transparent);
+  transform: scaleX(0); transition: transform 1.2s var(--curva) .1s; }
+.divisor span { width: 8px; height: 8px; background: var(--acento); transform: rotate(45deg) scale(0); transition: transform .7s var(--curva);
+  box-shadow: 0 0 12px var(--oro); }
+.divisor.visto::before, .divisor.visto::after { transform: scaleX(1); }
+.divisor.visto span { transform: rotate(45deg) scale(1); }
+.centrado .divisor { margin-left: auto; margin-right: auto; }
+
+/* ───── Secciones ───── */
+section { padding: 7rem 0; position: relative; }
+h2 { font: 700 clamp(1.75rem, 3.3vw, 2.7rem)/1.15 "Cinzel", serif; letter-spacing: .05em; color: var(--titulo); margin: 0 0 1rem; }
+.intro { color: #d8cfbb; margin: 0 0 1.8rem; font-size: 1.22rem; }
+.centrado { text-align: center; }
+.centrado .intro { max-width: 760px; margin-left: auto; margin-right: auto; color: var(--suave); }
+.etiqueta { font: 600 .74rem "Cinzel", serif; letter-spacing: .28em; text-transform: uppercase; color: var(--acento); margin: 0 0 .7rem; display: block; }
+
+/* Revelado al hacer scroll */
+.revelar { opacity: 0; transform: translateY(40px); filter: blur(6px);
+  transition: opacity 1.1s var(--curva), transform 1.1s var(--curva), filter 1.1s var(--curva);
+  transition-delay: calc(var(--i, 0) * 110ms); }
+.revelar.visto { opacity: 1; transform: none; filter: none; }
+.divisor.revelar { filter: none; }
+h2.revelar { letter-spacing: .3em; }
+h2.revelar.visto { letter-spacing: .05em; transition-property: opacity, transform, filter, letter-spacing; transition-duration: 1.1s, 1.1s, 1.1s, 1.6s; }
+.marco.revelar { transform: perspective(1200px) translateY(60px) scale(.94) rotateX(8deg); }
+.marco.revelar.visto { transform: none; }
+
+.escena .contenedor { display: grid; grid-template-columns: .9fr 1.25fr; gap: 4.5rem; align-items: center; }
+.escena.invertida .contenedor { grid-template-columns: 1.25fr .9fr; }
+.escena.invertida .texto { order: 2; }
+figure { margin: 0; }
+figcaption { font-style: italic; color: var(--suave); font-size: 1rem; margin-top: 1.4rem; padding-left: 1.1rem; border-left: 1px solid var(--borde-suave); }
 
 .coordenadas { list-style: none; padding: 0; margin: 0; }
-.coordenadas li { padding: .9rem 0 .9rem 2.2rem; border-bottom: 1px solid var(--borde-suave); position: relative; }
-.coordenadas li::before { content: ""; position: absolute; left: .4rem; top: 1.35rem; width: 9px; height: 9px; transform: rotate(45deg); }
-.coordenadas li.p::before { background: var(--primaria); } .coordenadas li.s::before { background: var(--secundaria); }
-.coordenadas li.g::before { background: var(--persona); } .coordenadas li.h::before { background: var(--hecho); }
+.coordenadas li { padding: .85rem 0 .85rem 2.2rem; border-bottom: 1px solid #4f463988; position: relative; }
+.coordenadas li::before { content: ""; position: absolute; left: .4rem; top: 1.3rem; width: 9px; height: 9px; transform: rotate(45deg); }
+.coordenadas li.p::before { background: var(--primaria); box-shadow: 0 0 10px var(--primaria); }
+.coordenadas li.s::before { background: var(--secundaria); box-shadow: 0 0 10px var(--secundaria); }
+.coordenadas li.g::before { background: var(--persona); box-shadow: 0 0 10px var(--persona); }
+.coordenadas li.h::before { background: var(--hecho); box-shadow: 0 0 10px var(--hecho); }
 .coordenadas b { color: var(--titulo); font-weight: 600; }
 
-.cifras { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 1rem; text-align: center; margin-top: 2.4rem; }
-.cifra b { display: block; font: 700 2rem "Cinzel", serif; color: var(--acento); }
+/* La frase grande, entre escenas: se enciende palabra por palabra */
+.frase { padding: 10rem 0; text-align: center; overflow: hidden; }
+.frase::before { content: ""; position: absolute; left: 50%; top: 50%; width: min(760px, 120vw); aspect-ratio: 1; margin: calc(min(760px, 120vw) / -2) 0 0 calc(min(760px, 120vw) / -2);
+  background: url("logo/tellmap-icono.svg") center / contain no-repeat; opacity: .05; animation: girar 160s linear infinite; }
+.frase p { position: relative; font: 600 clamp(1.7rem, 3.6vw, 3.1rem)/1.3 "Cinzel", serif; letter-spacing: .03em; color: var(--texto); max-width: 1000px; margin: 0 auto; }
+.frase p em { font-style: normal; color: var(--titulo); text-shadow: 0 0 30px #c9a04a66; }
+.frase .palabra { display: inline-block; opacity: .12; filter: blur(3px); transition: opacity .6s, filter .6s; }
+.frase .palabra.on { opacity: 1; filter: none; }
+
+/* Tarjetas */
+.tarjetas { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.6rem; margin-top: 3rem; text-align: left; }
+.tarjeta { background: linear-gradient(160deg, #262d36, #1e232a); border: 1px solid var(--borde-suave); padding: 2rem 1.6rem 1.8rem; position: relative;
+  overflow: hidden; transition: opacity 1.1s var(--curva), filter 1.1s, transform .5s var(--curva), border-color .4s, box-shadow .4s; }
+.tarjeta::before { content: ""; position: absolute; inset: 5px; border: 1px solid #4f463966; pointer-events: none; }
+.tarjeta::after { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity .4s;
+  background: radial-gradient(320px circle at var(--x, 50%) var(--y, 50%), #d4ab6226, transparent 60%); }
+.tarjeta.visto:hover { transform: translateY(-6px); border-color: var(--borde); box-shadow: 0 20px 50px #0008, 0 0 30px #c9a04a1a; transition-delay: 0s; }
+.tarjeta:hover::after { opacity: 1; }
+.tarjeta .numero { font: 700 .8rem "Cinzel", serif; color: var(--bronce); letter-spacing: .2em; display: block; margin-bottom: 1rem; }
+.tarjeta h3 { font: 700 1.08rem "Cinzel", serif; letter-spacing: .08em; color: var(--titulo); margin: 0 0 .7rem; }
+.tarjeta p { margin: 0; color: var(--texto); }
+
+.cifras { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 1.5rem; text-align: center; margin-top: 4.5rem;
+  border-top: 1px solid var(--borde-suave); border-bottom: 1px solid var(--borde-suave); padding: 2.6rem 0; position: relative; }
+.cifras::before, .cifras::after { content: ""; position: absolute; left: 50%; width: 9px; height: 9px; background: var(--acento); transform: translateX(-50%) rotate(45deg); }
+.cifras::before { top: -5px; } .cifras::after { bottom: -5px; }
+.cifra b { display: block; font: 700 clamp(2rem, 3.4vw, 2.9rem) "Cinzel", serif; color: var(--acento); text-shadow: 0 0 30px #c9a04a55; font-variant-numeric: tabular-nums; }
 .cifra span { color: var(--suave); font-size: 1rem; }
 
-.hoja { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; }
-.fase { border-top: 3px solid var(--borde-suave); padding-top: .8rem; }
-.fase.hecha { border-color: var(--acento); } .fase.ahora { border-color: var(--secundaria); }
-.fase b { font: 700 .95rem "Cinzel", serif; letter-spacing: .08em; color: var(--titulo); display: block; }
+/* Hoja de ruta */
+.hoja { position: relative; display: grid; grid-template-columns: repeat(5, 1fr); gap: 1.2rem; margin-top: 3.5rem; padding-top: 2.4rem; text-align: left; }
+.hoja::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 2px; background: var(--borde-suave); }
+.hoja::after { content: ""; position: absolute; top: 0; left: 0; height: 2px; width: 70%; background: linear-gradient(90deg, var(--bronce), var(--oro-claro));
+  box-shadow: 0 0 14px var(--oro); transform-origin: left; transform: scaleX(0); transition: transform 2.2s var(--curva) .3s; }
+.hoja.visto::after { transform: scaleX(1); }
+.fase { position: relative; }
+.fase::before { content: ""; position: absolute; top: calc(-2.4rem - 6px); left: 0; width: 12px; height: 12px; transform: rotate(45deg);
+  background: var(--fondo); border: 2px solid var(--borde-suave); }
+.fase.hecha::before { background: var(--acento); border-color: var(--oro-claro); box-shadow: 0 0 12px var(--oro); }
+.fase.ahora::before { background: var(--secundaria); border-color: #b6cbe3; animation: pulso 2.2s infinite; }
+@keyframes pulso { 0% { box-shadow: 0 0 0 0 #7b9cc2aa; } 100% { box-shadow: 0 0 0 16px #7b9cc200; } }
+.fase b { font: 700 .95rem "Cinzel", serif; letter-spacing: .08em; color: var(--titulo); display: block; margin-bottom: .3rem; }
 .fase span { color: var(--suave); font-size: 1rem; }
 
-.datos { display: flex; flex-wrap: wrap; gap: .6rem 1.4rem; justify-content: center; color: var(--suave); font-size: 1.02rem; }
-.datos a { color: var(--texto); text-decoration: none; border-bottom: 1px dotted var(--borde); }
+.datos { display: flex; flex-wrap: wrap; gap: .8rem; justify-content: center; margin-top: 1rem; }
+.datos a { color: var(--texto); text-decoration: none; border: 1px solid var(--borde-suave); padding: .45rem 1rem; font-size: 1rem;
+  background: #232931aa; transition: border-color .3s, color .3s, transform .3s; }
+.datos a:hover { border-color: var(--borde); color: var(--titulo); transform: translateY(-2px); }
 
-footer { border-top: 1px solid var(--borde-suave); padding: 2.4rem 0 3rem; color: var(--suave); font-size: 1rem; text-align: center; }
-footer .marca { font-size: 1.1rem; }
+/* Cierre */
+.final { text-align: center; padding: 8rem 0 7rem; overflow: hidden; }
+.final .rosa-final { display: block; width: 120px; height: 120px; margin: 0 auto 2rem; }
+.final .rosa-final svg { width: 100%; height: 100%; filter: drop-shadow(0 0 30px #c9a04a66); animation: girar 60s linear infinite; }
+.final h2 { font-size: clamp(2.2rem, 4.6vw, 3.8rem); }
+.final .botones { justify-content: center; margin-top: 2.2rem; }
+
+footer { border-top: 1px solid var(--borde-suave); padding: 2.6rem 0 3rem; color: var(--suave); font-size: 1rem; text-align: center; background: #111418cc; }
+footer .marca { font-size: 1.1rem; display: inline; }
+
+/* ───── Pantallas chicas ───── */
+@media (max-width: 960px) {
+  nav { display: none; }
+  .cine { padding-top: 70px; justify-content: flex-start; min-height: 0; }
+  .cine .pantalla { aspect-ratio: 16 / 11; max-height: none; }
+  .cine .velo { background: linear-gradient(0deg, var(--fondo) 0%, transparent 40%); }
+  .cine .texto { position: relative; left: auto; top: auto; transform: none; width: auto; padding: 0 5vw; margin-top: -3rem; }
+  .bajar { display: none; }
+  .escena .contenedor, .escena.invertida .contenedor { grid-template-columns: 1fr; gap: 2.6rem; }
+  .escena.invertida .texto { order: 0; }
+  .hoja { grid-template-columns: 1fr; padding-top: 0; padding-left: 2rem; }
+  .hoja::before, .hoja::after { top: 0; bottom: 0; left: 0; right: auto; width: 2px; height: auto; }
+  .hoja::after { height: 70%; transform-origin: top; transform: scaleY(0); background: linear-gradient(var(--bronce), var(--oro-claro)); }
+  .hoja.visto::after { transform: scaleY(1); }
+  .fase::before { top: .45rem; left: calc(-2rem - 5px); }
+  section { padding: 5rem 0; }
+  .frase { padding: 6rem 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .revelar, .cine .entra { opacity: 1 !important; transform: none !important; filter: none !important; }
+  .frase .palabra { opacity: 1; filter: none; }
+  #telon { display: none; }
+}
 </style>
 </head>
-<body>
+<body class="con-telon">
+
+<!-- La rosa de los vientos del logo, para reusarla -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <mask id="calado" maskUnits="userSpaceOnUse" x="0" y="0" width="600" height="600"><rect x="0" y="0" width="600" height="600" fill="#fff"/><path d="M300 226 L324 250 L300 274 L276 250 Z" fill="#000"/></mask>
+    <g id="rosa-puntas">
+      <path fill="#F0D9A6" d="M300 100 L283 233 L300 250 Z"/><path fill="#C9A04A" d="M300 100 L317 233 L300 250 Z"/>
+      <path fill="#F0D9A6" d="M450 250 L317 233 L300 250 Z"/><path fill="#C9A04A" d="M450 250 L317 267 L300 250 Z"/>
+      <path fill="#F0D9A6" d="M300 400 L317 267 L300 250 Z"/><path fill="#C9A04A" d="M300 400 L283 267 L300 250 Z"/>
+      <path fill="#F0D9A6" d="M150 250 L283 267 L300 250 Z"/><path fill="#C9A04A" d="M150 250 L283 233 L300 250 Z"/>
+    </g>
+    <g id="rosa-menores">
+      <path fill="#A8875A" d="M349.9 200.1 L324 250 L300 250 L300 226 Z"/><path fill="#A8875A" d="M349.9 299.9 L300 274 L300 250 L324 250 Z"/>
+      <path fill="#A8875A" d="M250.1 299.9 L276 250 L300 250 L300 274 Z"/><path fill="#A8875A" d="M250.1 200.1 L300 226 L300 250 L276 250 Z"/>
+    </g>
+    <symbol id="rosa" viewBox="103 53 394 394">
+      <circle cx="300" cy="250" r="178.1" fill="none" stroke="#A8875A" stroke-width="5"/>
+      <circle cx="300" cy="250" r="166.1" fill="none" stroke="#A8875A" stroke-width="2"/>
+      <g mask="url(#calado)"><use href="#rosa-menores"/><use href="#rosa-puntas"/></g>
+    </symbol>
+  </defs>
+</svg>
+
+<div id="telon" aria-hidden="true">
+  <div class="hoja arriba"></div><div class="hoja abajo"></div>
+  <div class="centro">
+    <svg class="rosa" viewBox="103 53 394 394">
+      <g class="giro">
+        <circle class="aro" cx="300" cy="250" r="178.1"/>
+        <circle class="aro2" cx="300" cy="250" r="166.1"/>
+        <g mask="url(#calado)">
+          <g class="menores"><use href="#rosa-menores"/></g>
+          <g class="puntas"><use href="#rosa-puntas"/></g>
+        </g>
+      </g>
+    </svg>
+    <div class="marca-telon"><span style="--i:0">T</span><span style="--i:1">E</span><span style="--i:2">L</span><span style="--i:3">L</span><span style="--i:4">M</span><span style="--i:5">A</span><span style="--i:6">P</span></div>
+    <div class="lema-telon" data-t="lema_corto">atlas de la historia y sus fuentes</div>
+  </div>
+  <span class="saltar" data-t="saltar">clic para entrar</span>
+</div>
+
+<canvas id="polvo" aria-hidden="true"></canvas>
 
 <header class="barra">
   <div class="contenedor">
-    <a class="marca" href="#">TellMAP<small data-t="lema_corto">atlas de la historia y sus fuentes</small></a>
+    <a class="marca" href="#inicio"><svg aria-hidden="true"><use href="#rosa"/></svg><span>TellMAP<small data-t="lema_corto">atlas de la historia y sus fuentes</small></span></a>
     <div class="lado">
     <nav>
       <a href="#biblioteca" data-t="nav_biblioteca">La biblioteca</a>
+      <a href="#miradas" data-t="nav_miradas">El mapa</a>
       <a href="#como" data-t="nav_como">Cómo se hace</a>
       <a href="#progreso" data-t="nav_progreso">Progreso</a>
       <a href="https://github.com/bafif/tmap">GitHub</a>
@@ -147,96 +384,165 @@ footer .marca { font-size: 1.1rem; }
     </div>
     </div>
   </div>
+  <div class="regla" aria-hidden="true"><i></i><b>3400 a. C.</b></div>
 </header>
 
 <main>
-  <div class="heroe contenedor">
-    <h1 data-t="titulo">La historia del mundo<br>en un mapa vivo</h1>
-    <p class="lema" data-t="lema">Mové la línea de tiempo y mirá cómo se corren las fronteras, nacen las ciudades y aparecen
-      <em>los textos que se escribieron en cada lugar</em>, de 3400 a. C. a hoy.</p>
-    <div class="botones">
-      <a class="boton principal" href="https://github.com/bafif/tmap#instalar" data-t="probarlo" data-href-en="https://github.com/bafif/tmap/blob/main/README.en.md#install">Probarlo</a>
-      <a class="boton" href="https://github.com/bafif/tmap" data-t="codigo">Ver el código</a>
-      <a class="boton" href="https://github.com/bafif/tmap/blob/main/PROGRESO.md" data-href-en="https://github.com/bafif/tmap/blob/main/PROGRESO.en.md" data-t="seguir">Seguir el progreso</a>
+  <section class="cine" id="inicio">
+    <div class="escenario">
+      <canvas class="ambiente" width="48" height="22" aria-hidden="true"></canvas>
+      <div class="pantalla">
+        <img src="video/cine.webp" width="1440" height="648" alt="">
+        <video muted loop playsinline preload="auto" poster="video/cine.webp" data-t-aria="alt_cine"
+          aria-label="Cinco mil años de fronteras en TellMAP: de 3000 a. C. a 1900, de Europa a la India">
+          <source src="video/cine.mp4" type="video/mp4">
+        </video>
+        <div class="rejilla"></div>
+        <div class="velo"></div>
+      </div>
     </div>
-    <div class="marco"><span class="r1"></span><span class="r2"></span>
-      <img src="img/portada.webp" width="1280" height="683" data-t-alt="alt_portada"
-        alt="TellMAP en 1350 a. C.: Egipto seleccionado, con el panel lateral que lista las fuentes escritas ahí en esa época, como las Cartas de Amarna y el Gran Himno a Atón">
+    <div class="texto">
+      <p class="sobretitulo entra" data-t="sobretitulo">Atlas histórico libre</p>
+      <h1 class="entra" data-t="titulo">La historia del mundo<br>en un mapa vivo</h1>
+      <p class="lema entra" data-t="lema">Mové la línea de tiempo y mirá cómo se corren las fronteras, nacen las ciudades y aparecen
+        <em>los textos que se escribieron en cada lugar</em>, de 3400 a. C. a hoy.</p>
+      <div class="botones entra">
+        <a class="boton principal" href="https://github.com/bafif/tmap#instalar" data-t="probarlo" data-href-en="https://github.com/bafif/tmap/blob/main/README.en.md#install">Probarlo</a>
+        <a class="boton" href="https://github.com/bafif/tmap" data-t="codigo">Ver el código</a>
+      </div>
     </div>
-  </div>
+    <a class="bajar" href="#biblioteca"><span data-t="bajar">Recorrer</span><i></i></a>
+  </section>
 
-  <section id="biblioteca">
-    <div class="contenedor dos">
-      <div>
-        <div class="divisor"><span></span></div>
-        <h2 data-t="biblioteca">Una biblioteca ordenada en el espacio y el tiempo</h2>
-        <p class="intro" data-t="biblioteca_intro">Cada texto tiene dos coordenadas: dónde y cuándo se escribió, y de qué lugar y época trata.
+  <section id="biblioteca" class="escena">
+    <div class="contenedor">
+      <div class="texto">
+        <span class="etiqueta revelar" data-t="et_biblioteca">I · La biblioteca</span>
+        <div class="divisor revelar"><span></span></div>
+        <h2 class="revelar" data-t="biblioteca">Una biblioteca ordenada en el espacio y el tiempo</h2>
+        <p class="intro revelar" style="--i:1" data-t="biblioteca_intro">Cada texto tiene dos coordenadas: dónde y cuándo se escribió, y de qué lugar y época trata.
           Si vas a Egipto en 1350 a. C., encontrás el <em>Gran Himno a Atón</em>, escrito en Amarna en ese momento,
           junto a Heródoto, que recorrió Egipto y lo describió novecientos años después, y a los egiptólogos que lo estudiaron.</p>
         <ul class="coordenadas">
-          <li class="p" data-t="li_primarias"><b>Fuentes primarias</b>: lo escrito ahí y entonces, con el enlace al texto completo cuando
+          <li class="p revelar" style="--i:2" data-t="li_primarias"><b>Fuentes primarias</b>: lo escrito ahí y entonces, con el enlace al texto completo cuando
             está en dominio público.</li>
-          <li class="s" data-t="li_estudios"><b>Estudios</b>: lo que se escribió después sobre ese lugar y esa época.</li>
-          <li class="g" data-t="li_personas"><b>Personas</b>: pensadores, gobernantes y autores que aparecen mientras viven.</li>
-          <li class="h" data-t="li_hechos"><b>Hechos</b>: batallas, fundaciones y tratados que destellan en su fecha.</li>
+          <li class="s revelar" style="--i:3" data-t="li_estudios"><b>Estudios</b>: lo que se escribió después sobre ese lugar y esa época.</li>
+          <li class="g revelar" style="--i:4" data-t="li_personas"><b>Personas</b>: pensadores, gobernantes y autores que aparecen mientras viven.</li>
+          <li class="h revelar" style="--i:5" data-t="li_hechos"><b>Hechos</b>: batallas, fundaciones y tratados que destellan en su fecha.</li>
         </ul>
       </div>
-      <div class="marco"><span class="r1"></span><span class="r2"></span>
-        <img src="img/mundo.webp" width="1280" height="683" loading="lazy" data-t-alt="alt_mundo"
-          alt="El mundo en 117 d. C.: el Imperio romano en su máxima extensión, los partos, el Imperio kushán, los xianbei y la dinastía Han">
+      <figure>
+        <div class="marco revelar"><span class="r1"></span><span class="r2"></span><span class="reflejo"></span>
+          <video muted loop playsinline preload="none" poster="video/egipto.webp" data-src="video/egipto.mp4" width="1280" height="720"
+            data-t-aria="alt_egipto" aria-label="Vuelo de la cámara del Mediterráneo a Egipto en 1350 a. C.; se elige el Imperio Nuevo y el panel muestra sus fuentes escritas y la gente que vivía entonces"></video>
+        </div>
+        <figcaption class="revelar" style="--i:1" data-t="cap_egipto">Egipto en 1350 a. C.: un clic en el mapa y el panel muestra lo que se escribió ahí en esa época, y quiénes vivían.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="frase">
+    <div class="contenedor">
+      <p data-t="frase" data-palabras>El mapa no es la ilustración del libro: <em>es el índice de la biblioteca.</em></p>
+    </div>
+  </section>
+
+  <section class="escena invertida">
+    <div class="contenedor">
+      <div class="texto">
+        <span class="etiqueta revelar" data-t="et_tiempo">II · El tiempo</span>
+        <div class="divisor revelar"><span></span></div>
+        <h2 class="revelar" data-t="tiempo">Cinco mil años que se mueven</h2>
+        <p class="intro revelar" style="--i:1" data-t="tiempo_intro">Las fronteras de 1637 entidades políticas, año por año, desde Cliopatria (Seshat Global History
+          Databank): 13 400 registros revisados por historiadores. Apretá reproducir y mirá a Atenas, Cartago y Roma crecer,
+          chocar y caer.</p>
       </div>
+      <figure>
+        <div class="marco revelar"><span class="r1"></span><span class="r2"></span><span class="reflejo"></span>
+          <video muted loop playsinline preload="none" poster="video/mediterraneo.webp" data-src="video/mediterraneo.mp4" width="1280" height="720"
+            data-t-aria="alt_mediterraneo" aria-label="El Mediterráneo de 500 a. C. a 480 d. C.: las fronteras cambian año por año mientras corre la línea de tiempo"></video>
+        </div>
+        <figcaption class="revelar" style="--i:1" data-t="cap_mediterraneo">El Mediterráneo de 500 a. C. a 480 d. C., sin cortes: el mapa aplica cada cambio de dueño en unos 3 ms.</figcaption>
+      </figure>
     </div>
   </section>
 
   <section>
-    <div class="contenedor">
-      <div class="divisor"><span></span></div>
-      <h2 data-t="distinto">Lo que lo hace distinto</h2>
-      <p class="intro" data-t="distinto_intro">Hecho para estudiar historia al revés: empezando por el mapa y por las fuentes.</p>
+    <div class="contenedor centrado">
+      <span class="etiqueta revelar" data-t="et_distinto">III · El método</span>
+      <div class="divisor revelar"><span></span></div>
+      <h2 class="revelar" data-t="distinto">Lo que lo hace distinto</h2>
+      <p class="intro revelar" style="--i:1" data-t="distinto_intro">Hecho para estudiar historia al revés: empezando por el mapa y por las fuentes.</p>
       <div class="tarjetas">
-        <div class="tarjeta"><h3 data-t="t1">Fronteras con respaldo</h3>
+        <div class="tarjeta revelar" style="--i:0"><span class="numero">I</span><h3 data-t="t1">Fronteras con respaldo</h3>
           <p data-t="t1p">Las fronteras de 1637 entidades políticas, año por año, desde Cliopatria (Seshat Global History
             Databank): 13 400 registros revisados por historiadores.</p></div>
-        <div class="tarjeta"><h3 data-t="t2">Fuentes primero</h3>
+        <div class="tarjeta revelar" style="--i:1"><span class="numero">II</span><h3 data-t="t2">Fuentes primero</h3>
           <p data-t="t2p">Cada ficha distingue fuentes primarias de estudios, dice qué tan segura es su fecha y lleva al texto
             completo cuando se puede.</p></div>
-        <div class="tarjeta"><h3 data-t="t3">Nada inventado</h3>
+        <div class="tarjeta revelar" style="--i:2"><span class="numero">III</span><h3 data-t="t3">Nada inventado</h3>
           <p data-t="t3p">Las cifras antiguas son estimaciones publicadas, con su autor y su incertidumbre. Lo que no se sabe,
             se dice.</p></div>
-        <div class="tarjeta"><h3 data-t="t4">La estética de los grandes mapas</h3>
+        <div class="tarjeta revelar" style="--i:3"><span class="numero">IV</span><h3 data-t="t4">La estética de los grandes mapas</h3>
           <p data-t="t4p">Relieve sombreado, ríos, costas de carta náutica y nombres que se curvan sobre el territorio, con tres
             temas y cuatro niveles de calidad.</p></div>
       </div>
       <div class="cifras">
-        <div class="cifra"><b data-t="c1n">5400</b><span data-t="c1">años, de 3400 a. C. a 2024</span></div>
-        <div class="cifra"><b data-t="c2n">58 076</b><span data-t="c2">unidades que siguen las fronteras reales</span></div>
-        <div class="cifra"><b data-t="c3n">1 001 996</b><span data-t="c3">cambios de dueño, que el mapa aplica en unos 3 ms por año</span></div>
-        <div class="cifra"><b>0</b><span data-t="c4">cuentas y telemetría</span></div>
+        <div class="cifra revelar" style="--i:0"><b data-n="5400">5400</b><span data-t="c1">años, de 3400 a. C. a 2024</span></div>
+        <div class="cifra revelar" style="--i:1"><b data-n="58076">58 076</b><span data-t="c2">unidades que siguen las fronteras reales</span></div>
+        <div class="cifra revelar" style="--i:2"><b data-n="1001996">1 001 996</b><span data-t="c3">cambios de dueño, que el mapa aplica en unos 3 ms por año</span></div>
+        <div class="cifra revelar" style="--i:3"><b data-n="0">0</b><span data-t="c4">cuentas y telemetría</span></div>
       </div>
     </div>
   </section>
 
-  <section>
+  <section id="miradas" class="escena">
     <div class="contenedor">
-      <div class="divisor"><span></span></div>
-      <h2 data-t="temas">Tres temas, el mismo mundo</h2>
-      <p class="intro" data-t="temas_intro">Mármol y bronce, Pergamino iluminado, y Tinta y latón. Cuatro niveles de calidad gráfica,
-        para que ande bien desde una notebook vieja hasta una computadora de juegos.</p>
-      <div class="marco"><span class="r1"></span><span class="r2"></span>
-        <img src="img/temas.webp" width="1920" height="515" loading="lazy" data-t-alt="alt_temas"
-          alt="El mismo lugar en los tres temas: Mármol y bronce con las fuentes, Pergamino iluminado con la historia del lugar, y Tinta y latón con la gente y los hechos">
+      <div class="texto">
+        <span class="etiqueta revelar" data-t="et_miradas">IV · Las miradas</span>
+        <div class="divisor revelar"><span></span></div>
+        <h2 class="revelar" data-t="miradas">Cinco miradas sobre el mismo mundo</h2>
+        <p class="intro revelar" style="--i:1" data-t="miradas_intro">Político, terreno, religión, cultura e idioma: cada modo pinta el mapa con otra pregunta,
+          y todo se puede tocar para ver su desglose.</p>
       </div>
+      <figure>
+        <div class="marco revelar"><span class="r1"></span><span class="r2"></span><span class="reflejo"></span>
+          <video muted loop playsinline preload="none" poster="video/modos.webp" data-src="video/modos.mp4" width="1280" height="720"
+            data-t-aria="alt_modos" aria-label="El mundo en 1500 en los modos político, terreno, religión y cultura, uno tras otro"></video>
+        </div>
+        <figcaption class="revelar" style="--i:1" data-t="cap_modos">El año 1500 en modo político, terreno, religión y cultura.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="escena invertida">
+    <div class="contenedor">
+      <div class="texto">
+        <span class="etiqueta revelar" data-t="et_temas">V · Los temas</span>
+        <div class="divisor revelar"><span></span></div>
+        <h2 class="revelar" data-t="temas">Tres temas, el mismo mundo</h2>
+        <p class="intro revelar" style="--i:1" data-t="temas_intro">Mármol y bronce, Pergamino iluminado, y Tinta y latón. Cuatro niveles de calidad gráfica,
+          para que ande bien desde una notebook vieja hasta una computadora de juegos.</p>
+      </div>
+      <figure>
+        <div class="marco revelar"><span class="r1"></span><span class="r2"></span><span class="reflejo"></span>
+          <video muted loop playsinline preload="none" poster="video/temas.webp" data-src="video/temas.mp4" width="1280" height="720"
+            data-t-aria="alt_temas" aria-label="Egipto en 1350 a. C. con el panel abierto, en los temas Mármol y bronce, Pergamino iluminado y Tinta y latón"></video>
+        </div>
+        <figcaption class="revelar" style="--i:1" data-t="cap_temas">El mismo Egipto en Mármol y bronce, Pergamino iluminado y Tinta y latón.</figcaption>
+      </figure>
     </div>
   </section>
 
   <section id="como">
-    <div class="contenedor">
-      <div class="divisor"><span></span></div>
-      <h2 data-t="como">Cómo se hace</h2>
-      <p class="intro" data-t="como_intro">Software libre (AGPL-3.0) hecho con Godot, sobre datos abiertos. La enciclopedia crece de a
+    <div class="contenedor centrado">
+      <span class="etiqueta revelar" data-t="et_como">VI · El taller</span>
+      <div class="divisor revelar"><span></span></div>
+      <h2 class="revelar" data-t="como">Cómo se hace</h2>
+      <p class="intro revelar" style="--i:1" data-t="como_intro">Software libre (AGPL-3.0) hecho con Godot, sobre datos abiertos. La enciclopedia crece de a
         poco, en paquetes que cualquiera puede leer y revisar, con Wikipedia y Wikidata, fichas que siempre citan sus
         fuentes y revisión humana.</p>
-      <div class="datos">
+      <div class="datos revelar" style="--i:2">
         <a href="https://github.com/Seshat-Global-History-Databank/cliopatria">Cliopatria (CC BY 4.0)</a>
         <a href="https://www.naturalearthdata.com">Natural Earth</a>
         <a href="https://visibleearth.nasa.gov">NASA Blue Marble</a>
@@ -249,20 +555,33 @@ footer .marca { font-size: 1.1rem; }
   </section>
 
   <section id="progreso">
-    <div class="contenedor">
-      <div class="divisor"><span></span></div>
-      <h2 data-t="progreso">En qué va</h2>
-      <p class="intro" data-t="progreso_intro">Está en desarrollo y se construye a la vista: cada paso tiene su tarea en GitHub.</p>
+    <div class="contenedor centrado">
+      <span class="etiqueta revelar" data-t="et_progreso">VII · El camino</span>
+      <div class="divisor revelar"><span></span></div>
+      <h2 class="revelar" data-t="progreso">En qué va</h2>
+      <p class="intro revelar" style="--i:1" data-t="progreso_intro">Está en desarrollo y se construye a la vista: cada paso tiene su tarea en GitHub.</p>
       <div class="hoja">
-        <div class="fase hecha"><b data-t="f1">0.1 · hecha</b><span data-t="f1s">Mapa 2D, fronteras, línea de tiempo, panel, enciclopedia piloto de Egipto</span></div>
-        <div class="fase hecha"><b data-t="f2">0.2 · hecha</b><span data-t="f2s">Que todo se pueda tocar: religiones, culturas e idiomas con su desglose</span></div>
-        <div class="fase hecha"><b data-t="f3">0.3 · hecha</b><span data-t="f3s">Enciclopedia progresiva con editor, Wikipedia y revisión humana</span></div>
-        <div class="fase ahora"><b data-t="f4">0.4 · 0.5 · sigue</b><span data-t="f4s">Datos abiertos a escala, migraciones y rutas animadas</span></div>
-        <div class="fase"><b>0.6 · 1.0</b><span data-t="f5s">Vista 3D, versión web y datos revisados por especialistas</span></div>
+        <div class="fase hecha revelar" style="--i:0"><b data-t="f1">0.1 · hecha</b><span data-t="f1s">Mapa 2D, fronteras, línea de tiempo, panel, enciclopedia piloto de Egipto</span></div>
+        <div class="fase hecha revelar" style="--i:1"><b data-t="f2">0.2 · hecha</b><span data-t="f2s">Que todo se pueda tocar: religiones, culturas e idiomas con su desglose</span></div>
+        <div class="fase hecha revelar" style="--i:2"><b data-t="f3">0.3 · hecha</b><span data-t="f3s">Enciclopedia progresiva con editor, Wikipedia y revisión humana</span></div>
+        <div class="fase ahora revelar" style="--i:3"><b data-t="f4">0.4 · 0.5 · sigue</b><span data-t="f4s">Datos abiertos a escala, migraciones y rutas animadas</span></div>
+        <div class="fase revelar" style="--i:4"><b>0.6 · 1.0</b><span data-t="f5s">Vista 3D, versión web y datos revisados por especialistas</span></div>
       </div>
-      <div class="botones" style="margin-top:2.6rem">
+      <div class="botones revelar" style="margin-top:3.2rem; justify-content:center">
         <a class="boton" href="https://github.com/bafif/tmap/blob/main/PROGRESO.md" data-href-en="https://github.com/bafif/tmap/blob/main/PROGRESO.en.md" data-t="hecho_falta">Lo hecho y lo que falta</a>
         <a class="boton" href="https://github.com/bafif/tmap/issues" data-t="proponer">Proponer una idea o una fuente</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="final">
+    <div class="contenedor">
+      <span class="rosa-final revelar" aria-hidden="true"><svg><use href="#rosa"/></svg></span>
+      <h2 class="revelar" data-t="final">Abrí el atlas</h2>
+      <p class="intro revelar" style="--i:1; color: var(--suave)" data-t="final_intro">Libre, sin cuentas y sin telemetría. Para Windows, macOS y Linux.</p>
+      <div class="botones revelar" style="--i:2">
+        <a class="boton principal" href="https://github.com/bafif/tmap#instalar" data-t="probarlo" data-href-en="https://github.com/bafif/tmap/blob/main/README.en.md#install">Probarlo</a>
+        <a class="boton" href="https://github.com/bafif/tmap/blob/main/PROGRESO.md" data-href-en="https://github.com/bafif/tmap/blob/main/PROGRESO.en.md" data-t="seguir">Seguir el progreso</a>
       </div>
     </div>
   </section>
@@ -280,26 +599,41 @@ footer .marca { font-size: 1.1rem; }
 </footer>
 
 <script>
-// Idioma de la página: el que se eligió con ES/EN (queda guardado en este navegador) o, si no se eligió ninguno,
-// español cuando alguno de los idiomas preferidos del navegador es español, e inglés en cualquier otro caso. El
-// español está en el HTML (así se lee también sin JavaScript); el inglés, acá.
 (function () {
+  "use strict";
+  var quieto = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  // ───── Idioma ─────
+  // El que se eligió con ES/EN (queda guardado en este navegador) o, si no se eligió ninguno, español cuando alguno de
+  // los idiomas preferidos del navegador es español, e inglés en cualquier otro caso. El español está en el HTML (así
+  // se lee también sin JavaScript); el inglés, acá.
   var EN = {
     titulo_pagina: "TellMAP · An atlas of history and its sources",
     descripcion: "World history on a living map, with its sources at hand: borders from 3400 BC to today, thinkers, events and the texts written in each place and period.",
     lema_corto: "an atlas of history and its sources",
-    nav_biblioteca: "The library", nav_como: "How it's made", nav_progreso: "Progress",
+    saltar: "click to enter",
+    nav_biblioteca: "The library", nav_miradas: "The map", nav_como: "How it's made", nav_progreso: "Progress",
+    sobretitulo: "A free historical atlas",
     titulo: "World history<br>on a living map",
     lema: "Move the timeline and watch borders shift, cities rise and <em>the texts written in each place</em> appear, from 3400 BC to today.",
-    probarlo: "Try it", codigo: "See the code", seguir: "Follow the progress",
-    alt_portada: "TellMAP in 1350 BC: Egypt selected, with the side panel listing the sources written there at the time, such as the Amarna letters and the Great Hymn to the Aten",
+    probarlo: "Try it", codigo: "See the code", seguir: "Follow the progress", bajar: "Explore",
+    alt_cine: "Five thousand years of borders in TellMAP: from 3000 BC to 1900, from Europe to India",
+    et_biblioteca: "I · The library",
     biblioteca: "A library ordered in space and time",
     biblioteca_intro: "Every text has two coordinates: where and when it was written, and which place and period it is about. If you go to Egypt in 1350 BC, you find the <em>Great Hymn to the Aten</em>, written in Amarna at that very time, next to Herodotus, who traveled Egypt and described it nine hundred years later, and to the Egyptologists who studied it.",
     li_primarias: "<b>Primary sources</b>: what was written there and then, with a link to the full text when it is in the public domain.",
     li_estudios: "<b>Studies</b>: what was written later about that place and period.",
     li_personas: "<b>People</b>: thinkers, rulers and authors who show up while they are alive.",
     li_hechos: "<b>Events</b>: battles, foundings and treaties that flash on their date.",
-    alt_mundo: "The world in AD 117: the Roman Empire at its greatest extent, the Parthians, the Kushan Empire, the Xianbei and the Han dynasty",
+    alt_egipto: "The camera flies from the Mediterranean to Egypt in 1350 BC; the New Kingdom is selected and the panel shows its written sources and the people alive at the time",
+    cap_egipto: "Egypt in 1350 BC: one click on the map and the panel shows what was written there at the time, and who was alive.",
+    frase: "The map is not the book's illustration: <em>it is the library's index.</em>",
+    et_tiempo: "II · Time",
+    tiempo: "Five thousand years in motion",
+    tiempo_intro: "The borders of 1,637 political entities, year by year, from Cliopatria (Seshat Global History Databank): 13,400 records reviewed by historians. Press play and watch Athens, Carthage and Rome rise, clash and fall.",
+    alt_mediterraneo: "The Mediterranean from 500 BC to AD 480: borders change year by year as the timeline runs",
+    cap_mediterraneo: "The Mediterranean from 500 BC to AD 480, uncut: the map applies each change of ruler in about 3 ms.",
+    et_distinto: "III · The method",
     distinto: "What makes it different",
     distinto_intro: "Made for studying history the other way around: starting from the map and the sources.",
     t1: "Borders you can trust",
@@ -310,15 +644,24 @@ footer .marca { font-size: 1.1rem; }
     t3p: "Ancient figures are published estimates, with their author and their uncertainty. What isn't known is said so.",
     t4: "The look of the great maps",
     t4p: "Shaded relief, rivers, nautical-chart coastlines and names that curve over the land, with three themes and four quality levels.",
-    c1n: "5,400", c1: "years, from 3400 BC to 2024",
-    c2n: "58,076", c2: "units that follow the real borders",
-    c3n: "1,001,996", c3: "changes of ruler, which the map applies in about 3 ms per year",
+    c1: "years, from 3400 BC to 2024",
+    c2: "units that follow the real borders",
+    c3: "changes of ruler, which the map applies in about 3 ms per year",
     c4: "accounts and telemetry",
+    et_miradas: "IV · The views",
+    miradas: "Five views of the same world",
+    miradas_intro: "Political, terrain, religion, culture and language: each mode paints the map with a different question, and everything can be clicked to see its breakdown.",
+    alt_modos: "The world in 1500 in the political, terrain, religion and culture modes, one after another",
+    cap_modos: "The year 1500 in political, terrain, religion and culture mode.",
+    et_temas: "V · The themes",
     temas: "Three themes, the same world",
     temas_intro: "Marble and bronze, Illuminated parchment, and Ink and brass. Four graphics quality levels, so it runs well on anything from an old laptop to a gaming PC.",
-    alt_temas: "The same place in the three themes: Marble and bronze with the sources, Illuminated parchment with the history of the place, and Ink and brass with the people and events",
+    alt_temas: "Egypt in 1350 BC with the panel open, in the Marble and bronze, Illuminated parchment and Ink and brass themes",
+    cap_temas: "The same Egypt in Marble and bronze, Illuminated parchment and Ink and brass.",
+    et_como: "VI · The workshop",
     como: "How it's made",
     como_intro: "Free software (AGPL-3.0) built with Godot, on open data. The encyclopedia grows bit by bit, in packages anyone can read and review, with Wikipedia and Wikidata, entries that always cite their sources, and human review.",
+    et_progreso: "VII · The road",
     progreso: "Where it stands",
     progreso_intro: "It's in development and built in the open: every step has its issue on GitHub.",
     f1: "0.1 · done", f1s: "2D map, borders, timeline, side panel, pilot encyclopedia on Egypt",
@@ -327,53 +670,295 @@ footer .marca { font-size: 1.1rem; }
     f4: "0.4 · 0.5 · next", f4s: "Open data at scale, animated migrations and routes",
     f5s: "3D view, web version and data reviewed by specialists",
     hecho_falta: "What's done and what's left", proponer: "Suggest an idea or a source",
+    final: "Open the atlas",
+    final_intro: "Free, with no accounts and no telemetry. For Windows, macOS and Linux.",
     hecho_por: "made by",
     licencia: "Code under <a href=\"https://github.com/bafif/tmap/blob/main/LICENSE\">AGPL-3.0</a>. The data keep their licenses; the Cinzel and EB Garamond typefaces are under the SIL Open Font License.",
     leer_readme: "The full README"
   };
   var CLAVE = "tellmap-idioma";
-  var originales = null;
+  var idioma = "es";
+  var descripcion = document.querySelector('meta[name="description"]');
+  var originales = { titulo_pagina: document.title, descripcion: descripcion.content, t: [], aria: [], href: [] };
+  document.querySelectorAll("[data-t]").forEach(function (el) { originales.t.push([el, el.innerHTML]); });
+  document.querySelectorAll("[data-t-aria]").forEach(function (el) { originales.aria.push([el, el.getAttribute("aria-label")]); });
+  document.querySelectorAll("[data-href-en]").forEach(function (el) { originales.href.push([el, el.href]); });
 
   function guardado() {
     try { var v = localStorage.getItem(CLAVE); return v === "es" || v === "en" ? v : null; } catch (e) { return null; }
   }
-
   function detectado() {
     var lista = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ""];
-    for (var i = 0; i < lista.length; i++) {
-      if (/^es(-|_|$)/i.test(lista[i] || "")) return "es";
-    }
+    for (var i = 0; i < lista.length; i++) if (/^es(-|_|$)/i.test(lista[i] || "")) return "es";
     return "en";
   }
-
-  function aplicar(idioma) {
-    var descripcion = document.querySelector('meta[name="description"]');
-    if (!originales) {
-      originales = { titulo_pagina: document.title, descripcion: descripcion.content, t: [], alt: [], href: [] };
-      document.querySelectorAll("[data-t]").forEach(function (el) { originales.t.push([el, el.innerHTML]); });
-      document.querySelectorAll("[data-t-alt]").forEach(function (el) { originales.alt.push([el, el.alt]); });
-      document.querySelectorAll("[data-href-en]").forEach(function (el) { originales.href.push([el, el.href]); });
-    }
-    var en = idioma === "en";
-    document.documentElement.lang = idioma;
+  function aplicar(nuevo) {
+    idioma = nuevo;
+    var en = nuevo === "en";
+    document.documentElement.lang = nuevo;
     document.title = en ? EN.titulo_pagina : originales.titulo_pagina;
     descripcion.content = en ? EN.descripcion : originales.descripcion;
     originales.t.forEach(function (p) { p[0].innerHTML = en ? EN[p[0].dataset.t] : p[1]; });
-    originales.alt.forEach(function (p) { p[0].alt = en ? EN[p[0].dataset.tAlt] : p[1]; });
+    originales.aria.forEach(function (p) { p[0].setAttribute("aria-label", en ? EN[p[0].dataset.tAria] : p[1]); });
     originales.href.forEach(function (p) { p[0].href = en ? p[0].dataset.hrefEn : p[1]; });
     document.querySelectorAll("[data-idioma]").forEach(function (b) {
-      b.setAttribute("aria-pressed", b.dataset.idioma === idioma ? "true" : "false");
+      b.setAttribute("aria-pressed", b.dataset.idioma === nuevo ? "true" : "false");
     });
+    partirFrase();
+    document.querySelectorAll(".cifra b[data-n]").forEach(function (b) { if (!b.dataset.contando) b.textContent = numero(+b.dataset.n); });
+    alScroll();
   }
-
   document.querySelectorAll("[data-idioma]").forEach(function (b) {
     b.addEventListener("click", function () {
       try { localStorage.setItem(CLAVE, b.dataset.idioma); } catch (e) {}
       aplicar(b.dataset.idioma);
     });
   });
-  var idioma = guardado() || detectado();
-  if (idioma !== "es") aplicar(idioma);
+
+  // Números: en español con espacio de miles desde cinco cifras (58 076), en inglés con coma (58,076).
+  function numero(n) {
+    if (idioma === "en") return n.toLocaleString("en-US");
+    var s = String(n);
+    return s.length < 5 ? s : s.replace(/\B(?=(\d{3})+(?!\d))/g, " ");
+  }
+  // La regla de arriba va de 3400 a. C. a 2024 (no existe el año 0).
+  function anio(f) {
+    var a = Math.round(-3400 + f * 5423);
+    if (a >= 0) a += 1;
+    if (a < 0) return idioma === "en" ? (-a) + " BC" : (-a) + " a. C.";
+    return String(a);
+  }
+
+  // ───── La frase que se enciende palabra por palabra ─────
+  var frase = document.querySelector("[data-palabras]");
+  function partirFrase() {
+    if (!frase) return;
+    (function recorrer(nodo) {
+      Array.prototype.slice.call(nodo.childNodes).forEach(function (n) {
+        if (n.nodeType === 3) {
+          var frag = document.createDocumentFragment();
+          n.textContent.split(/(\s+)/).forEach(function (t) {
+            if (!t) return;
+            if (/^\s+$/.test(t)) { frag.appendChild(document.createTextNode(t)); return; }
+            var s = document.createElement("span"); s.className = "palabra"; s.textContent = t; frag.appendChild(s);
+          });
+          nodo.replaceChild(frag, n);
+        } else if (n.nodeType === 1 && !n.classList.contains("palabra")) recorrer(n);
+      });
+    })(frase);
+  }
+
+  // ───── Telón de entrada: la rosa de los vientos se arma y el telón se abre sobre el mapa ─────
+  var telon = document.getElementById("telon");
+  var cine = document.querySelector(".cine");
+  var videoCine = cine.querySelector("video");
+  var abierto = false;
+  function abrirTelon() {
+    if (abierto) return;
+    abierto = true;
+    telon.classList.add("abierto");
+    document.body.classList.remove("con-telon");
+    cine.classList.add("vista");
+    chispas();
+    try { sessionStorage.setItem("tellmap-telon", "1"); } catch (e) {}
+    setTimeout(function () { telon.remove(); }, 1600);
+  }
+  var yaVisto = false;
+  try { yaVisto = sessionStorage.getItem("tellmap-telon") === "1"; } catch (e) {}
+  if (quieto || yaVisto || location.hash) {
+    telon.remove(); document.body.classList.remove("con-telon"); abierto = true;
+    requestAnimationFrame(function () { cine.classList.add("vista"); });
+  } else {
+    setTimeout(function () { telon.classList.add("listo"); }, 900);
+    setTimeout(abrirTelon, 2700);
+    telon.addEventListener("click", abrirTelon);
+    window.addEventListener("keydown", abrirTelon, { once: true });
+    window.addEventListener("wheel", abrirTelon, { once: true, passive: true });
+    window.addEventListener("touchstart", abrirTelon, { once: true, passive: true });
+  }
+
+  // ───── Video de la portada y su luz ambiente, como el modo cine ─────
+  var pantalla = cine.querySelector(".pantalla");
+  var imgCine = pantalla.querySelector("img");
+  var cineVisible = true;
+  function reproducir(v) { if (quieto) return; v.muted = true; var r = v.play(); if (r && r.catch) r.catch(function () {}); }
+  videoCine.addEventListener("playing", function () { pantalla.classList.add("reproduce"); });
+  reproducir(videoCine);
+  var ambiente = cine.querySelector(".ambiente");
+  var ctxA = ambiente.getContext("2d");
+  function pintarAmbiente() {
+    try {
+      if (videoCine.readyState >= 2) ctxA.drawImage(videoCine, 0, 0, ambiente.width, ambiente.height);
+      else if (imgCine.complete && imgCine.naturalWidth) ctxA.drawImage(imgCine, 0, 0, ambiente.width, ambiente.height);
+    } catch (e) {}
+  }
+  imgCine.addEventListener("load", pintarAmbiente);
+  pintarAmbiente();
+  setInterval(function () { if (!document.hidden && cineVisible) pintarAmbiente(); }, 140);
+
+  // ───── Videos de las escenas: se cargan al acercarse y se pausan fuera de pantalla ─────
+  var videos = document.querySelectorAll("video[data-src]");
+  if (quieto) videos.forEach(function (v) { v.controls = true; });
+  if ("IntersectionObserver" in window) {
+    var ovid = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        var v = e.target;
+        if (e.isIntersecting) {
+          if (!v.getAttribute("src")) { v.preload = "auto"; v.src = v.dataset.src; }
+          reproducir(v);
+        } else if (!v.paused) v.pause();
+      });
+    }, { rootMargin: "200px 0px" });
+    videos.forEach(function (v) { ovid.observe(v); });
+    new IntersectionObserver(function (es) {
+      cineVisible = es[0].isIntersecting;
+      if (cineVisible) reproducir(videoCine); else videoCine.pause();
+    }).observe(cine);
+  } else videos.forEach(function (v) { v.src = v.dataset.src; reproducir(v); });
+
+  // ───── Revelado al hacer scroll ─────
+  var revelables = document.querySelectorAll(".revelar, .hoja");
+  if ("IntersectionObserver" in window && !quieto) {
+    var orev = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        e.target.classList.add("visto");
+        if (e.target.matches(".cifra")) contar(e.target.querySelector("b"));
+        orev.unobserve(e.target);
+      });
+    }, { threshold: .15, rootMargin: "0px 0px -6% 0px" });
+    revelables.forEach(function (el) { orev.observe(el); });
+  } else revelables.forEach(function (el) { el.classList.add("visto"); });
+
+  function contar(b) {
+    var fin = +b.dataset.n;
+    if (!fin || b.dataset.contado) return;
+    b.dataset.contado = b.dataset.contando = "1";
+    var t0 = performance.now(), dur = 1800;
+    (function paso(t) {
+      var x = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - x, 4);
+      b.textContent = numero(Math.round(fin * e));
+      if (x < 1) requestAnimationFrame(paso); else delete b.dataset.contando;
+    })(t0);
+  }
+
+  // Brillo que sigue al mouse en las tarjetas
+  document.querySelectorAll(".tarjeta").forEach(function (t) {
+    t.addEventListener("pointermove", function (e) {
+      var r = t.getBoundingClientRect();
+      t.style.setProperty("--x", (e.clientX - r.left) + "px"); t.style.setProperty("--y", (e.clientY - r.top) + "px");
+    });
+  });
+
+  // ───── Scroll: barra, regla de años, portada que se aleja, frase que se enciende ─────
+  var barra = document.querySelector("header.barra");
+  var regla = barra.querySelector(".regla");
+  var reglaAnio = regla.querySelector("b");
+  var escenario = cine.querySelector(".escenario");
+  var textoCine = cine.querySelector(".texto");
+  var flecha = cine.querySelector(".bajar");
+  var pedido = false;
+  function alScroll() {
+    pedido = false;
+    var y = window.scrollY, h = window.innerHeight;
+    var total = Math.max(1, document.documentElement.scrollHeight - h);
+    var f = Math.min(1, Math.max(0, y / total));
+    barra.classList.toggle("solida", y > 40);
+    regla.style.setProperty("--f", f.toFixed(4));
+    reglaAnio.textContent = anio(f);
+    if (quieto) return;
+    var k = Math.min(1, y / (h * .9));
+    var ancho = window.innerWidth > 960;
+    escenario.style.setProperty("--escala", (1 - k * .1).toFixed(4));
+    textoCine.style.setProperty("--opacidad", ancho ? (1 - k * 1.4).toFixed(3) : 1);
+    textoCine.style.transform = ancho ? "translateY(calc(-56% - " + (k * 60).toFixed(1) + "px))" : "";
+    flecha.style.setProperty("--opacidad", (1 - k * 3).toFixed(3));
+    if (frase) {
+      var r = frase.getBoundingClientRect();
+      var avance = (h * .85 - r.top) / (r.height + h * .35);
+      var ps = frase.querySelectorAll(".palabra");
+      var n = Math.round(Math.min(1, Math.max(0, avance)) * ps.length * 1.15);
+      for (var i = 0; i < ps.length; i++) ps[i].classList.toggle("on", i < n);
+    }
+  }
+  window.addEventListener("scroll", function () { if (!pedido) { pedido = true; requestAnimationFrame(alScroll); } }, { passive: true });
+  window.addEventListener("resize", alScroll);
+
+  // ───── Polvo dorado: motas que suben despacio, se corren con el scroll y esquivan el mouse ─────
+  var lienzo = document.getElementById("polvo");
+  var ctx = lienzo.getContext("2d");
+  var dpr = Math.min(window.devicePixelRatio || 1, 2);
+  var W = 0, H = 0, motas = [], destellos = [], mouse = { x: -9999, y: -9999 };
+  var sprite = document.createElement("canvas");
+  sprite.width = sprite.height = 64;
+  (function () {
+    var g = sprite.getContext("2d"), gr = g.createRadialGradient(32, 32, 0, 32, 32, 32);
+    gr.addColorStop(0, "rgba(255,242,210,1)"); gr.addColorStop(.18, "rgba(240,217,166,.85)");
+    gr.addColorStop(.45, "rgba(201,160,74,.25)"); gr.addColorStop(1, "rgba(201,160,74,0)");
+    g.fillStyle = gr; g.fillRect(0, 0, 64, 64);
+  })();
+  function nuevaMota(cualquierLado) {
+    var z = Math.random() * .85 + .15;
+    return { x: Math.random() * W, y: cualquierLado ? Math.random() * H : H + 20, z: z,
+      vy: -(Math.random() * .25 + .05) * z, fase: Math.random() * 6.28, vel: Math.random() * .02 + .005,
+      tam: (Math.random() * 2.2 + 1.2) * z, ox: 0, oy: 0 };
+  }
+  function medir() {
+    W = window.innerWidth; H = window.innerHeight;
+    lienzo.width = W * dpr; lienzo.height = H * dpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    var n = Math.round(Math.min(150, Math.max(50, W * H / 11000)));
+    while (motas.length < n) motas.push(nuevaMota(true));
+    motas.length = n;
+  }
+  function chispas() {
+    if (quieto) return;
+    for (var i = 0; i < 120; i++) {
+      var a = Math.random() * 6.283, v = Math.random() * 7 + 1.5;
+      destellos.push({ x: W / 2, y: H / 2, vx: Math.cos(a) * v, vy: Math.sin(a) * v, vida: 1, tam: Math.random() * 3 + 1.5 });
+    }
+  }
+  var ultimoY = window.scrollY;
+  function dibujar() {
+    requestAnimationFrame(dibujar);
+    if (document.hidden) return;
+    ctx.clearRect(0, 0, W, H);
+    var dy = window.scrollY - ultimoY; ultimoY = window.scrollY;
+    ctx.globalCompositeOperation = "lighter";
+    for (var i = 0; i < motas.length; i++) {
+      var m = motas[i];
+      m.fase += m.vel;
+      m.y += m.vy - dy * m.z * .35;
+      m.x += Math.sin(m.fase) * .15 * m.z;
+      var ddx = m.x - mouse.x, ddy = m.y - mouse.y, d2 = ddx * ddx + ddy * ddy;
+      if (d2 < 14000) { var fz = (1 - d2 / 14000) * 1.4; m.ox += ddx / 100 * fz; m.oy += ddy / 100 * fz; }
+      m.ox *= .94; m.oy *= .94;
+      if (m.y < -30) { motas[i] = nuevaMota(false); continue; }
+      if (m.y > H + 40) m.y = -20;
+      var s = m.tam * 6;
+      ctx.globalAlpha = (.35 + .65 * (Math.sin(m.fase * 2.3) * .5 + .5)) * m.z * .75;
+      ctx.drawImage(sprite, m.x + m.ox - s / 2, m.y + m.oy - s / 2, s, s);
+    }
+    for (var j = destellos.length - 1; j >= 0; j--) {
+      var c = destellos[j];
+      c.x += c.vx; c.y += c.vy; c.vx *= .965; c.vy = c.vy * .965 + .03; c.vida -= .011;
+      if (c.vida <= 0) { destellos.splice(j, 1); continue; }
+      var t = c.tam * 7 * c.vida;
+      ctx.globalAlpha = c.vida;
+      ctx.drawImage(sprite, c.x - t / 2, c.y - t / 2, t, t);
+    }
+    ctx.globalAlpha = 1; ctx.globalCompositeOperation = "source-over";
+  }
+  if (!quieto) {
+    medir();
+    window.addEventListener("resize", medir);
+    window.addEventListener("pointermove", function (e) { mouse.x = e.clientX; mouse.y = e.clientY; }, { passive: true });
+    requestAnimationFrame(dibujar);
+  } else lienzo.remove();
+
+  // ───── Arranque ─────
+  idioma = guardado() || detectado();
+  if (idioma !== "es") aplicar(idioma); else { partirFrase(); alScroll(); }
 })();
 </script>
 </body>
