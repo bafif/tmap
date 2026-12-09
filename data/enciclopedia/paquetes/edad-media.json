@@ -3961,8 +3961,8 @@
           "hasta": 1870,
           "nombre": "Protestantismo (luteranos y reformados)",
           "familia": "protestantismo",
-          "peso": "importante",
-          "nota": "Tras la Paz de Augsburgo el norte es luterano y reformado, y el sur y el Rin siguen católicos; no hay recuento de conjunto de toda la región y no se marca mayoritaria."
+          "peso": "mayoritaria",
+          "nota": "Mayoría relativa: tras la Paz de Augsburgo el norte es luterano y reformado, y el sur y el Rin siguen católicos. No hay un recuento de toda la región antes de 1871, cuando unas dos terceras partes del Imperio alemán eran protestantes; los Países Bajos también lo eran en su mayoría."
         },
         {
           "desde": 1871,
@@ -3987,6 +3987,14 @@
           "familia": "sin-religion",
           "peso": "mayoritaria",
           "nota": "Es hoy el grupo más grande: casi la mitad de la población, por encima de cada una de las dos Iglesias (23,7 % la católica y 21,5 % la EKD en 2024). Entre 1971 y 2015 las tres cifras eran parecidas y no se marca mayoritaria."
+        },
+        {
+          "desde": 1971,
+          "hasta": 2015,
+          "nombre": "Cristianismo (católicos y protestantes)",
+          "familia": "cristianismo",
+          "peso": "mayoritaria",
+          "nota": "Católicos y protestantes juntos siguen siendo la mayoría de la población, pero ninguna de las dos Iglesias se distingue por sí sola y los sin afiliación crecen; desde 2016 estos son el grupo más grande."
         }
       ],
       "culturas": [

@@ -1368,7 +1368,7 @@
           "nota": "Con el islam en igualdad de peso, la región queda sin religión mayoritaria hasta 1799: no hay censos que digan cuál pesaba más."
         },
         {
-          "desde": 1552,
+          "desde": 1800,
           "hasta": null,
           "nombre": "Religiones tradicionales de maris y udmurtos y cultos sincréticos",
           "familia": "paganismo-finico",
@@ -1422,6 +1422,14 @@
           "familia": "irreligion",
           "peso": "importante",
           "nota": "La Iglesia y el islam fueron perseguidos; las cifras de la época son poco fiables."
+        },
+        {
+          "desde": 1552,
+          "hasta": 1799,
+          "nombre": "Religiones tradicionales de maris y udmurtos y cultos sincréticos",
+          "familia": "paganismo-finico",
+          "peso": "minoritaria",
+          "nota": "La conquista rusa bautizó a la fuerza a muchos; en el siglo XVIII y de nuevo en el XIX hubo conversiones masivas y recaídas («apostasías»); el paganismo mari y udmurto sobrevive hasta hoy."
         }
       ],
       "culturas": [
