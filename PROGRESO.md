@@ -162,8 +162,13 @@ Lo cubierto y lo que falta, región por región, está en [el informe de cobertu
       Edad del Hierro, los contornos de Parsua y Ellipi son conjeturales, y el fin de Urartu, que Cliopatria lleva
       hasta 551 a. C., no es seguro (la conquista meda se pone entre c. 610 y 585). Después de la caída de Asiria, la
       etapa propia del Imperio neoasirio pasa entera a Babilonia en 611-601 a. C., sin la parte que tomaron los medos
-      ni el dominio egipcio de Siria y el Levante de 609-605. Los errores de Cliopatria que se corrigen acá se le
-      reportan.
+      ni el dominio egipcio de Siria y el Levante de 609-605. De 1200 a. C. a 500 d. C. fuera de Oriente Próximo, los
+      contornos se trazaron por valles y costas sin atlas a la vista y varias fechas de fin son convencionales (los
+      mahajanapadas, las *civitates* belgas, los masilios); faltan Awsan (sin ubicación firme de su capital),
+      Pataliputra entre 0 y 319, Mégara, Mesene, Eubea, Caere y los etruscos después de 500 a. C., Macedonia en
+      292-278, Judea en 167-145, Omán, Kinda y Bahréin después de 331 a. C. Constantinopla no tiene dueño en
+      Cliopatria en ningún año (salvo el Imperio latino): la capa propia la cubre hasta 500 d. C. y falta después.
+      Los errores de Cliopatria que se corrigen acá se le reportan.
 
 ### Almacenamiento y descargas
 
@@ -246,6 +251,15 @@ trae cada uno está en [la enciclopedia](docs/es/enciclopedia.md#qué-hay-hoy).
   de la época de los karum, Arzawa, Alashiya, Kerma, Dilmún, los palacios de Creta, Pilos, Erlitou y Liangzhu,
   entre otras). Donde se pisan con Cliopatria gana la propia, y el contorno se queda corto donde el control es
   dudoso; la ficha de la entidad muestra cada etapa con su fuente y su nota.
+- **Fronteras propias de 1200 a. C. a 500 d. C. fuera de Oriente Próximo**: donde Cliopatria deja vacía una zona con
+  fichas en la enciclopedia, el mapa suma 95 entidades nuevas y 143 etapas (con las que completan entidades que ya
+  estaban): Bizancio en toda su historia antigua, las
+  polis griegas de la época clásica con su territorio, Siracusa, Tarento, Veyes, la Roma de los reyes y la República
+  temprana en el Lacio; Cartago y los fenicios de Occidente, Masalia, Tartesos, los pueblos íberos y celtíberos, las
+  *civitates* de la Galia de César y los reinos britanos con moneda; Kush con Kawa y Kerma, Dʿmt, Saba antes de 800,
+  los mineos, Qatabán y Lihyán; los janapadas del período védico y los mahajanapadas que faltaban, el comienzo de los
+  gupta, Shu y Qin; los olmecas, Teotihuacan, Cuicuilco, El Mirador, Kaminaljuyú, Chavín y los mochicas. Una cultura
+  arqueológica sin Estado documentado (Nazca, Pucará, Paracas) no se dibuja como reino.
 - **La Edad del Bronce en Egipto y Mesopotamia**: cuatro paquetes, del comienzo de la línea de tiempo (3400 a. C.) al
   fin del Reino Nuevo y de los casitas, con cada rey atestiguado de cada dinastía (los menores, con la lista de su
   dinastía como respaldo), sus funcionarios, campañas, archivos y sitios. Egipto sigue la cronología de Shaw (2000) y

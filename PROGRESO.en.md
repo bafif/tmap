@@ -160,7 +160,13 @@ What's covered and what's missing, region by region, is in [the coverage report]
       Ellipi are conjectural, and the end of Urartu, which Cliopatria carries to 551 BC, is uncertain (the Median
       conquest is placed between c. 610 and 585). After the fall of Assyria, the own stage
       for 611-601 BC hands the Neo-Assyrian Empire's outline whole to Babylon, without the part the Medes took or the
-      Egyptian hold on Syria and the Levant in 609-605. The Cliopatria errors corrected here are reported to it.
+      Egyptian hold on Syria and the Levant in 609-605. From 1200 BC to 500 AD outside the Near East, the outlines
+      were traced along valleys and coasts without an atlas at hand and several end dates are conventional (the
+      mahajanapadas, the Belgic *civitates*, the Massylii); still missing are Awsan (its capital has no firm
+      location), Pataliputra between 0 and 319, Megara, Messene, Euboea, Caere and the Etruscans after 500 BC,
+      Macedonia in 292-278, Judea in 167-145, Oman, Kinda and Bahrain after 331 BC. Constantinople has no owner in
+      Cliopatria in any year (except the Latin Empire): the own layer covers it up to 500 AD and it is missing after.
+      The Cliopatria errors corrected here are reported to it.
 
 ### Storage and downloads
 
@@ -244,6 +250,15 @@ New packages reach installed copies as data updates, without waiting for an app 
   of the karum period, Arzawa, Alashiya, Kerma, Dilmun, the palaces of Crete, Pylos, Erlitou and Liangzhu, among
   others). Where they overlap with Cliopatria the own entity wins, and the outline falls short where control is
   doubtful; the entity card shows each stage with its source and note.
+- **Own borders from 1200 BC to 500 AD outside the Near East**: where Cliopatria leaves empty an area with cards in
+  the encyclopedia, the map adds 95 new entities and 143 stages (counting
+  those that complete entities already there): Byzantium throughout its ancient history, the Greek
+  poleis of the Classical period with their territory, Syracuse, Taras, Veii, regal Rome and the early Republic in
+  Latium; Carthage and the western Phoenicians, Massalia, Tartessos, the Iberian and Celtiberian peoples, the
+  *civitates* of Caesar's Gaul and the British kingdoms that struck coins; Kush with Kawa and Kerma, Dʿmt, Saba before
+  800, the Minaeans, Qataban and Lihyan; the janapadas of the Vedic period and the missing mahajanapadas, the
+  beginning of the Guptas, Shu and Qin; the Olmecs, Teotihuacan, Cuicuilco, El Mirador, Kaminaljuyu, Chavín and the
+  Moche. An archaeological culture with no documented state (Nazca, Pucará, Paracas) is not drawn as a kingdom.
 - **The Bronze Age in Egypt and Mesopotamia**: four packages, from the start of the timeline (3400 BC) to the end of
   the New Kingdom and of the Kassites, with every attested king of every dynasty (the minor ones backed by their
   dynasty's list), their officials, campaigns, archives and sites. Egypt follows Shaw's chronology (2000) and
