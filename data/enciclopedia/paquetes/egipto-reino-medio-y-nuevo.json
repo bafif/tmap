@@ -3140,6 +3140,97 @@
         "en": "Chester Beatty Medical Papyrus"
       },
       "confianza": "media"
+    },
+    {
+      "id": "estelas-de-setau",
+      "titulo": "Estelas de Setau en Wadi es-Sebua",
+      "titulo_original": "Stelae of Setau",
+      "autor": "Setau",
+      "autor_id": "setau",
+      "tipo": "primaria",
+      "genero": "inscripcion",
+      "escrita": {
+        "anio": -1236,
+        "aprox": true,
+        "lugar": "Wadi es-Sebua",
+        "lon": 32.545,
+        "lat": 22.793
+      },
+      "trata": {
+        "regiones": [
+          "nubia",
+          "egipto"
+        ],
+        "desde": -1242,
+        "hasta": -1217
+      },
+      "idioma_original": "Egipcio",
+      "soporte": "Estelas autobiográficas",
+      "resumen": "Once estelas de Setau, virrey de Kush bajo Ramsés II, halladas en el patio del templo de Wadi es-Sebua y hoy en el Museo de El Cairo. Una larga inscripción autobiográfica cuenta su carrera, desde la escuela real hasta el virreinato, y sus trabajos en Nubia.",
+      "por_que_importa": "Permite reconstruir la carrera de un virrey de Kush y los deberes del cargo.",
+      "leer": [],
+      "wikipedia": {
+        "es": "Setau (Virrey de Kush)",
+        "en": "Setau"
+      },
+      "confianza": "media"
+    },
+    {
+      "id": "tumba-de-penne-en-aniba",
+      "titulo": "Tumba de Penne en Aniba",
+      "titulo_original": null,
+      "autor": "Penne",
+      "autor_id": null,
+      "tipo": "primaria",
+      "genero": "inscripcion",
+      "escrita": {
+        "anio": -1140,
+        "aprox": true,
+        "lugar": "Aniba (Miam)",
+        "lon": 32.003,
+        "lat": 22.731
+      },
+      "trata": {
+        "regiones": [
+          "nubia"
+        ],
+        "desde": -1143,
+        "hasta": -1136
+      },
+      "idioma_original": "Egipcio",
+      "soporte": "Inscripciones de una tumba",
+      "resumen": "Tumba de Penne, administrador de Wawat y alcalde de Aniba bajo Ramsés VI. Sus inscripciones mencionan una donación de tierras para mantener una estatua de culto del rey y narran incursiones punitivas más al sur, de las que Penne dice haber traído botín.",
+      "por_que_importa": "Es una de las pocas fuentes del control egipcio sobre Nubia a mediados del siglo XII a. C., cuando Egipto perdía sus posiciones en Canaán.",
+      "leer": [],
+      "confianza": "media"
+    },
+    {
+      "id": "brand-ramesses-ii",
+      "titulo": "Ramsés II, el faraón supremo de Egipto",
+      "titulo_original": "Ramesses II: Egypt's Ultimate Pharaoh",
+      "autor": "Peter J. Brand",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "historia",
+      "escrita": {
+        "anio": 2023,
+        "aprox": false,
+        "lugar": "Atlanta"
+      },
+      "trata": {
+        "regiones": [
+          "egipto",
+          "siria"
+        ],
+        "desde": -1330,
+        "hasta": -1200
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Libro",
+      "resumen": "Biografía de Ramsés II de Peter J. Brand, de 2023, con la situación que heredó de la dinastía 18. Recoge la campaña de Horemheb contra los hititas, atestiguada por un cuenco de granito publicado por Grimal en 2018 y por fragmentos de su templo de Tebas.",
+      "por_que_importa": "Es una de las pocas obras que recoge la evidencia reciente sobre las campañas de Horemheb en Siria.",
+      "leer": [],
+      "confianza": "media"
     }
   ],
   "personas": [
@@ -8579,7 +8670,9 @@
         "virrey"
       ],
       "resumen": "Virrey de Kush en la segunda mitad del reinado de Ramsés II, del año 38 al menos hasta el 63. Una larga autobiografía en Wadi es-Sebua cuenta su carrera, y construyó allí el templo de Ramsés II y el de Gerf Hussein.",
-      "obras": [],
+      "obras": [
+        "estelas-de-setau"
+      ],
       "wikipedia": {
         "es": "Setau (Virrey de Kush)",
         "en": "Setau"
@@ -11114,14 +11207,16 @@
       "lon": 36.52,
       "lat": 34.558,
       "tipo": "batalla",
-      "resumen": "Las campañas quinta a séptima de Tutmosis III, hacia sus años 29-31, apuntan a las ciudades fenicias y a Qadesh, sobre el Orontes. La fecha depende de la cronología, que los Anales fijan en años de reinado.",
+      "resumen": "Las campañas quinta a séptima de Tutmosis III, hacia sus años 29-31, apuntan a las ciudades fenicias y a Qadesh, sobre el Orontes. Tomó la ciudad y el territorio de Ardata, puso guarniciones en Djahy, tomó Simira y sofocó una nueva rebelión de Ardata; en el año 31 tomó el puerto de Ullaza y los demás puertos fenicios, tomó rehenes de las familias nobles para evitar nuevas rebeliones y llevó el grano de Siria a sus puertos. Algunos suponen que en la sexta campaña las tropas fueron por mar a Biblos, desde donde habría partido en el año 33 la octava campaña contra Mitani. La fecha depende de la cronología, que los Anales fijan en años de reinado.",
       "regiones": [
         "siria",
         "levante",
-        "egipto"
+        "egipto",
+        "libano"
       ],
       "fuentes": [
-        "anales-de-tutmosis-iii"
+        "anales-de-tutmosis-iii",
+        "redford-egypt-canaan-israel"
       ],
       "wikipedia": {
         "es": "Tutmosis III",
@@ -11580,7 +11675,7 @@
     },
     {
       "id": "restauracion-del-orden-por-setnajt",
-      "titulo": "Setnajt funda la dinastía 20",
+      "titulo": "Comienzo de la dinastía 20",
       "anio": -1186,
       "anio_hasta": null,
       "aprox": true,
@@ -11597,8 +11692,8 @@
         "papiro-harris-i"
       ],
       "wikipedia": {
-        "es": "Sethnajt",
-        "en": "Setnakhte"
+        "es": "Dinastía XX de Egipto",
+        "en": "Twentieth Dynasty of Egypt"
       }
     },
     {
@@ -12437,6 +12532,265 @@
       "wikipedia": {
         "es": "Colapso de la Edad del Bronce Tardía",
         "en": "Late Bronze Age collapse"
+      }
+    },
+    {
+      "id": "periodo-amarniense",
+      "titulo": "Período amarniense",
+      "anio": -1348,
+      "anio_hasta": -1332,
+      "aprox": true,
+      "lugar": "Amarna",
+      "lon": 30.896,
+      "lat": 27.645,
+      "tipo": "politico",
+      "resumen": "Período del Reino Nuevo que se cuenta desde que Akenatón trasladó la corte a Ajetatón (Amarna), hacia el año 5 de su reinado (c. 1348-1346 a. C.), hasta la vuelta a Tebas con Tutankamón (c. 1332 a. C.). Abarca a Akenatón, a Esmenejkara, a Neferneferuatón y el comienzo del reinado de Tutankamón, con el culto exclusivo de Atón y un arte propio, el amarniense. Allí se hallaron las cartas de Amarna, la correspondencia diplomática del rey con las cortes de Asia. La reforma religiosa que lo inicia tiene su propia ficha. Con Tutankamón se restauró el culto de Amón.",
+      "regiones": [
+        "alto-egipto",
+        "egipto"
+      ],
+      "fuentes": [
+        "oxford-history-of-ancient-egypt",
+        "cartas-de-amarna"
+      ],
+      "wikipedia": {
+        "es": "Periodo amarniense",
+        "en": "Amarna Period"
+      }
+    },
+    {
+      "id": "apogeo-hicso-bajo-jyan",
+      "titulo": "Jyan en Avaris: el reino hicso",
+      "anio": -1700,
+      "anio_hasta": -1580,
+      "aprox": true,
+      "lugar": "Avaris (Tell el-Daba)",
+      "lon": 31.823,
+      "lat": 30.786,
+      "tipo": "politico",
+      "resumen": "Jyan, rey hicso de la dinastía 15, gobernó desde Avaris, donde tenía un palacio fortificado. Es de los hicsos mejor conocidos por sus sellos, y objetos con su nombre aparecieron en Cnosos y en Hattusa, y una pieza suya en el mercado de antigüedades de Bagdad. Su cronología es incierta: hoy no se lo fecha con precisión, y Aston muestra que la evidencia es compatible con un reinado entre 1700 y 1580 a. C., con 1700 como escenario preferido; los sellos de Jyan hallados en Edfu junto a los de Sobekhotep IV, de la dinastía 13, sugieren que fue contemporáneo del final de esa dinastía. Según Bietak, su reinado fue el apogeo hicso, con dominio directo del Bajo y el Medio Egipto hasta Cusae e indirecto hasta Tebas; otros autores, como Ilin-Tomich, lo limitan al Delta oriental.",
+      "regiones": [
+        "bajo-egipto",
+        "egipto"
+      ],
+      "fuentes": [
+        "ryholt-1997"
+      ],
+      "wikipedia": {
+        "es": "Jyan",
+        "en": "Khyan"
+      }
+    },
+    {
+      "id": "hatshepsut-restaura-lo-destruido-por-los-hicsos",
+      "titulo": "Hatshepsut dice haber restaurado lo que destruyeron los hicsos",
+      "anio": -1470,
+      "anio_hasta": null,
+      "aprox": true,
+      "lugar": "Speos Artemidos",
+      "lon": 30.873,
+      "lat": 27.904,
+      "tipo": "politico",
+      "resumen": "En la fachada del templo de Pakhet, excavado en la roca cerca de Beni Hasan, Hatshepsut denuncia a los hicsos y dice haber restaurado lo que estaba en ruinas y levantado lo que quedó sin terminar «desde que los asiáticos estaban en medio de Avaris, en el norte»; la inscripción no da cifras de años. Con el texto legitima su reinado.",
+      "regiones": [
+        "alto-egipto",
+        "egipto"
+      ],
+      "fuentes": [
+        "inscripcion-del-speos-artemidos"
+      ],
+      "wikipedia": {
+        "es": "Speos Artemidos",
+        "en": "Speos Artemidos"
+      }
+    },
+    {
+      "id": "estela-del-sueno-de-tutmosis-iv",
+      "titulo": "Tutmosis IV desentierra la Esfinge (Estela del Sueño)",
+      "anio": -1400,
+      "anio_hasta": null,
+      "aprox": true,
+      "lugar": "Giza",
+      "lon": 31.134,
+      "lat": 29.979,
+      "tipo": "cultural",
+      "resumen": "Siendo príncipe, Tutmosis IV soñó que la Esfinge de Giza le prometía el trono si la desenterraba; lo cuenta una estela de granito que puso entre sus patas, que documenta la limpieza del monumento y su culto en el Reino Nuevo. Es un relato de legitimación del rey y no prueba por sí solo cómo llegó al trono.",
+      "regiones": [
+        "bajo-egipto",
+        "egipto"
+      ],
+      "fuentes": [
+        "estela-del-sueno"
+      ],
+      "wikipedia": {
+        "es": "Estela del Sueño",
+        "en": "Dream Stele"
+      }
+    },
+    {
+      "id": "tumba-de-horemheb-en-saqqara",
+      "titulo": "Horemheb se hace una tumba en Saqqara",
+      "anio": -1330,
+      "anio_hasta": null,
+      "aprox": true,
+      "lugar": "Saqqara",
+      "lon": 31.216,
+      "lat": 29.871,
+      "tipo": "construccion",
+      "resumen": "Siendo general de Tutankamón, Horemheb se hizo una tumba en Saqqara, cerca de Menfis; sus inscripciones lo titulan «príncipe hereditario» y lugarteniente del rey en todo el país, títulos que Gardiner entendió como los de un heredero reconocido, aunque otros autores lo discuten. Ya rey, se hizo otra en el Valle de los Reyes (KV57).",
+      "regiones": [
+        "bajo-egipto",
+        "alto-egipto",
+        "egipto"
+      ],
+      "fuentes": [
+        "oxford-history-of-ancient-egypt"
+      ],
+      "wikipedia": {
+        "es": "Horemheb",
+        "en": "Horemheb"
+      }
+    },
+    {
+      "id": "campanas-de-horemheb-en-siria",
+      "titulo": "Campañas de Horemheb contra los hititas en Siria",
+      "anio": -1320,
+      "anio_hasta": -1308,
+      "aprox": true,
+      "lugar": "Qadesh (Tell Nebi Mend)",
+      "lon": 36.52,
+      "lat": 34.558,
+      "tipo": "batalla",
+      "resumen": "Según Brand (2023), un cuenco de granito que Redford describió en 1973 y muchos tuvieron por falso, hasta que Grimal lo publicó en 2018, registra la «primera campaña de victoria» de Horemheb contra Karkemish en su año 16. Fragmentos de un templo suyo en Tebas lo muestran asaltando una ciudadela siria cuyo nombre empieza con «Ked-»: se lee como Qadesh, pero la lectura es conjetural, y la única ciudad que nombra un texto fechado es Karkemish. Los textos hititas de Mursili II mencionan a un «Arma'a» que Miller identifica con Horemheb, activo contra los hititas quizá antes de ser rey. La evidencia es escasa y poco corroborada, y el avance no duró: Qadesh volvió a manos hititas.",
+      "regiones": [
+        "siria",
+        "levante",
+        "egipto"
+      ],
+      "fuentes": [
+        "redford-egypt-canaan-israel",
+        "brand-ramesses-ii"
+      ],
+      "fuente_debil": true,
+      "wikipedia": {
+        "es": "Horemheb",
+        "en": "Horemheb"
+      }
+    },
+    {
+      "id": "tell-el-ajjul-y-los-hicsos",
+      "titulo": "Tell el-Ajjul, ciudad del sur del Levante con importaciones egipcias del Segundo Período Intermedio",
+      "anio": -1700,
+      "anio_hasta": -1550,
+      "aprox": true,
+      "lugar": "Tell el-Ajjul",
+      "lon": 34.404,
+      "lat": 31.468,
+      "tipo": "cultural",
+      "resumen": "Tell el-Ajjul, junto a Gaza, fue en el Bronce Medio una ciudad importante del sur del Levante y la que recibió más importaciones egipcias del Segundo Período Intermedio. Petrie halló allí tesoros de oro y escarabeos con los nombres de los reyes hicsos Apepi, Sheshi y ʿAmmu. Su posible identificación con Sharuhen, el último bastión de los hicsos, se trata en la ficha de la toma de Sharuhen.",
+      "regiones": [
+        "tierra-santa",
+        "levante",
+        "egipto"
+      ],
+      "fuentes": [
+        "redford-egypt-canaan-israel"
+      ],
+      "wikipedia": {
+        "es": "Tell el-Ajjul",
+        "en": "Tell el-Ajjul"
+      }
+    },
+    {
+      "id": "templo-funerario-de-merenptah-hecho",
+      "titulo": "Merenptah construye su templo funerario con piedra del de Amenhotep III",
+      "anio": -1210,
+      "anio_hasta": null,
+      "aprox": true,
+      "lugar": "Templo funerario de Merenptah",
+      "lon": 32.607,
+      "lat": 25.725,
+      "tipo": "construccion",
+      "resumen": "El templo funerario de Merenptah en Tebas Oeste se levantó en unos cinco años, hacia 1210 a. C., con material nuevo y, sobre todo, con piedra, ladrillo y estelas desmontados del templo de Amenhotep III, ya muy deteriorado, probablemente por un gran terremoto. Es posible que algunos relatos de las guerras de Ramsés III contra los Pueblos del Mar, en su templo de Medinet Habu, copien textos que decoraban el de Merenptah.",
+      "regiones": [
+        "alto-egipto",
+        "egipto"
+      ],
+      "fuentes": [
+        "oxford-history-of-ancient-egypt",
+        "kitchen-ramesside-inscriptions"
+      ],
+      "wikipedia": {
+        "en": "Mortuary Temple of Merneptah"
+      }
+    },
+    {
+      "id": "amara-oeste-sede-del-virrey-de-kush",
+      "titulo": "Seti I funda Amara Oeste, residencia del virrey de Kush",
+      "anio": -1290,
+      "anio_hasta": null,
+      "aprox": true,
+      "lugar": "Amara Oeste",
+      "lon": 30.383,
+      "lat": 20.833,
+      "tipo": "fundacion",
+      "resumen": "Seti I fundó Amara Oeste, una ciudad amurallada de unos 100 por 100 m, con arrabales fuera de la muralla, que fue residencia oficial del virrey de Kush y parece haber sustituido a Soleb como capital de la provincia; Aniba lo era de Wawat. Se llamó primero «Casa de Seti I» y luego «Casa de Ramsés», por el gran templo de Ramsés II. El virrey Amenemopet grabó allí una estela en honor del faraón hacia 1279 a. C.",
+      "regiones": [
+        "nubia",
+        "egipto"
+      ],
+      "fuentes": [
+        "the-architecture-of-imperialism"
+      ],
+      "wikipedia": {
+        "es": "Amara (Nubia)",
+        "en": "Amara, Nubia"
+      }
+    },
+    {
+      "id": "obras-de-setau-en-nubia",
+      "titulo": "Setau, virrey de Kush, construye los templos de Wadi es-Sebua y Gerf Hussein",
+      "anio": -1236,
+      "anio_hasta": -1235,
+      "aprox": true,
+      "lugar": "Wadi es-Sebua",
+      "lon": 32.545,
+      "lat": 22.793,
+      "tipo": "construccion",
+      "resumen": "Setau, virrey de Kush entre los años 38 y 63 de Ramsés II como mínimo, construyó hacia 1236 a. C. (año 44) el templo de Ramsés II en Wadi es-Sebua y hacia el año 45 el de Gerf Hussein, dedicado a Ptah. En su autobiografía cuenta que dirigió a miles de siervos y que trajo a Egipto el tributo de Kush en doble medida; otro texto, del oficial Ramose (año 44), dice que el faraón le mandó tomar cautivos libios para la obra.",
+      "regiones": [
+        "nubia",
+        "egipto"
+      ],
+      "fuentes": [
+        "estelas-de-setau"
+      ],
+      "wikipedia": {
+        "es": "Setau (Virrey de Kush)",
+        "en": "Setau"
+      }
+    },
+    {
+      "id": "ramses-vi-y-el-control-de-nubia",
+      "titulo": "Ramsés VI mantiene el control egipcio en Nubia",
+      "anio": -1140,
+      "anio_hasta": null,
+      "aprox": true,
+      "lugar": "Aniba (Miam)",
+      "lon": 32.003,
+      "lat": 22.731,
+      "tipo": "politico",
+      "resumen": "Mientras Egipto perdía sus últimas posiciones en Canaán, el control egipcio de Nubia parece haber sido más firme bajo Ramsés VI (c. 1143-1136 a. C.): su nombre aparece en la isla de Sehel, en Wadi es-Sebua y en la tumba de Penne en Aniba. Penne, administrador de Wawat y alcalde de Aniba, cuenta que donó tierras para mantener una estatua de culto del rey y que hizo incursiones punitivas más al sur, de las que dice haber traído botín al faraón.",
+      "regiones": [
+        "nubia",
+        "egipto"
+      ],
+      "fuentes": [
+        "tumba-de-penne-en-aniba"
+      ],
+      "wikipedia": {
+        "es": "Ramsés VI",
+        "en": "Ramesses VI"
       }
     }
   ],
@@ -14655,6 +15009,86 @@
       "wikipedia": {
         "es": "El Kab",
         "en": "Elkab"
+      }
+    },
+    {
+      "id": "el-joja",
+      "nombre": "El-Joja",
+      "lon": 32.613,
+      "lat": 25.733,
+      "fundacion": -2200,
+      "abandono": null,
+      "aprox": true,
+      "tipo": "sitio-arqueologico",
+      "importancia": 1,
+      "resumen": "Necrópolis de la orilla oeste de Tebas, sobre una colina al sureste de Deir el-Bahari, una de las seis del Valle de los Nobles. Tiene cinco tumbas de nomarcas del Reino Antiguo, algunas del Primer Período Intermedio, más de cincuenta de las dinastías 18, 19 y 20 y algunas del Período Tardío.",
+      "regiones": [
+        "alto-egipto",
+        "egipto"
+      ],
+      "wikipedia": {
+        "es": "El-Joja",
+        "en": "El-Khokha"
+      }
+    },
+    {
+      "id": "qurnet-murai",
+      "nombre": "Qurnet Murai",
+      "lon": 32.603,
+      "lat": 25.725,
+      "fundacion": -1400,
+      "abandono": null,
+      "aprox": true,
+      "tipo": "sitio-arqueologico",
+      "importancia": 1,
+      "resumen": "Necrópolis de la orilla oeste de Tebas, al sur de Sheij Abd el-Qurna, usada por funcionarios del Reino Nuevo. Tiene tumbas de las dinastías 18 a 20, como la de Amenhotep-Huy, virrey de Kush bajo Tutankamón, y la de Merimose, virrey de Kush bajo Amenhotep III.",
+      "regiones": [
+        "alto-egipto",
+        "egipto"
+      ],
+      "wikipedia": {
+        "es": "Qurnet Murai",
+        "en": "Qurnet Murai"
+      }
+    },
+    {
+      "id": "sheij-abd-el-qurna",
+      "nombre": "Sheij Abd el-Qurna",
+      "lon": 32.608,
+      "lat": 25.733,
+      "fundacion": -1500,
+      "abandono": null,
+      "aprox": true,
+      "tipo": "sitio-arqueologico",
+      "importancia": 2,
+      "resumen": "Necrópolis de la orilla oeste de Tebas, parte de la zona de Deir el-Bahari, con la mayor concentración de tumbas privadas de la dinastía 18, como la de User, escriba de Tutmosis I, y la de Rejmira. Es la necrópolis de particulares más visitada de la ribera oeste y desde 1979 forma parte del Patrimonio Mundial de la UNESCO.",
+      "regiones": [
+        "alto-egipto",
+        "egipto"
+      ],
+      "wikipedia": {
+        "es": "Sheij Abd el-Qurna",
+        "en": "Sheikh Abd el-Qurna"
+      }
+    },
+    {
+      "id": "asasif",
+      "nombre": "Asasif",
+      "lon": 32.612,
+      "lat": 25.736,
+      "fundacion": -1550,
+      "abandono": null,
+      "aprox": true,
+      "tipo": "sitio-arqueologico",
+      "importancia": 1,
+      "resumen": "Necrópolis de la orilla oeste de Tebas, en la bahía seca que lleva a Deir el-Bahari y al sur de Dra Abu el-Naga. Tiene tumbas de las dinastías 18, 22, 25 y 26 (de c. 1550 a 525 a. C.), como la de Kheruef, mayordomo de la reina Tiy, la de Mentuemhat y la de Harwa.",
+      "regiones": [
+        "alto-egipto",
+        "egipto"
+      ],
+      "wikipedia": {
+        "es": "Asasif",
+        "en": "El-Assasif"
       }
     }
   ]

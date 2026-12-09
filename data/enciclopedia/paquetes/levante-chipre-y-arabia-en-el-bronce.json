@@ -2989,6 +2989,34 @@
       "por_que_importa": "Es el informe científico de las excavaciones del sitio.",
       "leer": [],
       "confianza": "alta"
+    },
+    {
+      "id": "montet-byblos-et-l-egypte",
+      "titulo": "Biblos y Egipto: cuatro campañas de excavación en Gebeil",
+      "titulo_original": "Byblos et l'Égypte: quatre campagnes de fouilles à Gebeil, 1921-1922-1923-1924",
+      "autor": "Pierre Montet",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "arqueologia",
+      "escrita": {
+        "anio": 1928,
+        "aprox": false,
+        "lugar": "París"
+      },
+      "trata": {
+        "regiones": [
+          "libano",
+          "egipto"
+        ],
+        "desde": -2700,
+        "hasta": -1730
+      },
+      "idioma_original": "Francés",
+      "soporte": "Libro",
+      "resumen": "Publicación de Pierre Montet de las cuatro primeras campañas de excavación en Biblos (Gebeil), entre 1921 y 1924. Describe los objetos egipcios hallados en la ciudad, entre ellos los que llevan los nombres de reyes de las dinastías 12 y 13.",
+      "por_que_importa": "Es la publicación original de los hallazgos egipcios de Biblos, en que se apoya lo que se dice de sus relaciones con Egipto en el Reino Medio.",
+      "leer": [],
+      "confianza": "alta"
     }
   ],
   "personas": [
@@ -7773,6 +7801,51 @@
       "wikipedia": {
         "es": "Alfabeto protocananeo",
         "en": "Proto-Canaanite alphabet"
+      }
+    },
+    {
+      "id": "bronce-medio-en-chipre",
+      "titulo": "El Bronce Medio en Chipre",
+      "anio": -1900,
+      "anio_hasta": -1600,
+      "aprox": true,
+      "lugar": "Chipre central (Alambra)",
+      "lon": 33.402,
+      "lat": 34.993,
+      "tipo": "cultural",
+      "resumen": "El Bronce Medio chipriota, entre 1900 y 1600 a. C. más o menos, fue un período relativamente corto, de desarrollo pacífico en su primera parte. Lo conocen aldeas como Marki Alonia, Alambra Mouttes y Pyrgos-Mavroraki, con casas rectangulares de varias habitaciones y calles que las comunicaban; según su excavadora, Maria Rosaria Belgiorno, en Pyrgos-Mavroraki están los talleres de cobre más antiguos excavados. Al final se levantaron fortalezas en varios lugares, señal de inquietud cuya causa se ignora. Los cementerios principales son los de Bellapais, Lapithos, Kalavasos y Deneia.",
+      "regiones": [
+        "chipre"
+      ],
+      "fuentes": [
+        "knapp-arqueologia-de-chipre"
+      ],
+      "wikipedia": {
+        "en": "Prehistoric Cyprus"
+      }
+    },
+    {
+      "id": "biblos-en-el-reino-medio",
+      "titulo": "Objetos de Sesostris II y de Neferhotep I en Biblos",
+      "anio": -1877,
+      "anio_hasta": -1730,
+      "aprox": true,
+      "lugar": "Biblos",
+      "lon": 35.6428,
+      "lat": 34.12,
+      "tipo": "politico",
+      "resumen": "En el Bronce Medio IIA aparecieron en Biblos objetos con los nombres del rey de la dinastía 12 Sesostris II y del de la dinastía 13 Neferhotep I, señal de que el trato con Egipto seguía en el Reino Medio.",
+      "regiones": [
+        "libano",
+        "levante",
+        "egipto"
+      ],
+      "fuentes": [
+        "montet-byblos-et-l-egypte"
+      ],
+      "wikipedia": {
+        "es": "Biblos",
+        "en": "Byblos"
       }
     }
   ],

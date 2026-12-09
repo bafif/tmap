@@ -2329,6 +2329,84 @@
       "lugar": "San Francisco (editorial PLOS)",
       "lon": -122.4164,
       "lat": 37.7775
+    },
+    {
+      "id": "libro-de-abdias",
+      "titulo": "Libro de Abdías",
+      "titulo_original": "Book of Obadiah",
+      "autor": "Abdías",
+      "autor_id": "abdias",
+      "tipo": "primaria",
+      "genero": "religioso",
+      "escrita": {
+        "anio": -580,
+        "aprox": true,
+        "lugar": "Judá"
+      },
+      "trata": {
+        "regiones": [
+          "transjordania",
+          "tierra-santa"
+        ],
+        "desde": -587,
+        "hasta": -570
+      },
+      "idioma_original": "Hebreo bíblico",
+      "soporte": "Libro profético",
+      "resumen": "Libro profético de 21 versículos, el más breve de la Biblia hebrea, que anuncia el juicio de Dios sobre Edom por su violencia contra «tu hermano Jacob» el día en que extranjeros saquearon Jerusalén, y la restauración de Israel. La mayoría de los especialistas lo fecha poco después de la caída de Jerusalén en 587 a. C.; otros lo ubican en el siglo IX a. C., por una invasión de Jerusalén bajo Joram de Judá, o lo ven formado por redacción en los siglos V y IV a. C., por los conflictos entre Yehud y Edom.",
+      "por_que_importa": "Es el testimonio bíblico de la enemistad entre Judá y Edom tras la caída de Jerusalén; comparte pasajes con Jeremías 49.",
+      "leer": [
+        {
+          "titulo": "Abdías, Reina-Valera 1909",
+          "url": "https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/Abd%C3%ADas",
+          "idioma": "es",
+          "dominio_publico": true
+        }
+      ],
+      "wikipedia": {
+        "es": "Libro de Abdías",
+        "en": "Book of Obadiah"
+      },
+      "confianza": "baja"
+    },
+    {
+      "id": "cilindro-c-de-asurbanipal",
+      "titulo": "Cilindro C de Asurbanipal (fragmentos de prismas)",
+      "titulo_original": "Ashurbanipal Cylinder C",
+      "autor": "Asurbanipal",
+      "autor_id": "asurbanipal",
+      "tipo": "primaria",
+      "genero": "inscripcion",
+      "escrita": {
+        "anio": -645,
+        "aprox": true,
+        "lugar": "Nínive",
+        "lon": 43.153,
+        "lat": 36.359
+      },
+      "trata": {
+        "regiones": [
+          "egipto",
+          "levante",
+          "libano",
+          "transjordania"
+        ],
+        "desde": -667,
+        "hasta": -667
+      },
+      "idioma_original": "Acadio",
+      "soporte": "Prismas de arcilla, conservados en fragmentos",
+      "resumen": "Texto reconstruido a partir de fragmentos de varios prismas de Asurbanipal hallados en Nínive. Cuenta su primera campaña contra Taharqa y da la lista de los 22 reyes de la costa y de Chipre que acudieron a su paso, con sus nombres: entre ellos Baal de Tiro, Manasés de Judá, Musuri de Moab y Ammi-nadbi de Bit-Amón.",
+      "por_que_importa": "Es el texto que nombra a los reyes transjordanos y fenicios que acompañaron la campaña asiria contra Egipto en 667 a. C.",
+      "leer": [
+        {
+          "titulo": "Traducción inglesa de D. D. Luckenbill, Ancient Records of Assyria and Babylonia, vol. 2 (1927), con los anales de Asurbanipal, Internet Archive",
+          "url": "https://archive.org/details/ancient-records-of-assyria-and-babylonia-vol-2",
+          "idioma": "en",
+          "dominio_publico": true
+        }
+      ],
+      "confianza": "media"
     }
   ],
   "personas": [
@@ -5527,6 +5605,31 @@
         "en": "Menander of Ephesus"
       },
       "wikidata": "Q1175868"
+    },
+    {
+      "id": "abdias",
+      "nombre": "Abdías",
+      "activo": {
+        "lugar": "Jerusalén",
+        "lon": 35.2137,
+        "lat": 31.7683,
+        "desde": -587,
+        "hasta": -570,
+        "aprox": true,
+        "tramo": "tradicion"
+      },
+      "roles": [
+        "profeta"
+      ],
+      "resumen": "Profeta menor del que solo se conoce el nombre, al que se atribuye el libro de Abdías. La mayoría de los especialistas fecha el libro poco después de la caída de Jerusalén en 587 a. C.; la tradición judía y otros lo llevan al siglo IX a. C., y otros ven una redacción de los siglos V y IV a. C. La fecha de su actividad se toma del libro que lleva su nombre y se discute.",
+      "obras": [
+        "libro-de-abdias"
+      ],
+      "wikipedia": {
+        "es": "Abdías (profeta)",
+        "en": "Obadiah"
+      },
+      "wikidata": "Q479645"
     }
   ],
   "hechos": [
@@ -7756,6 +7859,75 @@
       "wikipedia": {
         "es": "Lenguas arameas",
         "en": "Aramaic"
+      }
+    },
+    {
+      "id": "tiro-firma-un-tratado-con-asarhaddon",
+      "titulo": "Tiro firma un tratado con Asarhaddon",
+      "anio": -676,
+      "anio_hasta": null,
+      "aprox": true,
+      "lugar": "Tiro",
+      "lon": 35.196,
+      "lat": 33.2704,
+      "tipo": "tratado",
+      "resumen": "Asarhaddon y Baal de Tiro firman un tratado que regula la sumisión de Tiro a Asiria. Asarhaddon le confía a Baal puertos y rutas comerciales hacia Acre, Dor, todo el distrito filisteo y Biblos, y fija qué pasa con los naufragios: lo que lleve una nave de Tiro varada en la costa filistea es del rey de Asiria, pero no se puede dañar a nadie a bordo. La tablilla se halló en la Biblioteca de Asurbanipal.",
+      "regiones": [
+        "libano",
+        "levante"
+      ],
+      "fuentes": [
+        "tratado-de-asarhaddon-con-baal-de-tiro"
+      ],
+      "wikipedia": {
+        "en": "Esarhaddon's Treaty with Ba'al of Tyre"
+      }
+    },
+    {
+      "id": "asurbanipal-sitia-tiro",
+      "titulo": "Asurbanipal sitia Tiro y Baal I se somete",
+      "anio": -662,
+      "anio_hasta": null,
+      "aprox": true,
+      "lugar": "Tiro",
+      "lon": 35.196,
+      "lat": 33.2704,
+      "tipo": "politico",
+      "resumen": "Según el cilindro de Rassam, en su tercera campaña Asurbanipal marcha contra Baal I, rey de Tiro, que no había obedecido sus órdenes: levanta terraplenes, le corta los accesos por mar y por tierra y lo obliga a someterse. Baal entrega a una hija y a las hijas de sus hermanos para el harén y envía a su hijo Iahimilki a servir al rey; Asurbanipal recibe a las princesas con grandes dotes y le devuelve a su hijo.",
+      "regiones": [
+        "libano",
+        "levante"
+      ],
+      "fuentes": [
+        "cilindro-de-rassam"
+      ],
+      "wikipedia": {
+        "es": "Baal I",
+        "en": "Baal I"
+      }
+    },
+    {
+      "id": "moab-y-amon-vasallos-de-asurbanipal",
+      "titulo": "Moab y Amón entre los reyes que acompañan a Asurbanipal contra Taharqa",
+      "anio": -667,
+      "anio_hasta": null,
+      "aprox": true,
+      "lugar": "Ciudadela de Amán",
+      "lon": 35.934,
+      "lat": 31.955,
+      "tipo": "politico",
+      "resumen": "Musuri de Moab y Ammi-nadbi de Bit-Amón figuran, según el cilindro C de Asurbanipal, entre los 22 reyes de la costa que le llevaron regalos en su marcha contra Taharqa (667 a. C.). El cilindro de Rassam cuenta que esos reyes avanzaron con sus tropas, por mar y por tierra, junto al ejército asirio, sin nombrarlos; en la campaña contra los árabes de Uaite nombra a Edom, Bit-Amón y Moab entre los lugares donde Asurbanipal los derrotó.",
+      "regiones": [
+        "transjordania",
+        "levante"
+      ],
+      "fuentes": [
+        "cilindro-c-de-asurbanipal",
+        "cilindro-de-rassam"
+      ],
+      "wikipedia": {
+        "es": "Moabitas",
+        "en": "Moab"
       }
     }
   ],

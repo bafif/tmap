@@ -2080,6 +2080,61 @@
         "en": "Burney Relief"
       },
       "confianza": "media"
+    },
+    {
+      "id": "grayson-rima-1",
+      "titulo": "Gobernantes asirios de los milenios III y II a. C. (hasta 1115 a. C.)",
+      "titulo_original": "Assyrian Rulers of the Third and Second Millennia BC (to 1115 BC)",
+      "autor": "Albert Kirk Grayson",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "historia",
+      "escrita": {
+        "anio": 1987,
+        "aprox": false,
+        "lugar": "Toronto"
+      },
+      "trata": {
+        "regiones": [
+          "mesopotamia",
+          "siria"
+        ],
+        "desde": -2300,
+        "hasta": -1115
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Libro (Royal Inscriptions of Mesopotamia, Assyrian Periods 1)",
+      "resumen": "Edición de A. K. Grayson, de 1987, de las inscripciones reales de Asiria desde sus orígenes hasta Tiglat-Pileser I, con transcripción y traducción. Reúne las inscripciones de Arik-den-ili (A.0.75) y de su hijo Adad-nirari I (A.0.76).",
+      "por_que_importa": "Es la edición de referencia de las inscripciones reales asirias del segundo milenio.",
+      "leer": [],
+      "confianza": "alta"
+    },
+    {
+      "id": "glassner-cronicas-mesopotamicas",
+      "titulo": "Crónicas mesopotámicas",
+      "titulo_original": "Mesopotamian Chronicles",
+      "autor": "Jean-Jacques Glassner",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "historia",
+      "escrita": {
+        "anio": 2004,
+        "aprox": false,
+        "lugar": "Atlanta"
+      },
+      "trata": {
+        "regiones": [
+          "mesopotamia"
+        ],
+        "desde": -2500,
+        "hasta": -300
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Libro (Writings from the Ancient World 19)",
+      "resumen": "Edición de Jean-Jacques Glassner, de 2004, de las crónicas mesopotámicas, con traducción al inglés y comentario. Incluye las crónicas asirias, como la que recuerda las campañas de Arik-den-ili.",
+      "por_que_importa": "Es una de las dos ediciones de uso corriente de las crónicas, junto a la de Grayson.",
+      "leer": [],
+      "confianza": "alta"
     }
   ],
   "personas": [
@@ -8580,6 +8635,57 @@
       "wikipedia": {
         "es": "Kish",
         "en": "Kish (Sumer)"
+      }
+    },
+    {
+      "id": "reino-de-khana",
+      "titulo": "Reino de Khana en el Éufrates medio",
+      "anio": -1760,
+      "anio_hasta": -1420,
+      "aprox": true,
+      "lugar": "Terqa (Tell Ashara)",
+      "lon": 40.53,
+      "lat": 34.903,
+      "tipo": "politico",
+      "resumen": "Tras la destrucción de Mari por Hammurabi (hacia 1760 a. C.), Khana se formó en el Éufrates medio, al norte de Mari, con capital en Terqa, y reunió gran parte del territorio de aquel reino; se la tiene por heredera de Mari. Hay dos lecturas de su cronología. En la tradicional, la serie de reyes es continua hasta que Mitani la conquistó, probablemente hacia 1420 a. C.; en la cronología baja, que ha ganado mucho apoyo, solo los seis primeros reyes son de la época paleobabilónica y Khana reaparece tras un interregno, en el período babilónico medio, con los seis últimos, de modo que el rango de esta ficha incluye ese posible interregno. Según la inscripción de Agum-kakrime, de autenticidad discutida y conservada en copias neoasirias, la estatua de Marduk que los hititas se llevaron de Babilonia hacia 1595 a. C. estuvo en tierra de los hanaeos. Un nombre casita entre sus reyes (Kashtiliash) sugiere vínculos con los casitas.",
+      "regiones": [
+        "siria",
+        "mesopotamia"
+      ],
+      "fuentes": [
+        "van-de-mieroop-near-east",
+        "inscripcion-de-agum-kakrime"
+      ],
+      "wikipedia": {
+        "es": "Khana",
+        "en": "Kingdom of Ḫana"
+      }
+    },
+    {
+      "id": "campanas-de-arik-den-ili",
+      "titulo": "Arik-den-ili inaugura las campañas anuales de Asiria",
+      "anio": -1317,
+      "anio_hasta": -1306,
+      "aprox": true,
+      "lugar": "Assur",
+      "lon": 43.263,
+      "lat": 35.457,
+      "tipo": "batalla",
+      "resumen": "Arik-den-ili, rey de Asiria hacia 1317-1306 a. C., es considerado el primer rey asirio que institucionalizó las campañas anuales, algunas poco más que robos de ganado. Sus fuentes son escasas: menos de diez inscripciones, una crónica fragmentaria y las referencias de su hijo Adad-nirari I. Según las inscripciones de Adad-nirari I y la crónica, venció a Turukku y a Nigimhi (cuyo rey Esini capituló tras el sitio de Arnuna), a pueblos de las montañas del norte y del este, y sometió a los suteos, los ahlamu y los yauru, nómadas semíticos occidentales del Éufrates medio.",
+      "regiones": [
+        "mesopotamia",
+        "siria",
+        "persia"
+      ],
+      "fuentes": [
+        "lista-real-asiria",
+        "grayson-rima-1",
+        "glassner-cronicas-mesopotamicas"
+      ],
+      "fuente_debil": true,
+      "wikipedia": {
+        "es": "Arik-den-ili",
+        "en": "Arik-den-ili"
       }
     }
   ],

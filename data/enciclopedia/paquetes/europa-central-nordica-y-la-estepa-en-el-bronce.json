@@ -1616,6 +1616,37 @@
         }
       ],
       "confianza": "alta"
+    },
+    {
+      "id": "encyclopedia-of-indo-european-culture-mallory-adams-1997",
+      "titulo": "Enciclopedia de la cultura indoeuropea",
+      "titulo_original": "Encyclopedia of Indo-European Culture",
+      "autor": "J. P. Mallory y D. Q. Adams (eds.)",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "arqueologia",
+      "escrita": {
+        "anio": 1997,
+        "aprox": false,
+        "lugar": "Londres",
+        "lon": -0.128,
+        "lat": 51.507
+      },
+      "trata": {
+        "regiones": [],
+        "desde": 1997,
+        "hasta": 1997
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Libro colectivo",
+      "resumen": "Obra de consulta editada por J. P. Mallory y D. Q. Adams con entradas sobre las culturas arqueológicas, las lenguas, los pueblos y la mitología de los indoeuropeos. Incluye una entrada sobre la cultura de Chernoles, firmada por Mallory.",
+      "por_que_importa": "Es la referencia específica que cita la bibliografía para la cultura de Chernoles, que casi no tiene otra obra en inglés.",
+      "leer": [],
+      "wikipedia": {
+        "es": "Encyclopedia of Indo-European Culture",
+        "en": "Encyclopedia of Indo-European Culture"
+      },
+      "confianza": "alta"
     }
   ],
   "personas": [],
@@ -4511,6 +4542,52 @@
       "wikipedia": {
         "es": "Edad de Bronce nórdica",
         "en": "Nordic Bronze Age"
+      }
+    },
+    {
+      "id": "cultura-de-chernoles",
+      "titulo": "Cultura de Chernoles",
+      "anio": -1025,
+      "anio_hasta": -700,
+      "aprox": true,
+      "lugar": "Castro de Chornolis, cerca de Znamianka (óblast de Kirovogrado)",
+      "lon": 32.6,
+      "lat": 48.7,
+      "tipo": "cultural",
+      "resumen": "Unidad arqueológica del paso de la Edad del Bronce a la del Hierro, de c. 1025-700 a. C., en la estepa boscosa entre el Dniéper y el Dniéster, en el Bosque Negro de Ucrania central, zona que Mallory identifica con la de los escitas labradores de Heródoto. Tenía poblados abiertos y fortificados con casas de unos 10 por 6 m, cultivaba trigo, cebada y mijo y enterraba bajo túmulos y en campos de urnas. Hacia 500 a. C. su cultura material se simplifica, lo que se interpreta como un empobrecimiento por el dominio escita.",
+      "regiones": [
+        "rus",
+        "estepa-pontica"
+      ],
+      "fuentes": [
+        "encyclopedia-of-indo-european-culture-mallory-adams-1997"
+      ],
+      "wikipedia": {
+        "es": "Cultura de Chernoles",
+        "en": "Chernoles culture"
+      }
+    },
+    {
+      "id": "consumo-de-lacteos-yamna",
+      "titulo": "Los lácteos en la expansión yamna",
+      "anio": -3300,
+      "anio_hasta": -2600,
+      "aprox": true,
+      "lugar": "Samara (Volga medio), estepa pontocaspia",
+      "lon": 50.117,
+      "lat": 53.183,
+      "tipo": "cientifico",
+      "resumen": "El análisis de proteínas del sarro dental de individuos de la estepa pontocaspia muestra un salto en el consumo de lácteos al comenzar la Edad del Bronce y proteínas de leche de caballo. Los autores del estudio (Wilkin y otros, 2021) lo leen como un factor de la movilidad de los pastores yamna y como indicio de que el caballo ya se domesticaba en el III milenio a. C.; es su interpretación, no un consenso.",
+      "regiones": [
+        "volga-urales",
+        "estepa-pontica"
+      ],
+      "fuentes": [
+        "wilkin-lacteos-yamnaya-2021"
+      ],
+      "wikipedia": {
+        "es": "Cultura yamna",
+        "en": "Yamnaya culture"
       }
     }
   ],

@@ -1339,6 +1339,36 @@
       "por_que_importa": "Discute qué parte de la cultura de Dʿmt es sabea y qué parte es local, y por qué su cronología sigue abierta.",
       "leer": [],
       "confianza": "alta"
+    },
+    {
+      "id": "cilingiroglu-ayanis-despues-del-desastre",
+      "titulo": "Ayanis Fortress: The Day After the Disaster",
+      "titulo_original": "Ayanis Fortress: The Day After the Disaster",
+      "autor": "Altan Çilingiroğlu",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "arqueologia",
+      "escrita": {
+        "anio": 2018,
+        "aprox": false,
+        "lugar": "Estambul"
+      },
+      "trata": {
+        "regiones": [
+          "armenia"
+        ],
+        "desde": -673,
+        "hasta": -650
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Capítulo de las actas del primer simposio «Urartianos: una civilización en Anatolia oriental» (Museo Rezan Has, 2014)",
+      "resumen": "Estudio del director de las excavaciones de Ayanis, la fortaleza que Rusa II levantó hacia 673 a. C. junto al lago Van, sobre cómo quedó el sitio después del terremoto que la destruyó entre 653 y 650 a. C. Los muros de adobe derrumbados taparon los edificios, y por eso se conservaron objetos de culto como armas dedicadas al dios Haldi.",
+      "por_que_importa": "Fecha la destrucción de Ayanis y explica por qué la fortaleza es una de las mejor conservadas del reino de Urartu.",
+      "leer": [],
+      "wikipedia": {
+        "en": "Ayanis"
+      },
+      "confianza": "media"
     }
   ],
   "personas": [
@@ -5403,9 +5433,10 @@
       "resumen": "Rey de Elam que reinó c. 675-664 a. C. Mantuvo buenas relaciones con Asurbanipal, que le envió trigo en una hambruna, y murió en un ataque fallido de los elamitas contra Asiria.",
       "obras": [],
       "wikipedia": {
-        "en": "Urtak"
+        "es": "Urtaki",
+        "en": "Urtak (king of Elam)"
       },
-      "wikidata": "Q17088296"
+      "wikidata": "Q888042"
     },
     {
       "id": "teumman",
@@ -6160,6 +6191,29 @@
         "en": "Mopsus"
       },
       "wikidata": "Q59772475"
+    },
+    {
+      "id": "lutipri",
+      "nombre": "Lutipri",
+      "activo": {
+        "lugar": "Tushpa (Van)",
+        "lon": 43.343,
+        "lat": 38.5,
+        "desde": -844,
+        "hasta": -834,
+        "aprox": true,
+        "tramo": "entre"
+      },
+      "roles": [
+        "rey de Urartu"
+      ],
+      "resumen": "Padre de Sarduri I, a quien la inscripción de su hijo en Tushpa llama «gran rey». Se lo ubica hacia 844-834 a. C., entre la destrucción de Arzashkun por Salmanasar III y el reinado de Sarduri I; que haya reinado de verdad se discute, y es posible que Sarduri I fundara una dinastía nueva.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Lutipri",
+        "en": "Lutipri"
+      },
+      "wikidata": "Q766247"
     }
   ],
   "hechos": [
@@ -7776,14 +7830,14 @@
     {
       "id": "fundacion-de-ayanis",
       "titulo": "Rusa II construye la fortaleza de Ayanis",
-      "anio": -670,
+      "anio": -673,
       "anio_hasta": null,
       "aprox": true,
       "lugar": "Ayanis (Rusahinili Eidurukai)",
       "lon": 43.211,
       "lat": 38.708,
       "tipo": "fundacion",
-      "resumen": "Rusa II construye la fortaleza de Rusahinili Eidurukai, hoy Ayanis, con un templo del dios Haldi cuya construcción deja un texto. Fue ocupada hasta el fin de Urartu.",
+      "resumen": "Rusa II construye la fortaleza de Rusahinili Eidurukai, hoy Ayanis, con un templo del dios Haldi cuya construcción deja un texto. Un terremoto la destruyó entre 653 y 650 a. C.",
       "regiones": [
         "armenia",
         "anatolia"
@@ -8252,6 +8306,241 @@
       ],
       "wikipedia": {
         "en": "Dʿmt"
+      }
+    },
+    {
+      "id": "harsiese-rey-en-tebas",
+      "titulo": "Harsiese se proclama rey en Tebas",
+      "anio": -870,
+      "anio_hasta": null,
+      "aprox": true,
+      "lugar": "Medinet Habu",
+      "lon": 32.601,
+      "lat": 25.72,
+      "tipo": "politico",
+      "resumen": "Harsiese gobierna Tebas como rey independiente durante la primera década del reinado de Osorkon II, hacia 870-860 a. C. en la cronología de Shaw (2000). Kitchen lo tuvo por sumo sacerdote de Amón, pero Jansen-Winkeln (1995) sostuvo que sus monumentos solo lo llaman sacerdote de Amón y que el sumo sacerdote Harsiese fue otro (Harsiese B). Según Dodson, lo enterraron en Medinet Habu, en un sarcófago hecho para Henutmire, hermana de Ramsés II.",
+      "regiones": [
+        "alto-egipto",
+        "egipto"
+      ],
+      "fuentes": [
+        "kitchen-tercer-periodo-intermedio",
+        "dodson-afterglow-of-empire"
+      ],
+      "wikipedia": {
+        "es": "Horsiese I",
+        "en": "Harsiese A"
+      }
+    },
+    {
+      "id": "osorkon-iii-reina-en-tebas",
+      "titulo": "Osorkon III reina en Tebas tras vencer a los rivales de su padre",
+      "anio": -787,
+      "anio_hasta": null,
+      "aprox": true,
+      "lugar": "Tebas",
+      "lon": 32.639,
+      "lat": 25.719,
+      "tipo": "politico",
+      "resumen": "Osorkon III reina 28 años en el Alto Egipto, desde c. 787 a. C. según Kitchen (777 según Shaw y 791 según Payraudeau). Antes había sido el príncipe y sumo sacerdote Osorkon B, que derrotó en Tebas a Pedubast I y a su sucesor Sheshonq VI; Beckerath, Jansen-Winkeln, Broekman y Dodson aceptan esa identidad, y Kitchen no. Los últimos cinco años reinó en corregencia con su hijo Takelot III.",
+      "regiones": [
+        "alto-egipto",
+        "egipto"
+      ],
+      "fuentes": [
+        "cronica-del-principe-osorkon",
+        "dodson-afterglow-of-empire"
+      ],
+      "wikipedia": {
+        "es": "Osorkon III",
+        "en": "Osorkon III"
+      }
+    },
+    {
+      "id": "gran-reino-de-carquemish",
+      "titulo": "Los Grandes Reyes de Carquemish",
+      "anio": -1175,
+      "anio_hasta": -975,
+      "aprox": true,
+      "lugar": "Karkemish",
+      "lon": 38.015,
+      "lat": 36.83,
+      "tipo": "politico",
+      "resumen": "Kuzi-Teshub, hijo del último virrey hitita de Carquemish, toma el título de «Gran Rey» y funda una dinastía que gobierna un «mini-imperio» del sudeste de Anatolia al norte de Siria y el recodo occidental del Éufrates. Sus sucesores, Tudhaliya, Sapaziti y Ura-Tarhunza entre ellos, siguen usando el título. Hacia 975 a. C. pierden los territorios lejanos y Carquemish pasa a ser una ciudad-estado, a la que sigue la casa de Suhi.",
+      "regiones": [
+        "siria",
+        "anatolia"
+      ],
+      "fuentes": [
+        "bryce-world-of-the-neo-hittite-kingdoms",
+        "hawkins-corpus-de-inscripciones-luvitas"
+      ],
+      "wikipedia": {
+        "es": "Karkemish",
+        "en": "Carchemish"
+      }
+    },
+    {
+      "id": "terremoto-de-ayanis",
+      "titulo": "Un terremoto destruye la fortaleza de Ayanis",
+      "anio": -653,
+      "anio_hasta": -650,
+      "aprox": true,
+      "lugar": "Ayanis (Rusahinili Eidurukai)",
+      "lon": 43.211,
+      "lat": 38.708,
+      "tipo": "desastre",
+      "resumen": "Entre 653 y 650 a. C., según las excavaciones, un terremoto destruyó la fortaleza de Rusahinili Eidurukai (Ayanis), que Rusa II había levantado hacia 673 a. C., y su ciudad exterior; los fuegos de los hornos agravaron los daños. El sitio no se volvió a ocupar hasta la Edad Media.",
+      "regiones": [
+        "armenia",
+        "anatolia"
+      ],
+      "fuentes": [
+        "cilingiroglu-ayanis-despues-del-desastre"
+      ],
+      "wikipedia": {
+        "en": "Ayanis"
+      }
+    },
+    {
+      "id": "tiglat-pileser-iii-ataca-urartu",
+      "titulo": "Tiglat-pileser III invade Urartu y no toma Tushpa",
+      "anio": -735,
+      "anio_hasta": null,
+      "aprox": false,
+      "lugar": "Tushpa (Van)",
+      "lon": 43.343,
+      "lat": 38.5,
+      "tipo": "batalla",
+      "resumen": "En 735 a. C., ocho años después de vencer a Sarduri II cerca de Arpad (743 a. C.), Tiglat-pileser III invade Urartu y se apodera de varias fortalezas, pero no logra tomar la capital, Turushpa (Tushpa).",
+      "regiones": [
+        "armenia",
+        "anatolia"
+      ],
+      "fuentes": [
+        "anales-de-tiglat-pileser-iii"
+      ],
+      "wikipedia": {
+        "es": "Tiglatpileser III",
+        "en": "Tiglath-Pileser III"
+      }
+    },
+    {
+      "id": "psusenes-i-amuralla-el-templo-de-tanis",
+      "titulo": "Psusenes I rodea de murallas el templo de Amón de Tanis",
+      "anio": -1040,
+      "anio_hasta": null,
+      "aprox": true,
+      "lugar": "Tanis (San el-Hagar)",
+      "lon": 31.88,
+      "lat": 30.977,
+      "tipo": "construccion",
+      "resumen": "Psusenes I, tercer rey de la dinastía XXI, hace de Tanis una capital plena: la rodea con un muro de adobe y levanta el recinto y la parte central del gran templo de Amón, Mut y Jonsu, con bloques y obeliscos traídos de Pi-Ramsés, algunos con el nombre de Ramsés II. Su reinado se fecha hacia 1047-998 a. C. (otras cronologías dan 1039-991 a. C.) y la obra no tiene año preciso. El templo lo terminó Siamón.",
+      "regiones": [
+        "bajo-egipto",
+        "egipto"
+      ],
+      "fuentes": [
+        "kitchen-tercer-periodo-intermedio",
+        "dodson-afterglow-of-empire"
+      ],
+      "wikipedia": {
+        "es": "Psusenes I",
+        "en": "Psusennes I"
+      }
+    },
+    {
+      "id": "entierro-de-osorkon-ii-en-tanis",
+      "titulo": "Entierro de Osorkon II en Tanis",
+      "anio": -841,
+      "anio_hasta": -831,
+      "aprox": true,
+      "lugar": "Tanis (San el-Hagar)",
+      "lon": 31.88,
+      "lat": 30.977,
+      "tipo": "politico",
+      "resumen": "Según la cronología de Aston, Dodson y Payraudeau, Sheshonq III sucede directamente a Osorkon II (hacia 841 o 831 a. C.), dispone su entierro en su tumba de Tanis (NRT I) y se hace representar allí haciendo ofrendas. En esa versión Takelot II, que Kitchen y Shaw ponen en Tanis entre los dos, es un rey rival en el Alto Egipto; en la de Kitchen y Shaw, que siguen las fichas de este paquete, Osorkon II muere hacia 850 a. C. Sheshonq III reinó unos cuarenta años desde Tanis y tuvo que convivir con reyes rivales en el Alto Egipto, entre ellos Pedubast I.",
+      "regiones": [
+        "bajo-egipto",
+        "egipto"
+      ],
+      "fuentes": [
+        "dodson-afterglow-of-empire",
+        "payraudeau-egipto-epocas-tardias",
+        "kitchen-tercer-periodo-intermedio"
+      ],
+      "wikipedia": {
+        "es": "Sheshonq III",
+        "en": "Shoshenq III"
+      }
+    },
+    {
+      "id": "apis-enterrado-bajo-pami",
+      "titulo": "Un toro Apis entronizado bajo Sheshonq III se entierra bajo Pami",
+      "anio": -790,
+      "anio_hasta": -772,
+      "aprox": true,
+      "lugar": "Serapeo de Saqqara",
+      "lon": 31.212,
+      "lat": 29.875,
+      "tipo": "religioso",
+      "resumen": "Las estelas del Serapeo registran un toro Apis entronizado en el año 28 de Sheshonq III y enterrado en el año 2 de Pami, a los 26 años de edad. Se creyó que eso daba 52 años a Sheshonq III, pero hoy se reconoce un rey intermedio, Sheshonq IV, y se entiende que ambos reinaron 52 años en total. El año 2 de Pami cae entre c. 790 y 772 a. C. según la cronología (c. 772 en la de Kitchen y Shaw, que siguen las fichas de este paquete).",
+      "regiones": [
+        "bajo-egipto",
+        "egipto"
+      ],
+      "fuentes": [
+        "estelas-del-apis-del-serapeo",
+        "payraudeau-egipto-epocas-tardias"
+      ],
+      "wikipedia": {
+        "es": "Serapeum de Saqqara",
+        "en": "Serapeum of Saqqara"
+      }
+    },
+    {
+      "id": "deportacion-de-daiukku",
+      "titulo": "Sargón II deporta a Daiukku, gobernador de la frontera de Mannea",
+      "anio": -715,
+      "anio_hasta": null,
+      "aprox": false,
+      "lugar": "Mannea (aprox.)",
+      "lon": 46.26,
+      "lat": 36.57,
+      "tipo": "politico",
+      "resumen": "En 715 a. C. Sargón II captura a Daiukku, gobernador de un distrito entre Mannea y Asiria que se había aliado con el rey de Urartu contra el rey de Mannea, y lo deporta con su familia a Siria. Algunos lo identificaron con el Deyoces de Heródoto, el primer rey de los medos; otros lo descartan porque los hechos asirios ocurren en torno al lago Urmia y no en tierra meda.",
+      "regiones": [
+        "persia"
+      ],
+      "fuentes": [
+        "anales-de-sargon-ii"
+      ],
+      "wikipedia": {
+        "es": "Deyoces",
+        "en": "Deioces"
+      }
+    },
+    {
+      "id": "embajada-de-ishtar-duri-a-asurbanipal",
+      "titulo": "Ishtar-duri de Urartu envía mensajeros y regalos a Asurbanipal",
+      "anio": -643,
+      "anio_hasta": null,
+      "aprox": true,
+      "lugar": "Tushpa (Van)",
+      "lon": 43.343,
+      "lat": 38.5,
+      "tipo": "politico",
+      "resumen": "El cilindro de Rassam cuenta que Ishtar-duri, rey de Urartu, cuyos padres habían mandado mensajes de hermandad a los reyes de Asiria, se enteró de las hazañas de Asurbanipal y le hizo llegar un saludo, como un hijo a su padre, con regalos valiosos. Se lo identifica con Sarduri III, que en una inscripción llama «padre» a Asurbanipal. El hecho es anterior a la redacción del cilindro, en 643 a. C.",
+      "regiones": [
+        "armenia",
+        "anatolia"
+      ],
+      "fuentes": [
+        "cilindro-de-rassam"
+      ],
+      "wikipedia": {
+        "es": "Sardur III",
+        "en": "Sarduri III"
       }
     }
   ],

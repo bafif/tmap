@@ -1722,6 +1722,38 @@
         "en": "Troy"
       },
       "confianza": "media"
+    },
+    {
+      "id": "inscripcion-de-tish-atal-en-urkesh",
+      "titulo": "Inscripción de Tish-atal sobre el templo de Nergal en Urkesh",
+      "titulo_original": "Tish-atal inscription of the Urkesh lions",
+      "autor": "Tish-atal",
+      "autor_id": "tish-atal",
+      "tipo": "primaria",
+      "genero": "inscripcion",
+      "escrita": {
+        "anio": -2000,
+        "aprox": true,
+        "lugar": "Urkesh (Tell Mozan)",
+        "lon": 40.997,
+        "lat": 37.057
+      },
+      "trata": {
+        "regiones": [
+          "siria"
+        ],
+        "desde": -2050,
+        "hasta": -1950
+      },
+      "idioma_original": "Hurrita",
+      "soporte": "Inscripción de fundación en dos leones de bronce y una tablilla de piedra",
+      "resumen": "Inscripción en hurrita de Tish-atal, endan de Urkesh, que cuenta que levantó un templo a Nergal y maldice a quien lo destruya. Se conserva en dos leones de bronce y en una copia mejor conservada sobre una tablilla de piedra.",
+      "por_que_importa": "Es el texto más antiguo conocido en lengua hurrita y la única fuente sobre Tish-atal.",
+      "leer": [],
+      "wikipedia": {
+        "en": "Tish-atal"
+      },
+      "confianza": "media"
     }
   ],
   "personas": [
@@ -6628,6 +6660,53 @@
       "wikipedia": {
         "es": "Tawananna",
         "en": "Tawananna"
+      }
+    },
+    {
+      "id": "lengua-hitita",
+      "titulo": "La lengua hitita",
+      "anio": -1650,
+      "anio_hasta": -1180,
+      "aprox": true,
+      "lugar": "Hattusa",
+      "lon": 34.6129,
+      "lat": 40.0197,
+      "tipo": "cultural",
+      "resumen": "El hitita, o nesita, es una lengua indoeuropea del grupo anatolio, escrita en cuneiforme y atestiguada sobre todo en los archivos de Hattusa; se llamaba a sí misma «la lengua de Neša» (Kanesh). Nombres y palabras hititas sueltas aparecen ya en los textos asirios de Kanesh, desde el siglo XX a. C., y el texto de Anitta es de los más antiguos escritos en ella. Se la divide en antiguo, medio y nuevo hitita, según los reinos de Hatti; los textos de Hattusa van del siglo XVII al XIII a. C., y tras el colapso del reino el luvita pasó a ser la lengua principal de los estados neohititas.",
+      "regiones": [
+        "galacia",
+        "anatolia"
+      ],
+      "fuentes": [
+        "archivos-de-hattusa",
+        "texto-de-anitta",
+        "archivos-de-kanesh",
+        "chicago-hittite-dictionary"
+      ],
+      "wikipedia": {
+        "es": "Idioma hitita",
+        "en": "Hittite language"
+      }
+    },
+    {
+      "id": "tish-atal-funda-un-templo-de-nergal-en-urkesh",
+      "titulo": "Tish-atal levanta un templo a Nergal en Urkesh",
+      "anio": -2000,
+      "anio_hasta": null,
+      "aprox": true,
+      "lugar": "Urkesh (Tell Mozan)",
+      "lon": 40.997,
+      "lat": 37.057,
+      "tipo": "construccion",
+      "resumen": "Tish-atal, endan (rey o sumo sacerdote) de Urkesh, hizo un templo para Nergal y lo dejó escrito en una inscripción de fundación grabada en dos leones de bronce y en una tablilla de piedra, hoy repartidos entre el Louvre y el Metropolitan Museum de Nueva York. Es el texto más antiguo en lengua hurrita y la única fuente sobre este rey; no se le puede dar una fecha precisa, solo hacia el 2000 a. C.",
+      "regiones": [
+        "siria"
+      ],
+      "fuentes": [
+        "inscripcion-de-tish-atal-en-urkesh"
+      ],
+      "wikipedia": {
+        "en": "Tish-atal"
       }
     }
   ],

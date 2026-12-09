@@ -3634,6 +3634,11 @@
     "motivo": "El Jardín del Edén es una novela inconclusa que se publicó póstumamente en 1986 en una versión recortada y armada por sus editores, no una obra central que Hemingway diera por terminada.",
     "fecha": "2026-11-12"
   },
+  "obra:Q241900:Q1507213": {
+    "decision": "descartado",
+    "motivo": "El Yoga Vasishtha es un texto de los siglos X a XIV d. C. (con estimaciones desde el VI o VII), atribuido tradicionalmente a Valmiki y no al sabio védico Vasishtha, y posterior en más de dos milenios al alcance del paquete; la autoría de Wikidata sigue la tradición, no la bibliografía.",
+    "fecha": "2026-12-09"
+  },
   "obra:Q2494": {
     "decision": "descartado",
     "motivo": "las encíclicas de Benedicto XVI no son del tema de Tierra Santa",
@@ -4729,6 +4734,36 @@
     "motivo": "La cultura de Afanásievo es de Siberia (protocharo), fuera del alcance europeo del tema, igual que Andrónovo y la cultura de Botai.",
     "fecha": "2026-11-11"
   },
+  "parte:Q1421436:Q18881400": {
+    "decision": "sin-datos",
+    "motivo": "Del nuraga Fenu (Pabillonis) no se escribe su ficha: el libro de Webster (1996) es anterior a lo que dan sus artículos (excavaciones desde 1996) y no se pudo comprobar que lo trate, y sus artículos casi no tienen bibliografía propia. Queda sin datos hasta sumar una fuente que lo sostenga.",
+    "fecha": "2026-12-09"
+  },
+  "parte:Q1421436:Q2005261": {
+    "decision": "sin-datos",
+    "motivo": "Del nuraga Ardasai (Seui) no se escribe su ficha: el libro de Webster (1996) es anterior a lo que dan sus artículos (trabajos desde 1999) y no se pudo comprobar que lo trate, y sus artículos casi no tienen bibliografía propia. Queda sin datos hasta sumar una fuente que lo sostenga.",
+    "fecha": "2026-12-09"
+  },
+  "parte:Q1421436:Q2005277": {
+    "decision": "sin-datos",
+    "motivo": "Del nuraga Tanca Manna (Nuoro) no se escribe su ficha: el libro de Webster (1996) es anterior a lo que dan sus artículos (excavaciones de 2005) y no se pudo comprobar que lo trate, y sus artículos casi no tienen bibliografía propia. Queda sin datos hasta sumar una fuente que lo sostenga.",
+    "fecha": "2026-12-09"
+  },
+  "parte:Q1421436:Q2391849": {
+    "decision": "sin-datos",
+    "motivo": "El complejo de Tamuli (Macomer, Bronce medio, c. 1500-1200 a. C. según el artículo en italiano) tiene artículos en italiano, alemán y francés, pero ninguno en inglés ni en español, y ninguna fuente del paquete lo trata: una ficha sin fuente que la sostenga no se escribe, y queda sin datos hasta sumar una.",
+    "fecha": "2026-12-09"
+  },
+  "parte:Q1421436:Q2408002": {
+    "decision": "descartado",
+    "motivo": "Los balares no son un sitio ni una construcción sino uno de los tres pueblos en que se dividían los sardos nurágicos (con corsos e ilienses); lo documentan Pausanias y otros autores clásicos, tardíos, y su origen es una hipótesis de Ugas. No es una parte del conjunto cultural sino un pueblo conocido por autores de época romana, fuera del alcance de una ficha de construcción.",
+    "fecha": "2026-12-09"
+  },
+  "parte:Q1421436:Q688292": {
+    "decision": "descartado",
+    "motivo": "Ya está por cultura-nuragica y primeras-nuragas: «nuraga» es el nombre de la construcción de la cultura nurágica, que esas fichas ya tratan, y no una parte distinta de ella.",
+    "fecha": "2026-12-09"
+  },
   "parte:Q1471923:Q1051663": {
     "decision": "descartado",
     "motivo": "Erlitou es una cultura de la Edad del Bronce de China, fuera del tema.",
@@ -4863,6 +4898,11 @@
     "decision": "descartado",
     "motivo": "Los secuestros turcos (1627) fueron una incursión de corsarios en Islandia, sin relación con la región.",
     "fecha": "2026-11-11"
+  },
+  "parte:Q29223:Q656040": {
+    "decision": "descartado",
+    "motivo": "ya está por medinet-habu: el templo funerario de Ramsés III es el complejo de Medinet Habu, que el paquete tiene como lugar con su templo y sus relieves, y en Wikipedia en inglés «Mortuary Temple of Ramesses III» redirige a «Medinet Habu».",
+    "fecha": "2026-12-09"
   },
   "parte:Q3122864:Q2283": {
     "decision": "descartado",
@@ -15794,6 +15834,11 @@
     "motivo": "José María Pérez de Urdininea fue presidente de Bolivia en 1828, antes de la época de Rosas.",
     "fecha": "2026-11-11"
   },
+  "serie:Q38037531:Q68019790": {
+    "decision": "descartado",
+    "motivo": "Amanimalel fue una reina, probable esposa de Senkamanisken, y no una titular del trono de Kush: la serie de Wikidata la cuenta como rey por error.",
+    "fecha": "2026-12-09"
+  },
   "serie:Q38037531:Q889345": {
     "decision": "descartado",
     "motivo": "Karkamani reinó hacia 519-510 a. C., después del fin del tema (539 a. C.).",
@@ -15803,6 +15848,16 @@
     "decision": "descartado",
     "motivo": "Fernando VI (1746-1759) e Isabel II (1833-1868) reinaron fuera de la ventana del paquete (1770-1830) y sin relación con su tema; los reyes presentes (Carlos III, Carlos IV, Fernando VII) están por el virreinato y la crisis de 1808.",
     "fecha": "2026-11-11"
+  },
+  "serie:Q38702033:Q198180": {
+    "decision": "descartado",
+    "motivo": "Zhuanxu es uno de los Cinco Emperadores míticos, anteriores a la dinastía Xia, y el paquete trata la tradición de Xia desde Yu el Grande; queda fuera de su alcance. El capítulo 1 del Shiji (Anales de los Cinco Emperadores) lo trata, pero como figura mítica y no como parte de la tradición de Xia.",
+    "fecha": "2026-12-09"
+  },
+  "serie:Q38702033:Q721756": {
+    "decision": "descartado",
+    "motivo": "El emperador Ku es uno de los Cinco Emperadores míticos, anteriores a la dinastía Xia, y el paquete trata la tradición de Xia desde Yu el Grande; queda fuera de su alcance. El capítulo 1 del Shiji (Anales de los Cinco Emperadores) lo trata, pero como figura mítica y no como parte de la tradición de Xia.",
+    "fecha": "2026-12-09"
   },
   "serie:Q3930923:Q209579": {
     "decision": "descartado",
@@ -16303,6 +16358,11 @@
     "decision": "descartado",
     "motivo": "La corona de Navarra por matrimonio es un título anexo, no un cargo del tema.",
     "fecha": "2026-11-13"
+  },
+  "serie:Q59155756:Q888042": {
+    "decision": "descartado",
+    "motivo": "Urtaku es Urtak, que ya está por «urtak»; su ficha apuntaba a otro Urtak de Wikipedia y de Wikidata, y el parche la corrige.",
+    "fecha": "2026-12-09"
   },
   "serie:Q61985935:Q1442216": {
     "decision": "descartado",
@@ -16849,6 +16909,11 @@
     "motivo": "La resolución 572 (30 de septiembre de 1985) trata del ataque sudafricano a Botsuana, fuera del tema; Wikidata la encadena con la 573 solo por el número.",
     "fecha": "2026-11-13"
   },
+  "sucesion:Q2444661": {
+    "decision": "sin-datos",
+    "motivo": "La cultura de Belogrudovka (Biłohrudivka) tiene artículos en ruso, ucraniano, polaco, lituano y georgiano, pero ninguno en inglés ni en español; el ucraniano la fecha en los siglos XIII-IX a. C. Hay con qué cotejar, pero ninguna fuente del paquete la trata, y una ficha sin fuente que la sostenga no se escribe: queda sin datos hasta sumar una.",
+    "fecha": "2026-12-09"
+  },
   "sucesion:Q2489176": {
     "decision": "descartado",
     "motivo": "La resolución 86 (26 de septiembre de 1950) recomienda admitir a Indonesia en la ONU y no trata de ninguna guerra ni de las regiones del paquete; Wikidata la encadena con la resolución 85 solo por la numeración.",
@@ -16879,6 +16944,11 @@
     "motivo": "Ad catholici sacerdotii (1935) trata del sacerdocio católico y de la formación de los sacerdotes, no de ideas políticas ni sociales.",
     "fecha": "2026-11-13"
   },
+  "sucesion:Q3497243": {
+    "decision": "descartado",
+    "motivo": "Ya está por cultura-de-madarovce: esa ficha describe el complejo Maďarovce-Věteřov-Böheimkirchen, y la cultura de Věteřov, con artículos en alemán, checo, polaco y ruso, es una de sus partes.",
+    "fecha": "2026-12-09"
+  },
   "sucesion:Q3771259": {
     "decision": "descartado",
     "motivo": "El primer viaje de Colón ya está como «primer-viaje-de-colon» (paquete edad-media, con la región caribe).",
@@ -16889,9 +16959,19 @@
     "motivo": "Es un período de Wikidata (la primera monarquía romana, desde 753 a. C.) con una sola Wikipedia y sin hecho datable; ya lo cubren la fundación de Roma y el inicio de la República.",
     "fecha": "2026-11-11"
   },
+  "sucesion:Q4084327": {
+    "decision": "descartado",
+    "motivo": "La cultura srubnaya de Berezhnovka-Mayovka (siglos XVII-XII a. C.) es una variante tardía de la cultura srubnaya, ya cubierta por cultura-de-srubnaya, y solo tiene artículo en ruso y en ucraniano.",
+    "fecha": "2026-12-09"
+  },
   "sucesion:Q41490": {
     "decision": "descartado",
     "motivo": "El Levítico es un código ritual sin relato de la Edad del Bronce; la Torá ya tiene ficha (Tierra Santa).",
+    "fecha": "2026-12-09"
+  },
+  "sucesion:Q4246629": {
+    "decision": "sin-datos",
+    "motivo": "La cultura de Gârla Mare (Dubovac-Gârla Mare) tiene artículos en rumano («Cultura Žuto Brdo - Gârla Mare»), polaco y ruso, pero ninguno en inglés ni en español. Hay con qué cotejar, pero ninguna fuente del paquete la trata, y una ficha sin fuente que la sostenga no se escribe: queda sin datos hasta sumar una.",
     "fecha": "2026-12-09"
   },
   "sucesion:Q42614": {
@@ -16899,9 +16979,29 @@
     "motivo": "El Deuteronomio ya está en la ficha de la Torá y en la historia deuteronomista; no narra hechos de la Edad del Bronce.",
     "fecha": "2026-12-09"
   },
+  "sucesion:Q4283651": {
+    "decision": "sin-datos",
+    "motivo": "La cultura de Maryanovka tiene artículos solo en ruso y en ucraniano, que la presentan como una etapa inicial de la de Bondarikha, que ya está. Hay con qué cotejar, pero ninguna fuente del paquete la trata, y una ficha sin fuente que la sostenga no se escribe: queda sin datos hasta sumar una.",
+    "fecha": "2026-12-09"
+  },
   "sucesion:Q43099": {
     "decision": "descartado",
     "motivo": "Números ya está dentro de la ficha de la Torá (Tierra Santa); el tema cita aparte solo el Génesis y el Éxodo por su relato de los orígenes.",
+    "fecha": "2026-12-09"
+  },
+  "sucesion:Q4327709": {
+    "decision": "descartado",
+    "motivo": "Ya está por complejo-noua-sabatinovka-coslogeni: la cultura de Noua forma parte de ese complejo, que el paquete trata en una sola ficha.",
+    "fecha": "2026-12-09"
+  },
+  "sucesion:Q4369245": {
+    "decision": "descartado",
+    "motivo": "La cultura srubnaya de Pokrovka (siglos XVIII-XV a. C.) es una variante temprana de la cultura srubnaya, ya cubierta por cultura-de-srubnaya, y solo tiene artículo en ruso y en ucraniano.",
+    "fecha": "2026-12-09"
+  },
+  "sucesion:Q4403450": {
+    "decision": "descartado",
+    "motivo": "Ya está por complejo-noua-sabatinovka-coslogeni: la cultura de Sabatinovka forma parte de ese complejo, que el paquete trata en una sola ficha, y tiene artículos en rumano, polaco, ruso y ucraniano.",
     "fecha": "2026-12-09"
   },
   "sucesion:Q459376": {
@@ -16913,6 +17013,11 @@
     "decision": "descartado",
     "motivo": "El Mundial de 1982 fue en España y no es de la historia argentina; la guerra de Malvinas ya tiene su hecho.",
     "fecha": "2026-11-11"
+  },
+  "sucesion:Q500099": {
+    "decision": "descartado",
+    "motivo": "La cultura de Jastorf es de la Edad del Hierro prerromana del norte de Alemania (de c. el siglo VI al I a. C., con variantes según el autor), posterior al alcance del paquete, que termina en el paso a la Edad del Hierro, y la bibliografía de su artículo no está en el paquete. Corresponde a un paquete de la Edad del Hierro.",
+    "fecha": "2026-12-09"
   },
   "sucesion:Q51675": {
     "decision": "descartado",
@@ -16954,6 +17059,11 @@
     "motivo": "Lux veritatis (1931) conmemora los quince siglos del Concilio de Éfeso y es una encíclica doctrinal sobre la fe, sin contenido político ni social.",
     "fecha": "2026-11-13"
   },
+  "sucesion:Q737629": {
+    "decision": "descartado",
+    "motivo": "La dinastía XXII ya está por «ascenso-de-sheshonq-i», que cuenta el ascenso de Sheshonq I y la fundación de la dinastía.",
+    "fecha": "2026-12-09"
+  },
   "sucesion:Q752028": {
     "decision": "descartado",
     "motivo": "Vigilanti cura (1936) trata del cine y de su efecto en la moral pública, no de ideas políticas ni sociales.",
@@ -16983,6 +17093,31 @@
     "decision": "descartado",
     "motivo": "«In ipso» es una encíclica de León XIII a los obispos del imperio austríaco sobre la unidad de los católicos, no sobre la cuestión social ni la economía.",
     "fecha": "2026-11-12"
+  },
+  "tramo:asiria-y-babilonia-en-la-edad-del-hierro:anatolia:-1050:-951": {
+    "decision": "sin-datos",
+    "motivo": "Entre la muerte de Ashur-bel-kala (1056 a. C.) y las campañas de Ashur-dan II (934 a. C.) la lista real y las crónicas asirias no registran ninguna campaña ni documento sobre Anatolia; el resto del hueco original (1050-901 a. C.) se cerró con la captura del rey de Katmuhu por Ashur-dan II y con la campaña de Adad-nirari II.",
+    "fecha": "2026-12-09"
+  },
+  "tramo:asiria-y-babilonia-en-la-edad-del-hierro:armenia:-1050:-951": {
+    "decision": "sin-datos",
+    "motivo": "Después de la campaña de Ashur-bel-kala contra Urartu (1073 a. C.) y hasta Ashur-dan II y Adad-nirari II no hay en las fuentes asirias ninguna campaña ni documento sobre Armenia; el resto del hueco original (1100-901 a. C.) se cerró con esas dos campañas.",
+    "fecha": "2026-12-09"
+  },
+  "tramo:asiria-y-babilonia-en-la-edad-del-hierro:levante:-1000:-901": {
+    "decision": "sin-datos",
+    "motivo": "Las campañas de Ashur-dan II y de Adad-nirari II que cuentan los anales no llegaron al Levante: fueron al norte, contra los arameos de la Alta Mesopotamia y al este; no hay en ese tramo un documento asirio que esté en el Levante.",
+    "fecha": "2026-12-09"
+  },
+  "tramo:asiria-y-babilonia-en-la-edad-del-hierro:persia:-600:-551": {
+    "decision": "descartado",
+    "motivo": "Lo trata el paquete mundo con victoria-de-ciro-sobre-astiages (hacia 550 a. C.), que cuenta la caída de los medos ante Ciro según la Crónica de Nabonido; la versión del cilindro de Nabonido (los dioses suscitan a Ciro en 553 a. C.) se suma a esa ficha y no a una nueva.",
+    "fecha": "2026-12-09"
+  },
+  "tramo:asiria-y-babilonia-en-la-edad-del-hierro:siria:-1000:-951": {
+    "decision": "sin-datos",
+    "motivo": "El único hecho cercano, la pérdida de Pitru y Mutkinu ante los arameos, solo se sabe que ocurrió en el reinado de Ashur-rabi II (c. 1012-972 a. C.), sin año preciso, y no se fecha dentro de este tramo.",
+    "fecha": "2026-12-09"
   },
   "tramo:celtas-del-danubio-y-galacia:alemania:1:350": {
     "decision": "descartado",
@@ -17099,6 +17234,36 @@
     "motivo": "En esos siglos el legado celta de la península no tiene hechos propios: el castellano ya está en `palabras-celtas-en-el-castellano`, Galicia en `nombre-de-galicia` y, en la Edad Media, `obispado-de-britonia` (celtas-de-britania-e-irlanda); el celtismo gallego empieza en 1838 (`celtismo-gallego`) y la Reconquista y lo demás lo cubre `edad-media`.",
     "fecha": "2026-11-12"
   },
+  "tramo:china-y-asia-oriental-en-el-bronce:china-meridional:-1800:-1601": {
+    "decision": "sin-datos",
+    "motivo": "La cultura de Maqiao (c. 1900-1200 a. C., con bronces simples, en el lago Tai y Shanghái) cae dentro de este tramo y de la región, pero solo tiene artículo en chino, ucraniano y wu, sin versión en inglés ni en español, y ninguna fuente del paquete que la trate se pudo confirmar (The Archaeology of China de Liu y Chen no se pudo cotejar). Queda sin datos hasta tener una fuente, por ejemplo el estudio de Allen y otros (2023) sobre Pishan y Tiaotou. Los otros sitios del sur en esos siglos (Haimenkou, 3000-1900 a. C.; Huangguanshan, 2300-1500 a. C.) tienen fechas demasiado amplias.",
+    "fecha": "2026-12-09"
+  },
+  "tramo:egipto-reino-medio-y-nuevo:bajo-egipto:-1505:-1456": {
+    "decision": "sin-datos",
+    "motivo": "el tema no tiene nada propio en el Bajo Egipto entre 1505 y 1456 a. C.: lo que se escribió de esos años es del Alto Egipto (la restauración del Speos Artemidos, en Beni Hasan, se cuenta como hecho del Alto Egipto aunque nombre Avaris) y no se encontró un hecho fechado del Delta o de Menfis con fuente que lo sostenga.",
+    "fecha": "2026-12-09"
+  },
+  "tramo:el-levante-en-la-edad-del-hierro:libano:-650:-601": {
+    "decision": "sin-datos",
+    "motivo": "Después del sitio de Tiro de 662 a. C. los anales asirios no vuelven a nombrar a los reyes de la costa libanesa y no se encontró un documento fenicio fechado entre 650 y 601 a. C. que se pueda citar; el resto del hueco original (700-601 a. C.) se cerró con el tratado de Tiro con Asarhaddon y el sitio de Asurbanipal.",
+    "fecha": "2026-12-09"
+  },
+  "tramo:el-levante-en-la-edad-del-hierro:magreb:-650:-601": {
+    "decision": "sin-datos",
+    "motivo": "La única fundación fenicia que se pone en la segunda mitad del siglo VII a. C. en el Magreb es la de Leptis Magna, pero su fecha no tiene una fuente que la sostenga: la Princeton Encyclopedia solo asegura que existía antes de 500 a. C. y Plinio la ubicaba hacia 1100 a. C. sin base material.",
+    "fecha": "2026-12-09"
+  },
+  "tramo:europa-central-nordica-y-la-estepa-en-el-bronce:alemania:-3200:-2801": {
+    "decision": "descartado",
+    "motivo": "El tramo cae en el Neolítico final de Alemania y ya lo cubren otros paquetes con las culturas de las ánforas globulares (cultura-de-las-anforas-globulares), de Baden y de la cerámica cordada; el tema, que es la Edad del Bronce, no tiene un hecho propio fechado ahí.",
+    "fecha": "2026-12-09"
+  },
+  "tramo:europa-central-nordica-y-la-estepa-en-el-bronce:asia-central:-3000:-2801": {
+    "decision": "sin-datos",
+    "motivo": "Entre el fin de la cultura de Botai (c. 3100 a. C.) y los cereales de Begash y Tasbas (desde c. 2800 a. C.) el tema no tiene en Asia central un hecho o una fuente fechados con precisión; la cultura de Afanásievo (c. 3300-2500 a. C.) ocupa el Altái y la cuenca de Minusinsk, no Asia central.",
+    "fecha": "2026-12-09"
+  },
   "tramo:galos-y-galia:alemania:111:210": {
     "decision": "descartado",
     "motivo": "Los galos propiamente dichos no tienen historia en el Rin de 111 a 210, ya romano: lo que hay lo cubren `culto-de-las-matronas-en-el-rin`, `columnas-de-jupiter-y-el-gigante` y `epona-en-roma` (religion-celta), `toponimia-celta` (celtas-legado-e-historiografia) y `geografia-de-ptolomeo` y `tetrabiblos` (celtas-en-las-fuentes-antiguas).",
@@ -17128,6 +17293,36 @@
     "decision": "descartado",
     "motivo": "En la década no hay un hecho ni una obra británica tan central para el tema como lo que ya tiene; lo literario de esos años lo cubren las fichas de otros paquetes.",
     "fecha": "2026-11-12"
+  },
+  "tramo:levante-chipre-y-arabia-en-el-bronce:egipto:-2800:-2001": {
+    "decision": "descartado",
+    "motivo": "lo tratan egipto-arcaico-y-reino-antiguo y egipto-reino-medio-y-nuevo (Biblos y Egipto en biblos-y-egipto-en-el-periodo-arcaico, la Piedra de Palermo y el Reino Medio); el tema del Levante no tiene nada propio en Egipto en esos años.",
+    "fecha": "2026-12-09"
+  },
+  "tramo:levante-chipre-y-arabia-en-el-bronce:libano:-1600:-1401": {
+    "decision": "descartado",
+    "motivo": "lo trata el paquete egipto-reino-medio-y-nuevo con campana-de-tutmosis-iii-contra-qadesh (las campañas quinta a séptima de Tutmosis III contra las ciudades fenicias, con la región del Líbano); este tema no tiene nada propio en esa región y esos años.",
+    "fecha": "2026-12-09"
+  },
+  "tramo:levante-chipre-y-arabia-en-el-bronce:libano:-2600:-1801": {
+    "decision": "sin-datos",
+    "motivo": "el tema no tiene nada propio en el Líbano entre 2600 y 1801 a. C. que no repita fichas de otros paquetes: lo de Biblos y Egipto del Reino Antiguo ya está en egipto-arcaico-y-reino-antiguo (biblos-y-egipto-en-el-periodo-arcaico), y lo del Reino Medio, desde 1877, en biblos-en-el-reino-medio; para los siglos intermedios no hay un hecho fechado con fuente propia que se haya podido comprobar.",
+    "fecha": "2026-12-09"
+  },
+  "tramo:mesopotamia-del-segundo-milenio:persia:-1654:-1305": {
+    "decision": "descartado",
+    "motivo": "lo trata el paquete iran-asia-central-y-el-indo-en-el-bronce con dinastia-sukkalmah, dinastia-kidinuida, dinastia-igihalkida, kurigalzu-i-instala-a-igi-halki-en-susa, kurigalzu-ii-derrota-a-hurbatila y abi-eshuh-contra-elam; el tema mesopotámico no tiene nada propio en esa región y esos años.",
+    "fecha": "2026-12-09"
+  },
+  "tramo:mesopotamia-del-segundo-milenio:persia:-1754:-1705": {
+    "decision": "descartado",
+    "motivo": "lo trata el paquete iran-asia-central-y-el-indo-en-el-bronce con dinastia-sukkalmah y sukkalmah-arbitro-entre-zimri-lim-y-hammurabi; este tema no tiene nada propio en esa región y esos años.",
+    "fecha": "2026-12-09"
+  },
+  "tramo:mesopotamia-del-segundo-milenio:persia:-1954:-1805": {
+    "decision": "descartado",
+    "motivo": "lo trata el paquete iran-asia-central-y-el-indo-en-el-bronce con dinastia-de-shimashki y dinastia-sukkalmah; este tema no tiene nada propio en esa región y esos años que no sea ya esas fichas.",
+    "fecha": "2026-12-09"
   },
   "tramo:mundo:anatolia:41:240": {
     "decision": "descartado",
@@ -17218,6 +17413,11 @@
     "decision": "descartado",
     "motivo": "Ningún hecho del tema ocurre en Mesoamérica en esos años: el vínculo es solo la legislación general de Indias.",
     "fecha": "2026-11-11"
+  },
+  "tramo:sumer-y-acad:persia:-2800:-2501": {
+    "decision": "descartado",
+    "motivo": "el tema no tiene nada propio en la meseta iraní entre 2800 y 2701 a. C. (los primeros siglos del Dinástico Arcaico son de la baja Mesopotamia); desde 2700 lo cubre elam-y-las-ciudades-sumerias, con la tradición de Enmebaragesi, y lo de Elam de esos siglos lo trata iran-asia-central-y-el-indo-en-el-bronce.",
+    "fecha": "2026-12-09"
   },
   "tramo:tierra-santa:transjordania:881:1080": {
     "decision": "sin-datos",

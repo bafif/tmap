@@ -2494,6 +2494,33 @@
         "en": "Jie of Xia"
       },
       "wikidata": "Q465081"
+    },
+    {
+      "id": "wen-de-zhou",
+      "nombre": "Rey Wen de Zhou (Ji Chang)",
+      "muerte": {
+        "anio": -1050,
+        "aprox": true
+      },
+      "activo": {
+        "lugar": "Zhouyuan (llanura de Zhou, Qi)",
+        "lon": 107.87,
+        "lat": 34.48,
+        "desde": -1099,
+        "hasta": -1050,
+        "aprox": true,
+        "tramo": "entre"
+      },
+      "roles": [
+        "rey"
+      ],
+      "resumen": "Jefe del linaje Zhou, vasallo de los Shang, cuyo hijo Wu venció a Di Xin en Muye y lo honró como fundador de la dinastía. Según el Shiji, ya era jefe de Occidente (xibo) cuando Di Xin lo encarceló en Youli; al liberarlo, el rey le dio arco, flechas y hachas y el derecho de hacer la guerra en su nombre. Las fechas son de la cronología tradicional y varían: se lo hace nacer hacia 1152 o 1112 a. C. y morir en 1050 o en 1056 a. C.; la tradición le atribuye los 64 hexagramas del Yijing, sin base histórica.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Rey Wen de Zhou",
+        "en": "King Wen of Zhou"
+      },
+      "wikidata": "Q698909"
     }
   ],
   "hechos": [
@@ -4382,6 +4409,31 @@
       ],
       "wikipedia": {
         "en": "Yangcheng (historical city)"
+      }
+    },
+    {
+      "id": "dinastia-zhou",
+      "titulo": "Dinastía Zhou",
+      "anio": -1046,
+      "anio_hasta": -256,
+      "aprox": true,
+      "lugar": "Fenghao (Feng y Hao), valle del Wei",
+      "lon": 108.72,
+      "lat": 34.21,
+      "tipo": "politico",
+      "resumen": "La tercera de las Tres Dinastías de la tradición, tras Xia y Shang, y la dinastía más larga de China: de c. 1046 a 256 a. C., con los Zhou occidentales hasta 771 y los orientales después. El Proyecto cronológico Xia-Shang-Zhou y Pankenier fechan su fundación en 1046 a. C., con la batalla de Muye; Nivison y Shaughnessy la habían fechado en 1045. La fecha está en disputa: se propusieron al menos 44 entre 1130 y 1018 a. C., con 1122 (Liu Xin) y 1027 (Anales de bambú) como las más difundidas. Sus soberanos se decían encargados por el Mandato del Cielo.",
+      "regiones": [
+        "china"
+      ],
+      "fuentes": [
+        "shiji",
+        "proyecto-cronologico-xia-shang-zhou",
+        "shaughnessy-sources-western-zhou",
+        "cambridge-history-of-ancient-china"
+      ],
+      "wikipedia": {
+        "es": "Dinastía Zhou",
+        "en": "Zhou dynasty"
       }
     }
   ],

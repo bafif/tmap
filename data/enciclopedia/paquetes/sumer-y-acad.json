@@ -2974,6 +2974,60 @@
       "por_que_importa": "Sirve para las reinas y los matrimonios diplomáticos de Ur III.",
       "leer": [],
       "confianza": "alta"
+    },
+    {
+      "id": "margueron-mari-metropole",
+      "titulo": "Mari, metrópolis del Éufrates",
+      "titulo_original": "Mari, métropole de l'Euphrate au IIIe et au début du IIe millénaire av. J.-C.",
+      "autor": "Jean-Claude Margueron",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "arqueologia",
+      "escrita": {
+        "anio": 2004,
+        "aprox": false,
+        "lugar": "París"
+      },
+      "trata": {
+        "regiones": [
+          "siria"
+        ],
+        "desde": -2900,
+        "hasta": -1759
+      },
+      "idioma_original": "Francés",
+      "soporte": "Libro",
+      "resumen": "Estudio de Jean-Claude Margueron, director de las excavaciones de Mari, sobre la ciudad en el tercer milenio y comienzos del segundo, a partir de los hallazgos de Tell Hariri. Describe la fundación planificada de la primera Mari, su canal y su abandono.",
+      "por_que_importa": "Es la síntesis de referencia del excavador sobre el primer reino de Mari y su urbanismo.",
+      "leer": [],
+      "confianza": "alta"
+    },
+    {
+      "id": "oates-nagar-tercer-milenio",
+      "titulo": "Excavaciones en Tell Brak 2: Nagar en el tercer milenio a. C.",
+      "titulo_original": "Excavations at Tell Brak, vol. 2: Nagar in the Third Millennium BC",
+      "autor": "David Oates, Joan Oates y Helen McDonald",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "arqueologia",
+      "escrita": {
+        "anio": 2001,
+        "aprox": false,
+        "lugar": "Cambridge"
+      },
+      "trata": {
+        "regiones": [
+          "siria"
+        ],
+        "desde": -3500,
+        "hasta": -2000
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Informe de excavación",
+      "resumen": "Informe de David Oates, Joan Oates y Helen McDonald sobre las excavaciones del Museo Británico y del Instituto McDonald en Tell Brak, que cubre desde el período de Uruk hasta fines del tercer milenio. Reúne la estratigrafía y los materiales de los niveles posteriores a la colonia urukea y de la Nagar del Bronce Antiguo.",
+      "por_que_importa": "Es la publicación de los hallazgos en que se apoya la secuencia de Tell Brak.",
+      "leer": [],
+      "confianza": "alta"
     }
   ],
   "personas": [
@@ -4895,7 +4949,9 @@
         "rey"
       ],
       "resumen": "Endan (rey o sumo sacerdote) de Urkesh bajo la tercera dinastía de Ur, uno de los primeros gobernantes hurritas conocidos; sin fecha precisa.",
-      "obras": [],
+      "obras": [
+        "inscripcion-de-tish-atal-en-urkesh"
+      ],
       "wikipedia": {
         "en": "Tish-atal"
       },
@@ -8905,6 +8961,105 @@
       "wikipedia": {
         "es": "Sistema sexagesimal",
         "en": "Sexagesimal"
+      }
+    },
+    {
+      "id": "periodo-dinastico-arcaico",
+      "titulo": "Período Dinástico Arcaico",
+      "anio": -2900,
+      "anio_hasta": -2334,
+      "aprox": true,
+      "lugar": "Kish",
+      "lon": 44.605,
+      "lat": 32.54,
+      "tipo": "politico",
+      "resumen": "El Período Dinástico Arcaico, hacia 2900-2334 a. C. (otros lo cierran hacia 2350), sigue a los períodos de Uruk y de Jemdet Nasr y precede al imperio de Sargón de Acad. Es la época de los primeros estados: ciudades-Estado como Uruk, Ur, Lagash, Umma y Nippur en el sur, y Kish, Mari y Ebla hacia el norte y el oeste, en guerras frecuentes por el territorio; los textos son escasos al principio y reaparecen en los últimos siglos. Se divide en DA I, II y III según los hallazgos del Diyala, división que hoy se limita a la baja Mesopotamia.",
+      "regiones": [
+        "mesopotamia",
+        "siria"
+      ],
+      "fuentes": [
+        "crawford-el-mundo-sumerio",
+        "roaf-atlas-cultural-de-mesopotamia"
+      ],
+      "wikipedia": {
+        "es": "Período Dinástico Arcaico",
+        "en": "Early Dynastic Period (Mesopotamia)"
+      }
+    },
+    {
+      "id": "primer-reino-de-mari",
+      "titulo": "Primera Mari",
+      "anio": -2900,
+      "anio_hasta": -2550,
+      "aprox": true,
+      "lugar": "Mari (Tell Hariri)",
+      "lon": 40.89,
+      "lat": 34.549,
+      "tipo": "fundacion",
+      "resumen": "Hacia 2900 a. C., en el Dinástico Arcaico I, se fundó Mari como ciudad nueva, a uno o dos kilómetros del Éufrates, para controlar las rutas que unían el Levante con el sur sumerio; la unía al río un canal artificial de entre siete y diez kilómetros, cuyo trazado no se identificó. Se la llama «Ciudad I» en la arqueología y se la abandonó hacia mediados del siglo XXVI a. C.; después se reconstruyó como la Mari del segundo reino.",
+      "regiones": [
+        "mesopotamia",
+        "siria"
+      ],
+      "fuentes": [
+        "roaf-atlas-cultural-de-mesopotamia",
+        "kuhrt-el-antiguo-oriente-proximo",
+        "margueron-mari-metropole"
+      ],
+      "wikipedia": {
+        "es": "Mari (ciudad)",
+        "en": "Mari, Syria"
+      }
+    },
+    {
+      "id": "tell-brak-despues-de-uruk",
+      "titulo": "Tell Brak después de la colonia de Uruk",
+      "anio": -3000,
+      "anio_hasta": -2900,
+      "aprox": true,
+      "lugar": "Tell Brak (Nagar)",
+      "lon": 41.058,
+      "lat": 36.667,
+      "tipo": "cultural",
+      "resumen": "Con el fin de la cultura de Uruk, hacia 3000 a. C., los habitantes de Tell Brak abandonaron y allanaron deliberadamente la colonia urukea de la ciudad. En el período posterior a Uruk (hacia 3000-2900 a. C.) hubo todavía contacto con el sur: aparecen materiales parecidos a los de Jemdet Nasr. Después Tell Brak fue un asentamiento pequeño, con un templo, durante el período de la cerámica Nínive 5.",
+      "regiones": [
+        "siria",
+        "mesopotamia"
+      ],
+      "fuentes": [
+        "roaf-atlas-cultural-de-mesopotamia",
+        "crawford-el-mundo-sumerio",
+        "oates-nagar-tercer-milenio"
+      ],
+      "wikipedia": {
+        "es": "Tell Brak",
+        "en": "Tell Brak"
+      }
+    },
+    {
+      "id": "elam-y-las-ciudades-sumerias",
+      "titulo": "Elam frente a las ciudades sumerias en el Dinástico Arcaico",
+      "anio": -2700,
+      "anio_hasta": -2500,
+      "aprox": true,
+      "lugar": "Susa",
+      "lon": 48.2547,
+      "lat": 32.1894,
+      "tipo": "politico",
+      "resumen": "Según la tradición sumeria, el rey de Kish Enmebaragesi (hacia 2700-2600 a. C.; su fecha es discutida, y la mayoría de los especialistas se inclina por hacia 2600) venció a Elam; es el primer gobernante de la Lista Real cuyo nombre aparece en una inscripción de su época, pero lo de Elam solo lo cuenta la tradición. Más tarde, en la época de la dinastía de Awan (desde el siglo XXIV a. C.), parece que Elam comerciaba con las ciudades sumerias; las guerras posteriores de Eannatum de Lagash y la caída de la primera dinastía de Ur ante Awan tienen sus propias fichas.",
+      "regiones": [
+        "persia",
+        "mesopotamia"
+      ],
+      "fuentes": [
+        "lista-real-sumeria",
+        "crawford-el-mundo-sumerio"
+      ],
+      "fuente_debil": true,
+      "wikipedia": {
+        "es": "Dinastía Awan",
+        "en": "Awan dynasty"
       }
     }
   ],

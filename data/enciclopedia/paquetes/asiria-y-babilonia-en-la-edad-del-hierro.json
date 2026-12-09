@@ -732,7 +732,11 @@
           "egipto",
           "mesopotamia",
           "persia",
-          "nubia"
+          "nubia",
+          "levante",
+          "libano",
+          "transjordania",
+          "armenia"
         ],
         "desde": -669,
         "hasta": -643
@@ -1877,7 +1881,7 @@
       "tipo": "primaria",
       "genero": "inscripcion",
       "escrita": {
-        "anio": -733,
+        "anio": -728,
         "aprox": true,
         "lugar": "Kalhu (Nimrud)",
         "lon": 43.329,
@@ -1888,14 +1892,15 @@
           "mesopotamia",
           "siria",
           "levante",
-          "anatolia"
+          "anatolia",
+          "transjordania"
         ],
         "desde": -745,
         "hasta": -733
       },
       "idioma_original": "Acadio",
       "soporte": "Tablilla de arcilla",
-      "resumen": "Tablilla de hacia 733 a. C. que describe los primeros 17 años del reinado de Tiglat-Pileser III y es su inscripción sumaria más detallada, con la única descripción completa de sus obras en Nimrud. Incluye una lista de reyes tributarios en la que figura Jehoacaz (Ahaz) de Judá. George Smith la halló en 1873 y, aunque lleva signatura de Kuyunjik, procede con más probabilidad de Nimrud.",
+      "resumen": "Tablilla de hacia 729-728 a. C. que describe los primeros 17 años del reinado de Tiglat-Pileser III y es su inscripción sumaria más detallada, con la única descripción completa de sus obras en Nimrud. Incluye una lista de reyes tributarios en la que figuran Jehoacaz (Ahaz) de Judá, Salamanu de Moab, Sanibu de Amón y Qaus-malaka de Edom. George Smith la halló en 1873 y, aunque lleva signatura de Kuyunjik, procede con más probabilidad de Nimrud.",
       "por_que_importa": "Contiene la primera referencia arqueológica conocida a Judá (Yaudaya).",
       "leer": [
         {
@@ -5150,7 +5155,8 @@
       "tipo": "batalla",
       "resumen": "Según los anales fragmentarios, Ashur-dan II capturó al rey de Katmuhu, en el nordeste, lo desolló y expuso su piel en los muros de Arbela, y puso en su lugar a un sustituto leal. La fecha exacta se desconoce.",
       "regiones": [
-        "mesopotamia"
+        "mesopotamia",
+        "anatolia"
       ],
       "fuentes": [
         "grayson-assyrian-rulers-early-first-millennium"
@@ -7342,11 +7348,12 @@
       "lon": 34.46,
       "lat": 31.508,
       "tipo": "batalla",
-      "resumen": "En su quinta campaña al Levante Tiglat-Pileser III llegó hasta la frontera de Egipto y conquistó Gaza; Ascalón, Judá, Edom, Moab, Amón y la tribu árabe de los mu'na pasaron a pagar tributo. Por primera vez Asiria y Egipto tuvieron una frontera común.",
+      "resumen": "En su quinta campaña al Levante Tiglat-Pileser III llegó hasta la frontera de Egipto y conquistó Gaza; Ascalón, Judá, Edom, Moab, Amón y la tribu árabe de los mu'na pasaron a pagar tributo. La tablilla K 3751 nombra entre los tributarios a Sanipu de Bit-Amón, Salamanu de Moab y Qaus-malaka de Edom. Por primera vez Asiria y Egipto tuvieron una frontera común.",
       "regiones": [
         "tierra-santa",
         "levante",
-        "egipto"
+        "egipto",
+        "transjordania"
       ],
       "fuentes": [
         "anales-de-tiglat-pileser-iii",
@@ -7648,6 +7655,76 @@
       ],
       "wikipedia": {
         "en": "Inscription of Sargon II at Tang-i Var"
+      }
+    },
+    {
+      "id": "campanas-de-salmanasar-iv-contra-urartu",
+      "titulo": "Salmanasar IV y Shamshi-ilu contra Urartu",
+      "anio": -781,
+      "anio_hasta": -776,
+      "aprox": false,
+      "lugar": "Urartu (aprox.)",
+      "lon": 42.0,
+      "lat": 39.2,
+      "tipo": "batalla",
+      "resumen": "El canon de epónimos registra campañas de Salmanasar IV contra Urartu de 781 a 776 a. C., en tiempos de Argishti I. El comandante en jefe Shamshi-ilu, que vivía en Til Barsip, se atribuye en sus inscripciones una victoria sobre Argishti I en 780 a. C. Las guerras no fueron decisivas, y es probable que Shamshi-ilu dirigiera muchas de las campañas que los textos ponen a nombre del rey.",
+      "regiones": [
+        "armenia",
+        "anatolia"
+      ],
+      "fuentes": [
+        "canon-de-eponimos-asirios"
+      ],
+      "wikipedia": {
+        "es": "Salmanasar IV",
+        "en": "Shalmaneser IV"
+      }
+    },
+    {
+      "id": "ashur-bel-kala-contra-urartu",
+      "titulo": "Ashur-bel-kala marcha contra Uruatri en su primer año",
+      "anio": -1073,
+      "anio_hasta": null,
+      "aprox": true,
+      "lugar": "Urartu (aprox.)",
+      "lon": 42.0,
+      "lat": 39.2,
+      "tipo": "batalla",
+      "resumen": "En su primer año de reinado, hacia 1073 a. C., Ashur-bel-kala, hijo de Tiglat-pileser I, hace campaña en el norte contra Uruatri, la región que después fue el reino de Urartu, y por eso demora hasta el año siguiente el cargo de epónimo. En el segundo año ataca Himme, Habhu y Mari. Después sus campañas se dirigen sobre todo contra los arameos del oeste.",
+      "regiones": [
+        "armenia",
+        "anatolia"
+      ],
+      "fuentes": [
+        "grayson-assyrian-rulers-early-first-millennium"
+      ],
+      "wikipedia": {
+        "es": "Ashur-bel-kala",
+        "en": "Ashur-bel-kala"
+      }
+    },
+    {
+      "id": "campanas-de-adad-nirari-ii-en-el-norte",
+      "titulo": "Adad-nirari II somete el norte hasta el sur del lago Van",
+      "anio": -911,
+      "anio_hasta": -891,
+      "aprox": false,
+      "lugar": "Assur",
+      "lon": 43.263,
+      "lat": 35.457,
+      "tipo": "batalla",
+      "resumen": "Adad-nirari II, que reinó de 911 a 891 a. C., somete a poblaciones neohititas y hurritas del este de Anatolia y, según el resumen que se hace de sus anales, avanza al norte hasta las regiones al sur del lago Van; también hace campaña al oeste contra los arameos de Kadmuh y Nisibin. Se lo suele contar como el primer rey del Imperio neoasirio.",
+      "regiones": [
+        "mesopotamia",
+        "armenia",
+        "anatolia"
+      ],
+      "fuentes": [
+        "grayson-assyrian-rulers-early-first-millennium"
+      ],
+      "wikipedia": {
+        "es": "Adad-nirari II",
+        "en": "Adad-nirari II"
       }
     }
   ],
