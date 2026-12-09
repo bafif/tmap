@@ -393,7 +393,7 @@ footer .marca { font-size: 1.1rem; display: inline; }
       <canvas class="ambiente" width="48" height="22" aria-hidden="true"></canvas>
       <div class="pantalla">
         <img src="video/cine.webp" width="1440" height="648" alt="">
-        <video muted loop playsinline preload="auto" poster="video/cine.webp" data-t-aria="alt_cine"
+        <video muted loop playsinline preload="none" poster="video/cine.webp" data-t-aria="alt_cine"
           aria-label="Cinco mil años de fronteras en TellMAP: de 3000 a. C. a 1900, de Europa a la India">
           <source src="video/cine.mp4" type="video/mp4">
         </video>
@@ -704,6 +704,7 @@ footer .marca { font-size: 1.1rem; display: inline; }
     document.querySelectorAll("[data-idioma]").forEach(function (b) {
       b.setAttribute("aria-pressed", b.dataset.idioma === nuevo ? "true" : "false");
     });
+    videosDelIdioma();
     partirFrase();
     document.querySelectorAll(".cifra b[data-n]").forEach(function (b) { if (!b.dataset.contando) b.textContent = numero(+b.dataset.n); });
     alScroll();
@@ -714,6 +715,27 @@ footer .marca { font-size: 1.1rem; display: inline; }
       aplicar(b.dataset.idioma);
     });
   });
+
+  // Los videos muestran la app en el idioma de la página: los ingleses están en video/en/.
+  function rutaDelIdioma(url) {
+    return url ? url.replace(/(^|\/)video\/(en\/)?/, "$1video/" + (idioma === "en" ? "en/" : "")) : url;
+  }
+  function videosDelIdioma() {
+    var portada = document.querySelector(".cine .pantalla img");
+    if (portada) portada.setAttribute("src", rutaDelIdioma(portada.getAttribute("src")));
+    document.querySelectorAll("video").forEach(function (v) {
+      v.setAttribute("poster", rutaDelIdioma(v.getAttribute("poster")));
+      var fuente = v.querySelector("source");
+      var antes = fuente ? fuente.getAttribute("src") : v.getAttribute("src");
+      if (v.dataset.src) v.dataset.src = rutaDelIdioma(v.dataset.src);
+      if (!antes) return;
+      var ahora = rutaDelIdioma(antes);
+      if (ahora === antes) return;
+      var andaba = !v.paused;
+      if (fuente) { fuente.setAttribute("src", ahora); v.load(); } else v.src = ahora;
+      if (andaba) reproducir(v);
+    });
+  }
 
   // Números: en español con espacio de miles desde cinco cifras (58 076), en inglés con coma (58,076).
   function numero(n) {
@@ -778,6 +800,8 @@ footer .marca { font-size: 1.1rem; display: inline; }
   }
 
   // ───── Video de la portada y su luz ambiente, como el modo cine ─────
+  idioma = guardado() || detectado();
+  videosDelIdioma();
   var pantalla = cine.querySelector(".pantalla");
   var imgCine = pantalla.querySelector("img");
   var cineVisible = true;
@@ -957,7 +981,6 @@ footer .marca { font-size: 1.1rem; display: inline; }
   } else lienzo.remove();
 
   // ───── Arranque ─────
-  idioma = guardado() || detectado();
   if (idioma !== "es") aplicar(idioma); else { partirFrase(); alScroll(); }
 })();
 </script>
