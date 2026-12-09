@@ -258,6 +258,26 @@
      "nota": "Dudoso: no hay textos de la época que den un alcance distinto, así que se vuelve al núcleo costero. Biblos siguió dentro de la órbita egipcia, con el Templo de los Obeliscos en uso.",
      "etapa_en": "Byblos under the Egyptian hegemony of the late Eighteenth and Nineteenth Dynasties",
      "nota_en": "Doubtful: there are no texts from the period giving a different reach, so the coastal core is used again. Byblos remained within the Egyptian orbit, with the Temple of the Obelisks in use."
+    },
+    {
+     "desde": -1199,
+     "hasta": -539,
+     "etapa": "Biblos desde el fin del Bronce hasta el imperio persa",
+     "etapa_en": "Byblos from the end of the Bronze Age to the Persian Empire",
+     "capital": [35.6428, 34.12],
+     "sitios": [
+      ["Biblos", 35.6428, 34.12],
+      ["Batruna (Batroun)", 35.65, 34.25]
+     ],
+     "poligonos": [
+      [
+       [35.56, 33.95], [35.82, 33.97], [35.9, 34.15], [35.88, 34.32], [35.78, 34.42], [35.7, 34.4], [35.6, 34.26], [35.58, 34.12], [35.56, 34.0]
+      ]
+     ],
+     "fuente": "Aubet, «The Phoenicians and the West» (2001), cap. 1; Markoe, «Phoenicians» (2000); inscripciones de Ahiram y Yehimilk (siglos X-IX)",
+     "url": "https://en.wikipedia.org/wiki/Byblos",
+     "nota": "El mismo núcleo costero de las etapas anteriores, corto a propósito: Biblos fue reino independiente (Ahiram, Yehimilk, Shipitbaal) y vasallo de Asiria (Urumilki, 701), Babilonia y Persia. Los textos no dan el territorio: se mantiene el contorno anterior por continuidad.",
+     "nota_en": "The same coastal core as in the earlier stages, deliberately short: Byblos was an independent kingdom (Ahiram, Yehimilk, Shipitbaal) and a vassal of Assyria (Urumilki, 701), Babylon and Persia. The texts do not give the territory: the earlier outline is kept by continuity."
     }
    ]
   },
@@ -838,6 +858,26 @@
      "nota": "Hacia 1650 a. C. hay nuevos túmulos reales y obras en Qal'at al-Bahrain; un sello de Failaka conserva el nombre del rey Sumu-lel. Desde c. 1500 a. C. Dilmun parece estar bajo la dinastía del País del Mar y luego bajo los casitas: no se dibuja como entidad propia.",
      "etapa_en": "Dilmun recovered, with kings bearing Amorite names",
      "nota_en": "Around 1650 BC there are new royal tumuli and works at Qal'at al-Bahrain; a seal from Failaka preserves the name of king Sumu-lel. From c. 1500 BC Dilmun appears to be under the Sealand dynasty and then under the Kassites: it is not drawn as an entity of its own."
+    },
+    {
+     "desde": -710,
+     "hasta": -567,
+     "etapa": "Dilmún de Bahréin, vasallo de Asiria y luego de Babilonia",
+     "etapa_en": "Dilmun of Bahrain, vassal of Assyria and then of Babylon",
+     "capital": [50.521, 26.234],
+     "sitios": [
+      ["Qal'at al-Bahrain", 50.521, 26.234],
+      ["Templo de Barbar", 50.484, 26.226]
+     ],
+     "poligonos": [
+      [
+       [50.4, 25.8], [50.62, 25.82], [50.68, 26.05], [50.7, 26.3], [50.48, 26.33], [50.4, 26.15]
+      ]
+     ],
+     "fuente": "Larsen, «The Persian Gulf and Dilmun» (1983); Potts, «The Arabian Gulf in Antiquity» (1990), vol. 2; Crawford, «Dilmun and its Gulf Neighbours» (1998)",
+     "nota": "Aproximado. Uperi, rey de Dilmún, manda tributo a Sargón II (-709); Hundaru, Qana y otros reyes aparecen en textos de Senaquerib, Asaradón y Asurbanipal; registros neobabilonios de -567 muestran a Dilmún bajo el rey de Babilonia. Solo la isla de Bahréin está documentada (Qal'at al-Bahrain); las islas vecinas y la costa de Al-Hasa/Qatif quedan fuera por falta de respaldo.",
+     "nota_en": "Approximate. Uperi, king of Dilmun, sends tribute to Sargon II (-709); Hundaru, Qana and other kings appear in texts of Sennacherib, Esarhaddon and Ashurbanipal; Neo-Babylonian records of -567 show Dilmun under the king of Babylon. Only the island of Bahrain is documented (Qal'at al-Bahrain); neighbouring islands and the Al-Hasa/Qatif coast are left out for lack of backing.",
+     "url": "https://en.wikipedia.org/wiki/Dilmun"
     }
    ]
   },
@@ -1153,6 +1193,25 @@
      "nota": "Contorno de la llanura de Marv Dasht (Malyan). Sale de la entidad en -2125, cuando Puzur-Inshushinak la toma; después es parte de Awan, Shimashki y Elam (los sukkalmah son reyes de Anshan y Susa). Muy dudoso.",
      "etapa_en": "Anshan (Kaftari phase)",
      "nota_en": "Outline of the Marv Dasht plain (Malyan). It leaves the entity in 2125 BC, when Puzur-Inshushinak takes it; afterward it is part of Awan, Shimashki and Elam (the sukkalmah are kings of Anshan and Susa). Very doubtful."
+    },
+    {
+     "desde": -650,
+     "hasta": -551,
+     "etapa": "Anshan de los teíspidas: la Persis de Teispes, Ciro I y Cambises I",
+     "etapa_en": "Anshan of the Teispids: the Persis of Teispes, Cyrus I and Cambyses I",
+     "capital": [52.408, 30.012],
+     "sitios": [
+      ["Anshan (Tall-e Malyan)", 52.408, 30.012]
+     ],
+     "poligonos": [
+      [
+       [51.9, 30.5], [52.5, 30.65], [53.1, 30.7], [53.5, 30.4], [53.4, 29.8], [52.9, 29.4], [52.3, 29.3], [51.9, 29.6]
+      ]
+     ],
+     "fuente": "Stronach, «Pasargadae» (1978); Henkelman, «The Other Gods Who Are» (2008); Álvarez-Mon y Garrison (2011); Cilindro de Ciro, 20-21",
+     "nota": "Aproximado. Teispes, Ciro I y Cambises I son reyes de Anshan según el Cilindro de Ciro y la inscripción de Ciro II; el territorio es la meseta de Fars con Tall-e Malyan (Anshan), Persépolis y Pasargada (ésta aún sin fundar). Vasallos de Elam, luego de Asiria y de los medos; en -550 Ciro II vence a Astiages y la entidad pasa al Imperio Aqueménida.",
+     "nota_en": "Approximate. Teispes, Cyrus I and Cambyses I are kings of Anshan according to the Cyrus Cylinder and Cyrus II's inscription; the territory is the Fars plateau with Tall-e Malyan (Anshan), Persepolis and Pasargadae (not yet founded). Vassals of Elam, then of Assyria and the Medes; in -550 Cyrus II defeats Astyages and the entity passes to the Achaemenid Empire.",
+     "url": "https://en.wikipedia.org/wiki/Anshan_(Persia)"
     }
    ]
   },
@@ -1415,6 +1474,85 @@
      "nota": "Tras la ocupación de Babilonia, Asiria conserva Hanigalbat; mismo contorno que antes de -1225. El borde sur y oeste son dudosos.",
      "etapa_en": "Assyria with Hanigalbat",
      "nota_en": "After the occupation of Babylon, Assyria keeps Hanigalbat; same outline as before 1225 BC. The southern and western borders are doubtful."
+    },
+    {
+     "desde": -1199,
+     "hasta": -1115,
+     "etapa": "Asiria media tras Tukulti-Ninurta I, con Hanigalbat",
+     "etapa_en": "Middle Assyria after Tukulti-Ninurta I, with Hanigalbat",
+     "capital": [43.263, 35.457],
+     "sitios": [
+      ["Assur", 43.263, 35.457],
+      ["Dur-Katlimmu", 40.74, 35.643]
+     ],
+     "poligonos": [
+      [
+       [43.0, 35.3], [43.8, 35.4], [44.1, 36.0], [44.1, 36.6], [43.4, 36.9], [42.0, 37.25], [40.0, 37.2], [39.2, 37.1], [38.95, 36.7], [39.4, 36.2], [40.9, 35.5], [41.8, 35.85], [42.6, 35.7]
+      ]
+     ],
+     "fuente": "Grayson, «Assyria: Ashur-dan II to Ashur-nirari V», CAH III.1 (1982); Radner, «Assyrian Empire»; Grayson 1991",
+     "url": "https://en.wikipedia.org/wiki/Assyria",
+     "nota": "Tras el asesinato de Tukulti-Ninurta I (hacia 1208) Asiria conserva el triángulo del Tigris y Hanigalbat hasta el Balij; el contorno sigue el de la última etapa anterior (1216-1200). Reyes: Ashur-nadin-apli, Ashur-nirari III, Enlil-kudurri-usur, Ninurta-apal-Ekur, Ashur-dan I, Ashur-resh-ishi I (c. 1133-1115). Aproximado, igual que el anterior.",
+     "nota_en": "After Tukulti-Ninurta I's murder (c. 1208) Assyria keeps the Tigris triangle and Hanigalbat to the Balikh; the outline follows that of the last previous stage (1216-1200). Kings: Ashur-nadin-apli, Ashur-nirari III, Enlil-kudurri-usur, Ninurta-apal-Ekur, Ashur-dan I, Ashur-resh-ishi I (c. 1133-1115). Approximate, like the previous one."
+    },
+    {
+     "desde": -1114,
+     "hasta": -1077,
+     "etapa": "Asiria de Tiglat-Pileser I, hasta el Tigris superior y el Éufrates",
+     "etapa_en": "Assyria of Tiglath-Pileser I, up to the upper Tigris and the Euphrates",
+     "capital": [43.263, 35.457],
+     "sitios": [
+      ["Assur", 43.263, 35.457],
+      ["Dur-Katlimmu", 40.74, 35.643]
+     ],
+     "poligonos": [
+      [
+       [43.0, 35.3], [43.8, 35.4], [44.1, 36.0], [44.3, 36.7], [43.9, 37.2], [43.0, 37.55], [42.0, 37.95], [41.0, 38.2], [40.2, 38.15], [39.6, 37.8], [38.9, 37.35], [38.3, 36.75], [38.5, 36.15], [39.4, 35.75], [40.5, 35.3], [41.6, 35.6], [42.6, 35.6]
+      ]
+     ],
+     "fuente": "Grayson, «Assyria: Ashur-dan II to Ashur-nirari V», CAH III.1 (1982); Radner, «Assyrian Empire»; Grayson 1991",
+     "url": "https://en.wikipedia.org/wiki/Assyria",
+     "nota": "Tiglat-Pileser I (1114-1076) vence a los mushki, hace campañas contra los arameos del Éufrates y el Tigris superior y llega hasta el Mediterráneo (Biblos, Sidón, Arvad); Pitru y Mutkinu sobre el Éufrates son colonias asirias, que el contorno no incluye. Se dibuja el territorio de administración directa; las campañas lejanas y el tributo de Nairi y del Levante no se dibujan. Contorno aproximado.",
+     "nota_en": "Tiglath-Pileser I (1114-1076) defeats the Mushki, campaigns against the Arameans of the Euphrates and the upper Tigris and reaches the Mediterranean (Byblos, Sidon, Arvad); Pitru and Mutkinu on the Euphrates are Assyrian colonies, which the outline does not include. The territory of direct administration is drawn; the distant campaigns and the tribute of Nairi and the Levant are not. Approximate outline."
+    },
+    {
+     "desde": -1076,
+     "hasta": -1011,
+     "etapa": "Asiria de Ashur-bel-kala y sucesores, con la presión aramea",
+     "etapa_en": "Assyria of Ashur-bel-kala and successors, under Aramean pressure",
+     "capital": [43.263, 35.457],
+     "sitios": [
+      ["Assur", 43.263, 35.457]
+     ],
+     "poligonos": [
+      [
+       [43.0, 35.3], [43.8, 35.4], [44.1, 36.0], [44.3, 36.7], [43.9, 37.2], [43.0, 37.55], [42.0, 37.95], [41.0, 38.15], [40.2, 38.0], [39.7, 37.5], [39.4, 36.8], [39.6, 36.2], [40.5, 35.4], [41.6, 35.6], [42.6, 35.6]
+      ]
+     ],
+     "fuente": "Grayson, «Assyria: Ashur-dan II to Ashur-nirari V», CAH III.1 (1982); Radner, «Assyrian Empire»; Grayson 1991",
+     "url": "https://en.wikipedia.org/wiki/Assyria",
+     "nota": "Ashur-bel-kala (1073-1056) hace campañas contra los arameos y enfrenta la revuelta de Tukulti-Mer, pero el Éufrates se pierde de a poco: aquí se recorta el oeste respecto de Tiglat-Pileser I. Hacia 1010 Ashur-rabi II pierde Pitru y Mutkinu ante los arameos. Cliopatria muestra en estos años un bloque que llega hasta Siria; por eso el contorno se recorta. Aproximado, conservador.",
+     "nota_en": "Ashur-bel-kala (1073-1056) campaigns against the Arameans and faces the revolt of Tukulti-Mer, but the Euphrates is lost gradually: here the west is trimmed relative to Tiglath-Pileser I. Around 1010 Ashur-rabi II loses Pitru and Mutkinu to the Arameans. In these years Cliopatria shows a block reaching Syria; for that reason the outline is trimmed. Approximate, conservative."
+    },
+    {
+     "desde": -1010,
+     "hasta": -912,
+     "etapa": "Asiria replegada al núcleo del Tigris, el Zab y el Sinyar, hasta Ashur-dan II",
+     "etapa_en": "Assyria withdrawn to the core of the Tigris, the Zab and the Sinjar, until Ashur-dan II",
+     "capital": [43.263, 35.457],
+     "sitios": [
+      ["Assur", 43.263, 35.457],
+      ["Nínive", 43.15, 36.36]
+     ],
+     "poligonos": [
+      [
+       [42.0, 36.3], [42.5, 36.8], [43.3, 37.0], [44.1, 36.8], [44.4, 36.2], [44.2, 35.5], [43.6, 35.2], [42.9, 35.2], [42.3, 35.6]
+      ]
+     ],
+     "fuente": "Grayson, «Assyria: Ashur-dan II to Ashur-nirari V», CAH III.1 (1982); Radner, «Assyrian Empire»; Grayson 1991",
+     "url": "https://en.wikipedia.org/wiki/Assyria",
+     "nota": "Los arameos ocupan Pitru y Mutkinu (c. 1010) y el Habur y Asiria queda reducida al triángulo entre el Tigris, el Zab Superior y el Sinyar, con Assur, Nínive y Arbela, durante los reinados de Ashur-rabi II, Tiglat-Pileser II y los siguientes. Ashur-dan II (934-912) empieza a reconquistar y repoblar; Adad-nirari II inicia en 911 la expansión que Cliopatria muestra como Neo-Assyrian Empire desde 900. Aproximado; el núcleo se dibuja corto.",
+     "nota_en": "The Arameans occupy Pitru and Mutkinu (c. 1010) and the Khabur and Assyria is reduced to the triangle between the Tigris, the Upper Zab and the Sinjar, with Assur, Nineveh and Arbela, during the reigns of Ashur-rabi II, Tiglath-Pileser II and those that follow. Ashur-dan II (934-912) begins to reconquer and repopulate; Adad-nirari II begins in 911 the expansion that Cliopatria shows as the Neo-Assyrian Empire from 900 BC. Approximate; the core is drawn short."
     }
    ]
   },
@@ -2294,6 +2432,26 @@
      "nota": "Susa, Dur-Untash (Chogha Zanbil) y Haft Tepe en Susiana más Anshan. Se omite la tierra alta entre las dos llanuras (Izeh/Malamir) y Liyan en Bushehr, por falta de respaldo para el contorno; el borde noreste y el sur (golfo) son dudosos.",
      "etapa_en": "Middle Elam (Kidinuids and Igehalkids)",
      "nota_en": "Susa, Dur-Untash (Chogha Zanbil) and Haft Tepe in Susiana plus Anshan. The highlands between the two plains (Izeh/Malamir) and Liyan in Bushehr are omitted for lack of support for the outline; the northeastern border and the south (gulf) are doubtful."
+    },
+    {
+     "desde": -720,
+     "hasta": -647,
+     "etapa": "Elam neoelamita: Susiana y Elimaida hasta el saqueo de Susa",
+     "etapa_en": "Neo-Elamite Elam: Susiana and Elymais until the sack of Susa",
+     "capital": [48.2547, 32.1894],
+     "sitios": [
+      ["Susa", 48.2547, 32.1894],
+      ["Kul-e Farah", 49.928, 31.872]
+     ],
+     "poligonos": [
+      [
+       [47.95, 32.5], [48.5, 32.75], [49.2, 32.45], [49.9, 32.15], [50.4, 31.7], [50.7, 31.0], [50.6, 30.4], [50.2, 30.15], [49.7, 30.2], [48.9, 30.0], [48.4, 30.2], [47.95, 30.7], [47.9, 31.5]
+      ]
+     ],
+     "fuente": "Potts, «The Archaeology of Elam» (2016, 2.ª ed.), cap. 11; Waters, «A Survey of Neo-Elamite History» (2000); Álvarez-Mon y Garrison (eds.), «Elam and Persia» (2011)",
+     "nota": "Aproximado. Desde Šutruk-Nahhunte II y la batalla de Der contra Sargón II (-720) el Elam neoelamita de Susa interviene en Babilonia; Teumman, Urtak y Humban-Haltaš III reinan hasta el saqueo de Asurbanipal (-647). El contorno es la llanura de Susiana con las tierras altas de Elimaida (Izeh). Los reyes se titulan «de Anshan y Susa», pero el control de Fars no está atestiguado: no se dibuja (Anshan sale de la genealogía de Ciro desde -650, ver Anshan). Cliopatria da un bloque único de -700 a -601.",
+     "nota_en": "Approximate. From Shutruk-Nahhunte II and the battle of Der against Sargon II (-720) Neo-Elamite Elam of Susa intervenes in Babylonia; Teumman, Urtak and Humban-haltash III reign until Ashurbanipal's sack (-647). The outline is the Susiana plain with the Elymais highlands (Izeh). The kings style themselves «of Anshan and Susa», but control of Fars is not attested: it is not drawn (Anshan comes from the genealogy of Cyrus from -650, see Anshan). Cliopatria gives one block for -700 to -601.",
+     "url": "https://en.wikipedia.org/wiki/Elam"
     }
    ]
   },
@@ -2637,6 +2795,77 @@
      "nota": "Suppiluliuma I toma Carquemish (-1327) y la entrega a su hijo; el virrey gobierna el Éufrates occidental y los vasallos de Siria. Se dibuja solo el territorio directo; Emar (rey propio) está dentro del contorno y se ve aparte.",
      "etapa_en": "Hittite viceroyalty of Carchemish (Piyassili/Sharri-Kushuh)",
      "nota_en": "Suppiluliuma I takes Carchemish (1327 BC) and gives it to his son; the viceroy governs the western Euphrates and the vassals of Syria. Only the direct territory is drawn; Emar (own king) lies inside the outline and is shown separately."
+    },
+    {
+     "desde": -1199,
+     "hasta": -1100,
+     "etapa": "Carquemish de los Grandes Reyes, con el Éufrates hasta Melid",
+     "etapa_en": "Carchemish of the Great Kings, with the Euphrates up to Melid",
+     "capital": [38.015, 36.83],
+     "sitios": [
+      ["Samsat", 38.483, 37.579],
+      ["Melid (Arslantepe)", 38.361, 38.382]
+     ],
+     "poligonos": [
+      [
+       [37.65, 36.3], [38.4, 36.3], [38.55, 36.9], [38.75, 37.4], [38.85, 37.9], [38.85, 38.5], [38.35, 38.75], [37.95, 38.45], [37.85, 37.95], [37.75, 37.45], [37.55, 37.0]
+      ]
+     ],
+     "fuente": "Bryce, «The World of the Neo-Hittite Kingdoms» (2012); lista de reyes neohititas (Hawkins 2000; Bryce 2012) en Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Carchemish",
+     "nota": "Kuzi-Teshub, hijo de Talmi-Teshub, toma el título de Gran Rey de Carquemish tras la caída de Hattusa y su casa gobierna el Éufrates hasta Melid, según sus sellos y las inscripciones luvitas de Malatya. Las fechas (c. 1180-1150 para Kuzi-Teshub) son aproximadas. Se dibuja el corredor del río, no los vasallos de más lejos: el borde oeste y el este son una estimación.",
+     "nota_en": "Kuzi-Teshub, son of Talmi-Teshub, takes the title of Great King of Carchemish after the fall of Hattusa and his house rules the Euphrates up to Melid, according to his seals and the Luwian inscriptions of Malatya. The dates (c. 1180-1150 BC for Kuzi-Teshub) are approximate. The river corridor is drawn, not the farther vassals: the western and eastern edges are an estimate."
+    },
+    {
+     "desde": -1099,
+     "hasta": -880,
+     "etapa": "Carquemish tras Kuzi-Teshub: reyes de Carquemish y casa de Suhi",
+     "etapa_en": "Carchemish after Kuzi-Teshub: kings of Carchemish and the house of Suhi",
+     "capital": [38.015, 36.83],
+     "sitios": [],
+     "poligonos": [
+      [
+       [37.65, 36.4], [38.4, 36.4], [38.5, 36.95], [38.0, 37.15], [37.6, 37.0]
+      ]
+     ],
+     "fuente": "Bryce, «The World of the Neo-Hittite Kingdoms» (2012); lista de reyes neohititas (Hawkins 2000; Bryce 2012) en Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Carchemish",
+     "nota": "Tras los Grandes Reyes (Ir-Teshub, Ini-Teshub II, Tudhaliya, Uratarhunza, de reinados poco claros) la casa de Suhi gobierna desde principios del siglo X (Suhi I, Astuwalamanza, Suhi II, Katuwa, que reconstruye el templo del dios de la Tormenta hacia 880). Se pierde el control de Melid y de Samsat; el contorno es el llano del Éufrates alrededor de la ciudad y se queda corto. Til Barsip (Masuwari, y desde 879 Bit-Adini) tuvo sus propios reyes y se ve aparte: dentro de esta zona gana la más chica.",
+     "nota_en": "After the Great Kings (Ir-Teshub, Ini-Teshub II, Tudhaliya, Uratarhunza, with unclear reigns) the house of Suhi rules from the early 10th century (Suhi I, Astuwalamanza, Suhi II, Katuwa, who rebuilds the Storm God temple around 880). Control of Melid and Samsat is lost; the outline is the Euphrates plain around the city and falls short. Til Barsip (Masuwari, and from 879 Bit-Adini) had its own kings and is shown separately: inside this zone the smaller one wins."
+    },
+    {
+     "desde": -879,
+     "hasta": -850,
+     "etapa": "Carquemish tras Kuzi-Teshub: reyes de Carquemish y casa de Suhi",
+     "etapa_en": "Carchemish after Kuzi-Teshub: kings of Carchemish and the house of Suhi",
+     "capital": [38.015, 36.83],
+     "sitios": [],
+     "poligonos": [
+      [
+       [37.6, 37.0], [37.7, 36.62], [37.98, 36.6], [38.05, 36.72], [38.3, 36.85], [38.5, 36.95], [38.0, 37.15]
+      ]
+     ],
+     "fuente": "Bryce, «The World of the Neo-Hittite Kingdoms» (2012); lista de reyes neohititas (Hawkins 2000; Bryce 2012) en Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Carchemish",
+     "nota": "Tras los Grandes Reyes (Ir-Teshub, Ini-Teshub II, Tudhaliya, Uratarhunza, de reinados poco claros) la casa de Suhi gobierna desde principios del siglo X (Suhi I, Astuwalamanza, Suhi II, Katuwa, que reconstruye el templo del dios de la Tormenta hacia 880). Se pierde el control de Melid y de Samsat; el contorno es el llano del Éufrates alrededor de la ciudad y se queda corto. Til Barsip (Masuwari) tuvo sus propios reyes y se ve aparte. Desde 879 (cuando Bit-Adini tiene contorno propio, y desde 870 Bit-Agusi) el contorno deja afuera la orilla de Til Barsip, que desde 856 es asiria (Kar-Salmanasar), y el borde de Bit-Agusi.",
+     "nota_en": "After the Great Kings (Ir-Teshub, Ini-Teshub II, Tudhaliya, Uratarhunza, with unclear reigns) the house of Suhi rules from the early 10th century (Suhi I, Astuwalamanza, Suhi II, Katuwa, who rebuilds the Storm God temple around 880). Control of Melid and Samsat is lost; the outline is the Euphrates plain around the city and falls short. Til Barsip (Masuwari) had its own kings and is shown separately. From 879 (when Bit-Adini has its own outline, and Bit-Agusi from 870) the outline leaves out the Til Barsip bank, Assyrian since 856 (Kar-Shalmaneser), and the edge of Bit-Agusi."
+    },
+    {
+     "desde": -849,
+     "hasta": -717,
+     "etapa": "Carquemish de Sangara y de la casa de Astiruwa, hasta su anexión",
+     "etapa_en": "Carchemish of Sangara and the house of Astiruwa, until its annexation",
+     "capital": [38.015, 36.83],
+     "sitios": [],
+     "poligonos": [
+      [
+       [37.6, 37.0], [37.7, 36.62], [37.98, 36.6], [38.05, 36.72], [38.3, 36.85], [38.5, 36.95], [38.0, 37.15]
+      ]
+     ],
+     "fuente": "Bryce, «The World of the Neo-Hittite Kingdoms» (2012); lista de reyes neohititas (Hawkins 2000; Bryce 2012) en Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Carchemish",
+     "nota": "Sangara (c. 870-848) paga tributo a Asurnasirpal II y Salmanasar III; siguen Astiruwa, Yariri (regente, c. 790), Kamani y Pisiri (c. 738-717), tributario de Tiglat-Pileser III. Sargón II toma Carquemish en 717 por la conspiración de Pisiri con Midas y la anexa: la última etapa termina ese año. Mismo contorno que la etapa anterior: sin respaldo de un cambio de frontera; Til Barsip, tomada por Asiria en 856, no se dibuja aquí.",
+     "nota_en": "Sangara (c. 870-848) pays tribute to Ashurnasirpal II and Shalmaneser III; Astiruwa, Yariri (regent, c. 790), Kamani and Pisiri (c. 738-717) follow, a tributary of Tiglath-Pileser III. Sargon II takes Carchemish in 717 over Pisiri's conspiracy with Midas and annexes it: the last stage ends that year. Same outline as the previous stage: there is no support for a border change; Til Barsip, taken by Assyria in 856, is not drawn here."
     }
    ]
   },
@@ -3160,6 +3389,48 @@
      "nota": "Llanura costera de unos 1000 km² (sin Gaza); Ascalón era el puerto del sur cananeo y vasallo directo de Egipto. Gaza, capital egipcia, queda aparte. Comparte el borde con Laquis. Fuera de las cartas de Amarna (1360-1330) el alcance se supone igual.",
      "etapa_en": "Ashkelon, Late Bronze Age city-state (Yidya in the Amarna letters)",
      "nota_en": "Coastal plain of some 1,000 km2 (without Gaza); Ashkelon was the port of southern Canaan and a direct vassal of Egypt. Gaza, the Egyptian capital, is separate. It shares its border with Lachish. Outside the Amarna letters (1360-1330) the reach is assumed to be the same."
+    },
+    {
+     "desde": -1175,
+     "hasta": -701,
+     "etapa": "Ascalón, ciudad filistea",
+     "etapa_en": "Ashkelon, a Philistine city",
+     "capital": [34.566, 31.666],
+     "sitios": [
+      ["Ascalón", 34.566, 31.666],
+      ["Jafa", 34.752, 32.054]
+     ],
+     "poligonos": [
+      [
+       [34.5, 31.62], [34.6, 31.76], [34.8, 31.72], [34.8, 31.55]
+      ],
+      [
+       [34.7, 31.98], [34.86, 31.98], [34.88, 32.1], [34.78, 32.14], [34.73, 32.08]
+      ]
+     ],
+     "fuente": "Stager, «Ashkelon Discovered» (1991); Ben-Shlomo, «Philistine Iconography» (2010); Finkelstein, «The Philistine Settlements: When, Where and How Many?» (1995); Crónica de Babilonia (Grayson, ABC 5, 604); Stager et al., «Ashkelon 1» (2008)",
+     "url": "https://en.wikipedia.org/wiki/Ascalon",
+     "nota": "Ascalón, el puerto filisteo más importante; Nabucodonosor II la destruye en 604 (Crónica de Babilonia). Contorno de unos 600 km² entre Gaza y Asdod, hasta la Sefelá: por falta de textos, una convención. Jafa y su comarca, de Sidqa de Ascalón según Senaquerib (701); antes de esa fecha es una suposición. Nota: el núcleo de Ascalón mide unos 435 km² y puede no verse.",
+     "nota_en": "Ashkelon, the main Philistine port; Nebuchadnezzar II destroys it in 604 (Babylonian Chronicle). Outline of about 600 km2 between Gaza and Ashdod up to the Shephelah: for lack of texts, a convention. Jaffa and its district belong to Sidqa of Ashkelon according to Sennacherib (701); before that date this is an assumption. The core of Ashkelon measures about 435 km2 and may not show."
+    },
+    {
+     "desde": -700,
+     "hasta": -604,
+     "etapa": "Ascalón, ciudad filistea",
+     "etapa_en": "Ashkelon, a Philistine city",
+     "capital": [34.566, 31.666],
+     "sitios": [
+      ["Ascalón", 34.566, 31.666]
+     ],
+     "poligonos": [
+      [
+       [34.5, 31.62], [34.6, 31.76], [34.8, 31.72], [34.8, 31.55]
+      ]
+     ],
+     "fuente": "Stager, «Ashkelon Discovered» (1991); Ben-Shlomo, «Philistine Iconography» (2010); Finkelstein, «The Philistine Settlements: When, Where and How Many?» (1995); Crónica de Babilonia (Grayson, ABC 5, 604); Stager et al., «Ashkelon 1» (2008)",
+     "url": "https://en.wikipedia.org/wiki/Ascalon",
+     "nota": "Ascalón, el puerto filisteo más importante; Nabucodonosor II la destruye en 604 (Crónica de Babilonia). Contorno de unos 600 km² entre Gaza y Asdod, hasta la Sefelá: por falta de textos, una convención. Sin Jafa desde 700 (la comarca del Yarkón vuelve a quedar fuera del contorno).",
+     "nota_en": "Ashkelon, the main Philistine port; Nebuchadnezzar II destroys it in 604 (Babylonian Chronicle). Outline of about 600 km2 between Gaza and Ashdod up to the Shephelah: for lack of texts, a convention. Without Jaffa from 700 (the Yarkon district is outside the outline again)."
     }
    ]
   },
@@ -3490,6 +3761,25 @@
      "url": "https://en.wikipedia.org/wiki/Gath_(city)",
      "nota": "Šuwardata es el vecino central de la Sefela en las cartas; sin Gat ese hueco quedaría pintado como provincia egipcia. Contorno de unos 340 km²: la Sefela de Amarna es así de fragmentada; puede no verse. La capital es Tell es-Safi; la identificación de Gat con él es la habitual.",
      "nota_en": "Shuwardata is the central neighbour in the Shephelah in the letters; without Gath that gap would be painted as an Egyptian province. Outline of some 340 km2: the Amarna Shephelah is that fragmented; it may not show. The capital is Tell es-Safi; the identification of Gath with it is the usual one."
+    },
+    {
+     "desde": -1175,
+     "hasta": -830,
+     "etapa": "Gat, ciudad filistea (Tell es-Safi)",
+     "etapa_en": "Gath, a Philistine city (Tell es-Safi)",
+     "capital": [34.847, 31.699],
+     "sitios": [
+      ["Gat (Tell es-Safi)", 34.847, 31.699]
+     ],
+     "poligonos": [
+      [
+       [34.8, 31.72], [35.1, 31.72], [35.12, 31.62], [34.8, 31.62]
+      ]
+     ],
+     "fuente": "Maeir (ed.), «Tell es-Safi/Gath I» (2012); Stager, «Ashkelon Discovered» (1991); Ben-Shlomo, «Philistine Iconography» (2010); Finkelstein, «The Philistine Settlements: When, Where and How Many?» (1995)",
+     "url": "https://en.wikipedia.org/wiki/Gath_(city)",
+     "nota": "Gat, en el borde de la Sefelá frente al valle de Elá; Hazael la destruye c. 830 (estrato A3 de Tell es-Safi; 2 Reyes 12:18). Contorno pequeño (unos 350 km²) que quizá no se vea: la franja de la Sefelá entre Ecrón y Laquis. El borde con Judá (Azeca, de Judá según 2 Crónicas 11:9) es una convención.",
+     "nota_en": "Gath, on the edge of the Shephelah facing the Elah valley; Hazael destroys it c. 830 (stratum A3 at Tell es-Safi; 2 Kings 12:18). A small outline (about 350 km2) that may not show: the Shephelah strip between Ekron and Lachish. The border with Judah (Azekah, Judahite according to 2 Chronicles 11:9) is a convention."
     }
    ]
   },
@@ -3562,6 +3852,44 @@
      "nota": "Franja costera entre el Damur y el Litani hasta la cresta del Líbano. Zimredda se alió con Aziru; Sidón llegó a ser vasalla de Egipto con rey propio. El id de Wikidata es el de la ciudad actual.",
      "etapa_en": "Sidon of Zimredda in the Amarna letters",
      "nota_en": "Coastal strip between the Damur and the Litani up to the Lebanon crest. Zimredda allied with Aziru; Sidon came to be a vassal of Egypt with its own king. The Wikidata id is that of the present-day city."
+    },
+    {
+     "desde": -1200,
+     "hasta": -884,
+     "etapa": "Sidón y su llanura entre el Litani y el Damur",
+     "etapa_en": "Sidon and its plain between the Litani and the Damour",
+     "capital": [35.376, 33.561],
+     "sitios": [
+      ["Sidón", 35.376, 33.561]
+     ],
+     "poligonos": [
+      [
+       [35.28, 33.43], [35.33, 33.58], [35.38, 33.68], [35.45, 33.73], [35.65, 33.7], [35.62, 33.55], [35.52, 33.43]
+      ]
+     ],
+     "fuente": "Aubet (2001); Markoe (2000); Katzenstein, «The History of Tyre» (1973), cap. 2",
+     "url": "https://en.wikipedia.org/wiki/Sidon",
+     "nota": "La llanura de Sidón y las colinas de atrás, entre el territorio de Tiro (al sur) y el Damur (al norte). En los textos bíblicos «los sidonios» nombra a todos los fenicios, lo que no se usa aquí. Los bordes son una convención.",
+     "nota_en": "The Sidon plain and the hills behind it, between Tyre's territory (south) and the Damour (north). In biblical texts «Sidonians» names all Phoenicians, which is not used here. The edges are a convention."
+    },
+    {
+     "desde": -700,
+     "hasta": -677,
+     "etapa": "Sidón tras Senaquerib, hasta su destrucción",
+     "etapa_en": "Sidon after Sennacherib, until its destruction",
+     "capital": [35.376, 33.561],
+     "sitios": [
+      ["Sidón", 35.376, 33.561]
+     ],
+     "poligonos": [
+      [
+       [35.28, 33.43], [35.33, 33.58], [35.38, 33.68], [35.45, 33.73], [35.65, 33.7], [35.62, 33.55], [35.52, 33.43]
+      ]
+     ],
+     "fuente": "Anales de Senaquerib (701: Tuba'lu en el trono de Sidón); anales de Asarhadón (677: destrucción de Sidón y Kar-Asarhadón); Katzenstein, «The History of Tyre» (1973)",
+     "url": "https://en.wikipedia.org/wiki/Sidon",
+     "nota": "Senaquerib pone a Tuba'lu en Sidón (701); su sucesor Abdi-Milkutti se rebela y Asarhadón destruye la ciudad en 677 y funda Kar-Asarhadón. Desde entonces, provincia: no se dibuja.",
+     "nota_en": "Sennacherib puts Tuba'lu on Sidon's throne (701); his successor Abdi-Milkutti rebels and Esarhaddon destroys the city in 677 and founds Kar-Esarhaddon. Afterwards a province: not drawn."
     }
    ]
   },
@@ -3586,6 +3914,64 @@
      "nota": "Isla y franja continental (Ushu) hasta el Litani y las primeras colinas; los límites con Sidón en el Litani y con Acre en Naqura son una convención. Abimilki es leal a Egipto y se queja de que Zimredda de Sidón y Aziru lo sitian. Las cartas muestran a Tiro casi sin tierra firme: si no llega a verse en el mapa, es fiel. El id de Wikidata es el de la ciudad actual.",
      "etapa_en": "Tyre of Abimilki in the Amarna letters",
      "nota_en": "Island and mainland strip (Ushu) up to the Litani and the first hills; the borders with Sidon at the Litani and with Acre at Naqura are a convention. Abimilki is loyal to Egypt and complains that Zimredda of Sidon and Aziru besiege him. The letters show Tyre with almost no mainland: if it does not show on the map, that is faithful. The Wikidata id is that of the present-day city."
+    },
+    {
+     "desde": -1200,
+     "hasta": -884,
+     "etapa": "Tiro, isla y llanura costera (Usu)",
+     "etapa_en": "Tyre, island and coastal plain (Ushu)",
+     "capital": [35.196, 33.2704],
+     "sitios": [
+      ["Tiro", 35.196, 33.2704]
+     ],
+     "poligonos": [
+      [
+       [35.08, 33.08], [35.1, 33.2], [35.13, 33.3], [35.2, 33.42], [35.4, 33.42], [35.45, 33.25], [35.35, 33.1]
+      ]
+     ],
+     "fuente": "Katzenstein, «The History of Tyre» (1973); Aubet (2001); Markoe (2000)",
+     "url": "https://en.wikipedia.org/wiki/Tyre,_Lebanon",
+     "nota": "La isla de Tiro con su ciudad continental, Usu (Paleotiro), y la llanura entre la Escalera de Tiro y el Litani. El territorio de Hiram I (969-936) quizá llegó a la Alta Galilea (Cabul), pero eso viene solo de 1 Reyes y no se dibuja.",
+     "nota_en": "The island of Tyre with its mainland city, Ushu (Palaetyrus), and the plain between the Ladder of Tyre and the Litani. The territory of Hiram I (969-936) may have reached Upper Galilee (Cabul), but that rests only on 1 Kings and is not drawn."
+    },
+    {
+     "desde": -700,
+     "hasta": -677,
+     "etapa": "Tiro tras Senaquerib",
+     "etapa_en": "Tyre after Sennacherib",
+     "capital": [35.196, 33.2704],
+     "sitios": [
+      ["Tiro", 35.196, 33.2704]
+     ],
+     "poligonos": [
+      [
+       [35.08, 33.08], [35.1, 33.2], [35.13, 33.3], [35.2, 33.42], [35.4, 33.42], [35.45, 33.25], [35.35, 33.1]
+      ]
+     ],
+     "fuente": "Katzenstein, «The History of Tyre» (1973); Menandro de Éfeso en Josefo, Contra Apión I.156-159; anales de Asarhadón (671)",
+     "url": "https://en.wikipedia.org/wiki/Tyre,_Lebanon",
+     "nota": "Después de 701 Tiro vuelve a ser un reino aparte (Baal I, que Asarhadón sitia en 671), resiste un asedio babilonio de trece años (c. 586-573) y se somete; el contorno es el de antes (hasta 677). La monarquía termina c. 564-560 y la reemplazan jueces. La fecha final (539) es la de la caída de Babilonia, no un hecho local.",
+     "nota_en": "After 701 Tyre is again a separate kingdom (Baal I, whom Esarhaddon besieges in 671), withstands a thirteen-year Babylonian siege (c. 586-573) and submits; the outline is as before (until 677). The monarchy ends c. 564-560 and is replaced by judges. The end date (539) is that of the fall of Babylon, not a local event."
+    },
+    {
+     "desde": -676,
+     "hasta": -539,
+     "etapa": "Tiro con Sarepta, vasalla de Asiria y de Babilonia",
+     "etapa_en": "Tyre with Zarephath, a vassal of Assyria and Babylon",
+     "capital": [35.196, 33.2704],
+     "sitios": [
+      ["Tiro", 35.196, 33.2704],
+      ["Sarepta", 35.297, 33.459]
+     ],
+     "poligonos": [
+      [
+       [35.08, 33.08], [35.1, 33.2], [35.13, 33.3], [35.2, 33.42], [35.26, 33.5], [35.36, 33.5], [35.4, 33.42], [35.45, 33.25], [35.35, 33.1]
+      ]
+     ],
+     "fuente": "Katzenstein, «The History of Tyre» (1973); Menandro de Éfeso en Josefo, Contra Apión I.156-159; anales de Asarhadón (671)",
+     "url": "https://en.wikipedia.org/wiki/Tyre,_Lebanon",
+     "nota": "Después de 701 Tiro vuelve a ser un reino aparte (Baal I, que Asarhadón sitia en 671), resiste un asedio babilonio de trece años (c. 586-573) y se somete; el contorno es el de antes. La monarquía termina c. 564-560 y la reemplazan jueces. La fecha final (539) es la de la caída de Babilonia, no un hecho local. Desde 676, tras tomar Sidón, Asarhadón entrega a Baal I ciudades de Sidón (Ma'rubbu y Sarepta, en sus anales): el contorno suma Sarepta.",
+     "nota_en": "After 701 Tyre is again a separate kingdom (Baal I, whom Esarhaddon besieges in 671), withstands a thirteen-year Babylonian siege (c. 586-573) and submits; the outline is as before. The monarchy ends c. 564-560 and is replaced by judges. The end date (539) is that of the fall of Babylon, not a local event. From 676, after taking Sidon, Esarhaddon gives Baal I towns of Sidon (Ma'rubbu and Zarephath, in his annals): the outline adds Zarephath."
     }
    ]
   },
@@ -3867,6 +4253,2106 @@
      "nota": "Las tablillas dividen el reino en una provincia cercana y otra lejana, con 16 localidades en total, en torno a los 2 000 km² de la ficha de la enciclopedia; el contorno es la Mesenia al oeste del Taigeto, de la bahía de Navarino al río Neda, con límites aproximados. Iklaina fue un centro propio absorbido por Pilos hacia 1400 a. C. (Cosmopoulos; dudoso). La etapa empieza en 1250, la fecha de la ficha de la enciclopedia para la administración de las tablillas. No hay artículo del reino: los ids son los del palacio.",
      "etapa_en": "Kingdom of Pylos with its two provinces, according to the Linear B tablets",
      "nota_en": "The tablets divide the kingdom into a near province and a far one, with 16 localities in all, around the 2,000 km2 of the encyclopedia entry; the outline is Messenia west of the Taygetus, from Navarino bay to the Neda river, with approximate limits. Iklaina was a centre of its own absorbed by Pylos c. 1400 BC (Cosmopoulos; doubtful). The stage begins in 1250, the date the encyclopedia entry gives for the administration of the tablets. There is no article on the kingdom: the ids are those of the palace."
+    }
+   ]
+  },
+  {
+   "nombre": "Aram-Damascus",
+   "wikipedia": "Aram-Damascus",
+   "wikidata": "Q625649",
+   "etapas": [
+    {
+     "desde": -900,
+     "hasta": -842,
+     "etapa": "Reino de Damasco antes de Hazael",
+     "etapa_en": "Kingdom of Damascus before Hazael",
+     "capital": [36.292, 33.513],
+     "sitios": [
+      ["Damasco", 36.292, 33.513]
+     ],
+     "poligonos": [
+      [
+       [35.95, 33.62], [36.2, 33.8], [36.55, 33.78], [36.85, 33.6], [36.95, 33.3], [36.8, 33.0], [36.5, 32.85], [36.15, 32.95], [35.95, 33.15], [35.88, 33.4]
+      ]
+     ],
+     "fuente": "Lipiński, «The Aramaeans: Their Ancient History, Culture, Religion» (2000), cap. sobre Damasco; Dion, «Les Araméens à l'âge du Fer» (1997); Pitard, «Ancient Damascus» (1987)",
+     "url": "https://en.wikipedia.org/wiki/Aram-Damascus",
+     "nota": "Oasis de Damasco (Ghuta) y el norte del Haurán. El núcleo del reino se conoce por las campañas de Salmanasar III (Hadadezer de Damasco en Qarqar, 853); el borde con Israel (Galilea y Galaad) es una convención porque la frontera cambiaba cada pocos años.",
+     "nota_en": "Damascus oasis (Ghouta) and the northern Hauran. The core of the kingdom is known from the campaigns of Shalmaneser III (Hadadezer of Damascus at Qarqar, 853); the border with Israel (Galilee and Gilead) is a convention, since the frontier shifted every few years."
+    },
+    {
+     "desde": -841,
+     "hasta": -797,
+     "etapa": "Damasco bajo Hazael: Galaad, Basán y la Alta Galilea",
+     "etapa_en": "Damascus under Hazael: Gilead, Bashan and Upper Galilee",
+     "capital": [36.292, 33.513],
+     "sitios": [
+      ["Damasco", 36.292, 33.513],
+      ["Dan (Tel Dan)", 35.652, 33.249],
+      ["Hazor", 35.569, 33.018]
+     ],
+     "poligonos": [
+      [
+       [35.55, 33.35], [35.95, 33.62], [36.2, 33.8], [36.55, 33.78], [36.85, 33.6], [36.95, 33.3], [36.85, 32.8], [36.55, 32.45], [36.1, 32.25], [35.75, 32.3], [35.57, 32.6], [35.55, 32.9], [35.53, 33.05]
+      ]
+     ],
+     "fuente": "Estela de Tel Dan (c. 840-820 a. C.); 2 Reyes 10:32-33 y 13:3; Lipiński, «The Aramaeans: Their Ancient History, Culture, Religion» (2000); Pitard (1987)",
+     "url": "https://en.wikipedia.org/wiki/Aram-Damascus",
+     "nota": "Hazael toma Galaad y Basán a Israel y llega a Dan y Hazor (estela de Tel Dan y estrato de Hazor, c. 830). El texto bíblico lo lleva hasta el Arnón, que aquí no se dibuja por no tener otra base; el contorno llega hasta el Yaboc. La hegemonía sobre Israel y Judá, como tributarios, no se dibuja.",
+     "nota_en": "Hazael takes Gilead and Bashan from Israel and reaches Dan and Hazor (Tel Dan stele and the Hazor stratum, c. 830). The biblical text takes him as far as the Arnon, which is not drawn as it has no other support; the outline reaches the Jabbok. Hegemony over Israel and Judah as tributaries is not drawn."
+    },
+    {
+     "desde": -796,
+     "hasta": -732,
+     "etapa": "Damasco tras Hazael, hasta la anexión asiria",
+     "etapa_en": "Damascus after Hazael, until the Assyrian annexation",
+     "capital": [36.292, 33.513],
+     "sitios": [
+      ["Damasco", 36.292, 33.513]
+     ],
+     "poligonos": [
+      [
+       [35.95, 33.62], [36.2, 33.8], [36.55, 33.78], [36.85, 33.6], [36.95, 33.3], [36.8, 33.0], [36.5, 32.85], [36.15, 32.95], [35.95, 33.15], [35.88, 33.4]
+      ]
+     ],
+     "fuente": "Anales de Tiglatpileser III (732); 2 Reyes 13:25 y 16:9; Lipiński, «The Aramaeans: Their Ancient History, Culture, Religion» (2000); Pitard (1987)",
+     "url": "https://en.wikipedia.org/wiki/Aram-Damascus",
+     "nota": "Tras el tributo de Mari' a Adad-nirari III (796) Israel recupera Galaad y la Galilea (2 Reyes 13:25) y Damasco vuelve al contorno del núcleo. Rezín cae en 732 y Tiglatpileser III anexa el reino (Wikidata dice 734; se toma 732 por los anales y 2 Reyes). Después, provincia asiria: no se dibuja.",
+     "nota_en": "After Mari' pays tribute to Adad-nirari III (796) Israel recovers Gilead and Galilee (2 Kings 13:25) and Damascus returns to its core outline. Rezin falls in 732 and Tiglath-pileser III annexes the kingdom (Wikidata says 734; 732 is used following the annals and 2 Kings). Afterwards an Assyrian province: not drawn."
+    }
+   ]
+  },
+  {
+   "nombre": "Hamath",
+   "wikipedia": "Hama",
+   "wikidata": "Q4495225",
+   "etapas": [
+    {
+     "desde": -900,
+     "hasta": -801,
+     "etapa": "Hamat en el valle del Orontes medio",
+     "etapa_en": "Hamath in the middle Orontes valley",
+     "capital": [36.75, 35.135],
+     "sitios": [
+      ["Hama", 36.75, 35.135]
+     ],
+     "poligonos": [
+      [
+       [36.45, 34.85], [36.8, 34.7], [37.1, 34.95], [37.15, 35.25], [36.95, 35.5], [36.55, 35.45], [36.35, 35.2]
+      ]
+     ],
+     "fuente": "Bryce, «The World of the Neo-Hittite Kingdoms» (2012), cap. sobre Hamat; Hawkins, «Corpus of Hieroglyphic Luwian Inscriptions» I (2000), Hama; Lipiński, «The Aramaeans: Their Ancient History, Culture, Religion» (2000)",
+     "url": "https://en.wikipedia.org/wiki/Hama",
+     "nota": "Valle del Orontes entre Homs y Apamea con las llanuras de Hama. Salmanasar III cita a Irhuleni de Hamat en Qarqar (853). El contorno cubre solo el valle y sus bordes; los límites exactos son una convención.",
+     "nota_en": "Orontes valley between Homs and Apamea with the plains of Hama. Shalmaneser III names Irhuleni of Hamath at Qarqar (853). The outline covers only the valley and its edges; the exact limits are a convention."
+    },
+    {
+     "desde": -800,
+     "hasta": -739,
+     "etapa": "Hamat y Lu'ash bajo Zakkur y sus sucesores",
+     "etapa_en": "Hamath and Luash under Zakkur and his successors",
+     "capital": [36.75, 35.135],
+     "sitios": [
+      ["Hama", 36.75, 35.135],
+      ["Tell Afis (Hadrac)", 36.799, 35.905]
+     ],
+     "poligonos": [
+      [
+       [36.4, 34.85], [36.8, 34.7], [37.15, 34.95], [37.25, 35.3], [37.2, 35.65], [37.05, 36.0], [36.75, 36.1], [36.4, 35.95], [36.25, 35.65], [36.2, 35.3], [36.3, 35.05]
+      ]
+     ],
+     "fuente": "Estela de Zakkur (c. 800 a. C.), Tell Afis; Bryce, «The World of the Neo-Hittite Kingdoms» (2012); Lipiński, «The Aramaeans: Their Ancient History, Culture, Religion» (2000); anales de Sargón II (Yaubi'di, 720)",
+     "url": "https://en.wikipedia.org/wiki/Hama",
+     "nota": "Zakkur (estela, c. 800-785) une Hamat con Lu'ash (la zona de Idlib y el Ghab) y Hadrac (Tell Afis). El contorno llega al norte hasta el borde de la meseta de Alepo. En 738 Tiglatpileser III convierte el norte y la costa en provincias (ver la etapa siguiente).",
+     "nota_en": "Zakkur (stele, c. 800-785) joins Hamath with Luash (the Idlib area and the Ghab) and Hadrach (Tell Afis). The outline reaches north to the edge of the Aleppo plateau. In 738 Tiglath-pileser III turns the north and the coast into provinces (see the next stage)."
+    },
+    {
+     "desde": -738,
+     "hasta": -720,
+     "etapa": "Hamat reducida tras Tiglatpileser III",
+     "etapa_en": "Hamath reduced after Tiglath-Pileser III",
+     "capital": [36.75, 35.135],
+     "sitios": [
+      ["Hama", 36.75, 35.135]
+     ],
+     "poligonos": [
+      [
+       [36.45, 34.85], [36.8, 34.7], [37.1, 34.95], [37.15, 35.25], [36.95, 35.5], [36.55, 35.45], [36.35, 35.2]
+      ]
+     ],
+     "fuente": "Anales de Tiglatpileser III y de Sargón II; Bryce, «The World of the Neo-Hittite Kingdoms» (2012)",
+     "url": "https://en.wikipedia.org/wiki/Hama",
+     "nota": "En 738 Tiglatpileser III convierte el norte (Hatarikka, con Hadrac y Lu'ash) y la costa (Simirra) en provincias; Hamat queda con el valle del Orontes hasta que Sargón II aplasta a Yaubi'di en 720 y deporta a la población; luego, provincia asiria (no se dibuja).",
+     "nota_en": "In 738 Tiglath-pileser III turns the north (Hatarikka, with Hadrach and Luash) and the coast (Simyra) into provinces; Hamath keeps the Orontes valley until Sargon II crushes Yau'bidi in 720 and deports the population; afterwards an Assyrian province (not drawn)."
+    }
+   ]
+  },
+  {
+   "nombre": "Bit-Agusi",
+   "wikipedia": "Bit Agusi",
+   "wikidata": "Q11909456",
+   "etapas": [
+    {
+     "desde": -870,
+     "hasta": -740,
+     "etapa": "Bit-Agusi, con capital en Arpad",
+     "etapa_en": "Bit Agusi, with its capital at Arpad",
+     "capital": [37.097, 36.473],
+     "sitios": [
+      ["Arpad (Tell Rifaat)", 37.097, 36.473],
+      ["Alepo", 37.16, 36.2]
+     ],
+     "poligonos": [
+      [
+       [36.82, 36.25], [37.1, 36.05], [37.5, 36.15], [37.85, 36.35], [37.8, 36.62], [37.4, 36.78], [36.95, 36.78], [36.82, 36.55]
+      ]
+     ],
+     "fuente": "Bryce, «The World of the Neo-Hittite Kingdoms» (2012); Lipiński, «The Aramaeans: Their Ancient History, Culture, Religion» (2000), cap. sobre Bit-Agusi; Weippert, «Die Staaten Syriens» (1976)",
+     "url": "https://en.wikipedia.org/wiki/Bit_Agusi",
+     "nota": "Meseta de Alepo y el Queiq con Arpad (Tell Rifaat); el contorno es el territorio nuclear. Wikipedia dice que Alepo pasó a ser suya más tarde; se incluye por su ubicación en la meseta. Cae en 740 tras tres años de asedio de Tiglatpileser III. Aparece con Gusi de Yahan bajo Asurnasirpal II (c. 870); el borde oeste queda al este de Pattin y Manbij es de Bit-Adini.",
+     "nota_en": "Aleppo plateau and the Queiq with Arpad (Tell Rifaat); the outline is the core territory. Wikipedia says Aleppo became theirs only later; it is included because of its position on the plateau. It falls in 740 after a three-year siege by Tiglath-pileser III. It appears with Gusi of Yahan under Ashurnasirpal II (c. 870); the western edge stays east of Pattin and Manbij belongs to Bit-Adini."
+    }
+   ]
+  },
+  {
+   "nombre": "Sam'al",
+   "wikipedia": "Samʾal",
+   "wikidata": "Q1039186",
+   "etapas": [
+    {
+     "desde": -900,
+     "hasta": -713,
+     "etapa": "Reino de Sam'al en la llanura de Islahiye",
+     "etapa_en": "Kingdom of Sam'al in the Islahiye plain",
+     "capital": [36.679, 37.104],
+     "sitios": [
+      ["Zincirli Höyük (Sam'al)", 36.679, 37.104]
+     ],
+     "poligonos": [
+      [
+       [36.45, 36.85], [36.85, 36.82], [37.0, 37.05], [36.9, 37.24], [36.55, 37.3], [36.35, 37.1]
+      ]
+     ],
+     "fuente": "Bryce, «The World of the Neo-Hittite Kingdoms» (2012), cap. sobre Sam'al; Struble y Herrmann, BASOR 356 (2009); Hawkins (2000)",
+     "url": "https://en.wikipedia.org/wiki/Samʾal",
+     "nota": "Llanura de Islahiye entre el Amano y las montañas del este; el reino de Gabbar, Panamuwa I y II (Panamuwa II, vasallo de Tiglatpileser III). Se incorpora a Asiria en c. 713, según los borradores de la enciclopedia.",
+     "nota_en": "Islahiye plain between the Amanus and the eastern mountains; the kingdom of Gabbar, Panamuwa I and II (Panamuwa II a vassal of Tiglath-pileser III). Incorporated into Assyria c. 713, following the encyclopedia drafts."
+    }
+   ]
+  },
+  {
+   "nombre": "Bit-Adini",
+   "wikipedia": "Bit Adini",
+   "wikidata": "Q878717",
+   "etapas": [
+    {
+     "desde": -879,
+     "hasta": -856,
+     "etapa": "Bit-Adini, en la curva del Éufrates",
+     "etapa_en": "Bit Adini, in the bend of the Euphrates",
+     "capital": [38.121, 36.674],
+     "sitios": [
+      ["Til Barsip (Tell Ahmar)", 38.121, 36.674]
+     ],
+     "poligonos": [
+      [
+       [37.95, 36.72], [38.3, 36.78], [38.9, 36.75], [39.05, 36.5], [38.8, 36.25], [38.3, 36.3], [37.95, 36.45], [37.9, 36.6]
+      ]
+     ],
+     "fuente": "Bryce, «The World of the Neo-Hittite Kingdoms» (2012); Lipiński, «The Aramaeans: Their Ancient History, Culture, Religion» (2000); Hawkins (2000) sobre Til Barsip; Kuhrt, «The Ancient Near East» (1995)",
+     "url": "https://en.wikipedia.org/wiki/Bit_Adini",
+     "nota": "La curva del Éufrates entre Carquemis y el Balij, con Til Barsip; Ahuni lo gobierna hasta que Salmanasar III toma Til Barsip en 856 y la renombra Kar-Salmanasar. Carquemis, al norte, queda fuera. Empieza en 879 (Ahuni ante Asurnasirpal II); antes, Til Barsip es Masuwari, un reino luvita aparte.",
+     "nota_en": "The Euphrates bend between Carchemish and the Balikh, with Til Barsip; Ahuni rules until Shalmaneser III takes Til Barsip in 856 and renames it Kar-Shalmaneser. Carchemish, to the north, is left out. It starts in 879 (Ahuni facing Ashurnasirpal II); before that Til Barsip is Masuwari, a separate Luwian kingdom."
+    }
+   ]
+  },
+  {
+   "nombre": "Bit-Bahiani",
+   "wikipedia": "Bit Bahiani",
+   "wikidata": "Q821546",
+   "etapas": [
+    {
+     "desde": -900,
+     "hasta": -808,
+     "etapa": "Bit-Bahiani en el alto Jabur",
+     "etapa_en": "Bit Bahiani on the upper Khabur",
+     "capital": [40.04, 36.827],
+     "sitios": [
+      ["Guzana (Tell Halaf)", 40.04, 36.827]
+     ],
+     "poligonos": [
+      [
+       [39.6, 36.78], [39.95, 37.0], [40.45, 37.05], [40.75, 36.85], [40.6, 36.55], [40.1, 36.4], [39.7, 36.5]
+      ]
+     ],
+     "fuente": "Lipiński, «The Aramaeans: Their Ancient History, Culture, Religion» (2000); Hrouda y otros, «Tell Halaf» I-IV (1943-1962); Millard, «The Eponyms of the Assyrian Empire» (1994) sobre el gobernador de Guzana",
+     "url": "https://en.wikipedia.org/wiki/Bit_Bahiani",
+     "nota": "Nacientes del Jabur con Guzana (Tell Halaf, palacio de Kapara) y Sikani (Tell Fekheriye). Pierde su rey en c. 808 y pasa a ser la provincia asiria de Guzana. Los bordes son una convención.",
+     "nota_en": "Headwaters of the Khabur with Guzana (Tell Halaf, palace of Kapara) and Sikani (Tell Fekheriye). Loses its king c. 808 and becomes the Assyrian province of Guzana. The edges are a convention."
+    }
+   ]
+  },
+  {
+   "nombre": "Moab",
+   "wikipedia": "Moab",
+   "wikidata": "Q326304",
+   "etapas": [
+    {
+     "desde": -1000,
+     "hasta": -841,
+     "etapa": "Moab entre Dibón y el Zered (tributario de Israel desde Omri)",
+     "etapa_en": "Moab from Dibon to the Zered (tributary of Israel from Omri)",
+     "capital": [35.783, 31.5],
+     "sitios": [
+      ["Dibón (Dhiban)", 35.783, 31.5],
+      ["Quir de Moab (Karak)", 35.7, 31.181]
+     ],
+     "poligonos": [
+      [
+       [35.53, 31.54], [35.8, 31.54], [36.05, 31.5], [36.15, 31.25], [36.1, 31.0], [35.8, 30.95], [35.55, 31.08], [35.52, 31.35]
+      ]
+     ],
+     "fuente": "Estela de Mesa; Dearman (ed.), «Studies in the Mesha Inscription and Moab» (1989); Routledge, «Moab in the Iron Age» (2004)",
+     "url": "https://en.wikipedia.org/wiki/Moab",
+     "nota": "El altiplano del Arnón (Wadi Mujib) al Zered (Wadi Hasa), con Dibón apenas al norte del Arnón, y Quir-Haréset. Según la estela, Omri somete a Moab durante unos cuarenta años (c. 880-840); Moab sigue con su rey como tributario y se dibuja aparte, no dentro de Israel. Dudosos: los bordes del este, en el desierto.",
+     "nota_en": "The plateau from the Arnon (Wadi Mujib) to the Zered (Wadi Hasa), with Dibon just north of the Arnon, and Kir-hareseth. According to the stele, Omri subjugates Moab for some forty years (c. 880-840); Moab keeps its king as a tributary and is drawn apart, not inside Israel. Doubtful: the eastern edges, in the desert."
+    },
+    {
+     "desde": -840,
+     "hasta": -582,
+     "etapa": "Moab de Mesa y sus sucesores, con el norte del Arnón",
+     "etapa_en": "Moab of Mesha and his successors, with the land north of the Arnon",
+     "capital": [35.783, 31.5],
+     "sitios": [
+      ["Dibón (Dhiban)", 35.783, 31.5],
+      ["Quir de Moab (Karak)", 35.7, 31.181],
+      ["Nebo", 35.726, 31.768],
+      ["Ataroth (Khirbat Ataruz)", 35.665, 31.574]
+     ],
+     "poligonos": [
+      [
+       [35.52, 31.82], [35.8, 31.84], [36.05, 31.75], [36.15, 31.4], [36.15, 31.2], [36.1, 31.0], [35.8, 30.95], [35.55, 31.08], [35.5, 31.4]
+      ]
+     ],
+     "fuente": "Estela de Mesa (c. 840); Dearman (1989); Routledge (2004); Josefo, Antigüedades X.181-182 (Nabucodonosor, c. 582)",
+     "url": "https://en.wikipedia.org/wiki/Moab",
+     "nota": "Mesa expulsa a Israel y toma Medeba, Nebo, Atarot y Jahaz. Después, vasallo de Asiria (Salamanu, bajo Tiglatpileser III) y de Babilonia. Josefo (Ant. X.181) dice que Nabucodonosor sometió a Amón y Moab en su año 23 (c. 582): esa fecha final viene solo de Josefo y es dudosa.",
+     "nota_en": "Mesha expels Israel and takes Medeba, Nebo, Ataroth and Jahaz. Later a vassal of Assyria (Salamanu, under Tiglath-pileser III) and of Babylon. Josephus (Ant. X.181) says Nebuchadnezzar subdued Ammon and Moab in his 23rd year (c. 582): this end date comes only from Josephus and is doubtful."
+    }
+   ]
+  },
+  {
+   "nombre": "Ammon",
+   "wikipedia": "Ammon",
+   "wikidata": "Q473353",
+   "etapas": [
+    {
+     "desde": -1000,
+     "hasta": -582,
+     "etapa": "Reino de Amón en el alto Yaboc",
+     "etapa_en": "Kingdom of Ammon on the upper Jabbok",
+     "capital": [35.934, 31.955],
+     "sitios": [
+      ["Rabat-Amón (Ciudadela de Amán)", 35.934, 31.955]
+     ],
+     "poligonos": [
+      [
+       [35.75, 31.95], [35.85, 32.15], [36.1, 32.22], [36.3, 32.05], [36.3, 31.88], [36.1, 31.86], [35.85, 31.86]
+      ]
+     ],
+     "fuente": "Younker (ed.), «Ancient Ammon» (1999); Lipiński, «The Aramaeans: Their Ancient History, Culture, Religion» (2000); anales de Salmanasar III (Baasha de Amón en Qarqar, 853)",
+     "url": "https://en.wikipedia.org/wiki/Ammon",
+     "nota": "El altiplano de Amán con el nacimiento del Yaboc; Rabat-Amón (la Ciudadela) como capital. Vasallo de Asiria desde Tiglatpileser III y de Babilonia; cae c. 582 con Nabucodonosor (Josefo): fecha dudosa. Una sola etapa, sin la expansión hacia Galaad (Amós 1:13), que no tiene otro respaldo.",
+     "nota_en": "The Amman plateau with the headwaters of the Jabbok; Rabbath-Ammon (the Citadel) as capital. A vassal of Assyria from Tiglath-pileser III and of Babylon; falls c. 582 under Nebuchadnezzar (Josephus): doubtful date. One stage, without the expansion into Gilead (Amos 1:13), which has no other support."
+    }
+   ]
+  },
+  {
+   "nombre": "Edom",
+   "wikipedia": "Edom",
+   "wikidata": "Q208475",
+   "etapas": [
+    {
+     "desde": -1000,
+     "hasta": -553,
+     "etapa": "Edom, del Wadi Hasa a Ras en-Naqb",
+     "etapa_en": "Edom, from Wadi Hasa to Ras en-Naqb",
+     "capital": [35.604, 30.746],
+     "sitios": [
+      ["Bozra (Buseirah)", 35.604, 30.746],
+      ["Khirbat en-Nahas", 35.436, 30.681],
+      ["Petra", 35.44, 30.329]
+     ],
+     "poligonos": [
+      [
+       [35.3, 30.95], [35.6, 30.98], [35.95, 30.9], [36.05, 30.55], [35.9, 30.2], [35.55, 30.15], [35.3, 30.4], [35.25, 30.7]
+      ]
+     ],
+     "fuente": "Bienkowski (ed.), «Early Edom and Moab» (1992); Levy et al., PNAS 105 (2008), Khirbat en-Nahas; Bartlett, «The Edomites and their Relations with Israel» (1989)",
+     "url": "https://en.wikipedia.org/wiki/Edom",
+     "nota": "El altiplano edomita entre el Wadi Hasa y Ras en-Naqb, con el borde del Arabá y sus minas de cobre (Khirbat en-Nahas, siglos XII-IX); Bozra (Buseirah) como capital. Los asentamientos edomitas del Néguev en el siglo VII son dudosos y no se dibujan. Termina c. 553, cuando Nabónido toma Edom: fecha dudosa. Una sola etapa por no haber contornos distintos con respaldo.",
+     "nota_en": "The Edomite plateau between Wadi Hasa and Ras en-Naqb, with the Arabah edge and its copper mines (Khirbat en-Nahas, 12th-9th c.); Bozrah (Buseirah) as capital. Seventh-century Edomite settlements in the Negev are doubtful and not drawn. Ends c. 553, when Nabonidus takes Edom: doubtful date. One stage because there are no distinct, supported outlines."
+    }
+   ]
+  },
+  {
+   "nombre": "Kingdom of Judah",
+   "wikipedia": "Kingdom of Judah",
+   "wikidata": "Q48685",
+   "etapas": [
+    {
+     "desde": -700,
+     "hasta": -623,
+     "etapa": "Judá reducida tras Senaquerib, vasalla de Asiria",
+     "etapa_en": "Judah reduced after Sennacherib, an Assyrian vassal",
+     "capital": [35.2137, 31.7683],
+     "sitios": [
+      ["Jerusalén", 35.2137, 31.7683],
+      ["Laquis", 34.849, 31.565],
+      ["Beerseba (Tel)", 34.841, 31.245],
+      ["Hebrón", 35.099, 31.535]
+     ],
+     "poligonos": [
+      [
+       [35.12, 31.89], [35.28, 31.9], [35.48, 31.86], [35.5, 31.55], [35.4, 31.3], [35.25, 31.22], [34.95, 31.18], [34.83, 31.22], [34.83, 31.6], [35.12, 31.62]
+      ]
+     ],
+     "fuente": "Anales de Senaquerib (prisma de Taylor, 701); 2 Reyes 18:13-16; Finkelstein, «The Archaeology of the Days of Manasseh» (1994); Lipschits, «The Fall and Rise of Jerusalem» (2005)",
+     "url": "https://en.wikipedia.org/wiki/Kingdom_of_Judah",
+     "nota": "Montañas de Judá, Benjamín y el norte del Néguev. Senaquerib entrega parte de la Sefelá a Asdod, Ecrón y Gaza, y el borde oeste se corta en la Sefelá central; Manasés es vasallo de Asiria. Cliopatria termina a Judá en 701, y esta etapa cubre la monarquía que sigue hasta la reforma de Josías (622). El borde de la Sefelá es una convención: se discute qué ciudades siguieron siendo judaítas. Betel y el sur de la meseta de Samaria (provincia asiria) quedan afuera del contorno; Mizpa y Jericó, adentro.",
+     "nota_en": "Judah's hills, Benjamin and the northern Negev. Sennacherib gives part of the Shephelah to Ashdod, Ekron and Gaza, and the western edge is cut in the central Shephelah; Manasseh is an Assyrian vassal. Cliopatria ends Judah in 701, and this stage covers the monarchy that follows. The Shephelah edge is a convention: which cities stayed Judahite is debated. Bethel and the south of the Samaria plateau (an Assyrian province) are outside the outline; Mizpah and Jericho are inside."
+    },
+    {
+     "desde": -622,
+     "hasta": -609,
+     "etapa": "Judá de Josías, con Betel y el sur de Samaria",
+     "etapa_en": "Judah of Josiah, with Bethel and southern Samaria",
+     "capital": [35.2137, 31.7683],
+     "sitios": [
+      ["Jerusalén", 35.2137, 31.7683],
+      ["Laquis", 34.849, 31.565],
+      ["Beerseba (Tel)", 34.841, 31.245],
+      ["Hebrón", 35.099, 31.535],
+      ["Betel", 35.241, 31.923]
+     ],
+     "poligonos": [
+      [
+       [35.12, 31.76], [35.15, 32.08], [35.3, 32.12], [35.5, 32.0], [35.5, 31.55], [35.4, 31.3], [35.25, 31.22], [34.95, 31.18], [34.83, 31.22], [34.83, 31.6], [35.12, 31.62]
+      ]
+     ],
+     "fuente": "2 Reyes 22-23 (Josías en Betel); Na'aman, Tel Aviv 18 (1991), «The Kingdom of Judah under Josiah»; Finkelstein y Silberman, «The Bible Unearthed» (2001), cap. 11",
+     "url": "https://en.wikipedia.org/wiki/Kingdom_of_Judah",
+     "nota": "Desde la reforma del año 18 de Josías (622), Josías extiende el control a Betel y el sur de la meseta de Samaria (2 Reyes 22:3, 23:15); el fuerte costero de Mesad Hashavyahu es dudoso (¿Judá o Egipto?) y no se dibuja. El alcance hacia el norte sigue a la arqueología y a 2 Reyes 23; termina con su muerte en Meguido (609).",
+     "nota_en": "From Josiah's reform in his 18th year (622), Josiah extends control to Bethel and the south of the Samaria plateau (2 Kings 22:3, 23:15); the coastal fort of Mesad Hashavyahu is doubtful (Judah or Egypt?) and not drawn. The northern reach follows archaeology and 2 Kings 23; it ends with his death at Megiddo (609)."
+    },
+    {
+     "desde": -608,
+     "hasta": -586,
+     "etapa": "Judá bajo Necao y Babilonia hasta la destrucción de Jerusalén",
+     "etapa_en": "Judah under Necho and Babylon until the destruction of Jerusalem",
+     "capital": [35.2137, 31.7683],
+     "sitios": [
+      ["Jerusalén", 35.2137, 31.7683],
+      ["Laquis", 34.849, 31.565],
+      ["Beerseba (Tel)", 34.841, 31.245],
+      ["Hebrón", 35.099, 31.535]
+     ],
+     "poligonos": [
+      [
+       [35.12, 31.89], [35.28, 31.9], [35.48, 31.86], [35.5, 31.55], [35.4, 31.3], [35.25, 31.22], [34.95, 31.18], [34.83, 31.22], [34.83, 31.6], [35.12, 31.62]
+      ]
+     ],
+     "fuente": "Crónica de Babilonia (597); 2 Reyes 23:33-25:21; Lipschits (2005); cartas de Laquis",
+     "url": "https://en.wikipedia.org/wiki/Kingdom_of_Judah",
+     "nota": "Tras Meguido, Judá vuelve a su núcleo (Necao depone a Joacaz; Babilonia, desde 605). Termina en 586 con la destrucción de Jerusalén; la provincia babilonia de Mizpa no se dibuja. Betel y el sur de la meseta de Samaria (provincia asiria) quedan afuera del contorno; Mizpa y Jericó, adentro.",
+     "nota_en": "After Megiddo, Judah returns to its core (Necho deposes Jehoahaz; Babylon, from 605). Ends in 586 with the destruction of Jerusalem; the Babylonian province at Mizpah is not drawn. Bethel and the south of the Samaria plateau (an Assyrian province) are outside the outline; Mizpah and Jericho are inside."
+    }
+   ]
+  },
+  {
+   "nombre": "Tyre and Sidon",
+   "wikipedia": "Kingdom of Tyre",
+   "wikidata": "Q138573104",
+   "etapas": [
+    {
+     "desde": -883,
+     "hasta": -730,
+     "etapa": "Tiro y Sidón unidas bajo Itobaal I y sus sucesores",
+     "etapa_en": "Tyre and Sidon united under Ithobaal I and his successors",
+     "capital": [35.196, 33.2704],
+     "sitios": [
+      ["Tiro", 35.196, 33.2704],
+      ["Sidón", 35.376, 33.561]
+     ],
+     "poligonos": [
+      [
+       [35.08, 33.08], [35.1, 33.2], [35.13, 33.3], [35.2, 33.42], [35.29, 33.5], [35.34, 33.62], [35.4, 33.72], [35.46, 33.76], [35.66, 33.72], [35.64, 33.55], [35.55, 33.42], [35.47, 33.33], [35.45, 33.25], [35.35, 33.1]
+      ]
+     ],
+     "fuente": "Menandro de Éfeso en Josefo, Ant. VIII.324 y Contra Apión I.123 (Itobaal, rey de los tirios y los sidonios); anales de Senaquerib (Luli, rey de Sidón, 701); Katzenstein, «The History of Tyre» (1973), cap. 4",
+     "url": "https://en.wikipedia.org/wiki/Kingdom_of_Tyre",
+     "nota": "Itobaal I (c. 883-847) reina sobre Tiro y Sidón (1 Reyes 16:31 lo llama «rey de los sidonios»); en 701 Senaquerib nombra a Luli como rey de Sidón con Acre, Aczib y Usu. Hasta 730 la costa al sur de Tiro (Acre) no se dibuja por no tener una frontera cierta. La unión se discute: en otros momentos Sidón tiene rey propio; aquí se toma como continua.",
+     "nota_en": "Ithobaal I (c. 883-847) reigns over Tyre and Sidon (1 Kings 16:31 calls him «king of the Sidonians»); in 701 Sennacherib names Luli as king of Sidon with Akko, Achzib and Ushu. Until 730 the coast south of Tyre (Akko) is not drawn for lack of a firm border. The union is debated: at other times Sidon has its own king; here it is taken as continuous."
+    },
+    {
+     "desde": -729,
+     "hasta": -701,
+     "etapa": "Tiro y Sidón bajo Luli, con Acre y Aczib",
+     "etapa_en": "Tyre and Sidon under Luli, with Akko and Achzib",
+     "capital": [35.196, 33.2704],
+     "sitios": [
+      ["Tiro", 35.196, 33.2704],
+      ["Sidón", 35.376, 33.561],
+      ["Acre", 35.069, 32.923],
+      ["Aczib", 35.105, 33.05]
+     ],
+     "poligonos": [
+      [
+       [35.04, 32.88], [35.06, 33.0], [35.08, 33.08], [35.1, 33.2], [35.13, 33.3], [35.2, 33.42], [35.29, 33.5], [35.34, 33.62], [35.4, 33.72], [35.46, 33.76], [35.66, 33.72], [35.64, 33.55], [35.55, 33.42], [35.47, 33.33], [35.45, 33.25], [35.35, 33.1], [35.22, 33.0], [35.15, 32.88]
+      ]
+     ],
+     "fuente": "Menandro de Éfeso en Josefo, Ant. VIII.324 y Contra Apión I.123 (Itobaal, rey de los tirios y los sidonios); anales de Senaquerib (Luli, rey de Sidón, 701); Katzenstein, «The History of Tyre» (1973), cap. 4",
+     "url": "https://en.wikipedia.org/wiki/Kingdom_of_Tyre",
+     "nota": "Luli (c. 729-694) reina sobre Tiro y Sidón y sobre la llanura de Acre, según la lista de ciudades de Luli (Ushu, Aczib, Acre) en los anales de Senaquerib (701); Tiro perdió el control de Sidón y de Acre cuando Luli huye a Kition. La unión se discute; aquí se toma como continua.",
+     "nota_en": "Luli (c. 729-694) rules Tyre, Sidon and the plain of Akko, according to the list of Luli's cities (Ushu, Achzib, Akko) in Sennacherib's annals (701); Tyre lost control of Sidon and Akko when Luli fled to Kition. The union is debated; here it is taken as continuous."
+    }
+   ]
+  },
+  {
+   "nombre": "Arwad",
+   "wikipedia": "Arwad",
+   "wikidata": "Q377802",
+   "etapas": [
+    {
+     "desde": -1200,
+     "hasta": -739,
+     "etapa": "Arwad y su territorio continental (Marato, Simira)",
+     "etapa_en": "Arwad and its mainland territory (Marathus, Simyra)",
+     "capital": [35.858, 34.856],
+     "sitios": [
+      ["Arwad", 35.858, 34.856],
+      ["Amrit (Marato)", 35.93, 34.85]
+     ],
+     "poligonos": [
+      [
+       [35.8, 34.6], [36.08, 34.62], [36.15, 34.85], [36.1, 35.05], [35.9, 35.1], [35.8, 34.95], [35.75, 34.75]
+      ]
+     ],
+     "fuente": "Aubet (2001); Markoe (2000); Elayi y Elayi, «Arwad» (2012); anales asirios (tributo de Arwad)",
+     "url": "https://en.wikipedia.org/wiki/Arwad",
+     "nota": "La isla de Arwad con su costa continental (Marato, Simira, Karnum) entre el Nahr el-Kabir y Banias; el contorno es corto por prudencia, con los bordes interiores por convención. Vasalla de Asiria, Babilonia y Persia.",
+     "nota_en": "The island of Arwad and its mainland coast (Marathus, Simyra, Karnum) between the Nahr el-Kabir and Baniyas; the outline is kept short on purpose, with the inland edges by convention. A vassal of Assyria, Babylon and Persia."
+    },
+    {
+     "desde": -738,
+     "hasta": -539,
+     "etapa": "Arwad y Marato",
+     "etapa_en": "Arwad and Amrit (Marathus)",
+     "capital": [35.858, 34.856],
+     "sitios": [
+      ["Arwad", 35.858, 34.856],
+      ["Amrit (Marato)", 35.93, 34.85]
+     ],
+     "poligonos": [
+      [
+       [35.83, 34.83], [36.12, 34.83], [36.15, 34.85], [36.1, 35.05], [35.9, 35.1], [35.8, 34.95]
+      ]
+     ],
+     "fuente": "Aubet (2001); Markoe (2000); Elayi y Elayi, «Arwad» (2012); anales asirios (tributo de Arwad)",
+     "url": "https://en.wikipedia.org/wiki/Arwad",
+     "nota": "La isla de Arwad con su costa continental (Marato, Karnum) entre el Nahr el-Kabir y Banias, sin la llanura de Simirra, que es provincia asiria desde 738; el contorno es corto por prudencia, con los bordes interiores por convención. Vasalla de Asiria, Babilonia y Persia.",
+     "nota_en": "The island of Arwad with its mainland coast (Marathus, Karnum) between the Nahr el-Kabir and Baniyas, without the plain of Simyra, an Assyrian province since 738; the outline is kept short on purpose, with the inland edges by convention. A vassal of Assyria, Babylon and Persia."
+    }
+   ]
+  },
+  {
+   "nombre": "Gaza",
+   "wikipedia": "Gaza City",
+   "wikidata": "Q47492",
+   "etapas": [
+    {
+     "desde": -1175,
+     "hasta": -604,
+     "etapa": "Gaza, ciudad filistea",
+     "etapa_en": "Gaza, a Philistine city",
+     "capital": [34.46, 31.508],
+     "sitios": [
+      ["Gaza", 34.46, 31.508]
+     ],
+     "poligonos": [
+      [
+       [34.18, 31.25], [34.5, 31.62], [34.8, 31.55], [34.82, 31.3], [34.55, 31.22]
+      ]
+     ],
+     "fuente": "Stager, «Ashkelon Discovered» (1991); Ben-Shlomo, «Philistine Iconography» (2010); Finkelstein, «The Philistine Settlements: When, Where and How Many?» (1995)",
+     "url": "https://en.wikipedia.org/wiki/Gaza_City",
+     "nota": "Gaza fue capital egipcia del sur de Canaán y luego una de las cinco ciudades filisteas; Hanún de Gaza se somete a Tiglatpileser III (734); vasalla de Asiria, Egipto (Necao, c. 609) y Babilonia. El contorno es la llanura costera entre el Besor y el Wadi Hesi, de unos 1500 km²; Cliopatria llama «Philistia» a todo el bloque. El cierre en 604 es convencional: Gaza sigue con reyes vasallos de Babilonia.",
+     "nota_en": "Gaza was the Egyptian capital of southern Canaan and then one of the five Philistine cities; Hanun of Gaza submits to Tiglath-pileser III (734); a vassal of Assyria, Egypt (Necho, c. 609) and Babylon. The outline is the coastal plain between the Besor and Wadi Hesi, about 1,500 km2; Cliopatria calls the whole block «Philistia». The close in 604 is conventional: Gaza continues with vassal kings of Babylon."
+    }
+   ]
+  },
+  {
+   "nombre": "Ashdod",
+   "wikipedia": "Ashdod (ancient city)",
+   "wikidata": "Q122059851",
+   "etapas": [
+    {
+     "desde": -1175,
+     "hasta": -604,
+     "etapa": "Asdod, ciudad filistea",
+     "etapa_en": "Ashdod, a Philistine city",
+     "capital": [34.65, 31.798],
+     "sitios": [
+      ["Asdod (Tel Ashdod)", 34.65, 31.798]
+     ],
+     "poligonos": [
+      [
+       [34.6, 31.76], [34.8, 31.72], [34.84, 31.9], [34.84, 31.98], [34.68, 31.98], [34.52, 31.85]
+      ]
+     ],
+     "fuente": "Stager, «Ashkelon Discovered» (1991); Ben-Shlomo, «Philistine Iconography» (2010); Finkelstein, «The Philistine Settlements: When, Where and How Many?» (1995); anales de Sargón II (711); anales de Senaquerib (701); Dothan y Porath, «Ashdod V» (1993)",
+     "url": "https://en.wikipedia.org/wiki/Ashdod",
+     "nota": "Asdod, una de las ciudades filisteas más grandes del Hierro I; el contorno llega al norte hasta 31,98° (Jafa y la comarca del Yarkón son de Ascalón), con bordes por convención. Sargón II la toma en 712 y la hace provincia; Senaquerib (701) todavía nombra a un rey Mitinti de Asdod, así que se dibuja continua hasta 604, cierre convencional del conjunto filisteo (Asdod sigue con reyes vasallos de Babilonia).",
+     "nota_en": "Ashdod, one of the largest Philistine cities of the Iron I; the outline reaches north to 31.98 N (Jaffa and the Yarkon area belong to Ashkelon), with conventional edges. Sargon II takes it in 712 and makes it a province; Sennacherib (701) still names a king Mitinti of Ashdod, so it is drawn as continuous until 604, a conventional close of the Philistine group (Ashdod continues with vassal kings of Babylon)."
+    }
+   ]
+  },
+  {
+   "nombre": "Ekron",
+   "wikipedia": "Ekron",
+   "wikidata": "Q1323557",
+   "etapas": [
+    {
+     "desde": -1175,
+     "hasta": -702,
+     "etapa": "Ecrón, ciudad filistea (Tel Miqne)",
+     "etapa_en": "Ekron, a Philistine city (Tel Miqne)",
+     "capital": [34.851, 31.779],
+     "sitios": [
+      ["Ecrón (Tel Miqne)", 34.851, 31.779]
+     ],
+     "poligonos": [
+      [
+       [34.8, 31.72], [34.96, 31.72], [34.96, 31.8], [34.84, 31.9]
+      ]
+     ],
+     "fuente": "Stager, «Ashkelon Discovered» (1991); Ben-Shlomo, «Philistine Iconography» (2010); Finkelstein, «The Philistine Settlements: When, Where and How Many?» (1995); Gitin, Dothan y Naveh, IEJ 47 (1997), inscripción del templo de Ecrón",
+     "url": "https://en.wikipedia.org/wiki/Ekron",
+     "nota": "Ecrón, centro del aceite de oliva en el siglo VII (Tel Miqne); la inscripción del templo de Ecrón (c. 650) nombra a Ikausu, rey vasallo de Asiria. Los babilonios la destruyen en 604. Contorno de unos 600 km², por convención. Antes de 701 el contorno deja afuera Bet-Semes y Gezer (de Judá y de Israel o Asiria): son unos 250 km², puede no verse.",
+     "nota_en": "Ekron, the olive-oil centre of the 7th century (Tel Miqne); the Ekron temple inscription (c. 650) names Ikausu, a vassal king of Assyria. The Babylonians destroy it in 604. Outline of about 600 km2, by convention. Before 701 the outline leaves out Beth-shemesh and Gezer (Judahite, and Israelite or Assyrian): about 250 km2, it may not show."
+    },
+    {
+     "desde": -701,
+     "hasta": -604,
+     "etapa": "Ecrón con la Sefelá de Ezequías (Tel Miqne)",
+     "etapa_en": "Ekron with Hezekiah's Shephelah (Tel Miqne)",
+     "capital": [34.851, 31.779],
+     "sitios": [
+      ["Ecrón (Tel Miqne)", 34.851, 31.779]
+     ],
+     "poligonos": [
+      [
+       [34.8, 31.72], [35.1, 31.72], [35.08, 31.88], [34.98, 32.0], [34.84, 31.9]
+      ]
+     ],
+     "fuente": "Stager, «Ashkelon Discovered» (1991); Ben-Shlomo, «Philistine Iconography» (2010); Finkelstein, «The Philistine Settlements: When, Where and How Many?» (1995); Gitin, Dothan y Naveh, IEJ 47 (1997), inscripción del templo de Ecrón; Prisma de Taylor de Senaquerib",
+     "url": "https://en.wikipedia.org/wiki/Ekron",
+     "nota": "Ecrón, centro del aceite de oliva en el siglo VII (Tel Miqne); la inscripción del templo de Ecrón (c. 650) nombra a Ikausu, rey vasallo de Asiria. Los babilonios la destruyen en 604. Contorno de unos 600 km², por convención. Desde 701 Senaquerib entrega a Padi de Ecrón ciudades de la Sefelá de Ezequías (prisma de Taylor).",
+     "nota_en": "Ekron, the olive-oil centre of the 7th century (Tel Miqne); the Ekron temple inscription (c. 650) names Ikausu, a vassal king of Assyria. The Babylonians destroy it in 604. Outline of about 600 km2, by convention. From 701 Sennacherib gives Padi of Ekron towns of Hezekiah's Shephelah (Taylor Prism)."
+    }
+   ]
+  },
+  {
+   "nombre": "Kition",
+   "wikipedia": "Kition",
+   "wikidata": "Q1743884",
+   "etapas": [
+    {
+     "desde": -800,
+     "hasta": -539,
+     "etapa": "Kition fenicia (Qart-hadasht) en la bahía de Larnaca",
+     "etapa_en": "Phoenician Kition (Qart-hadasht) on the bay of Larnaca",
+     "capital": [33.631, 34.923],
+     "sitios": [
+      ["Kition", 33.631, 34.923]
+     ],
+     "poligonos": [
+      [
+       [33.45, 34.85], [33.6, 34.78], [33.85, 34.9], [34.05, 34.95], [34.05, 35.0], [33.55, 35.05]
+      ]
+     ],
+     "fuente": "Reyes, «Archaic Cyprus» (1994); Iacovou, «Ideology and Cultural Identity» (2002); prisma de Asarhadón (673) con los diez reyes de Chipre",
+     "url": "https://en.wikipedia.org/wiki/Kition",
+     "nota": "Kition tiene presencia tiria desde el siglo X y santuarios reconstruidos por colonos fenicios desde c. 850 (templo de Astarté, Kition-Bamboula); Luli de Sidón huye allí en 701 (anales de Senaquerib; si Qartihadasti es Kition, Damusi de Qartihadasti figura en el prisma de Asarhadón de 673). Territorio por convención: los textos dan solo los nombres de los reyes; el contorno queda corto y sin repartir las zonas intermedias. Las fechas extremas (800 y 539) son las del conjunto, no de este reino. Vasallos de Asiria desde 709 (estela de Sargón II en Kition) y de Egipto desde c. 560 (Amasis); se dibujan con sus reyes.",
+     "nota_en": "Kition has a Tyrian presence from the 10th century and sanctuaries rebuilt by Phoenician colonists from c. 850 (temple of Astarte, Kition-Bamboula); Luli of Sidon flees there in 701 (Sennacherib's annals; if Qartihadasti is Kition, Damusi of Qartihadasti appears in Esarhaddon's prism of 673). Territory by convention: the texts give only the kings' names; the outline is kept short and the intermediate zones are not assigned. The extreme dates (800 and 539) are those of the group, not of this kingdom. Vassals of Assyria from 709 (Sargon II stele at Kition) and of Egypt from c. 560 (Amasis); they are drawn with their kings."
+    }
+   ]
+  },
+  {
+   "nombre": "Salamis",
+   "wikipedia": "Salamis, Cyprus",
+   "wikidata": "Q767089",
+   "etapas": [
+    {
+     "desde": -800,
+     "hasta": -539,
+     "etapa": "Salamina, reino de la Mesaoria oriental y el Karpás",
+     "etapa_en": "Salamis, kingdom of the eastern Mesaoria and the Karpas",
+     "capital": [33.9, 35.185],
+     "sitios": [
+      ["Salamina", 33.9, 35.185]
+     ],
+     "poligonos": [
+      [
+       [33.55, 35.05], [34.05, 35.0], [34.3, 35.3], [34.62, 35.62], [34.5, 35.72], [34.15, 35.5], [33.85, 35.38], [33.55, 35.3]
+      ]
+     ],
+     "fuente": "Reyes, «Archaic Cyprus» (1994); Iacovou, «Ideology and Cultural Identity» (2002); prisma de Asarhadón (673) con los diez reyes de Chipre",
+     "url": "https://en.wikipedia.org/wiki/Salamis,_Cyprus",
+     "nota": "Salamina, el reino más rico del este (necrópolis real de Salamina, siglos VIII-VII). Territorio por convención: los textos dan solo los nombres de los reyes; el contorno queda corto y sin repartir las zonas intermedias. Las fechas extremas (800 y 539) son las del conjunto, no de este reino. Vasallos de Asiria desde 709 (estela de Sargón II en Kition) y de Egipto desde c. 560 (Amasis); se dibujan con sus reyes.",
+     "nota_en": "Salamis, the richest kingdom of the east (royal necropolis of Salamis). Territory by convention: the texts give only the kings' names; the outline is kept short and the intermediate zones are not assigned. The extreme dates (800 and 539) are those of the group, not of this kingdom. Vassals of Assyria from 709 (Sargon II stele at Kition) and of Egypt from c. 560 (Amasis); they are drawn with their kings."
+    }
+   ]
+  },
+  {
+   "nombre": "Paphos",
+   "wikipedia": "Paphos (ancient city-state)",
+   "wikidata": "Q55339028",
+   "etapas": [
+    {
+     "desde": -800,
+     "hasta": -539,
+     "etapa": "Pafos, reino del oeste (capital en Palepafos)",
+     "etapa_en": "Paphos, kingdom of the west (capital at Palaepaphos)",
+     "capital": [32.574, 34.708],
+     "sitios": [
+      ["Palepafos (Kouklia)", 32.574, 34.708]
+     ],
+     "poligonos": [
+      [
+       [32.28, 34.88], [32.33, 34.7], [32.55, 34.62], [32.75, 34.64], [32.75, 34.95], [32.45, 34.98]
+      ]
+     ],
+     "fuente": "Reyes, «Archaic Cyprus» (1994); Iacovou, «Ideology and Cultural Identity» (2002); prisma de Asarhadón (673) con los diez reyes de Chipre",
+     "url": "https://en.wikipedia.org/wiki/Paphos_(ancient_city-state)",
+     "nota": "Pafos, con su capital en Palepafos (Kouklia), sede del santuario de Afrodita; Etéandro de Pafos figura en el prisma de Asarhadón (673). Territorio por convención: los textos dan solo los nombres de los reyes; el contorno queda corto y sin repartir las zonas intermedias. Las fechas extremas (800 y 539) son las del conjunto, no de este reino. Vasallos de Asiria desde 709 (estela de Sargón II en Kition) y de Egipto desde c. 560 (Amasis); se dibujan con sus reyes.",
+     "nota_en": "Paphos, with its capital at Palaepaphos (Kouklia), seat of the sanctuary of Aphrodite; Eteandros of Paphos appears in Esarhaddon's prism (673). Territory by convention: the texts give only the kings' names; the outline is kept short and the intermediate zones are not assigned. The extreme dates (800 and 539) are those of the group, not of this kingdom. Vassals of Assyria from 709 (Sargon II stele at Kition) and of Egypt from c. 560 (Amasis); they are drawn with their kings."
+    }
+   ]
+  },
+  {
+   "nombre": "Amathus",
+   "wikipedia": "Amathus",
+   "wikidata": "Q2343313",
+   "etapas": [
+    {
+     "desde": -800,
+     "hasta": -539,
+     "etapa": "Amatunte, reino de la costa sur",
+     "etapa_en": "Amathus, kingdom of the south coast",
+     "capital": [33.14, 34.713],
+     "sitios": [
+      ["Amatunte", 33.14, 34.713]
+     ],
+     "poligonos": [
+      [
+       [33.02, 34.6], [33.3, 34.68], [33.45, 34.79], [33.45, 34.85], [33.15, 34.85], [33.0, 34.82]
+      ]
+     ],
+     "fuente": "Reyes, «Archaic Cyprus» (1994); Iacovou, «Ideology and Cultural Identity» (2002); prisma de Asarhadón (673) con los diez reyes de Chipre",
+     "url": "https://en.wikipedia.org/wiki/Amathus",
+     "nota": "Amatunte, con su acrópolis y su puerto; no figura con certeza entre los diez reyes del prisma de Asarhadón (673): Nuria o Qartihadasti se han identificado con Amatunte, y su reino se conoce por Heródoto (V.104-115) y las inscripciones locales. Territorio por convención: los textos dan solo los nombres de los reyes; el contorno queda corto y sin repartir las zonas intermedias. Las fechas extremas (800 y 539) son las del conjunto, no de este reino. Vasallos de Asiria desde 709 (estela de Sargón II en Kition) y de Egipto desde c. 560 (Amasis); se dibujan con sus reyes.",
+     "nota_en": "Amathus, with its acropolis and harbour; it does not certainly appear among the ten kings of Esarhaddon's prism (673): Nuria or Qartihadasti have been identified with Amathus, and its kingdom is known from Herodotus (V.104-115) and local inscriptions. Territory by convention: the texts give only the kings' names; the outline is kept short and the intermediate zones are not assigned. The extreme dates (800 and 539) are those of the group, not of this kingdom. Vassals of Assyria from 709 (Sargon II stele at Kition) and of Egypt from c. 560 (Amasis); they are drawn with their kings."
+    }
+   ]
+  },
+  {
+   "nombre": "Kourion",
+   "wikipedia": "Kourion",
+   "wikidata": "Q1785592",
+   "etapas": [
+    {
+     "desde": -800,
+     "hasta": -539,
+     "etapa": "Curión, reino de la costa sudoeste",
+     "etapa_en": "Kourion, kingdom of the south-western coast",
+     "capital": [32.888, 34.664],
+     "sitios": [
+      ["Curión", 32.888, 34.664]
+     ],
+     "poligonos": [
+      [
+       [32.75, 34.62], [32.85, 34.6], [33.03, 34.53], [33.0, 34.82], [32.75, 34.85]
+      ]
+     ],
+     "fuente": "Reyes, «Archaic Cyprus» (1994); Iacovou, «Ideology and Cultural Identity» (2002); prisma de Asarhadón (673) con los diez reyes de Chipre",
+     "url": "https://en.wikipedia.org/wiki/Kourion",
+     "nota": "Curión, con el santuario de Apolo Hileo; Damasu de Curión figura en el prisma de Asarhadón (673). Territorio por convención: los textos dan solo los nombres de los reyes; el contorno queda corto y sin repartir las zonas intermedias. Las fechas extremas (800 y 539) son las del conjunto, no de este reino. Vasallos de Asiria desde 709 (estela de Sargón II en Kition) y de Egipto desde c. 560 (Amasis); se dibujan con sus reyes.",
+     "nota_en": "Kourion, with the sanctuary of Apollo Hylates; Damasu of Kourion appears in Esarhaddon's prism (673). Territory by convention: the texts give only the kings' names; the outline is kept short and the intermediate zones are not assigned. The extreme dates (800 and 539) are those of the group, not of this kingdom. Vassals of Assyria from 709 (Sargon II stele at Kition) and of Egypt from c. 560 (Amasis); they are drawn with their kings."
+    }
+   ]
+  },
+  {
+   "nombre": "Idalion",
+   "wikipedia": "Idalion",
+   "wikidata": "Q1656624",
+   "etapas": [
+    {
+     "desde": -800,
+     "hasta": -539,
+     "etapa": "Idalion, reino del interior",
+     "etapa_en": "Idalion, an inland kingdom",
+     "capital": [33.423, 35.016],
+     "sitios": [
+      ["Idalion", 33.423, 35.016]
+     ],
+     "poligonos": [
+      [
+       [33.3, 34.85], [33.45, 34.85], [33.55, 35.05], [33.55, 35.25], [33.3, 35.25]
+      ]
+     ],
+     "fuente": "Reyes, «Archaic Cyprus» (1994); Iacovou, «Ideology and Cultural Identity» (2002); prisma de Asarhadón (673) con los diez reyes de Chipre",
+     "url": "https://en.wikipedia.org/wiki/Idalion",
+     "nota": "Idalion, en el interior; Ekishtura de Idalion (Edi'al) figura en el prisma de Asarhadón (673). Tamasos y Ledra, que lo rodean, no se dibujan. Territorio por convención: los textos dan solo los nombres de los reyes; el contorno queda corto y sin repartir las zonas intermedias. Las fechas extremas (800 y 539) son las del conjunto, no de este reino. Vasallos de Asiria desde 709 (estela de Sargón II en Kition) y de Egipto desde c. 560 (Amasis); se dibujan con sus reyes.",
+     "nota_en": "Idalion, inland; Ekishtura of Idalion (Edi'al) appears in Esarhaddon's prism (673). Tamassos and Ledra, around it, are not drawn. Territory by convention: the texts give only the kings' names; the outline is kept short and the intermediate zones are not assigned. The extreme dates (800 and 539) are those of the group, not of this kingdom. Vassals of Assyria from 709 (Sargon II stele at Kition) and of Egypt from c. 560 (Amasis); they are drawn with their kings."
+    }
+   ]
+  },
+  {
+   "nombre": "Masuwari",
+   "wikipedia": "Til Barsip",
+   "wikidata": "Q176458",
+   "etapas": [
+    {
+     "desde": -1000,
+     "hasta": -880,
+     "etapa": "Reino luvita de Masuwari, con Til Barsip, antes de Bit-Adini",
+     "etapa_en": "Luwian kingdom of Masuwari, with Til Barsip, before Bit-Adini",
+     "capital": [38.121, 36.674],
+     "sitios": [
+      ["Til Barsip", 38.121, 36.674]
+     ],
+     "poligonos": [
+      [
+       [37.85, 36.35], [38.5, 36.35], [38.55, 36.85], [38.3, 37.0], [37.85, 36.85]
+      ]
+     ],
+     "fuente": "lista de reyes neohititas (Hawkins 2000; Bryce 2012) en Wikipedia (Hapatila, Ariyahina, Hamiyata); Lipiński, «The Aramaeans» (2000)",
+     "url": "https://en.wikipedia.org/wiki/Til_Barsip",
+     "nota": "Dos dinastías luvitas (Hapatila y Ariyahina; el padre de Hamiyata y Hamiyata) reinan en Masuwari, hoy Tell Ahmar, a fines del siglo X y comienzos del IX; las fechas son aproximadas y el territorio, conjetural: el llano del Éufrates alrededor de la ciudad. Después la toma la tribu aramea de Bit-Adini (Ahuni), que Salmanasar III somete en 856. Dentro de la zona de Carquemish: gana la más chica. Termina en 880; Bit-Adini empieza en 879.",
+     "nota_en": "Two Luwian dynasties (Hapatila and Ariyahina; the father of Hamiyata and Hamiyata) reign in Masuwari, today Tell Ahmar, in the late 10th and early 9th centuries; the dates are approximate and the territory conjectural: the Euphrates plain around the city. The Aramean tribe of Bit-Adini (Ahuni) then takes it, subdued by Shalmaneser III in 856. It lies inside the Carchemish area: the smaller one wins. Ends in 880; Bit-Adini starts in 879."
+    }
+   ]
+  },
+  {
+   "nombre": "Melid",
+   "wikipedia": "Arslantepe",
+   "wikidata": "Q705132",
+   "etapas": [
+    {
+     "desde": -1099,
+     "hasta": -870,
+     "etapa": "Melid (Malatya), señorío luvita en la llanura del Tohma",
+     "etapa_en": "Melid (Malatya), a Luwian lordship in the Tohma plain",
+     "capital": [38.361, 38.382],
+     "sitios": [
+      ["Arslantepe", 38.361, 38.382]
+     ],
+     "poligonos": [
+      [
+       [37.95, 38.05], [38.55, 38.05], [38.95, 38.2], [39.0, 38.6], [38.6, 38.95], [38.0, 38.85], [37.75, 38.4]
+      ]
+     ],
+     "fuente": "lista de reyes neohititas (Hawkins 2000; Bryce 2012) en Wikipedia (dinastía de Kuzi-Teshub y siguientes); Bryce, «The World of the Neo-Hittite Kingdoms» (2012)",
+     "url": "https://en.wikipedia.org/wiki/Arslantepe",
+     "nota": "Tras Kuzi-Teshub, sus descendientes (PUGNUS-mili I, Runtiya, Arnuwanti I, PUGNUS-mili II) reinan en Malatya, y después otras casas luvitas (siglos XI-X); los reinados son poco claros. Se dibuja solo la llanura de Malatya y el Tohma; el control hacia el norte y hacia el Éufrates es dudoso.",
+     "nota_en": "After Kuzi-Teshub, his descendants (PUGNUS-mili I, Runtiya, Arnuwanti I, PUGNUS-mili II) rule in Malatya, followed by other Luwian houses (11th-10th centuries); the reigns are unclear. Only the Malatya plain and the Tohma are drawn; control toward the north and the Euphrates is doubtful."
+    },
+    {
+     "desde": -869,
+     "hasta": -713,
+     "etapa": "Reino de Melid (Kammanu), hasta que Sargón II lo toma",
+     "etapa_en": "Kingdom of Melid (Kammanu), until Sargon II takes it",
+     "capital": [38.361, 38.382],
+     "sitios": [
+      ["Arslantepe", 38.361, 38.382]
+     ],
+     "poligonos": [
+      [
+       [37.4, 38.05], [38.0, 38.05], [38.7, 38.05], [39.1, 38.1], [39.3, 38.6], [39.0, 39.0], [38.4, 39.15], [37.7, 39.0], [37.3, 38.5]
+      ]
+     ],
+     "fuente": "lista de reyes neohititas (Hawkins 2000; Bryce 2012) en Wikipedia (Lalli, Hilaruada, Sulumal, Gunzinanu, Tarhunazi); Bryce, «The World of the Neo-Hittite Kingdoms» (2012)",
+     "url": "https://en.wikipedia.org/wiki/Arslantepe",
+     "nota": "Lalli paga tributo a Salmanasar III (853-835); hacia 780-750 reina Hilaruada, tributario de Urartu; Sulumal (743-732), Gunzinanu (c. 720) y Tarhunazi, puesto por Sargón II en 719 y rebelado en 713 en contacto con Midas. En 712 Sargón sitia Melid y se la da a Muttallu de Kummuh: la etapa termina en 713, el año anterior, porque en 712 Kummuh con Melid tiene su propio contorno. El contorno es la llanura más el piedemonte del Taurus; el borde norte es una estimación.",
+     "nota_en": "Lalli pays tribute to Shalmaneser III (853-835); around 780-750 Hilaruada reigns, a tributary of Urartu; Sulumal (743-732), Gunzinanu (c. 720) and Tarhunazi follow, installed by Sargon II in 719 and in revolt in 713 in contact with Midas. In 712 Sargon besieges Melid and gives it to Muttallu of Kummuh: the stage ends in 713, the year before, because in 712 Kummuh with Melid has its own outline. The outline is the plain plus the Taurus foothills; the northern edge is an estimate."
+    }
+   ]
+  },
+  {
+   "nombre": "Gurgum",
+   "wikipedia": "Gurgum",
+   "wikidata": "Q143737",
+   "etapas": [
+    {
+     "desde": -900,
+     "hasta": -711,
+     "etapa": "Reino de Gurgum, con Marqasi (Maraş), hasta su anexión por Sargón II",
+     "etapa_en": "Kingdom of Gurgum, with Marqasi (Maraş), until its annexation by Sargon II",
+     "capital": [36.945, 37.587],
+     "sitios": [
+      ["Maraş (Marqas)", 36.945, 37.587]
+     ],
+     "poligonos": [
+      [
+       [36.45, 37.35], [36.8, 37.25], [37.2, 37.3], [37.35, 37.5], [37.4, 37.85], [37.1, 38.15], [36.5, 38.15], [36.4, 37.8]
+      ]
+     ],
+     "fuente": "lista de reyes neohititas (Hawkins 2000; Bryce 2012) en Wikipedia (Larama I a Muwatalli III); Bryce, «The World of the Neo-Hittite Kingdoms» (2012)",
+     "url": "https://en.wikipedia.org/wiki/Gurgum",
+     "nota": "Gurgum aparece en inscripciones luvitas desde el siglo X (Larama I) y en fuentes asirias desde 858 (Muwatalli II, tributario de Salmanasar III). En 805 Adad-nirari III fija en Pazarcık la frontera con Kummuh. Tarhulara paga tributo desde 743-738; su hijo Muwatalli III lo asesina en 711 y Sargón II anexa el reino (provincia de Marqasi). Las fechas antes de 858 son aproximadas; el contorno es la cuenca de Maraş y se queda corto hacia el norte.",
+     "nota_en": "Gurgum appears in Luwian inscriptions from the 10th century (Larama I) and in Assyrian sources from 858 (Muwatalli II, a tributary of Shalmaneser III). In 805 Adad-nirari III fixes the border with Kummuh at Pazarcık. Tarhulara pays tribute from 743-738; his son Muwatalli III murders him in 711 and Sargon II annexes the kingdom (province of Marqasi). Dates before 858 are approximate; the outline is the Maraş basin and falls short to the north."
+    }
+   ]
+  },
+  {
+   "nombre": "Kummuh",
+   "wikipedia": "Kummuh",
+   "wikidata": "Q1792017",
+   "etapas": [
+    {
+     "desde": -870,
+     "hasta": -713,
+     "etapa": "Reino de Kummuh (Comagene), en el recodo oriental del Éufrates",
+     "etapa_en": "Kingdom of Kummuh (Commagene), in the eastern loop of the Euphrates",
+     "capital": [38.483, 37.579],
+     "sitios": [
+      ["Samsat", 38.483, 37.579],
+      ["Lidar Höyük", 38.6, 37.562]
+     ],
+     "poligonos": [
+      [
+       [37.4, 37.5], [37.9, 37.3], [38.5, 37.25], [38.9, 37.45], [39.05, 37.85], [38.7, 37.95], [38.0, 37.92], [37.55, 37.8]
+      ]
+     ],
+     "fuente": "lista de reyes neohititas (Hawkins 2000; Bryce 2012) en Wikipedia (Qatazilu, Kundashpi, Ushpilulume, Kushtashpi); Bryce, «The World of the Neo-Hittite Kingdoms» (2012)",
+     "url": "https://en.wikipedia.org/wiki/Kummuh",
+     "nota": "Qatazilu paga tributo a Asurnasirpal II (866) y a Salmanasar III (858); en 805 Ushpilulume pide ayuda a Adad-nirari III contra Atarshumki de Arpad y se fija la frontera con Gurgum en Pazarcık. Sarduri II de Urartu lo ataca hacia 750 y Kushtashpi tributa luego a Tiglat-Pileser III (738, 732). Limita con Melid al norte y Carquemish al sur. El borde oriental es dudoso.",
+     "nota_en": "Qatazilu pays tribute to Ashurnasirpal II (866) and Shalmaneser III (858); in 805 Ushpilulume asks Adad-nirari III for help against Atarshumki of Arpad and the border with Gurgum is fixed at Pazarcık. Sarduri II of Urartu attacks it around 750 and Kushtashpi later pays tribute to Tiglath-Pileser III (738, 732). It borders Melid to the north and Carchemish to the south. The eastern edge is doubtful."
+    },
+    {
+     "desde": -712,
+     "hasta": -708,
+     "etapa": "Kummuh con Melid, que Sargón II entrega a Muttallu",
+     "etapa_en": "Kummuh with Melid, which Sargon II hands to Muttallu",
+     "capital": [38.483, 37.579],
+     "sitios": [
+      ["Samsat", 38.483, 37.579],
+      ["Melid (Arslantepe)", 38.361, 38.382]
+     ],
+     "poligonos": [
+      [
+       [37.4, 37.5], [37.9, 37.3], [38.5, 37.25], [38.9, 37.45], [39.05, 37.85], [39.3, 38.4], [39.0, 39.0], [38.4, 39.15], [37.7, 39.0], [37.3, 38.5], [37.55, 37.8]
+      ]
+     ],
+     "fuente": "lista de reyes neohititas (Hawkins 2000; Bryce 2012) en Wikipedia; Bryce, «The World of the Neo-Hittite Kingdoms» (2012)",
+     "url": "https://en.wikipedia.org/wiki/Kummuh",
+     "nota": "En 712 Sargón II desmiembra Melid y se la da al rey de Kummuh, Muttallu, que reina 712-708 como cliente de Asiria. En 708 lo acusa de aliarse con Urartu, deporta a la familia real y anexa Kummuh como provincia: la etapa termina ese año.",
+     "nota_en": "In 712 Sargon II dismembers Melid and gives it to the king of Kummuh, Muttallu, who reigns 712-708 as an Assyrian client. In 708 he accuses him of allying with Urartu, deports the royal family and annexes Kummuh as a province: the stage ends that year."
+    }
+   ]
+  },
+  {
+   "nombre": "Pattin",
+   "wikipedia": "Pattin",
+   "wikidata": "Q575247",
+   "etapas": [
+    {
+     "desde": -950,
+     "hasta": -738,
+     "etapa": "Pattin (Unqi), con la llanura del Amuq y Kunulua, hasta su anexión",
+     "etapa_en": "Pattin (Unqi), with the Amuq plain and Kunulua, until its annexation",
+     "capital": [36.376, 36.248],
+     "sitios": [
+      ["Tell Tayinat", 36.376, 36.248],
+      ["Antioquía", 36.182, 36.205]
+     ],
+     "poligonos": [
+      [
+       [36.0, 36.6], [36.4, 36.7], [36.8, 36.6], [36.8, 36.2], [36.55, 36.0], [36.2, 35.9], [36.0, 36.1]
+      ]
+     ],
+     "fuente": "lista de reyes neohititas (Hawkins 2000; Bryce 2012) en Wikipedia (Manana a Tutammu); Bryce 2012; artículo «Pattin» de Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Pattin",
+     "nota": "Reyes luvitas de Kunulua (Tell Tayinat) desde el siglo X (Manana, Suppiluliuma I, Halparuntiya I); Lubarna I y Suppiluliuma II lideran en 858-853 la coalición contra Salmanasar III con Carquemish, Sam'al y Bit-Adini. Tiglat-Pileser III toma Kunulua en 738 (Tutammu) y lo convierte en la provincia de Kullania: la etapa termina ese año. Azaz fue dependencia hacia 870 pero no se incluye.",
+     "nota_en": "Luwian kings of Kunulua (Tell Tayinat) from the 10th century (Manana, Suppiluliuma I, Halparuntiya I); Lubarna I and Suppiluliuma II lead in 858-853 the coalition against Shalmaneser III with Carchemish, Sam'al and Bit-Adini. Tiglath-Pileser III takes Kunulua in 738 (Tutammu) and makes it the province of Kullania: the stage ends that year. Azaz was a dependency around 870 but is not included."
+    }
+   ]
+  },
+  {
+   "nombre": "Palistin",
+   "wikipedia": "Palistin",
+   "wikidata": "Q17080982",
+   "etapas": [
+    {
+     "desde": -1100,
+     "hasta": -951,
+     "etapa": "Palistin de Taita, con la llanura del Amuq y Alepo (conjetural)",
+     "etapa_en": "Palistin of Taita, with the Amuq plain and Aleppo (conjectural)",
+     "capital": [36.376, 36.248],
+     "sitios": [
+      ["Tell Tayinat", 36.376, 36.248],
+      ["Alepo", 37.16, 36.2],
+      ["Shaizar", 36.57, 35.42]
+     ],
+     "poligonos": [
+      [
+       [35.95, 36.65], [36.5, 36.75], [37.0, 36.8], [37.4, 36.55], [37.4, 36.1], [37.0, 35.85], [36.6, 35.4], [36.3, 35.35], [36.2, 35.75], [36.0, 35.95]
+      ]
+     ],
+     "fuente": "Hawkins 2000; Bryce 2012; artículo «Palistin» de Wikipedia (inscripciones de Taita en Alepo, Tell Tayinat, Mhardeh y Shaizar)",
+     "url": "https://en.wikipedia.org/wiki/Palistin",
+     "nota": "CONJETURAL. Las inscripciones de Taita (Alepo, Meharde, Shaizar) y el hallazgo de «Walastin» en Tell Tayinat apuntan a un reino de Palistin de los siglos XI-X, del Amuq hasta Alepo y Shaizar. Para algunos sería el origen de Hamat, Bit-Agusi y Pattin; la identidad y la cronología de los dos Taita se discuten y la relación con los filisteos es una hipótesis. El contorno une los lugares con inscripciones.",
+     "nota_en": "CONJECTURAL. The inscriptions of Taita (Aleppo, Meharde, Shaizar) and the find of «Walastin» at Tell Tayinat point to a kingdom of Palistin of the 11th-10th centuries, from the Amuq to Aleppo and Shaizar. For some it would be the origin of Hamath, Bit-Agusi and Pattin; the identity and chronology of the two Taitas are debated and the link with the Philistines is a hypothesis. The outline joins the places with inscriptions."
+    }
+   ]
+  },
+  {
+   "nombre": "Hiyawa",
+   "wikipedia": "Hiyawa",
+   "wikidata": "Q823862",
+   "etapas": [
+    {
+     "desde": -858,
+     "hasta": -709,
+     "etapa": "Reino de Hiyawa (Que), en la Cilicia llana, hasta su anexión",
+     "etapa_en": "Kingdom of Hiyawa (Que), in Plain Cilicia, until its annexation",
+     "capital": [35.32, 37.0],
+     "sitios": [
+      ["Tarso", 34.89, 36.92],
+      ["Karatepe (Azatiwataya)", 36.254, 37.296]
+     ],
+     "poligonos": [
+      [
+       [34.65, 36.75], [35.3, 36.6], [35.8, 36.5], [36.05, 36.75], [36.3, 37.05], [36.3, 37.4], [35.9, 37.65], [35.4, 37.6], [35.0, 37.3], [34.6, 37.1]
+      ]
+     ],
+     "fuente": "lista de reyes neohititas (Hawkins 2000; Bryce 2012) en Wikipedia (Kate, Kirri, Awariku); Bryce, «The World of the Neo-Hittite Kingdoms» (2012); artículo «Hiyawa» de Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Hiyawa",
+     "nota": "La llanura cilicia entre el Taurus, el Amano y el mar, con Adana como capital. Kate (858-831) coaliga con Pattin y paga tributo a Salmanasar III, que lo depone en 831; Awariku (c. 738-709), vasallo de Tiglat-Pileser III, tiene a Azatiwada en Karatepe. Hacia 709 Sargón II la convierte en provincia: la etapa termina ese año. Las tierras montañosas del noreste, que tuvo antes, se perdieron ante Asiria y no se dibujan; el borde oeste con Hilakku es aproximado (ruta Mersin-Gözne).",
+     "nota_en": "The Cilician plain between the Taurus, the Amanus and the sea, with Adana as capital. Kate (858-831) joins the Pattin coalition and pays tribute to Shalmaneser III, who deposes him in 831; Awariku (c. 738-709), a vassal of Tiglath-Pileser III, has Azatiwada at Karatepe. Around 709 Sargon II makes it a province: the stage ends that year. The mountainous northeast lands it once held were lost to Assyria and are not drawn; the western edge with Hilakku is approximate (Mersin-Gözne route)."
+    }
+   ]
+  },
+  {
+   "nombre": "Hilakku",
+   "wikipedia": "Ḫilakku",
+   "wikidata": "Q4822699",
+   "etapas": [
+    {
+     "desde": -858,
+     "hasta": -621,
+     "etapa": "Hilakku, en la Cilicia Traquea, entre el Calicadno y la ruta de Mersin",
+     "etapa_en": "Hilakku, in Rough Cilicia, between the Calycadnus and the Mersin road",
+     "capital": [34.0, 36.9],
+     "sitios": [],
+     "poligonos": [
+      [
+       [33.85, 36.3], [34.35, 36.5], [34.65, 36.7], [34.55, 37.05], [34.25, 37.15], [33.6, 37.1], [33.2, 36.9], [33.3, 36.45]
+      ]
+     ],
+     "fuente": "Bryce, «The World of the Neo-Hittite Kingdoms» (2012); artículo «Ḫilakku» de Wikipedia; lista de reyes neohititas (Hawkins 2000; Bryce 2012) en Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/%E1%B8%AAilakku",
+     "nota": "Pihirim de Hilakku y Kate de Hiyawa se suman en 858 a la coalición de Pattin y escapan sin daño de Salmanasar III; Sargón II le dio Hilakku a Ambaris de Tabal en 718-713 como dote, pero casi no la controlaba; Sandasarme (c. 665) se independiza durante la crisis cimeria. Casi no hay inscripciones propias: el contorno sigue lo que dice Bryce (de la ruta Mersin-Gözne al Calicadno) y es una estimación; no hay punto de capital seguro, y se pone uno aproximado.",
+     "nota_en": "Pihirim of Hilakku and Kate of Hiyawa join the Pattin coalition in 858 and escape Shalmaneser III unharmed; Sargon II gave Hilakku to Ambaris of Tabal in 718-713 as a dowry, but hardly controlled it; Sandasarme (c. 665) becomes independent during the Cimmerian crisis. There are almost no inscriptions of its own: the outline follows Bryce (from the Mersin-Gözne road to the Calycadnus) and is an estimate; there is no sure capital, so an approximate point is used."
+    },
+    {
+     "desde": -620,
+     "hasta": -558,
+     "etapa": "Pirindu (Hilakku), ampliada al oeste del Calicadno hasta Sallune",
+     "etapa_en": "Pirindu (Hilakku), expanded west of the Calycadnus to Sallune",
+     "capital": [33.93, 36.38],
+     "sitios": [],
+     "poligonos": [
+      [
+       [32.3, 36.2], [33.0, 36.1], [33.9, 36.3], [34.4, 36.5], [34.65, 36.7], [34.7, 37.0], [34.3, 37.15], [33.5, 37.1], [32.8, 37.0], [32.3, 36.6]
+      ]
+     ],
+     "fuente": "Bryce, «The World of the Neo-Hittite Kingdoms» (2012); artículo «Ḫilakku» de Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/%E1%B8%AAilakku",
+     "nota": "Tras la caída de Asiria, Hilakku reaparece en los textos babilonios como Pirindu, con capital Ura y Kirshu como ciudad real, y llega por el oeste hasta Sallune y por el este hasta Harrua en la Cilicia llana. Nabucodonosor II captura prisioneros en Pirindu hacia 592-591. Contorno aproximado.",
+     "nota_en": "After the fall of Assyria, Hilakku reappears in Babylonian texts as Pirindu, with capital at Ura and Kirshu as a royal city, reaching Sallune in the west and Harrua in Plain Cilicia in the east. Nebuchadnezzar II takes prisoners in Pirindu around 592-591. Approximate outline."
+    },
+    {
+     "desde": -557,
+     "hasta": -540,
+     "etapa": "Pirindu tras la campaña de Neriglisar, replegado al oeste del Calicadno",
+     "etapa_en": "Pirindu after Neriglissar's campaign, withdrawn west of the Calycadnus",
+     "capital": [33.4, 36.7],
+     "sitios": [],
+     "poligonos": [
+      [
+       [32.3, 36.2], [33.0, 36.1], [33.9, 36.3], [33.85, 36.9], [33.2, 37.1], [32.6, 36.8], [32.3, 36.6]
+      ]
+     ],
+     "fuente": "Bryce, «The World of the Neo-Hittite Kingdoms» (2012); artículo «Ḫilakku» de Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/%E1%B8%AAilakku",
+     "nota": "En 557 Appuwashu de Pirindu ataca las provincias sirias de Babilonia; Neriglisar lo derrota, toma Ura y Kirshu y lo obliga a retirarse al oeste del Calicadno. Cilicia pasa a vasalla persa hacia 546. Wikipedia sostiene que Hilakku anexa luego Hiyawa (Cilicia de Siénesis), pero aquí no se dibuja por falta de un respaldo claro del contorno.",
+     "nota_en": "In 557 Appuwashu of Pirindu attacks the Syrian provinces of Babylonia; Neriglissar defeats him, takes Ura and Kirshu and forces him to withdraw west of the Calycadnus. Cilicia becomes a Persian vassal around 546. Wikipedia holds that Hilakku later annexes Hiyawa (the Cilicia of Syennesis), but that is not drawn here for lack of clear support for the outline."
+    }
+   ]
+  },
+  {
+   "nombre": "Tabal Kingdom",
+   "wikipedia": "Tabal (state)",
+   "wikidata": "Q727710",
+   "etapas": [
+    {
+     "desde": -837,
+     "hasta": -741,
+     "etapa": "Tabal propiamente dicho, en Capadocia, con capital en Artulu",
+     "etapa_en": "Tabal proper, in Cappadocia, with its capital at Artulu",
+     "capital": [36.136, 38.971],
+     "sitios": [
+      ["Sultanhanı Höyük", 35.9, 38.98],
+      ["Artulu (¿Kululu?)", 36.136, 38.971]
+     ],
+     "poligonos": [
+      [
+       [33.3, 38.15], [33.9, 38.05], [34.6, 38.2], [35.3, 38.05], [36.0, 38.05], [36.4, 38.4], [36.45, 39.25], [36.0, 39.15], [35.5, 38.98], [35.0, 38.78], [34.6, 38.8], [34.25, 39.2], [33.6, 39.25], [33.1, 38.8]
+      ]
+     ],
+     "fuente": "Bryce, «The World of the Neo-Hittite Kingdoms» (2012); artículo «Tabal (state)» de Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Tabal_%28state%29",
+     "nota": "El reino de Tabal propiamente dicho, el más grande y septentrional de los seis estados del país de Tabal: Kayseri, Nevşehir y Niğde hasta Aksaray, desde el Halys al norte hasta las montañas Erdaş y Hodul, que lo separan de Tuwana, y con el lago Tatta al oeste. Primera mención segura: la campaña de Salmanasar III de 837, con Tuwattis I y su hijo Kikki y «24 reyes». Artulu (quizá Kululu) es la capital, sin identificar; la capital se pone en Kululu (Q132182721). Mismos años en que Cliopatria tiene un bloque que cubre otra región (Cilicia y el Taurus). El borde norte sigue el Halys a ojo, sin cotejar con la capa de ríos; Tabal propiamente dicho está limitado al norte por el río (Wikipedia).",
+     "nota_en": "The kingdom of Tabal proper, the largest and northernmost of the six states of the land of Tabal: Kayseri, Nevşehir and Niğde to Aksaray, from the Halys in the north to the Erdaş and Hodul mountains, which separate it from Tuwana, with Lake Tatta to the west. First sure mention: Shalmaneser III's campaign of 837, with Tuwattis I and his son Kikki and «24 kings». Artulu (perhaps Kululu) is the capital, unidentified; the capital is placed at Kululu (Q132182721). In the same years Cliopatria has a block covering another region (Cilicia and the Taurus). The northern edge follows the Halys by eye, not checked against the river layer; Tabal proper is bounded to the north by the river (Wikipedia)."
+    },
+    {
+     "desde": -740,
+     "hasta": -722,
+     "etapa": "Tabal de Wasusarma, hegemonía en el oeste y al norte del Halys",
+     "etapa_en": "Tabal of Wasusarma, hegemony in the west and north of the Halys",
+     "capital": [36.136, 38.971],
+     "sitios": [
+      ["Sultanhanı Höyük", 35.9, 38.98],
+      ["Artulu (¿Kululu?)", 36.136, 38.971]
+     ],
+     "poligonos": [
+      [
+       [33.3, 38.0], [33.9, 38.0], [34.6, 38.2], [35.3, 38.05], [36.0, 38.05], [36.4, 38.4], [36.45, 39.0], [36.0, 39.7], [35.2, 39.9], [34.3, 39.8], [33.4, 39.5], [33.3, 38.9]
+      ]
+     ],
+     "fuente": "Bryce, «The World of the Neo-Hittite Kingdoms» (2012); artículo «Tabal (state)» de Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Tabal_%28state%29",
+     "nota": "Tuwattis II y su hijo Wasusarma (c. 740-730) se titulan Gran Rey y Héroe y extienden Tabal hacia el oeste tras vencer a una coalición de ocho reyes; hay inscripciones de sus siervos al norte del Halys. Tiglat-Pileser III lo depone hacia 738-730 y pone a Hulli (730-726). La extensión al norte es dudosa; se dibuja corta. Los vasallos con rey propio (Tuwana, Shinuhtu) se ven aparte. La frontera con Frigia sigue el lago Tatta.",
+     "nota_en": "Tuwattis II and his son Wasusarma (c. 740-730) style themselves Great King and Hero and extend Tabal westward after defeating a coalition of eight kings; there are inscriptions by their servants north of the Halys. Tiglath-Pileser III deposes him around 738-730 and installs Hulli (730-726). The extension to the north is doubtful; it is drawn short. Vassals with their own king (Tuwana, Shinuhtu) are shown separately. The border with Phrygia follows Lake Tatta."
+    },
+    {
+     "desde": -721,
+     "hasta": -713,
+     "etapa": "Bit-Burutash de Hulli y Ambaris, hasta Konya y el límite de Hilakku",
+     "etapa_en": "Bit-Burutash of Hulli and Ambaris, to Konya and the border of Hilakku",
+     "capital": [36.136, 38.971],
+     "sitios": [
+      ["Sultanhanı Höyük", 35.9, 38.98],
+      ["Artulu (¿Kululu?)", 36.136, 38.971],
+      ["Konya (Karahöyük)", 32.449, 37.821]
+     ],
+     "poligonos": [
+      [
+       [32.2, 37.7], [33.0, 37.6], [33.9, 38.0], [34.6, 38.2], [35.3, 38.05], [36.0, 38.05], [36.4, 38.4], [36.45, 39.0], [36.0, 39.7], [35.2, 39.9], [34.3, 39.8], [33.4, 39.5], [33.3, 38.9], [32.9, 38.3], [32.3, 38.2]
+      ]
+     ],
+     "fuente": "Bryce, «The World of the Neo-Hittite Kingdoms» (2012); artículo «Tabal (state)» de Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Tabal_%28state%29",
+     "nota": "Sargón II restituye a Hulli en 721 y le da el trono a su hijo Ambaris, casado con una hija del rey; las fronteras occidentales llegan a Konya y las meridionales al límite de Hilakku. Ambaris conspira con Midas de Frigia y es depuesto y deportado en 713: Tabal pasa a provincia asiria y la etapa termina ese año. Contorno aproximado; Tuwana, Atuna y Shinuhtu, vasallos con rey propio, se ven aparte. La frontera con Frigia sigue el lago Tatta; Konya (Karahöyük) marca solo el límite occidental.",
+     "nota_en": "Sargon II restores Hulli in 721 and gives the throne to his son Ambaris, married to a daughter of the king; the western borders reach Konya and the southern ones the border of Hilakku. Ambaris plots with Midas of Phrygia and is deposed and deported in 713: Tabal becomes an Assyrian province and the stage ends that year. Approximate outline; Tuwana, Atuna and Shinuhtu, vassals with their own king, are shown separately. The border with Phrygia follows Lake Tatta; Konya (Karahöyük) only marks the western limit."
+    }
+   ]
+  },
+  {
+   "nombre": "Tuwana",
+   "wikipedia": "Tyana",
+   "wikidata": "Q1423615",
+   "etapas": [
+    {
+     "desde": -740,
+     "hasta": -705,
+     "etapa": "Reino de Tuwana (Tiana) bajo Warpalawa II, vasallo de Asiria",
+     "etapa_en": "Kingdom of Tuwana (Tyana) under Warpalawa II, a vassal of Assyria",
+     "capital": [34.611, 37.848],
+     "sitios": [
+      ["Ivriz", 34.172, 37.41]
+     ],
+     "poligonos": [
+      [
+       [33.9, 37.35], [34.5, 37.25], [35.0, 37.4], [35.25, 37.75], [35.0, 38.1], [34.4, 38.2], [33.9, 37.95]
+      ]
+     ],
+     "fuente": "lista de reyes neohititas (Hawkins 2000; Bryce 2012) en Wikipedia (Warpalawa II, Urballa); Bryce, «The World of the Neo-Hittite Kingdoms» (2012)",
+     "url": "https://en.wikipedia.org/wiki/Tyana",
+     "nota": "La llanura de Tiana, al norte de las Puertas Cilicias, entre el Taurus y las montañas Erdaş y Hodul. Warpalawa II (c. 740-705) paga tributo a Tiglat-Pileser III antes de 738 y a Sargón II; su relieve de Ivriz lo muestra ante el dios de la Tormenta. Reinados anteriores (Warpalawa I, Saruwani, Muwaharani I) y fin del reino son inciertos: se pone el final hacia 705, sin certeza. Se dibuja la llanura; el contorno es aproximado.",
+     "nota_en": "The plain of Tyana, north of the Cilician Gates, between the Taurus and the Erdaş and Hodul mountains. Warpalawa II (c. 740-705) pays tribute to Tiglath-Pileser III before 738 and to Sargon II; his Ivriz relief shows him before the Storm God. Earlier reigns (Warpalawa I, Saruwani, Muwaharani I) and the end of the kingdom are uncertain: the end is put around 705, without certainty. The plain is drawn; the outline is approximate."
+    }
+   ]
+  },
+  {
+   "nombre": "Phrygia",
+   "wikipedia": "Phrygia",
+   "wikidata": "Q32579",
+   "etapas": [
+    {
+     "desde": -740,
+     "hasta": -696,
+     "etapa": "Frigia de Midas, del Sangarios a Midas City",
+     "etapa_en": "Phrygia of Midas, from the Sangarios to Midas City",
+     "capital": [31.978, 39.65],
+     "sitios": [
+      ["Ciudad de Midas", 30.714, 39.201]
+     ],
+     "poligonos": [
+      [
+       [29.9, 38.9], [30.6, 38.6], [31.6, 38.5], [32.6, 38.6], [33.1, 38.9], [33.2, 39.5], [33.1, 40.1], [32.4, 40.4], [31.2, 40.3], [30.3, 40.0], [29.8, 39.5]
+      ]
+     ],
+     "fuente": "Bryce 2012; Sams y Voigt sobre Gordion; fuentes asirias de Sargón II (Mita de Mushki); artículos «Phrygia» y «Tabal (state)»",
+     "url": "https://en.wikipedia.org/wiki/Phrygia",
+     "nota": "Midas (Mita de Mushki en los textos asirios) une frigios y mushki y es el rival principal de Asiria en Anatolia hacia 720-709: presiona a los reyes de Tabal, conspira con Pisiri de Carquemish y con Awariku, y se acerca a Sargón II en 709. Su muerte se pone hacia 696 con la invasión cimeria. Se dibuja el núcleo frigio (Sangarios, Gordion, Ciudad de Midas); la influencia sobre Tabal y Cilicia es de hegemonía y no se dibuja. El contorno de Cliopatria llega al mar Negro y este es más corto. La frontera con Tabal sigue el lago Tatta.",
+     "nota_en": "Midas (Mita of Mushki in the Assyrian texts) unites Phrygians and Mushki and is Assyria's main rival in Anatolia around 720-709: he pressures the kings of Tabal, plots with Pisiri of Carchemish and with Awariku, and approaches Sargon II in 709. His death is put around 696 with the Cimmerian invasion. The Phrygian core is drawn (Sangarios, Gordion, Midas City); influence over Tabal and Cilicia is hegemony and is not drawn. Cliopatria's outline reaches the Black Sea and this one is shorter. The border with Tabal follows Lake Tatta."
+    }
+   ]
+  },
+  {
+   "nombre": "Kingdom of Urartu",
+   "wikipedia": "Urartu",
+   "wikidata": "Q185068",
+   "etapas": [
+    {
+     "desde": -858,
+     "hasta": -829,
+     "etapa": "Urartu de Aramu y Sarduri I, en la cuenca del lago Van",
+     "etapa_en": "Urartu of Aramu and Sarduri I, in the Lake Van basin",
+     "capital": [43.343, 38.5],
+     "sitios": [
+      ["Tushpa", 43.343, 38.5]
+     ],
+     "poligonos": [
+      [
+       [42.4, 38.35], [42.9, 38.15], [43.6, 38.2], [44.1, 38.4], [44.4, 38.8], [44.2, 39.2], [43.5, 39.3], [42.8, 39.0], [42.35, 38.7]
+      ]
+     ],
+     "fuente": "Zimansky, «Ecology and Empire: The Structure of the Urartian State» (1985); Salvini, «Geschichte und Kultur der Urartäer» (1995); artículo «Urartu» de Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Urartu",
+     "nota": "Aramu (Arame) es el primer rey de Urartu en los textos asirios: Salmanasar III destruye Sugunia (858) y Araskun (853). Sarduri I (c. 834-828) hace de Tushpa su capital. La cuenca del lago Van es el núcleo; Cliopatria no tiene Urartu antes de 800. Aproximado.",
+     "nota_en": "Aramu (Arame) is the first king of Urartu in the Assyrian texts: Shalmaneser III destroys Sugunia (858) and Araskun (853). Sarduri I (c. 834-828) makes Tushpa his capital. The Lake Van basin is the core; Cliopatria has no Urartu before 800 BC. Approximate."
+    },
+    {
+     "desde": -828,
+     "hasta": -801,
+     "etapa": "Urartu de Ishpuini, con el Muş",
+     "etapa_en": "Urartu of Ishpuini, with Muş",
+     "capital": [43.343, 38.5],
+     "sitios": [
+      ["Tushpa", 43.343, 38.5]
+     ],
+     "poligonos": [
+      [
+       [41.4, 38.5], [42.1, 38.0], [43.0, 37.8], [43.8, 37.7], [44.4, 38.0], [44.6, 38.6], [44.5, 39.2], [43.9, 39.6], [43.0, 39.5], [42.0, 39.3], [41.4, 39.0]
+      ]
+     ],
+     "fuente": "Zimansky, «Ecology and Empire: The Structure of the Urartian State» (1985); Salvini, «Geschichte und Kultur der Urartäer» (1995); artículo «Urartu» de Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Urartu",
+     "nota": "Ishpuini (c. 828-810) adopta la escritura cuneiforme urartiana y amplía el reino hacia el Muş; el avance al lago Urmia se dibuja desde 800. Mismo núcleo con más alcance; el contorno es aproximado y se queda corto en los bordes.",
+     "nota_en": "Ishpuini (c. 828-810) adopts the Urartian cuneiform script and extends the kingdom toward Muş; the advance to Lake Urmia is drawn from 800. Same core with more reach; the outline is approximate and falls short at the edges."
+    },
+    {
+     "desde": -800,
+     "hasta": -787,
+     "etapa": "Urartu de Menua, con Musasir y los pasos al lago Urmia",
+     "etapa_en": "Urartu of Menua, with Musasir and the passes to Lake Urmia",
+     "capital": [43.343, 38.5],
+     "sitios": [
+      ["Tushpa", 43.343, 38.5],
+      ["Musasir", 44.8, 36.5]
+     ],
+     "poligonos": [
+      [
+       [41.2, 38.6], [42.0, 38.0], [43.0, 37.7], [43.8, 37.6], [44.5, 37.7], [45.0, 37.9], [45.2, 38.4], [45.1, 39.0], [44.5, 39.5], [43.6, 39.8], [42.5, 39.8], [41.5, 39.5], [41.2, 39.1]
+      ],
+      [
+       [44.55, 36.3], [45.05, 36.3], [45.1, 36.75], [44.6, 36.75]
+      ]
+     ],
+     "fuente": "Zimansky, «Ecology and Empire: The Structure of the Urartian State» (1985); Salvini, «Geschichte und Kultur der Urartäer» (1995); artículo «Urartu» de Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Urartu",
+     "nota": "Hacia 800 Ishpuini incorpora Musasir, con el templo del dios Haldi, según la estela de Kelishin; Menua (c. 810-786) sigue las campañas al sur del lago Urmia, hacia Mannea y el norte, y construye el canal de Tushpa. Musasir queda como enclave separado en el sur; el contorno entre ambos es una estimación. Cliopatria dibuja a Asiria sobre parte del lago Van: es un error suyo, Tushpa es la capital urartia.",
+     "nota_en": "Around 800 Ishpuini incorporates Musasir, with the temple of the god Haldi, according to the Kelishin stele; Menua (c. 810-786) continues the campaigns south of Lake Urmia, toward Mannea and the north, and builds the Tushpa canal. Musasir remains a separate enclave in the south; the outline between the two is an estimate. Cliopatria draws Assyria over part of Lake Van: that is its error, Tushpa is the Urartian capital."
+    },
+    {
+     "desde": -786,
+     "hasta": -765,
+     "etapa": "Urartu de Argishti I, hasta Erebuni, el Araxes y el Sevan",
+     "etapa_en": "Urartu of Argishti I, to Erebuni, the Araxes and Sevan",
+     "capital": [43.343, 38.5],
+     "sitios": [
+      ["Tushpa", 43.343, 38.5],
+      ["Erebuni", 44.538, 40.14],
+      ["Argishtikhinili", 43.988, 40.102],
+      ["Musasir", 44.8, 36.5]
+     ],
+     "poligonos": [
+      [
+       [41.0, 38.7], [42.0, 38.0], [43.0, 37.7], [43.8, 37.6], [44.5, 37.7], [45.0, 37.9], [45.4, 38.4], [45.6, 39.0], [45.8, 39.6], [45.9, 40.3], [45.3, 40.7], [44.5, 40.6], [43.7, 40.8], [42.8, 40.7], [41.8, 40.2], [41.0, 39.6]
+      ],
+      [
+       [44.55, 36.3], [45.05, 36.3], [45.1, 36.75], [44.6, 36.75]
+      ]
+     ],
+     "fuente": "Zimansky, «Ecology and Empire: The Structure of the Urartian State» (1985); Salvini, «Geschichte und Kultur der Urartäer» (1995); artículo «Urartu» de Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Urartu",
+     "nota": "Argishti I (c. 786-764) hace campañas anuales hacia el Cáucaso, el lago Sevan, el alto Éufrates y la región de Urmia; funda Erebuni en 782 y Argishtikhinili en 776 en el valle del Araxes. Contorno aproximado; el borde norte (Sevan) y el borde del Éufrates son estimaciones. Cliopatria dibuja a Asiria sobre parte del lago Van: es un error suyo, Tushpa es la capital urartia.",
+     "nota_en": "Argishti I (c. 786-764) conducts annual campaigns toward the Caucasus, Lake Sevan, the upper Euphrates and the Urmia region; he founds Erebuni in 782 and Argishtikhinili in 776 in the Araxes valley. Approximate outline; the northern (Sevan) and Euphrates edges are estimates. Cliopatria draws Assyria over part of Lake Van: that is its error, Tushpa is the Urartian capital."
+    },
+    {
+     "desde": -764,
+     "hasta": -735,
+     "etapa": "Urartu de Sarduri II, con el alto Éufrates; tributo de Siria del norte",
+     "etapa_en": "Urartu of Sarduri II, with the upper Euphrates; tribute from northern Syria",
+     "capital": [43.343, 38.5],
+     "sitios": [
+      ["Tushpa", 43.343, 38.5],
+      ["Erebuni", 44.538, 40.14],
+      ["Musasir", 44.8, 36.5]
+     ],
+     "poligonos": [
+      [
+       [39.4, 38.7], [40.2, 38.2], [41.2, 37.9], [42.0, 37.7], [43.0, 37.5], [43.8, 37.4], [44.5, 37.7], [45.0, 37.9], [45.4, 38.4], [45.6, 39.0], [45.8, 39.6], [45.9, 40.3], [45.3, 40.7], [44.5, 40.8], [43.7, 41.0], [42.5, 41.0], [41.2, 40.6], [40.2, 40.0], [39.6, 39.4]
+      ],
+      [
+       [44.55, 36.3], [45.05, 36.3], [45.1, 36.75], [44.6, 36.75]
+      ]
+     ],
+     "fuente": "Zimansky, «Ecology and Empire: The Structure of the Urartian State» (1985); Salvini, «Geschichte und Kultur der Urartäer» (1995); artículo «Urartu» de Wikipedia; cf. Bryce 2012",
+     "url": "https://en.wikipedia.org/wiki/Urartu",
+     "nota": "Sarduri II (c. 764-735) es el apogeo urartiano: ataca Kummuh (Wita, Helpi) hacia 750 y encabeza en 743 con Mati-Ilu de Arpad la coalición que Tiglat-Pileser III vence cerca de Arpad. Kummuh, Gurgum, Melid y Arpad son tributarios o aliados, no territorio directo: no se dibujan. Tiglat-Pileser III sitia Tushpa en 735. Contorno aproximado. Cliopatria dibuja a Asiria sobre parte del lago Van: es un error suyo, Tushpa es la capital urartia.",
+     "nota_en": "Sarduri II (c. 764-735) is the Urartian peak: he attacks Kummuh (Wita, Helpi) around 750 and in 743 leads with Mati-Ilu of Arpad the coalition that Tiglath-Pileser III defeats near Arpad. Kummuh, Gurgum, Melid and Arpad are tributaries or allies, not direct territory: they are not drawn. Tiglath-Pileser III besieges Tushpa in 735. Approximate outline. Cliopatria draws Assyria over part of Lake Van: that is its error, Tushpa is the Urartian capital."
+    },
+    {
+     "desde": -734,
+     "hasta": -714,
+     "etapa": "Urartu de Rusa I, replegado del Éufrates y de Siria",
+     "etapa_en": "Urartu of Rusa I, withdrawn from the Euphrates and Syria",
+     "capital": [43.343, 38.5],
+     "sitios": [
+      ["Tushpa", 43.343, 38.5],
+      ["Erebuni", 44.538, 40.14],
+      ["Musasir", 44.8, 36.5]
+     ],
+     "poligonos": [
+      [
+       [40.6, 38.8], [41.4, 38.2], [42.0, 38.0], [43.0, 37.7], [43.8, 37.6], [44.5, 37.7], [45.0, 37.9], [45.4, 38.4], [45.6, 39.0], [45.8, 39.6], [45.9, 40.3], [45.3, 40.7], [44.5, 40.6], [43.7, 40.8], [42.8, 40.7], [41.8, 40.2], [41.0, 39.6]
+      ],
+      [
+       [44.55, 36.3], [45.05, 36.3], [45.1, 36.75], [44.6, 36.75]
+      ]
+     ],
+     "fuente": "Zimansky, «Ecology and Empire: The Structure of the Urartian State» (1985); Salvini, «Geschichte und Kultur der Urartäer» (1995); artículo «Urartu» de Wikipedia; Radner sobre Sargón II",
+     "url": "https://en.wikipedia.org/wiki/Urartu",
+     "nota": "Tras la derrota en Arpad (743) y el sitio de Tushpa (735), Urartu pierde Siria y el Éufrates; Rusa I (c. 735-714) mantiene a Mannea como aliada hasta 716 y el templo de Musasir hasta que Sargón II lo saquea en la octava campaña (714). Los cimerios derrotan a Urartu en 715. Se quita el extremo oeste respecto de la etapa anterior. Cliopatria dibuja a Asiria sobre parte del lago Van: es un error suyo, Tushpa es la capital urartia.",
+     "nota_en": "After the defeat at Arpad (743) and the siege of Tushpa (735), Urartu loses Syria and the Euphrates; Rusa I (c. 735-714) keeps Mannea as an ally until 716 and the Musasir temple until Sargon II sacks it in the eighth campaign (714). The Cimmerians defeat Urartu in 715. The far west is removed compared with the previous stage. Cliopatria draws Assyria over part of Lake Van: that is its error, Tushpa is the Urartian capital."
+    },
+    {
+     "desde": -713,
+     "hasta": -681,
+     "etapa": "Urartu de Argishti II, sin Musasir",
+     "etapa_en": "Urartu of Argishti II, without Musasir",
+     "capital": [43.343, 38.5],
+     "sitios": [
+      ["Tushpa", 43.343, 38.5],
+      ["Erebuni", 44.538, 40.14]
+     ],
+     "poligonos": [
+      [
+       [41.0, 38.7], [42.0, 38.0], [43.0, 37.7], [43.8, 37.6], [44.5, 37.7], [45.0, 37.9], [45.4, 38.4], [45.6, 39.0], [45.8, 39.6], [45.9, 40.3], [45.3, 40.7], [44.5, 40.6], [43.7, 40.8], [42.8, 40.7], [41.8, 40.2], [41.0, 39.6]
+      ]
+     ],
+     "fuente": "Zimansky, «Ecology and Empire: The Structure of the Urartian State» (1985); Salvini, «Geschichte und Kultur der Urartäer» (1995); artículo «Urartu» de Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Urartu",
+     "nota": "Después de 714 Urartu se somete a Asiria sin guerra y queda sin Musasir. Argishti II (c. 714-680) reorganiza el reino alrededor del lago Van y el Araxes. Cliopatria no tiene Urartu entre 700 y 616, y aquí el núcleo se mantiene. Contorno aproximado. Cliopatria dibuja a Asiria sobre parte del lago Van: es un error suyo, Tushpa es la capital urartia.",
+     "nota_en": "After 714 Urartu submits to Assyria without war and is left without Musasir. Argishti II (c. 714-680) reorganizes the kingdom around Lake Van and the Araxes. Cliopatria has no Urartu between 700 and 616 BC, and here the core is kept. Approximate outline. Cliopatria draws Assyria over part of Lake Van: that is its error, Tushpa is the Urartian capital."
+    },
+    {
+     "desde": -680,
+     "hasta": -616,
+     "etapa": "Urartu de Rusa II y sus sucesores, con Teishebaini y Ayanis",
+     "etapa_en": "Urartu of Rusa II and his successors, with Teishebaini and Ayanis",
+     "capital": [43.343, 38.5],
+     "sitios": [
+      ["Tushpa", 43.343, 38.5],
+      ["Ayanis", 43.211, 38.708],
+      ["Teishebaini (Karmir Blur)", 44.451, 40.154]
+     ],
+     "poligonos": [
+      [
+       [41.4, 38.7], [42.2, 38.0], [43.0, 37.7], [43.8, 37.6], [44.5, 37.7], [45.0, 37.9], [45.4, 38.4], [45.6, 39.0], [45.8, 39.6], [45.9, 40.4], [45.3, 40.9], [44.5, 41.0], [43.5, 41.1], [42.4, 41.0], [41.5, 40.5], [41.0, 39.8]
+      ]
+     ],
+     "fuente": "Zimansky, «Ecology and Empire: The Structure of the Urartian State» (1985); Salvini, «Geschichte und Kultur der Urartäer» (1995); artículo «Urartu» de Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Urartu",
+     "nota": "Rusa II (c. 680-639) levanta Teishebaini (Karmir Blur) en el Araxes y Rusahinili Eidurukai (Ayanis) junto al lago Van; es el último apogeo de la arquitectura urartiana. Tras Sarduri III, Erimena y Rusa III, de reinados poco documentados y sin cambio de contorno conocido, el reino llega a la entrada de Cliopatria (615). El límite norte hacia el Cáucaso es una estimación. Cliopatria dibuja a Asiria sobre parte del lago Van: es un error suyo, Tushpa es la capital urartia.",
+     "nota_en": "Rusa II (c. 680-639) raises Teishebaini (Karmir Blur) on the Araxes and Rusahinili Eidurukai (Ayanis) beside Lake Van; it is the last peak of Urartian architecture. After Sarduri III, Erimena and Rusa III, with poorly documented reigns and no known change of outline, the kingdom reaches the entry in Cliopatria (615). The northern limit toward the Caucasus is an estimate. Cliopatria draws Assyria over part of Lake Van: that is its error, Tushpa is the Urartian capital."
+    }
+   ]
+  },
+  {
+   "nombre": "Mannea",
+   "wikipedia": "Mannaea",
+   "wikidata": "Q552328",
+   "etapas": [
+    {
+     "desde": -828,
+     "hasta": -717,
+     "etapa": "Mannea, al sur y sureste del lago Urmia, hasta su apogeo con Iranzu",
+     "etapa_en": "Mannea, south and southeast of Lake Urmia, up to its peak under Iranzu",
+     "capital": [46.26, 36.57],
+     "sitios": [
+      ["Izirtu", 46.26, 36.57],
+      ["Ziwiye", 46.688, 36.262]
+     ],
+     "poligonos": [
+      [
+       [45.7, 36.4], [45.7, 37.0], [45.75, 37.5], [45.95, 37.45], [46.4, 37.5], [46.85, 37.05], [47.25, 36.55], [47.05, 36.0], [46.4, 35.8], [45.8, 35.9]
+      ]
+     ],
+     "fuente": "artículo «Mannaea» de Wikipedia; Reade y Boehmer sobre Mannea y Urartu; Zimansky 1985",
+     "url": "https://en.wikipedia.org/wiki/Mannaea",
+     "nota": "Aparece con Udaki en 828 (Salmanasar III); hacia 800 Urartu construye fortalezas en su territorio y Mannea alterna entre Asiria y Urartu; el apogeo es con Iranzu (c. 725-720). Capital Izirtu (cerca de Saqqez). Contorno aproximado de lo conocido por Qalaichi y Ziwiye; los tributarios no se dibujan. Hasanlu, antes tenida por un posible sitio maneo, queda afuera: desde c. 800 el Solduz y Ushnu son urartios.",
+     "nota_en": "It appears with Udaki in 828 (Shalmaneser III); around 800 Urartu builds forts in its territory and Mannea alternates between Assyria and Urartu; the peak is under Iranzu (c. 725-720). Capital Izirtu (near Saqqez). Approximate outline of what is known from Qalaichi and Ziwiye; tributaries are not drawn. Hasanlu, formerly held to be a possible Mannean site, is left out: from c. 800 the Solduz and Ushnu are Urartian."
+    },
+    {
+     "desde": -716,
+     "hasta": -616,
+     "etapa": "Mannea tras la campaña de Sargón II, vasalla de Asiria, hasta los medos",
+     "etapa_en": "Mannea after Sargon II's campaign, a vassal of Assyria, until the Medes",
+     "capital": [46.26, 36.57],
+     "sitios": [
+      ["Izirtu", 46.26, 36.57],
+      ["Ziwiye", 46.688, 36.262]
+     ],
+     "poligonos": [
+      [
+       [45.7, 36.5], [45.7, 37.0], [45.45, 37.5], [45.95, 37.45], [46.4, 37.5], [46.85, 37.05], [47.1, 36.6], [46.9, 36.2], [46.3, 36.1], [45.8, 36.2]
+      ]
+     ],
+     "fuente": "artículo «Mannaea» de Wikipedia; Zimansky 1985",
+     "url": "https://en.wikipedia.org/wiki/Mannaea",
+     "nota": "En 716 Sargón II toma Izirtu, derrota a Ullusunu y deja tropas en Parsua; Mannea sigue como vasalla asiria hasta su derrota hacia 660, sin Parsua. Tras Qablin (616) cae bajo los medos entre 615 y 611. Se recorta el sur respecto de la etapa anterior; es una estimación.",
+     "nota_en": "In 716 Sargon II takes Izirtu, defeats Ullusunu and leaves troops in Parsua; Mannea remains an Assyrian vassal until its defeat around 660, without Parsua. After Qablin (616) it falls under the Medes between 615 and 611. The south is trimmed relative to the previous stage; it is an estimate."
+    }
+   ]
+  },
+  {
+   "nombre": "Bit-Yakin",
+   "wikipedia": "Chaldea",
+   "wikidata": "Q878720",
+   "etapas": [
+    {
+     "desde": -850,
+     "hasta": -710,
+     "etapa": "Bit-Yakin, tribu caldea del extremo sur de Babilonia, con el País del Mar",
+     "etapa_en": "Bit-Yakin, Chaldean tribe of the far south of Babylonia, with the Sealand",
+     "capital": [46.333, 30.833],
+     "sitios": [
+      ["Dur-Yakin", 46.333, 30.833]
+     ],
+     "poligonos": [
+      [
+       [45.85, 30.55], [46.4, 30.35], [47.0, 30.4], [47.55, 30.3], [47.9, 30.1], [47.7, 30.7], [47.1, 31.05], [46.5, 31.25], [46.0, 31.15]
+      ]
+     ],
+     "fuente": "Brinkman, «A Political History of Post-Kassite Babylonia» (1968); artículo «Chaldea» de Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Chaldea",
+     "nota": "Bit-Yakin es la más importante de las tribus caldeas junto con Bit-Amukani y Bit-Dakkuri; ocupa el extremo sur, junto al golfo y las marismas. Primera mención caldea en 850 (Salmanasar III). Marduk-apla-iddina II (Merodac-Baladán) toma Babilonia en 721 y reina hasta 710; Sargón II lo expulsa y él huye a Elam: la etapa termina en 710, cuando Sargón II toma Babilonia; Dur-Yakin cae en 710-707. El contorno es una estimación del territorio de la tribu; no existe artículo propio de Bit-Yakin en Wikipedia, y se usa «Chaldea».",
+     "nota_en": "Bit-Yakin is the most important of the Chaldean tribes together with Bit-Amukani and Bit-Dakkuri; it occupies the far south, next to the gulf and the marshes. First Chaldean mention in 850 (Shalmaneser III). Marduk-apla-iddina II (Merodach-Baladan) takes Babylon in 721 and reigns until 710; Sargon II takes Babylon in 710 and he flees to Elam: the stage ends that year; Dur-Yakin falls in 710-707. The outline is an estimate of the tribe's territory; Wikipedia has no article for Bit-Yakin of its own, and «Chaldea» is used."
+    },
+    {
+     "desde": -703,
+     "hasta": -700,
+     "etapa": "Marduk-apla-iddina II vuelve a Bit-Yakin hasta la campaña de Senaquerib",
+     "etapa_en": "Marduk-apla-iddina II returns to Bit-Yakin until Sennacherib's campaign",
+     "capital": [46.333, 30.833],
+     "sitios": [
+      ["Dur-Yakin", 46.333, 30.833]
+     ],
+     "poligonos": [
+      [
+       [45.85, 30.55], [46.4, 30.35], [47.0, 30.4], [47.55, 30.3], [47.9, 30.1], [47.7, 30.7], [47.1, 31.05], [46.5, 31.25], [46.0, 31.15]
+      ]
+     ],
+     "fuente": "Brinkman 1968; artículo «Marduk-apla-iddina II» de Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Chaldea",
+     "nota": "Tras su reinado de nueve meses en Babilonia (703), Marduk-apla-iddina II, vencido por Senaquerib, vuelve a Bit-Yakin y al País del Mar; la etapa termina con la campaña de Senaquerib de 700, cuando huye a Elam por mar. Es CONJETURAL: se mantiene el mismo contorno por falta de respaldo para uno distinto. Después de 700 el País del Mar es provincia asiria, con gobernadores de la casa de Bit-Yakin, y no se dibuja.",
+     "nota_en": "After his nine-month reign in Babylon (703), Marduk-apla-iddina II, defeated by Sennacherib, returns to Bit-Yakin and the Sealand; the stage ends with Sennacherib's campaign of 700, when he flees to Elam by sea. It is CONJECTURAL: the same outline is kept for lack of support for a different one. After 700 the Sealand is an Assyrian province with governors from the house of Bit-Yakin, and is not drawn."
+    }
+   ]
+  },
+  {
+   "nombre": "Bit-Dakkuri",
+   "wikipedia": "Chaldea",
+   "wikidata": "Q11909458",
+   "etapas": [
+    {
+     "desde": -850,
+     "hasta": -626,
+     "etapa": "Bit-Dakkuri, tribu caldea al sur de Borsippa, sobre el Éufrates",
+     "etapa_en": "Bit-Dakkuri, Chaldean tribe south of Borsippa, on the Euphrates",
+     "capital": [44.35, 32.1],
+     "sitios": [],
+     "poligonos": [
+      [
+       [43.9, 31.8], [44.6, 31.8], [44.9, 32.1], [44.7, 32.3], [44.45, 32.32], [44.1, 32.32], [43.85, 32.2]
+      ]
+     ],
+     "fuente": "Brinkman 1968; artículo «Bit-Amukkani» de Wikipedia (donde se nombra a Bit-Dakkuri); artículo «Chaldea»",
+     "url": "https://en.wikipedia.org/wiki/Chaldea",
+     "nota": "CONJETURAL. Adinu de Bit-Dakkuri paga tributo a Salmanasar III en 852; la tribu es una de las tres grandes caldeas; sus jefes se vinculan con Borsippa (ciudad babilonia, no de la tribu: Asarhadón acusa a Shamash-ibni de quitarles campos a Babilonia y Borsippa). El territorio exacto no está documentado: se dibuja un área corta al sur de Borsippa, sobre el Éufrates; la capital es un punto interior aproximado (capital sin ubicar). El fin en 626 es el momento en que Nabopolasar se hace con Babilonia; es una convención, no el fin de la tribu.",
+     "nota_en": "CONJECTURAL. Adinu of Bit-Dakkuri pays tribute to Shalmaneser III in 852; the tribe is one of the three great Chaldean ones; its chiefs are tied to Borsippa (a Babylonian city, not the tribe's: Esarhaddon accuses Shamash-ibni of taking fields from Babylon and Borsippa). The exact territory is not documented: a short area south of Borsippa, on the Euphrates, is drawn; the capital is an approximate interior point (capital unlocated). The final year (626) is when Nabopolassar takes Babylon; it is a convention, not the end of the tribe."
+    }
+   ]
+  },
+  {
+   "nombre": "Bit-Amukani",
+   "wikipedia": "Bit-Amukkani",
+   "wikidata": "Q878716",
+   "etapas": [
+    {
+     "desde": -850,
+     "hasta": -626,
+     "etapa": "Bit-Amukani, tribu caldea al sureste de Nippur hacia Uruk, con capital en Sapia",
+     "etapa_en": "Bit-Amukani, Chaldean tribe southeast of Nippur toward Uruk, with its capital at Sapia",
+     "capital": [45.5, 31.7],
+     "sitios": [],
+     "poligonos": [
+      [
+       [45.05, 32.05], [45.6, 32.0], [46.0, 31.65], [45.85, 31.45], [45.45, 31.4], [45.0, 31.4], [44.95, 31.75]
+      ]
+     ],
+     "fuente": "artículo «Bit-Amukkani» de Wikipedia; Brinkman 1968",
+     "url": "https://en.wikipedia.org/wiki/Bit-Amukkani",
+     "nota": "Mushallim-Marduk de Bit-Amukani, jefe de las tribus caldeas, aparece en 850 en los anales de Salmanasar III. Nabu-mukin-zeri, de la tribu, es rey de Babilonia en 731-729; Tiglat-Pileser III arrasa Bit-Amukani. En Senaquerib la tribu tiene 39 ciudades amuralladas y 350 aldeas, con capital en Sapia (sin ubicar). El contorno sigue la descripción «del sureste de Nippur a la zona de Uruk», sin la ciudad de Uruk (babilonia y leal a Asiria); la capital Sapia no está ubicada y se pone un punto interior aproximado.",
+     "nota_en": "Mushallim-Marduk of Bit-Amukani, chief of the Chaldean tribes, appears in 850 in Shalmaneser III's annals. Nabu-mukin-zeri, of the tribe, is king of Babylon in 731-729; Tiglath-Pileser III devastates Bit-Amukani. In Sennacherib the tribe has 39 walled cities and 350 villages, with its capital at Sapia (unlocated). The outline follows the description «from southeast of Nippur to the Uruk area», without the city of Uruk (Babylonian and loyal to Assyria); the capital Sapia is unlocated and an approximate interior point is used."
+    }
+   ]
+  },
+  {
+   "nombre": "Twenty-first Dynasty of Egypt",
+   "wikipedia": "Twenty-first Dynasty of Egypt",
+   "wikidata": "Q748151",
+   "etapas": [
+    {
+     "desde": -1069,
+     "hasta": -946,
+     "etapa": "Reino de Tanis: el norte de Egipto, del Delta a El-Hiba",
+     "etapa_en": "Kingdom of Tanis: Egypt north of El-Hiba, from the Delta to the south",
+     "capital": [31.88, 30.977],
+     "sitios": [
+      ["Tanis", 31.88, 30.977],
+      ["Menfis", 31.255, 29.845]
+     ],
+     "poligonos": [
+      [
+       [31.018, 28.767], [31.027, 28.798], [31.203, 29.026], [31.31, 29.301], [31.363, 29.483], [31.415, 29.85], [31.4, 30.12], [31.65, 30.3], [31.9, 30.4], [32.1, 30.5], [32.3, 30.62], [32.45, 30.85], [32.55, 31.05], [32.7, 31.3], [32.3, 31.4], [31.8, 31.6], [31.4, 31.65], [30.9, 31.65], [30.4, 31.55], [30.1, 31.45], [29.95, 31.15], [30.15, 30.85], [30.3, 30.5], [30.5, 30.3], [30.85, 30.15], [31.1, 30.05], [31.185, 29.85], [31.137, 29.517], [31.09, 29.359], [30.997, 29.114], [30.833, 28.902], [30.802, 28.833]
+      ]
+     ],
+     "fuente": "Kitchen, «The Third Intermediate Period in Egypt (1100-650 BC)» (1996, 3.ª ed.), cap. 12-14; Taylor, «The Third Intermediate Period», en Shaw (ed.), «The Oxford History of Ancient Egypt» (2000), cap. 11",
+     "nota": "Desde Esmendes I (c. 1069) los reyes de Tanis gobiernan el Delta y el valle hasta El-Hiba; más al sur manda el sumo sacerdote de Amón en Tebas, que reconoce al rey de Tanis en los textos pero actúa por su cuenta (se dibuja aparte). El límite en El-Hiba es el que da Kitchen; el borde del desierto es aproximado (valle de ±10 km, Delta hasta el borde cultivado). El Delta occidental y el oriental figuran en la lista de ciudades de la dinastía, pero la autoridad real sobre jefes libios locales es dudosa.",
+     "nota_en": "From Smendes I (c. 1069) the kings of Tanis ruled the Delta and the valley as far as El-Hiba; further south the High Priest of Amun at Thebes rules, acknowledging the Tanite king in writing but acting alone (drawn separately). The El-Hiba limit follows Kitchen; the desert edge is approximate (valley ±10 km, Delta to the edge of cultivation). Real authority over local Libyan chiefs is doubtful.",
+     "url": "https://en.wikipedia.org/wiki/Third_Intermediate_Period_of_Egypt"
+    }
+   ]
+  },
+  {
+   "nombre": "Theban High Priests of Amun",
+   "wikipedia": "High Priest of Amun",
+   "wikidata": "Q376262",
+   "etapas": [
+    {
+     "desde": -1069,
+     "hasta": -946,
+     "etapa": "Dominio de los sumos sacerdotes de Amón: el Alto Egipto, de Elefantina a El-Hiba",
+     "etapa_en": "Domain of the High Priests of Amun: Upper Egypt from Elephantine to El-Hiba",
+     "capital": [32.639, 25.719],
+     "sitios": [
+      ["Tebas", 32.639, 25.719],
+      ["Elefantina", 32.887, 24.085],
+      ["El-Hiba", 30.917, 28.8]
+     ],
+     "poligonos": [
+      [
+       [32.756, 24.017], [32.77, 24.102], [32.809, 24.449], [32.768, 24.938], [32.439, 25.246], [32.46, 25.62], [32.53, 25.769], [32.639, 25.948], [32.662, 26.053], [32.473, 25.972], [32.198, 25.971], [31.964, 26.172], [31.809, 26.307], [31.652, 26.483], [31.404, 26.781], [31.092, 27.103], [30.876, 27.258], [30.7, 27.521], [30.706, 27.768], [30.625, 28.106], [30.676, 28.518], [30.731, 28.684], [30.816, 28.896], [30.903, 29.012], [31.111, 28.888], [31.044, 28.804], [30.969, 28.616], [30.924, 28.482], [30.875, 28.114], [30.954, 27.792], [30.94, 27.579], [31.064, 27.402], [31.268, 27.257], [31.596, 26.919], [31.848, 26.617], [31.991, 26.453], [32.136, 26.328], [32.302, 26.169], [32.427, 26.188], [32.778, 26.247], [32.881, 25.912], [32.75, 25.671], [32.7, 25.58], [32.661, 25.334], [32.992, 25.022], [33.051, 24.451], [33.01, 24.078], [32.994, 23.983]
+      ]
+     ],
+     "fuente": "Kitchen, «The Third Intermediate Period in Egypt (1100-650 BC)» (1996, 3.ª ed.), cap. 12-14; Taylor, «The Third Intermediate Period», en Shaw (ed.), «The Oxford History of Ancient Egypt» (2000), cap. 11",
+     "nota": "Desde la sucesión de Herihor y Pinedjem I el sumo sacerdote de Amón gobierna el sur desde El-Hiba (límite que da Kitchen) hasta Elefantina; Pinedjem I toma títulos reales hacia -1054 y se reparte el país con Tanis sin guerra abierta. Nubia ya se había perdido (Panehsy, c. -1070). Contorno: valle de ±12 km; los oasis occidentales (Kharga) quedan fuera por falta de respaldo. El identificador es el del cargo (sumo sacerdote de Amón), no el de un Estado: no hay un ítem para el dominio tebano.",
+     "nota_en": "From the successions of Herihor and Pinedjem I the High Priest of Amun rules the south from El-Hiba (Kitchen's limit) to Elephantine; Pinedjem I takes royal titles c. -1054 and the country is shared with Tanis without open war. Nubia had been lost already (Panehsy, c. -1070). Outline: valley ±12 km; the western oases (Kharga) are left out for lack of backing. The identifier is that of the office (High Priest of Amun), not of a state: there is no item for the Theban domain.",
+     "url": "https://en.wikipedia.org/wiki/Third_Intermediate_Period_of_Egypt"
+    }
+   ]
+  },
+  {
+   "nombre": "Twenty-second Dynasty of Egypt",
+   "wikipedia": "Twenty-second Dynasty of Egypt",
+   "wikidata": "Q737629",
+   "etapas": [
+    {
+     "desde": -945,
+     "hasta": -819,
+     "etapa": "Egipto reunido bajo Sheshonq I y sus sucesores",
+     "etapa_en": "Egypt reunited under Sheshonq I and his successors",
+     "capital": [31.51, 30.57],
+     "sitios": [
+      ["Bubastis", 31.51, 30.57],
+      ["Tanis", 31.88, 30.977],
+      ["Menfis", 31.255, 29.845],
+      ["Tebas", 32.639, 25.719],
+      ["Elefantina", 32.887, 24.085]
+     ],
+     "poligonos": [
+      [
+       [32.994, 23.983], [33.01, 24.078], [33.051, 24.451], [32.992, 25.022], [32.661, 25.334], [32.7, 25.58], [32.75, 25.671], [32.881, 25.912], [32.778, 26.247], [32.427, 26.188], [32.302, 26.169], [32.136, 26.328], [31.991, 26.453], [31.848, 26.617], [31.596, 26.919], [31.268, 27.257], [31.064, 27.402], [30.94, 27.579], [30.954, 27.792], [30.875, 28.114], [30.924, 28.482], [30.969, 28.616], [31.041, 28.799], [31.213, 29.021], [31.321, 29.298], [31.375, 29.482], [31.427, 29.85], [31.4, 30.12], [31.65, 30.3], [31.9, 30.4], [32.1, 30.5], [32.3, 30.62], [32.45, 30.85], [32.55, 31.05], [32.7, 31.3], [32.3, 31.4], [31.8, 31.6], [31.4, 31.65], [30.9, 31.65], [30.4, 31.55], [30.1, 31.45], [29.95, 31.15], [30.15, 30.85], [30.3, 30.5], [30.5, 30.3], [30.85, 30.15], [31.1, 30.05], [31.173, 29.85], [31.125, 29.518], [31.079, 29.362], [30.987, 29.119], [30.819, 28.901], [30.731, 28.684], [30.676, 28.518], [30.625, 28.106], [30.706, 27.768], [30.7, 27.521], [30.876, 27.258], [31.092, 27.103], [31.404, 26.781], [31.652, 26.483], [31.809, 26.307], [31.964, 26.172], [32.198, 25.971], [32.473, 25.972], [32.662, 26.053], [32.639, 25.948], [32.53, 25.769], [32.46, 25.62], [32.439, 25.246], [32.768, 24.938], [32.809, 24.449], [32.77, 24.102], [32.756, 24.017]
+      ]
+     ],
+     "fuente": "Kitchen, «The Third Intermediate Period in Egypt (1100-650 BC)» (1996, 3.ª ed.), cap. 12-14; Taylor, «The Third Intermediate Period», en Shaw (ed.), «The Oxford History of Ancient Egypt» (2000), cap. 11",
+     "nota": "Sheshonq I coloca a su hijo Iuput como sumo sacerdote de Amón y reúne todo el país (estela de Gebel el-Silsila, c. -925), con Bubastis como capital; los reyes siguientes (Osorkon I-II) conservan Tebas por medio de hijos como sumos sacerdotes. Cliopatria llama a todo esto «New Kingdom of Egypt» hasta -801. Contorno: Delta y valle hasta Elefantina; sin los oasis ni el Sinaí. Desde la guerra civil tebana (c. -835) Tebas está en disputa; se mantiene en el contorno hasta que la XXIII empieza allí (-818).",
+     "nota_en": "Sheshonq I places his son Iuput as High Priest of Amun and reunites the country (Gebel el-Silsila stela, c. -925), with Bubastis as capital; later kings (Osorkon I-II) keep Thebes through sons as High Priests. Cliopatria calls all this the «New Kingdom of Egypt» until -801. Outline: Delta and valley to Elephantine; no oases or Sinai. From the Theban civil war (c. -835) Thebes is disputed; it stays in the outline until the XXIII begins there (-818).",
+     "url": "https://en.wikipedia.org/wiki/Third_Intermediate_Period_of_Egypt"
+    },
+    {
+     "desde": -818,
+     "hasta": -801,
+     "etapa": "Dinastía XXII sin Tebas tras la guerra civil de Takelot II",
+     "etapa_en": "Twenty-second Dynasty without Thebes after the civil war of Takelot II",
+     "capital": [31.51, 30.57],
+     "sitios": [
+      ["Bubastis", 31.51, 30.57],
+      ["Tanis", 31.88, 30.977],
+      ["Menfis", 31.255, 29.845]
+     ],
+     "poligonos": [
+      [
+       [31.111, 28.888], [31.215, 29.025], [31.321, 29.298], [31.375, 29.482], [31.427, 29.85], [31.4, 30.12], [31.65, 30.3], [31.9, 30.4], [32.1, 30.5], [32.3, 30.62], [32.45, 30.85], [32.55, 31.05], [32.7, 31.3], [32.3, 31.4], [31.8, 31.6], [31.4, 31.65], [30.9, 31.65], [30.4, 31.55], [30.1, 31.45], [29.95, 31.15], [30.15, 30.85], [30.3, 30.5], [30.5, 30.3], [30.85, 30.15], [31.1, 30.05], [31.173, 29.85], [31.125, 29.518], [31.079, 29.362], [30.985, 29.115], [30.903, 29.012]
+      ]
+     ],
+     "fuente": "Kitchen, «The Third Intermediate Period in Egypt (1100-650 BC)» (1996, 3.ª ed.), cap. 12-14; Taylor, «The Third Intermediate Period», en Shaw (ed.), «The Oxford History of Ancient Egypt» (2000), cap. 11",
+     "nota": "En el año 11 de Takelot II (c. -835) estalla la guerra civil tebana: Pedubast I se corona en Tebas y Leontópolis, y el Alto Egipto escapa del control de Bubastis. Los reyes de la XXII quedan con el Delta y el valle hasta El-Hiba; el límite sur exacto es dudoso.",
+     "nota_en": "In year 11 of Takelot II (c. -835) the Theban civil war breaks out: Pedubast I is crowned at Thebes and Leontopolis, and Upper Egypt slips out of Bubastis's control. The XXII dynasty keeps the Delta and the valley to El-Hiba; the exact southern limit is doubtful.",
+     "url": "https://en.wikipedia.org/wiki/Third_Intermediate_Period_of_Egypt"
+    }
+   ]
+  },
+  {
+   "nombre": "Twenty-third Dynasty of Egypt",
+   "wikipedia": "Twenty-third Dynasty of Egypt",
+   "wikidata": "Q748170",
+   "etapas": [
+    {
+     "desde": -818,
+     "hasta": -801,
+     "etapa": "Los reyes de la XXIII en Tebas y el Alto Egipto",
+     "etapa_en": "The XXIII dynasty kings at Thebes and Upper Egypt",
+     "capital": [32.639, 25.719],
+     "sitios": [
+      ["Tebas", 32.639, 25.719],
+      ["Elefantina", 32.887, 24.085]
+     ],
+     "poligonos": [
+      [
+       [32.756, 24.017], [32.77, 24.102], [32.809, 24.449], [32.768, 24.938], [32.439, 25.246], [32.46, 25.62], [32.53, 25.769], [32.639, 25.948], [32.662, 26.053], [32.473, 25.972], [32.198, 25.971], [31.964, 26.172], [31.809, 26.307], [31.652, 26.483], [31.404, 26.781], [31.092, 27.103], [30.876, 27.258], [30.7, 27.521], [30.706, 27.768], [30.625, 28.106], [30.676, 28.518], [30.731, 28.684], [30.816, 28.896], [30.903, 29.012], [31.111, 28.888], [31.044, 28.804], [30.969, 28.616], [30.924, 28.482], [30.875, 28.114], [30.954, 27.792], [30.94, 27.579], [31.064, 27.402], [31.268, 27.257], [31.596, 26.919], [31.848, 26.617], [31.991, 26.453], [32.136, 26.328], [32.302, 26.169], [32.427, 26.188], [32.778, 26.247], [32.881, 25.912], [32.75, 25.671], [32.7, 25.58], [32.661, 25.334], [32.992, 25.022], [33.051, 24.451], [33.01, 24.078], [32.994, 23.983]
+      ]
+     ],
+     "fuente": "Kitchen, «The Third Intermediate Period in Egypt (1100-650 BC)» (1996, 3.ª ed.), cap. 12-14; Taylor, «The Third Intermediate Period», en Shaw (ed.), «The Oxford History of Ancient Egypt» (2000), cap. 11",
+     "nota": "Pedubast I (c. -818) y sus sucesores gobiernan Tebas y el sur (Leontópolis, su segunda sede, no se dibuja), mientras la XXII sigue en Bubastis. Las fechas de inicio de la XXIII varían entre -837 y -818 según los autores (Kitchen da -818); el contorno solo cubre el valle del sur, con el límite norte en El-Hiba como antes. Desde -800 Cliopatria ya la tiene.",
+     "nota_en": "Pedubast I (c. -818) and his successors rule Thebes and the south (Leontopolis, a second seat, is not drawn), while the XXII stays at Bubastis. The XXIII's start date varies between -837 and -818 by author (Kitchen: -818); the outline covers only the southern valley, with the northern limit at El-Hiba as before. From -800 Cliopatria already has it.",
+     "url": "https://en.wikipedia.org/wiki/Third_Intermediate_Period_of_Egypt"
+    }
+   ]
+  },
+  {
+   "nombre": "Twenty-fourth Dynasty of Egypt",
+   "wikipedia": "Twenty-fourth Dynasty of Egypt",
+   "wikidata": "Q754749",
+   "etapas": [
+    {
+     "desde": -727,
+     "hasta": -715,
+     "etapa": "Sais de Tefnajt y Bakenranef: el Delta occidental y Menfis",
+     "etapa_en": "Sais of Tefnakht and Bakenranef: the western Delta and Memphis",
+     "capital": [30.768, 30.965],
+     "sitios": [
+      ["Sais", 30.768, 30.965],
+      ["Menfis", 31.255, 29.845]
+     ],
+     "poligonos": [
+      [
+       [31.343, 29.373], [31.375, 29.483], [31.427, 29.85], [31.35, 30.15], [31.2, 30.45], [31.12, 30.9], [31.1, 31.5], [31.1, 31.65], [30.4, 31.55], [30.1, 31.45], [29.95, 31.15], [30.15, 30.85], [30.3, 30.5], [30.5, 30.3], [30.85, 30.15], [31.1, 30.05], [31.173, 29.85], [31.125, 29.517], [31.098, 29.427]
+      ]
+     ],
+     "fuente": "Estela de la victoria de Piye (Museo de El Cairo JE 48862), trad. Lichtheim, «Ancient Egyptian Literature III» (1980), pp. 66-84; Kitchen, «The Third Intermediate Period in Egypt» (1996), §§ 322-343",
+     "nota": "Aproximado. Tefnajt, jefe de los ma en Sais, arma una coalición que llega hasta Heracleópolis; Piye lo derrota (año 21, c. -728) y Tefnajt se somete sin perder Sais. Manetón le da al hijo, Bakenranef (Bocoris), seis años de reinado, hasta que Shabaka lo vence (c. -715). Contorno: Delta al oeste del brazo de Damieta y el valle a Menfis; lo que Tefnajt tenía realmente fuera del Delta se conoce solo por la estela.",
+     "nota_en": "Approximate. Tefnakht, chief of the Ma at Sais, assembles a coalition reaching Heracleopolis; Piye defeats him (year 21, c. -728) and Tefnakht submits without losing Sais. Manetho gives his son Bakenranef (Bocchoris) six years, until Shabaka defeats him (c. -715). Outline: the Delta west of the Damietta branch and the valley to Memphis; what Tefnakht really held outside the Delta is known only from the stela.",
+     "url": "https://en.wikipedia.org/wiki/Victory_Stele_of_Piye"
+    }
+   ]
+  },
+  {
+   "nombre": "Leontopolis",
+   "wikipedia": "Leontopolis",
+   "wikidata": "Q677211",
+   "etapas": [
+    {
+     "desde": -730,
+     "hasta": -715,
+     "etapa": "Reino de Iuput II en Leontópolis, en el centro del Delta",
+     "etapa_en": "Kingdom of Iuput II at Leontopolis, in the central Delta",
+     "capital": [31.355, 30.683],
+     "sitios": [
+      ["Leontópolis", 31.355, 30.683]
+     ],
+     "poligonos": [
+      [
+       [31.22, 30.38], [31.4, 30.38], [31.41, 31.02], [31.25, 31.02]
+      ]
+     ],
+     "fuente": "Estela de la victoria de Piye (Museo de El Cairo JE 48862), trad. Lichtheim, «Ancient Egyptian Literature III» (1980), pp. 66-84; Kitchen, «The Third Intermediate Period in Egypt» (1996), §§ 322-343",
+     "nota": "Muy aproximado. La estela de Piye nombra a Iuput II como rey en Leontópolis (Tentremu) entre los que se rinden ante Piye; solo se sabe el centro. Se dibuja el territorio agrícola alrededor de la ciudad, unos 1100 km², sin pretender los límites de los nomos vecinos.",
+     "nota_en": "Very approximate. Piye's stela names Iuput II as king at Leontopolis (Tentremu) among those who submit to Piye; only the centre is known. The farmland around the city, about 1,100 km², is drawn without claiming the limits of the neighbouring nomes.",
+     "url": "https://en.wikipedia.org/wiki/Victory_Stele_of_Piye"
+    }
+   ]
+  },
+  {
+   "nombre": "Tanis",
+   "wikipedia": "Tanis",
+   "wikidata": "Q210598",
+   "etapas": [
+    {
+     "desde": -730,
+     "hasta": -715,
+     "etapa": "Reino de Osorkon IV en Tanis y Bubastis, el este del Delta",
+     "etapa_en": "Kingdom of Osorkon IV at Tanis and Bubastis, the eastern Delta",
+     "capital": [31.88, 30.977],
+     "sitios": [
+      ["Tanis", 31.88, 30.977],
+      ["Bubastis", 31.51, 30.57]
+     ],
+     "poligonos": [
+      [
+       [31.43, 30.45], [32.1, 30.5], [32.5, 30.95], [32.45, 31.25], [32.0, 31.32], [31.8, 31.2], [31.5, 31.0]
+      ]
+     ],
+     "fuente": "Estela de la victoria de Piye (Museo de El Cairo JE 48862), trad. Lichtheim, «Ancient Egyptian Literature III» (1980), pp. 66-84; Kitchen, «The Third Intermediate Period in Egypt» (1996), §§ 322-343",
+     "nota": "Aproximado. Osorkon IV, último rey de la XXII, figura en la estela de Piye junto a Iuput II; las fuentes lo ligan a Bubastis y Tanis. Se dibuja el Delta oriental con Wadi Tumilat; la presencia de otros jefes (Pediese de Atribis, Djedamenefankh de Mendes, Akanosh de Sebenitos y los jefes de los ma) en el Delta central queda sin contorno (ver dudas).",
+     "nota_en": "Approximate. Osorkon IV, last king of the XXII, appears in Piye's stela with Iuput II; sources link him to Bubastis and Tanis. The eastern Delta with Wadi Tumilat is drawn; the other chiefs (Pediese of Athribis, Djedamenefankh of Mendes, Akanosh of Sebennytos and the chiefs of the Ma) in the central Delta are left without outline.",
+     "url": "https://en.wikipedia.org/wiki/Victory_Stele_of_Piye"
+    }
+   ]
+  },
+  {
+   "nombre": "Hermopolis",
+   "wikipedia": "Hermopolis",
+   "wikidata": "Q732908",
+   "etapas": [
+    {
+     "desde": -735,
+     "hasta": -715,
+     "etapa": "Reino de Nimlot en Hermópolis Magna",
+     "etapa_en": "Kingdom of Nimlot at Hermopolis Magna",
+     "capital": [30.801, 27.774],
+     "sitios": [
+      ["Hermópolis Magna", 30.801, 27.774]
+     ],
+     "poligonos": [
+      [
+       [30.687, 27.605], [30.695, 27.765], [30.614, 28.106], [30.664, 28.513], [30.936, 28.487], [30.886, 28.114], [30.965, 27.795], [30.957, 27.595]
+      ]
+     ],
+     "fuente": "Estela de la victoria de Piye (Museo de El Cairo JE 48862), trad. Lichtheim, «Ancient Egyptian Literature III» (1980), pp. 66-84; Kitchen, «The Third Intermediate Period in Egypt» (1996), §§ 322-343",
+     "nota": "Aproximado. Nimlot, rey en Hermópolis, se alía con Tefnajt, es sitiado por Piye y se rinde (año 21); conserva su ciudad como vasallo de los kushitas. Se dibuja el valle de ±13 km entre unos 27,6° y 28,5° de latitud. El comienzo (-735) es una estimación: la estela solo da el año 21.",
+     "nota_en": "Approximate. Nimlot, king at Hermopolis, allies with Tefnakht, is besieged by Piye and surrenders (year 21); he keeps his city as a vassal of the Kushites. The valley ±13 km between about 27.6° and 28.5° latitude is drawn. The start (-735) is an estimate: the stela only gives year 21.",
+     "url": "https://en.wikipedia.org/wiki/Victory_Stele_of_Piye"
+    }
+   ]
+  },
+  {
+   "nombre": "Heracleopolis Magna",
+   "wikipedia": "Heracleopolis Magna",
+   "wikidata": "Q249480",
+   "etapas": [
+    {
+     "desde": -740,
+     "hasta": -715,
+     "etapa": "Reino de Peftjauawybast en Heracleópolis Magna",
+     "etapa_en": "Kingdom of Peftjauawybast at Heracleopolis Magna",
+     "capital": [30.934, 29.086],
+     "sitios": [
+      ["Heracleópolis Magna", 30.934, 29.086]
+     ],
+     "poligonos": [
+      [
+       [30.598, 28.606], [30.634, 28.713], [30.728, 28.942], [30.895, 29.158], [30.982, 29.393], [30.984, 29.4], [31.428, 29.3], [31.418, 29.267], [31.305, 28.982], [31.132, 28.758], [31.066, 28.587], [31.035, 28.494]
+      ]
+     ],
+     "fuente": "Estela de la victoria de Piye (Museo de El Cairo JE 48862), trad. Lichtheim, «Ancient Egyptian Literature III» (1980), pp. 66-84; Kitchen, «The Third Intermediate Period in Egypt» (1996), §§ 322-343",
+     "nota": "Aproximado. Peftjauawybast, rey en Heracleópolis, era aliado de Piye y fue sitiado por Tefnajt y Nimlot; el valle entre unos 28,55° y 29,4° se dibuja con un ancho mayor para incluir el Bahr Yusuf. Que el Fayum haya sido suyo no está documentado; se deja afuera. El comienzo (-740) es el de su reinado en el borrador.",
+     "nota_en": "Approximate. Peftjauawybast, king at Heracleopolis, was an ally of Piye and was besieged by Tefnakht and Nimlot; the valley between about 28.55° and 29.4° is drawn wider to include the Bahr Yusuf. That the Fayum was his is not documented; it is left out. The start (-740) is that of his reign in the draft.",
+     "url": "https://en.wikipedia.org/wiki/Victory_Stele_of_Piye"
+    }
+   ]
+  },
+  {
+   "nombre": "Twenty-fifth Dynasty of Egypt",
+   "wikipedia": "Twenty-fifth Dynasty of Egypt",
+   "wikidata": "Q737648",
+   "etapas": [
+    {
+     "desde": -740,
+     "hasta": -729,
+     "etapa": "Kashta y Piye en Tebas desde la adopción de Amenirdis I: el Alto Egipto hasta Abydos",
+     "etapa_en": "Kashta and Piye at Thebes from the adoption of Amenirdis I: Upper Egypt as far as Abydos",
+     "capital": [32.639, 25.719],
+     "sitios": [
+      ["Tebas", 32.639, 25.719],
+      ["Elefantina", 32.887, 24.085]
+     ],
+     "poligonos": [
+      [
+       [32.756, 24.017], [32.77, 24.102], [32.809, 24.449], [32.768, 24.938], [32.439, 25.246], [32.46, 25.62], [32.53, 25.769], [32.639, 25.948], [32.662, 26.053], [32.473, 25.972], [32.198, 25.971], [31.964, 26.172], [31.813, 26.302], [31.786, 26.332], [31.979, 26.468], [31.987, 26.458], [32.136, 26.328], [32.302, 26.169], [32.427, 26.188], [32.778, 26.247], [32.881, 25.912], [32.75, 25.671], [32.7, 25.58], [32.661, 25.334], [32.992, 25.022], [33.051, 24.451], [33.01, 24.078], [32.994, 23.983]
+      ]
+     ],
+     "fuente": "Török, «The Kingdom of Kush: Handbook of the Napatan-Meroitic Civilization» (1997), pp. 133-228; Morkot, «The Black Pharaohs: Egypt's Nubian Rulers» (2000)",
+     "nota": "Kashta extiende su autoridad hasta Elefantina (c. -750) y hace adoptar a su hija Amenirdis como divina adoratriz de Amón en Tebas (c. -740); Tebas queda bajo mando kushita, pero hasta dónde llegó al norte antes de Piye no está documentado: se corta en Abydos. Las fechas de Kashta y Piye varían unos años según autor. Antes de -740 Tebas queda a la XXIII (Osorkon III y Takelot III reinan allí hasta -749 y -734); Elefantina ya está en Kush desde -747.",
+     "nota_en": "Kashta extends his authority to Elephantine (c. -750) and has his daughter Amenirdis adopted as God's Wife of Amun at Thebes (c. -740); Thebes comes under Kushite command, but how far north he reached before Piye is not documented: cut at Abydos. The dates of Kashta and Piye vary by a few years by author. Before -740 Thebes stays with the XXIII (Osorkon III and Takelot III reign there until -749 and -734); Elephantine is already in Kush from -747.",
+     "url": "https://en.wikipedia.org/wiki/Twenty-fifth_Dynasty_of_Egypt"
+    },
+    {
+     "desde": -728,
+     "hasta": -715,
+     "etapa": "Piye: el Alto Egipto hasta Hermópolis; el norte, de vasallos",
+     "etapa_en": "Piye: Upper Egypt as far as Hermopolis; the north in vassal hands",
+     "capital": [32.639, 25.719],
+     "sitios": [
+      ["Tebas", 32.639, 25.719],
+      ["Elefantina", 32.887, 24.085]
+     ],
+     "poligonos": [
+      [
+       [32.756, 24.017], [32.77, 24.102], [32.809, 24.449], [32.768, 24.938], [32.439, 25.246], [32.46, 25.62], [32.53, 25.769], [32.639, 25.948], [32.662, 26.053], [32.473, 25.972], [32.198, 25.971], [31.964, 26.172], [31.809, 26.307], [31.652, 26.483], [31.404, 26.781], [31.092, 27.103], [30.878, 27.256], [30.748, 27.443], [30.96, 27.557], [31.062, 27.404], [31.268, 27.257], [31.596, 26.919], [31.848, 26.617], [31.991, 26.453], [32.136, 26.328], [32.302, 26.169], [32.427, 26.188], [32.778, 26.247], [32.881, 25.912], [32.75, 25.671], [32.7, 25.58], [32.661, 25.334], [32.992, 25.022], [33.051, 24.451], [33.01, 24.078], [32.994, 23.983]
+      ]
+     ],
+     "fuente": "Estela de la victoria de Piye (Museo de El Cairo JE 48862), trad. Lichtheim, «Ancient Egyptian Literature III» (1980), pp. 66-84; Kitchen, «The Third Intermediate Period in Egypt» (1996), §§ 322-343; Török, «The Kingdom of Kush: Handbook of the Napatan-Meroitic Civilization» (1997), pp. 133-228; Morkot, «The Black Pharaohs: Egypt's Nubian Rulers» (2000)",
+     "nota": "Tras su campaña del año 21 (c. -728) Piye vuelve a Napata sin ocupar el norte: Tefnajt, Osorkon IV, Iuput II, Nimlot y Peftjauawybast quedan como reyes locales, vasallos de hecho, y se dibujan como entidades aparte. Aquí solo va el valle donde Piye gobierna directo, de Elefantina al límite sur de Hermópolis.",
+     "nota_en": "After his year-21 campaign (c. -728) Piye returns to Napata without occupying the north: Tefnakht, Osorkon IV, Iuput II, Nimlot and Peftjauawybast stay as local kings, de facto vassals, drawn as separate entities. Only the valley where Piye rules directly is shown here, from Elephantine to the southern limit of Hermopolis.",
+     "url": "https://en.wikipedia.org/wiki/Twenty-fifth_Dynasty_of_Egypt"
+    },
+    {
+     "desde": -714,
+     "hasta": -672,
+     "etapa": "Shabaka, Shebitku y Taharqa: todo Egipto bajo kushitas",
+     "etapa_en": "Shabaka, Shebitku and Taharqa: all Egypt under the Kushites",
+     "capital": [31.255, 29.845],
+     "sitios": [
+      ["Menfis", 31.255, 29.845],
+      ["Tebas", 32.639, 25.719],
+      ["Tanis", 31.88, 30.977],
+      ["Elefantina", 32.887, 24.085]
+     ],
+     "poligonos": [
+      [
+       [32.994, 23.983], [33.01, 24.078], [33.051, 24.451], [32.992, 25.022], [32.661, 25.334], [32.7, 25.58], [32.75, 25.671], [32.881, 25.912], [32.778, 26.247], [32.427, 26.188], [32.302, 26.169], [32.136, 26.328], [31.991, 26.453], [31.848, 26.617], [31.596, 26.919], [31.268, 27.257], [31.064, 27.402], [30.94, 27.579], [30.954, 27.792], [30.875, 28.114], [30.924, 28.482], [30.969, 28.616], [31.041, 28.799], [31.213, 29.021], [31.321, 29.298], [31.375, 29.482], [31.427, 29.85], [31.4, 30.12], [31.65, 30.3], [31.9, 30.4], [32.1, 30.5], [32.3, 30.62], [32.45, 30.85], [32.55, 31.05], [32.7, 31.3], [32.3, 31.4], [31.8, 31.6], [31.4, 31.65], [30.9, 31.65], [30.4, 31.55], [30.1, 31.45], [29.95, 31.15], [30.15, 30.85], [30.3, 30.5], [30.5, 30.3], [30.85, 30.15], [31.1, 30.05], [31.173, 29.85], [31.125, 29.518], [31.079, 29.362], [30.987, 29.119], [30.819, 28.901], [30.731, 28.684], [30.676, 28.518], [30.625, 28.106], [30.706, 27.768], [30.7, 27.521], [30.876, 27.258], [31.092, 27.103], [31.404, 26.781], [31.652, 26.483], [31.809, 26.307], [31.964, 26.172], [32.198, 25.971], [32.473, 25.972], [32.662, 26.053], [32.639, 25.948], [32.53, 25.769], [32.46, 25.62], [32.439, 25.246], [32.768, 24.938], [32.809, 24.449], [32.77, 24.102], [32.756, 24.017]
+      ]
+     ],
+     "fuente": "Török, «The Kingdom of Kush: Handbook of the Napatan-Meroitic Civilization» (1997), pp. 133-228; Morkot, «The Black Pharaohs: Egypt's Nubian Rulers» (2000); Kitchen, «The Third Intermediate Period in Egypt (1100-650 BC)» (1996, 3.ª ed.), cap. 12-14; Taylor, «The Third Intermediate Period», en Shaw (ed.), «The Oxford History of Ancient Egypt» (2000), cap. 11",
+     "nota": "Shabaka derrota a Bakenranef (c. -715) y gobierna desde Menfis; los jefes del Delta pasan a ser sus vasallos, como los de Siria-Palestina que piden ayuda a Egipto contra Asiria (Shebitku entrega a Iamani de Asdod, c. -707). Contorno: valle y Delta enteros; Libia y el Sinaí quedan fuera. Es el límite máximo de la dinastía.",
+     "nota_en": "Shabaka defeats Bakenranef (c. -715) and rules from Memphis; the Delta chiefs become his vassals, as do the Syro-Palestinian states that ask Egypt for help against Assyria (Shebitku extradites Iamani of Ashdod, c. -707). Outline: the whole valley and Delta; Libya and Sinai stay outside. It is the dynasty's maximum extent.",
+     "url": "https://en.wikipedia.org/wiki/Twenty-fifth_Dynasty_of_Egypt"
+    },
+    {
+     "desde": -671,
+     "hasta": -657,
+     "etapa": "Taharqa y Tantamani: el Alto Egipto hasta El-Hiba tras la invasión asiria",
+     "etapa_en": "Taharqa and Tantamani: Upper Egypt to El-Hiba after the Assyrian invasion",
+     "capital": [32.639, 25.719],
+     "sitios": [
+      ["Tebas", 32.639, 25.719],
+      ["Elefantina", 32.887, 24.085]
+     ],
+     "poligonos": [
+      [
+       [32.756, 24.017], [32.77, 24.102], [32.809, 24.449], [32.768, 24.938], [32.439, 25.246], [32.46, 25.62], [32.53, 25.769], [32.639, 25.948], [32.662, 26.053], [32.473, 25.972], [32.198, 25.971], [31.964, 26.172], [31.809, 26.307], [31.652, 26.483], [31.404, 26.781], [31.092, 27.103], [30.876, 27.258], [30.7, 27.521], [30.706, 27.768], [30.625, 28.106], [30.676, 28.518], [30.731, 28.684], [30.816, 28.896], [30.903, 29.012], [31.111, 28.888], [31.044, 28.804], [30.969, 28.616], [30.924, 28.482], [30.875, 28.114], [30.954, 27.792], [30.94, 27.579], [31.064, 27.402], [31.268, 27.257], [31.596, 26.919], [31.848, 26.617], [31.991, 26.453], [32.136, 26.328], [32.302, 26.169], [32.427, 26.188], [32.778, 26.247], [32.881, 25.912], [32.75, 25.671], [32.7, 25.58], [32.661, 25.334], [32.992, 25.022], [33.051, 24.451], [33.01, 24.078], [32.994, 23.983]
+      ]
+     ],
+     "fuente": "Török, «The Kingdom of Kush: Handbook of the Napatan-Meroitic Civilization» (1997), pp. 133-228; Morkot, «The Black Pharaohs: Egypt's Nubian Rulers» (2000); Radner, «Assyria and Egypt», en Ben-Tor (ed.), «Egypt, Israel and Assyria» (2016)",
+     "nota": "Esarhadón toma Menfis en -671; Taharqa lo recupera un tiempo y en -664 Tantamani retoma Menfis y el Delta hasta que Asurbanipal saquea Tebas (-663). Se dibuja lo que quedó como núcleo estable, de Elefantina a El-Hiba, hasta que Psamético I somete Tebas (-656). Menfis y el Delta cambian de manos en esos años (ver XXVI).",
+     "nota_en": "Esarhaddon takes Memphis in -671; Taharqa regains it for a time and in -664 Tantamani retakes Memphis and the Delta until Ashurbanipal sacks Thebes (-663). The stable core is drawn, from Elephantine to El-Hiba, until Psamtik I subdues Thebes (-656). Memphis and the Delta change hands in these years (see XXVI).",
+     "url": "https://en.wikipedia.org/wiki/Twenty-fifth_Dynasty_of_Egypt"
+    }
+   ]
+  },
+  {
+   "nombre": "Twenty-sixth Dynasty of Egypt",
+   "wikipedia": "Twenty-sixth Dynasty of Egypt",
+   "wikidata": "Q662410",
+   "etapas": [
+    {
+     "desde": -671,
+     "hasta": -657,
+     "etapa": "Necao I y Psamético I en Sais, vasallos de Asiria: Menfis y el Delta",
+     "etapa_en": "Necho I and Psamtik I at Sais, Assyrian vassals: Memphis and the Delta",
+     "capital": [30.768, 30.965],
+     "sitios": [
+      ["Sais", 30.768, 30.965],
+      ["Menfis", 31.255, 29.845],
+      ["Tanis", 31.88, 30.977]
+     ],
+     "poligonos": [
+      [
+       [31.028, 28.764], [31.037, 28.792], [31.213, 29.021], [31.321, 29.298], [31.375, 29.482], [31.427, 29.85], [31.4, 30.12], [31.65, 30.3], [31.9, 30.4], [32.1, 30.5], [32.3, 30.62], [32.45, 30.85], [32.55, 31.05], [32.7, 31.3], [32.3, 31.4], [31.8, 31.6], [31.4, 31.65], [30.9, 31.65], [30.4, 31.55], [30.1, 31.45], [29.95, 31.15], [30.15, 30.85], [30.3, 30.5], [30.5, 30.3], [30.85, 30.15], [31.1, 30.05], [31.173, 29.85], [31.125, 29.518], [31.079, 29.362], [30.987, 29.119], [30.823, 28.908], [30.792, 28.836]
+      ]
+     ],
+     "fuente": "Kitchen, «The Third Intermediate Period» (1996), § 349-355; Perdu, «Saites and Persians (664-332)», en Lloyd (ed.), «A Companion to Ancient Egypt» (2010), cap. 8; Radner (2016)",
+     "nota": "Aproximado. Esarhadón nombra a Necao I rey en Sais (c. -671) entre los 20 gobernantes locales que reconoce; Asurbanipal lo repone en Sais y Menfis tras la expulsión de Taharqa y luego a su hijo Psamético I (-664). Cliopatria dibuja desde -650 «Assyrian Egypt»; aquí se prefiere un vasallo con rey propio, que es lo que dicen los textos. Los límites de Menfis y el Delta con los kushitas son los de 671-664 y fluctúan.",
+     "nota_en": "Approximate. Esarhaddon names Necho I king at Sais (c. -671) among the 20 local rulers he recognises; Ashurbanipal reinstates him at Sais and Memphis after expelling Taharqa and then his son Psamtik I (-664). Cliopatria draws «Assyrian Egypt» from -650; a vassal with his own king is preferred here, which is what the texts say. The limits of Memphis and the Delta against the Kushites are those of 671-664 and fluctuate.",
+     "url": "https://en.wikipedia.org/wiki/Twenty-sixth_Dynasty_of_Egypt"
+    },
+    {
+     "desde": -656,
+     "hasta": -616,
+     "etapa": "Psamético I reúne Egipto: del Delta a Elefantina",
+     "etapa_en": "Psamtik I reunites Egypt: from the Delta to Elephantine",
+     "capital": [30.768, 30.965],
+     "sitios": [
+      ["Sais", 30.768, 30.965],
+      ["Tebas", 32.639, 25.719],
+      ["Elefantina", 32.887, 24.085]
+     ],
+     "poligonos": [
+      [
+       [32.994, 23.983], [33.01, 24.078], [33.051, 24.451], [32.992, 25.022], [32.661, 25.334], [32.7, 25.58], [32.75, 25.671], [32.881, 25.912], [32.778, 26.247], [32.427, 26.188], [32.302, 26.169], [32.136, 26.328], [31.991, 26.453], [31.848, 26.617], [31.596, 26.919], [31.268, 27.257], [31.064, 27.402], [30.94, 27.579], [30.954, 27.792], [30.875, 28.114], [30.924, 28.482], [30.969, 28.616], [31.041, 28.799], [31.213, 29.021], [31.321, 29.298], [31.375, 29.482], [31.427, 29.85], [31.4, 30.12], [31.65, 30.3], [31.9, 30.4], [32.1, 30.5], [32.3, 30.62], [32.45, 30.85], [32.55, 31.05], [32.7, 31.3], [32.3, 31.4], [31.8, 31.6], [31.4, 31.65], [30.9, 31.65], [30.4, 31.55], [30.1, 31.45], [29.95, 31.15], [30.15, 30.85], [30.3, 30.5], [30.5, 30.3], [30.85, 30.15], [31.1, 30.05], [31.173, 29.85], [31.125, 29.518], [31.079, 29.362], [30.987, 29.119], [30.819, 28.901], [30.731, 28.684], [30.676, 28.518], [30.625, 28.106], [30.706, 27.768], [30.7, 27.521], [30.876, 27.258], [31.092, 27.103], [31.404, 26.781], [31.652, 26.483], [31.809, 26.307], [31.964, 26.172], [32.198, 25.971], [32.473, 25.972], [32.662, 26.053], [32.639, 25.948], [32.53, 25.769], [32.46, 25.62], [32.439, 25.246], [32.768, 24.938], [32.809, 24.449], [32.77, 24.102], [32.756, 24.017]
+      ]
+     ],
+     "fuente": "Kitchen, «The Third Intermediate Period» (1996), § 349-355; Perdu, «Saites and Persians (664-332)», en Lloyd (ed.), «A Companion to Ancient Egypt» (2010), cap. 8; Radner (2016)",
+     "nota": "Psamético I somete Tebas en -656 (Nitocris adoptada como divina adoratriz) y Asiria, ocupada en otros frentes, no reacciona; la frontera sur está en Elefantina. Contorno: valle y Delta, como en la XXV. Cliopatria sigue con «Assyrian Egypt» hasta -616: es una discrepancia (ver dudas). Justificado por dos hechos: hacia -660 Psamético I vence a los reyezuelos del Delta y en -656 somete Tebas.",
+     "nota_en": "Psamtik I subdues Thebes in -656 (Nitocris adopted as God's Wife of Amun) and Assyria, busy elsewhere, does not react; the southern frontier is at Elephantine. Outline: valley and Delta, as for the XXV. Cliopatria keeps «Assyrian Egypt» until -616: a discrepancy (see doubts). Justified by two facts: around -660 Psamtik I defeats the petty kings of the Delta and in -656 he subdues Thebes.",
+     "url": "https://en.wikipedia.org/wiki/Twenty-sixth_Dynasty_of_Egypt"
+    }
+   ]
+  },
+  {
+   "nombre": "Kingdom of Kush",
+   "wikipedia": "Kingdom of Kush",
+   "wikidata": "Q241790",
+   "etapas": [
+    {
+     "desde": -800,
+     "hasta": -748,
+     "etapa": "Kush antes de Kashta: Alara y los primeros reyes de El Kurru, en la región de Napata",
+     "etapa_en": "Kush before Kashta: Alara and the first kings of El-Kurru, in the Napata region",
+     "capital": [31.817, 18.533],
+     "sitios": [
+      ["Napata", 31.817, 18.533],
+      ["El Kurru", 31.771, 18.409],
+      ["Nuri", 31.917, 18.567],
+      ["Kawa", 30.526, 19.102]
+     ],
+     "poligonos": [
+      [
+       [30.591, 20.092], [30.571, 19.703], [30.599, 19.629], [30.638, 19.33], [30.683, 19.149], [30.786, 18.839], [30.876, 18.318], [30.995, 18.155], [31.314, 18.277], [31.504, 18.255], [31.654, 18.465], [31.805, 18.616], [32.042, 18.901], [32.286, 19.291], [32.614, 19.109], [32.358, 18.699], [32.095, 18.384], [31.946, 18.235], [31.696, 17.945], [31.386, 17.923], [30.905, 17.805], [30.524, 18.182], [30.414, 18.761], [30.317, 19.051], [30.262, 19.27], [30.221, 19.571], [30.189, 19.697], [30.209, 20.108]
+      ]
+     ],
+     "fuente": "Török, «The Kingdom of Kush: Handbook of the Napatan-Meroitic Civilization» (1997), pp. 133-228; Morkot, «The Black Pharaohs: Egypt's Nubian Rulers» (2000)",
+     "nota": "Los jefes de El Kurru (Alara, Kashta) gobiernan el Alto Nilo kushita entre la Tercera y la Cuarta Catarata antes de la expansión a Egipto; el comienzo (-800) es la fecha convencional de las tumbas de El Kurru y Cliopatria la usa; el alcance al sur de la Cuarta Catarata no está documentado. Cliopatria tiene un solo contorno de siglos: aquí se corta a lo que sostienen las tumbas y los templos.",
+     "nota_en": "The chiefs of El-Kurru (Alara, Kashta) rule the Kushite Upper Nile between the Third and Fourth Cataracts before the expansion into Egypt; the start (-800) is the conventional date of the El-Kurru tombs and Cliopatria uses it; reach south of the Fourth Cataract is undocumented. Cliopatria has one outline for centuries: here it is cut to what the tombs and temples support.",
+     "url": "https://en.wikipedia.org/wiki/Kingdom_of_Kush"
+    },
+    {
+     "desde": -747,
+     "hasta": -691,
+     "etapa": "Kush napateo: de Asuán a la región de Napata, con Egipto en manos de la XXV",
+     "etapa_en": "Napatan Kush: Aswan to the Napata region, with Egypt held by the XXV",
+     "capital": [31.817, 18.533],
+     "sitios": [
+      ["Napata", 31.817, 18.533],
+      ["Qasr Ibrim", 31.992, 22.65],
+      ["Kawa", 30.526, 19.102]
+     ],
+     "poligonos": [
+      [
+       [32.958, 23.971], [32.967, 23.391], [32.836, 23.117], [32.56, 22.942], [32.326, 22.669], [32.037, 22.533], [31.678, 22.281], [31.481, 22.073], [31.532, 21.924], [31.563, 21.746], [31.241, 21.58], [30.991, 21.415], [30.704, 21.03], [30.44, 20.707], [30.457, 20.464], [30.528, 20.107], [30.507, 19.702], [30.536, 19.62], [30.638, 19.33], [30.683, 19.149], [30.786, 18.839], [30.876, 18.318], [30.995, 18.155], [31.314, 18.277], [31.504, 18.255], [31.654, 18.465], [31.805, 18.616], [32.042, 18.901], [32.311, 19.324], [32.73, 19.568], [33.3, 19.62], [33.3, 19.42], [32.87, 19.232], [32.589, 19.076], [32.358, 18.699], [32.095, 18.384], [31.946, 18.235], [31.696, 17.945], [31.386, 17.923], [30.905, 17.805], [30.524, 18.182], [30.414, 18.761], [30.317, 19.051], [30.262, 19.27], [30.284, 19.58], [30.253, 19.698], [30.272, 20.093], [30.203, 20.436], [30.2, 20.793], [30.496, 21.17], [30.809, 21.585], [31.159, 21.72], [31.437, 21.854], [31.368, 21.876], [31.319, 22.127], [31.562, 22.399], [31.943, 22.667], [32.214, 22.791], [32.44, 23.058], [32.704, 23.223], [32.793, 23.409], [32.782, 23.969]
+      ]
+     ],
+     "fuente": "Török, «The Kingdom of Kush: Handbook of the Napatan-Meroitic Civilization» (1997), pp. 133-228; Morkot, «The Black Pharaohs: Egypt's Nubian Rulers» (2000)",
+     "nota": "Desde Kashta (c. -747) Kush controla la Baja Nubia hasta Elefantina y, con Piye, Taharqa y Tantamani, Egipto (la XXV se dibuja aparte). Hasta -691 el contorno llega al sur hasta el tramo de Abu Hamed, sin Meroe: Meroe se suma desde Taharqa (-690), según las tumbas de reyes napateos. Contorno: el río nubio en una franja de ±10-20 km, sin el desierto oriental ni occidental, de modo que queda corto.",
+     "nota_en": "From Kashta (c. -747) Kush controls Lower Nubia to Elephantine and, with Piye, Taharqa and Tantamani, Egypt (the XXV is drawn apart). Until -691 the outline reaches south as far as the Abu Hamed stretch, without Meroe: Meroe is added from Taharqa (-690), according to the tombs of Napatan kings. Outline: the Nubian river in a +/-10-20 km strip, without the eastern or western desert, so it stays short.",
+     "url": "https://en.wikipedia.org/wiki/Kingdom_of_Kush"
+    },
+    {
+     "desde": -690,
+     "hasta": -593,
+     "etapa": "Kush napateo: de Asuán a Meroe, tras la fusión con Meroe desde Taharqa",
+     "etapa_en": "Napatan Kush: Aswan to Meroe, with Meroe from Taharqa",
+     "capital": [31.817, 18.533],
+     "sitios": [
+      ["Napata", 31.817, 18.533],
+      ["Meroe", 33.751, 16.935],
+      ["Qasr Ibrim", 31.992, 22.65],
+      ["Kawa", 30.526, 19.102]
+     ],
+     "poligonos": [
+      [
+       [32.958, 23.971], [32.967, 23.391], [32.836, 23.117], [32.56, 22.942], [32.326, 22.669], [32.037, 22.533], [31.678, 22.281], [31.481, 22.073], [31.532, 21.924], [31.563, 21.746], [31.241, 21.58], [30.991, 21.415], [30.704, 21.03], [30.44, 20.707], [30.457, 20.464], [30.528, 20.107], [30.507, 19.702], [30.536, 19.62], [30.638, 19.33], [30.683, 19.149], [30.786, 18.839], [30.876, 18.318], [30.995, 18.155], [31.314, 18.277], [31.504, 18.255], [31.654, 18.465], [31.805, 18.616], [32.042, 18.901], [32.311, 19.324], [32.73, 19.568], [33.369, 19.647], [33.866, 19.288], [34.135, 18.542], [34.189, 18.006], [34.167, 17.652], [34.081, 17.348], [33.91, 16.856], [33.573, 16.564], [33.327, 16.836], [33.59, 17.044], [33.719, 17.452], [33.793, 17.708], [33.811, 17.994], [33.765, 18.458], [33.534, 19.112], [33.311, 19.413], [32.87, 19.232], [32.589, 19.076], [32.358, 18.699], [32.095, 18.384], [31.946, 18.235], [31.696, 17.945], [31.386, 17.923], [30.905, 17.805], [30.524, 18.182], [30.414, 18.761], [30.317, 19.051], [30.262, 19.27], [30.284, 19.58], [30.253, 19.698], [30.272, 20.093], [30.203, 20.436], [30.2, 20.793], [30.496, 21.17], [30.809, 21.585], [31.159, 21.72], [31.437, 21.854], [31.368, 21.876], [31.319, 22.127], [31.562, 22.399], [31.943, 22.667], [32.214, 22.791], [32.44, 23.058], [32.704, 23.223], [32.793, 23.409], [32.782, 23.969]
+      ]
+     ],
+     "fuente": "Török, «The Kingdom of Kush: Handbook of the Napatan-Meroitic Civilization» (1997), pp. 133-228; Morkot, «The Black Pharaohs: Egypt's Nubian Rulers» (2000)",
+     "nota": "Desde Taharqa (-690) Meroe es parte de Kush, con tumbas de reyes napateos; tras -656 retrocede al valle nubio. Contorno: el río nubio en una franja de ±10-20 km, sin el desierto oriental ni occidental, de modo que queda corto.",
+     "nota_en": "From Taharqa (-690) Meroe is part of Kush, with Napatan royal tombs; after -656 it falls back to the Nubian valley. Outline: the Nubian river in a +/-10-20 km strip, without the eastern or western desert, so it stays short.",
+     "url": "https://en.wikipedia.org/wiki/Kingdom_of_Kush"
+    },
+    {
+     "desde": -592,
+     "hasta": -539,
+     "etapa": "Kush de Aspelta a Meroe: la capital se muda río arriba",
+     "etapa_en": "Kush from Aspelta: the capital moves upstream to Meroe",
+     "capital": [33.751, 16.935],
+     "sitios": [
+      ["Meroe", 33.751, 16.935],
+      ["Napata", 31.817, 18.533],
+      ["Kawa", 30.526, 19.102]
+     ],
+     "poligonos": [
+      [
+       [31.561, 21.694], [31.261, 21.544], [30.991, 21.415], [30.704, 21.03], [30.44, 20.707], [30.457, 20.464], [30.528, 20.107], [30.507, 19.702], [30.536, 19.62], [30.638, 19.33], [30.683, 19.149], [30.786, 18.839], [30.876, 18.318], [30.995, 18.155], [31.314, 18.277], [31.504, 18.255], [31.654, 18.465], [31.805, 18.616], [32.042, 18.901], [32.311, 19.324], [32.73, 19.568], [33.369, 19.647], [33.866, 19.288], [34.135, 18.542], [34.189, 18.006], [34.167, 17.652], [34.081, 17.348], [33.91, 16.856], [33.573, 16.564], [33.327, 16.836], [33.59, 17.044], [33.719, 17.452], [33.793, 17.708], [33.811, 17.994], [33.765, 18.458], [33.534, 19.112], [33.311, 19.413], [32.87, 19.232], [32.589, 19.076], [32.358, 18.699], [32.095, 18.384], [31.946, 18.235], [31.696, 17.945], [31.386, 17.923], [30.905, 17.805], [30.524, 18.182], [30.414, 18.761], [30.317, 19.051], [30.262, 19.27], [30.284, 19.58], [30.253, 19.698], [30.272, 20.093], [30.203, 20.436], [30.2, 20.793], [30.496, 21.17], [30.809, 21.585], [31.139, 21.756], [31.439, 21.906]
+      ]
+     ],
+     "fuente": "Török, «The Kingdom of Kush: Handbook of the Napatan-Meroitic Civilization» (1997), pp. 133-228; Morkot, «The Black Pharaohs: Egypt's Nubian Rulers» (2000); Edwards, «The Nubian Past» (2004), cap. 6",
+     "nota": "Psamético II saquea Napata (c. -592) y Aspelta traslada la capital a Meroe poco después (c. -590), aunque Napata sigue como ciudad religiosa. La Baja Nubia queda en disputa con Egipto después de la campaña; por prudencia el contorno se corta en la Segunda Catarata. Cliopatria tiene «Kingdom of Kush» en estos años con otro contorno.",
+     "nota_en": "Psamtik II sacks Napata (c. -592) and Aspelta moves the capital to Meroe soon after (c. -590), although Napata remains a religious city. Lower Nubia is in dispute with Egypt after the campaign; for prudence the outline is cut at the Second Cataract. Cliopatria has «Kingdom of Kush» in these years with another outline.",
+     "url": "https://en.wikipedia.org/wiki/Kingdom_of_Kush"
+    }
+   ]
+  },
+  {
+   "nombre": "Parsua",
+   "wikipedia": "Parsua",
+   "wikidata": "Q477900",
+   "etapas": [
+    {
+     "desde": -843,
+     "hasta": -729,
+     "etapa": "Parsua: jefaturas iranias en el Zagros central",
+     "etapa_en": "Parsua: Iranian chiefdoms in the central Zagros",
+     "capital": [47.0, 35.31],
+     "sitios": [
+      ["Sanandaj", 47.0, 35.31]
+     ],
+     "poligonos": [
+      [
+       [46.3, 35.3], [46.8, 35.9], [47.7, 36.0], [48.2, 35.6], [48.0, 35.0], [47.4, 34.8], [46.7, 34.9]
+      ]
+     ],
+     "fuente": "Grayson, «Assyrian Rulers of the Early First Millennium BC II (858-745 BC)» (1996), p. 40; Bryce, «The Routledge Handbook of the Peoples and Places of Ancient Western Asia» (2009), p. 529",
+     "nota": "Muy aproximado. Salmanasar III cruza Parsua en su año 16 (-843); Tiglat-pileser III la cuenta provincia asiria en -728 (inscripción de su año 17). La región se suele ubicar entre Mannea y Ellipi, hacia Sanandaj; no hay ciudades identificadas. Estaba formada por varios reinos pequeños y su unión con la Persis (Parsa) es discutida. Cliopatria no la tiene.",
+     "nota_en": "Very approximate. Shalmaneser III crosses Parsua in his 16th year (-843); Tiglath-pileser III counts it an Assyrian province in -728 (his year 17 inscription). The region is usually placed between Mannea and Ellipi, around Sanandaj; no cities are identified. It consisted of several small kingdoms and its link with Persis (Parsa) is disputed. Cliopatria does not have it.",
+     "url": "https://en.wikipedia.org/wiki/Parsua"
+    }
+   ]
+  },
+  {
+   "nombre": "Ellipi",
+   "wikipedia": "Ellipi",
+   "wikidata": "Q1332370",
+   "etapas": [
+    {
+     "desde": -714,
+     "hasta": -650,
+     "etapa": "Ellipi: reino iranio entre Asiria, Media y Elam, tributario de Asiria",
+     "etapa_en": "Ellipi: Iranian kingdom between Assyria, Media and Elam, tributary of Assyria",
+     "capital": [47.6, 34.0],
+     "sitios": [
+      ["Ellipi (centro)", 47.6, 34.0]
+     ],
+     "poligonos": [
+      [
+       [46.7, 34.0], [47.4, 34.45], [48.2, 34.3], [48.5, 33.7], [48.3, 33.2], [47.6, 33.1], [47.0, 33.4]
+      ]
+     ],
+     "fuente": "Elayi, «Sargon II, King of Assyria» (2017), p. 170; Luckenbill, «The Annals of Sennacherib» (1924), pp. 27-31; Lipiński, «Aramaeans»",
+     "nota": "Muy aproximado. Su rey Dalta paga tributo a Sargón II desde -714; Sennacherib toma Marubishti y Akkuddu en -702; el reino desaparece de las fuentes con las invasiones cimerias del siglo VII. No hay ciudades localizadas: el contorno es la altiplanicie del Zagros entre Kermanshah y Jorramabad que sugieren Elayi y los mapas del TAVO, y las fechas son las del primer y último dato. El fin en -650 es convencional: la última mención son las consultas de Asarhadón (años 670).",
+     "nota_en": "Very approximate. King Dalta pays tribute to Sargon II from -714; Sennacherib takes Marubishti and Akkuddu in -702; the kingdom vanishes from the sources with the Cimmerian invasions of the 7th century. No cities are located: the outline is the Zagros plateau between Kermanshah and Khorramabad suggested by Elayi and TAVO maps, and the dates are those of the first and last evidence. The end in -650 is conventional: the last mention is Esarhaddon's queries (670s).",
+     "url": "https://en.wikipedia.org/wiki/Ellipi"
+    }
+   ]
+  },
+  {
+   "nombre": "Qedar",
+   "wikipedia": "Qedarites",
+   "wikidata": "Q2287491",
+   "etapas": [
+    {
+     "desde": -738,
+     "hasta": -540,
+     "etapa": "Qedar: la confederación de Dumat al-Jandal y el Wadi Sirhan",
+     "etapa_en": "Qedar: the confederation of Dumat al-Jandal and Wadi Sirhan",
+     "capital": [39.868, 29.811],
+     "sitios": [
+      ["Dumat al-Jandal", 39.868, 29.811]
+     ],
+     "poligonos": [
+      [
+       [40.478, 29.557], [39.725, 29.483], [38.655, 30.121], [37.9, 30.663], [37.135, 31.532], [36.721, 31.557], [36.879, 32.243], [37.665, 32.068], [38.5, 31.137], [39.145, 30.679], [40.015, 30.137], [40.322, 30.243]
+      ]
+     ],
+     "fuente": "Retsö, «The Arabs in Antiquity» (2003), cap. 4; Eph'al, «The Ancient Arabs» (1982); Hayajneh, en «Arabian Epigraphic Notes» (2012)",
+     "nota": "Muy aproximado. Zabibe, reina de los árabes, paga tributo a Tiglat-pileser III en -738; los qedaritas (Hazael, Uaite', Abiyate) se enfrentan a Asiria en los siglos VII-VI. Se dibuja el núcleo (la depresión de Dumat y el Wadi Sirhan); la expansión a Transjordania, el Neguev y el Sinaí que describe Wikipedia en el siglo VI-V a. C. queda fuera por ser de pastores y su control dudoso. El fin (-540) es la época de Nabonido, pero su continuidad después es mayor.",
+     "nota_en": "Very approximate. Zabibe, queen of the Arabs, pays tribute to Tiglath-pileser III in -738; the Qedarites (Hazael, Uaite', Abiyate) confront Assyria in the 7th-6th centuries. The core (the Dumat depression and Wadi Sirhan) is drawn; the expansion into Transjordan, the Negev and Sinai described for the 6th-5th centuries is left out as pastoral and doubtful. The end (-540) is Nabonidus's time, but continuity after it is greater.",
+     "url": "https://en.wikipedia.org/wiki/Qedarites"
+    }
+   ]
+  },
+  {
+   "nombre": "Tayma",
+   "wikipedia": "Tayma",
+   "wikidata": "Q27365",
+   "etapas": [
+    {
+     "desde": -552,
+     "hasta": -543,
+     "etapa": "Tayma y los oasis de Nabonido: Dadán, Jaibar y Yatrib",
+     "etapa_en": "Tayma and Nabonidus's oases: Dadan, Khaybar and Yathrib",
+     "capital": [38.548, 27.626],
+     "sitios": [
+      ["Tayma", 38.548, 27.626],
+      ["Dadán", 37.92, 26.61],
+      ["Jaibar", 39.3, 25.7],
+      ["Yatrib", 39.6, 24.47]
+     ],
+     "poligonos": [
+      [
+       [38.4, 27.5], [38.7, 27.52], [38.72, 27.74], [38.42, 27.76]
+      ],
+      [
+       [37.82, 26.45], [38.02, 26.45], [38.04, 26.8], [37.84, 26.8]
+      ],
+      [
+       [39.15, 25.55], [39.45, 25.55], [39.45, 25.85], [39.15, 25.85]
+      ],
+      [
+       [39.45, 24.32], [39.75, 24.32], [39.75, 24.62], [39.45, 24.62]
+      ]
+     ],
+     "fuente": "Cilindro de Nabonido y Crónica de Nabonido (Verse Account), trad. en Livius.org / Pritchard, «ANET» (1969), p. 313; Wikipedia «Tayma» y la bibliografía que cita (Hausleiter 2010)",
+     "nota": "Aproximado. Nabonido pasa diez años en Tayma (c. -552 a -543) y somete en su campaña a Dadanu (Dadán), Padakku (Fadak), Hibra (Jaibar), Yadihu y Yatribu (Yatrib), según el Relato en verso. Se dibujan solo los oasis (cuatro polígonos), no el desierto entre ellos; sus límites son los del oasis cultivable, con mucho margen de duda. Fadak no se dibuja por falta de ubicación firme.",
+     "nota_en": "Approximate. Nabonidus spends ten years at Tayma (c. -552 to -543) and in his campaign subdues Dadanu (Dadan), Padakku (Fadak), Hibra (Khaybar), Yadihu and Yatribu (Yathrib), according to the Verse Account. Only the oases are drawn (four polygons), not the desert between them; their limits are those of the cultivable oasis, with a wide margin of doubt. Fadak is not drawn for lack of a firm location.",
+     "url": "https://en.wikipedia.org/wiki/Tayma"
     }
    ]
   }
