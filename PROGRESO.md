@@ -83,9 +83,9 @@ Lo cubierto y lo que falta, región por región, está en [el informe de cobertu
       XVI; la cultura Chorrera; y la expedición de Franklin con los testimonios inuit. Fuera de América, Qibya (1953) y
       el caso Lavon en Tierra Santa, y la crisis de Suez y la guerra civil rusa como hechos propios en las guerras.
 - [ ] **Religiones, culturas e idiomas de las regiones del mundo.** Las 32 regiones de
-      `regiones-del-mundo.json` que no son de América ni Asia central (Siberia, Japón, África, Oceanía…) tienen resumen, eras y población, pero no esas tres
-      capas: el modo de religión, cultura o idioma las deja rayadas. Faltan familias (sintoísmo, religiones
-      tradicionales africanas, lenguas bantúes, austronesias…).
+      `regiones-del-mundo.json` de Asia fuera de Asia central (Siberia, Japón…) tienen resumen, eras y población, pero no
+      esas tres capas en todos los años: el modo de religión, cultura o idioma las deja rayadas. Falta la familia del
+      sintoísmo, entre otras. África y Oceanía ya las tienen.
 - [ ] **Pueblos originarios de América: lo que quedó por confirmar.** Las cifras que los revisores no pudieron cotejar
       con el texto quedaron atribuidas y con confianza media: los torturados y muertos del auto de fe de Maní (unas
       4500 y 158, según Clendinnen), las «más de cuarenta mil» personas de un día del sitio de Tenochtitlan en la
@@ -282,6 +282,11 @@ trae cada uno está en [la enciclopedia](docs/es/enciclopedia.md#qué-hay-hoy).
   se dice así (creencias conocidas solo por tumbas y santuarios, lenguas sin documentar con su hipótesis en la nota), y
   las tierras todavía deshabitadas solo llevan una era que lo dice. Las fichas que ya existían del tramo se alinearon
   con la cronología de los temas nuevos.
+- **África, Oceanía y América, con capas en todos los años**: las regiones de África y Oceanía tienen religión, cultura
+  e idioma de 3400 a. C. a hoy (Nok, Ghana, Malí, Aksum, la expansión bantú, la islamización, Lapita y el poblamiento
+  del Pacífico, la colonia y las independencias), y las tierras todavía sin gente llevan «Sin población humana». En
+  América, las entradas de miles de años antes de la conquista se parten en sus culturas y horizontes, con los
+  Estados y las culturas regionales como importantes donde no ocupaban toda la región.
 - **Lo incierto se ve distinto**: de quien no tiene años conocidos se da el tramo más estrecho que permiten las
   fuentes («en algún punto entre 2200 y 2150 a. C.»), sin repartir años entre los reyes de una lista; lo que conoce
   solo la tradición lo dice, y un hecho que cuentan solo textos posteriores va como de fuente débil. Cada caso lleva un

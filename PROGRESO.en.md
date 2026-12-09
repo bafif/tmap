@@ -82,9 +82,9 @@ What's covered and what's missing, region by region, is in [the coverage report]
       culture; and the Franklin expedition with the Inuit testimony. Outside the Americas, Qibya (1953) and the Lavon
       affair in the Holy Land, and the Suez Crisis and the Russian Civil War as events of their own in the wars.
 - [ ] **Religions, cultures and languages for the world regions.** The 32 regions in
-      `regiones-del-mundo.json` outside the Americas and Central Asia (Siberia, Japan, Africa, Oceania…) have a summary, eras and population, but not those
-      three layers: religion, culture or language mode leaves them hatched. Families are missing (Shinto, traditional
-      African religions, Bantu languages, Austronesian…).
+      `regiones-del-mundo.json` in Asia outside Central Asia (Siberia, Japan…) have a summary, eras and population, but
+      not those three layers in every year: religion, culture or language mode leaves them hatched. The Shinto family
+      is missing, among others. Africa and Oceania already have them.
 - [ ] **Indigenous peoples of the Americas: what is left to confirm.** Figures the reviewers could not check against
       the text were left attributed and with medium confidence: those tortured and killed at the Maní auto-da-fé (about
       4,500 and 158, according to Clendinnen), the “more than forty thousand” people of one day of the siege of
@@ -282,6 +282,11 @@ New packages reach installed copies as data updates, without waiting for an app 
   is said to be so (beliefs known only from tombs and sanctuaries, undocumented languages with their hypothesis in the
   note), and lands still uninhabited carry only an era that says so. The entries that already existed for the period
   were aligned with the chronology of the new topics.
+- **Africa, Oceania and the Americas, with layers in every year**: the regions of Africa and Oceania have religion,
+  culture and language from 3400 BC to today (Nok, Ghana, Mali, Aksum, the Bantu expansion, Islamisation, Lapita and
+  the settlement of the Pacific, colonial rule and independence), and lands still without people carry “No human
+  population”. In the Americas, the entries spanning thousands of years before the conquest are split into their
+  cultures and horizons, with states and regional cultures as important where they did not cover the whole region.
 - **What's uncertain looks different**: for someone with no known years, the narrowest span the sources allow is
   given ("at some point between 2200 and 2150 BC"), without sharing out years among the kings of a list; what only
   tradition knows says so, and an event told only by later texts is marked as weakly sourced. Each case carries a seal
