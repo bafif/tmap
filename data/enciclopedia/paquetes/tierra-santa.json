@@ -877,6 +877,22 @@
           "nombre": "Árabe",
           "familia": "arabe",
           "peso": "mayoritaria"
+        },
+        {
+          "desde": -331,
+          "hasta": 199,
+          "nombre": "Fenicia helenizada (Tiro, Sidón, Biblos, Berito)",
+          "familia": "fenicia",
+          "peso": "mayoritaria",
+          "nota": "Las ciudades fenicias acuñan monedas e inscripciones en fenicio hasta el siglo I d. C., junto al griego."
+        },
+        {
+          "desde": 200,
+          "hasta": 699,
+          "nombre": "Aramea y siríaca, con élites griegas",
+          "familia": "aramea",
+          "peso": "mayoritaria",
+          "nota": "El fenicio deja de escribirse hacia el siglo II d. C.; el campo y la montaña hablan arameo."
         }
       ],
       "idiomas": [
@@ -2151,6 +2167,14 @@
           "nombre": "Árabe",
           "familia": "arabe",
           "peso": "mayoritaria"
+        },
+        {
+          "desde": 107,
+          "hasta": 635,
+          "nombre": "Nabatea y árabe preislámica (provincia de Arabia, gasánidas)",
+          "familia": "arabe",
+          "peso": "mayoritaria",
+          "nota": "Después de la anexión romana del reino nabateo (106) la provincia de Arabia sigue poblada por nabateos y tribus árabes; los gasánidas son federados de Bizancio desde el siglo VI. Las ciudades de la Decápolis son griegas."
         }
       ],
       "idiomas": [
@@ -2743,6 +2767,14 @@
           "nombre": "Culto de Almaqah en Saba",
           "familia": "religion-arabe-preislamica",
           "peso": "importante"
+        },
+        {
+          "desde": -1199,
+          "hasta": -1001,
+          "nombre": "Creencias de los pueblos de la península en la Edad del Hierro temprana (sin textos)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Fuera de Dilmún no hay textos: lo que se sabe sale de las tumbas y los sitios de Omán y del interior. La religión árabe preislámica se documenta desde el I milenio a. C."
         }
       ],
       "culturas": [
@@ -2765,7 +2797,7 @@
           "hasta": -1200,
           "nombre": "Culturas del golfo (Hafit, Umm an-Nar, Dilmún, Wadi Suq)",
           "familia": "dilmun",
-          "peso": "importante",
+          "peso": "mayoritaria",
           "nota": "Solo en la costa del golfo Pérsico y en Omán; del interior de la península en la Edad del Bronce casi no hay registro."
         },
         {
@@ -2788,6 +2820,14 @@
           "nombre": "Sudarábiga (Saba, Qataban, Ma'in, Hadramaut)",
           "familia": "sudarabiga",
           "peso": "importante"
+        },
+        {
+          "desde": -1199,
+          "hasta": -1001,
+          "nombre": "Culturas del golfo y de Omán en la Edad del Hierro temprana (Dilmún tardío, Hierro I de Omán)",
+          "familia": "dilmun",
+          "peso": "mayoritaria",
+          "nota": "Antes de que se documenten árabes y sudarábigos, la península se conoce por la arqueología del golfo y de Omán."
         }
       ],
       "idiomas": [
@@ -2842,6 +2882,14 @@
           "nombre": "Acadio (Dilmún tardío y Tayma de Nabonido)",
           "familia": "acadio",
           "peso": "minoritaria"
+        },
+        {
+          "desde": -1000,
+          "hasta": -501,
+          "nombre": "Árabe del norte antiguo y lenguas árabes sin escribir",
+          "familia": "arabe-del-norte-antiguo",
+          "peso": "mayoritaria",
+          "nota": "La península está repartida: en Yemen se escribe el sudarábigo antiguo (importante) y en el norte y el interior las primeras inscripciones son del árabe del norte antiguo (taymanítico, dadanítico, desde el siglo VIII a. C.). La mayoritaria se toma por extensión del territorio."
         }
       ],
       "demografia": [
@@ -4474,6 +4522,13 @@
           "hasta": -1200,
           "nombre": "Lchashen-Metsamor y Hayasa-Azzi",
           "resumen": "Fortalezas y cementerios de la cultura de Lchashen-Metsamor, con carros completos en Lchashen y el complejo religioso de Metsamor; los textos hititas nombran en estas tierras a Hayasa-Azzi, cuyas guerras con los hititas se fechan entre hacia 1400 y 1300."
+        },
+        {
+          "desde": -1199,
+          "hasta": -861,
+          "nombre": "Nairi, Diauehi y los comienzos de Urartu",
+          "resumen": "La meseta está dividida en pequeños reinos y confederaciones que los anales asirios llaman Nairi (desde Tukulti-Ninurta I, siglo XIII a. C.) y Uruatri, y en el noreste, Diauehi; Hayasa-Azzi, de los textos hititas, no vuelve a aparecer después del siglo XIII.",
+          "nota": "Lo que se sabe de estos Estados sale de textos asirios y hititas y de la arqueología (fortalezas y cementerios de Lchashen-Metsamor); no hay textos propios. Etiuni, en torno al lago Sevan, se conoce por las inscripciones urarteas del siglo VIII."
         }
       ],
       "religiones": [
@@ -4499,11 +4554,12 @@
           "peso": "mayoritaria"
         },
         {
-          "desde": 1071,
+          "desde": 1072,
           "hasta": 1920,
           "nombre": "Iglesia apostólica armenia",
           "familia": "miafisismo",
-          "peso": "importante"
+          "peso": "mayoritaria",
+          "nota": "Es la comunidad mayor, no la mayoría: tras las invasiones de los siglos XI-XV, la deportación de Abás I (1604-1605) y el asentamiento de tribus kurdas y turcomanas, los musulmanes sumados (kurdos, turcos, azeríes y persas) fueron más que los armenios en buena parte de la meseta; en el kanato de Ereván eran unas cuatro quintas partes hacia 1826 (Bournoutian). Las cifras de fines del siglo XIX para las provincias otomanas se disputan."
         },
         {
           "desde": 1071,
@@ -4529,11 +4585,43 @@
         },
         {
           "desde": -1500,
-          "hasta": -1200,
+          "hasta": -861,
           "nombre": "Complejo religioso de Metsamor y tumbas con carros (Lchashen)",
           "familia": "religiones-prehistoricas",
           "peso": "mayoritaria",
           "nota": "Metsamor tuvo un complejo de cinco templos entre los siglos XV y VIII a. C.; los nombres de sus dioses no se conocen."
+        },
+        {
+          "desde": 1921,
+          "hasta": null,
+          "nombre": "Iglesia apostólica armenia",
+          "familia": "miafisismo",
+          "peso": "mayoritaria",
+          "nota": "Bajo el régimen soviético la Iglesia fue perseguida (cierre de iglesias, años treinta); en 1991 se restableció como Iglesia nacional. Corresponde a la Armenia oriental (república)."
+        },
+        {
+          "desde": 1921,
+          "hasta": 1991,
+          "nombre": "Islam chiita (azeríes de la Armenia soviética)",
+          "familia": "islam-chii",
+          "peso": "minoritaria",
+          "nota": "Hasta el éxodo de 1988-1990 vivían azeríes (musulmanes chiitas) en la república."
+        },
+        {
+          "desde": 1921,
+          "hasta": 1991,
+          "nombre": "Sin religión (ateísmo de Estado soviético)",
+          "familia": "sin-religion",
+          "peso": "minoritaria",
+          "nota": "Política soviética desde 1921; la adhesión formal a la Iglesia se mantuvo en buena parte de la población."
+        },
+        {
+          "desde": 1501,
+          "hasta": 1920,
+          "nombre": "Islam chiita (kanato de Ereván, turcomanos y persas)",
+          "familia": "islam-chii",
+          "peso": "importante",
+          "nota": "Desde los safávidas, la Armenia oriental es persa y una parte grande de su población, chiita; muchos emigran tras la conquista rusa (1828)."
         }
       ],
       "culturas": [
@@ -4552,11 +4640,12 @@
           "peso": "mayoritaria"
         },
         {
-          "desde": 1071,
+          "desde": 1072,
           "hasta": 1920,
           "nombre": "Armenia",
           "familia": "armenia",
-          "peso": "importante"
+          "peso": "mayoritaria",
+          "nota": "Es la comunidad mayor, no la mayoría: tras las invasiones de los siglos XI-XV, la deportación de Abás I (1604-1605) y el asentamiento de tribus kurdas y turcomanas, los musulmanes sumados (kurdos, turcos, azeríes y persas) fueron más que los armenios en buena parte de la meseta; en el kanato de Ereván eran unas cuatro quintas partes hacia 1826 (Bournoutian). Las cifras de fines del siglo XIX para las provincias otomanas se disputan."
         },
         {
           "desde": 1071,
@@ -4589,18 +4678,34 @@
         },
         {
           "desde": -1500,
-          "hasta": -1200,
+          "hasta": -861,
           "nombre": "Lchashen-Metsamor",
           "familia": "lchashen-metsamor",
           "peso": "mayoritaria"
         },
         {
           "desde": -1300,
-          "hasta": -1200,
+          "hasta": -861,
           "nombre": "Khojaly-Gadabay (Karabaj)",
           "familia": "lchashen-metsamor",
           "peso": "minoritaria",
           "nota": "Siglos XIII-VII a. C. aproximadamente."
+        },
+        {
+          "desde": 1921,
+          "hasta": null,
+          "nombre": "Armenia",
+          "familia": "armenia",
+          "peso": "mayoritaria",
+          "nota": "La república de Armenia tiene más de 95 % de armenios; la Armenia occidental está vacía de armenios tras 1915."
+        },
+        {
+          "desde": 1921,
+          "hasta": 1991,
+          "nombre": "Azerí (azeríes de la Armenia soviética)",
+          "familia": "turca",
+          "peso": "minoritaria",
+          "nota": "Salieron entre 1988 y 1991 durante el conflicto de Nagorno-Karabaj."
         }
       ],
       "idiomas": [
@@ -4619,11 +4724,12 @@
           "peso": "mayoritaria"
         },
         {
-          "desde": 1071,
+          "desde": 1072,
           "hasta": 1920,
           "nombre": "Armenio",
           "familia": "armenio",
-          "peso": "importante"
+          "peso": "mayoritaria",
+          "nota": "Es la comunidad mayor, no la mayoría: tras las invasiones de los siglos XI-XV, la deportación de Abás I (1604-1605) y el asentamiento de tribus kurdas y turcomanas, los musulmanes sumados (kurdos, turcos, azeríes y persas) fueron más que los armenios en buena parte de la meseta; en el kanato de Ereván eran unas cuatro quintas partes hacia 1826 (Bournoutian). Las cifras de fines del siglo XIX para las provincias otomanas se disputan."
         },
         {
           "desde": 1071,
@@ -4662,6 +4768,37 @@
           "familia": "sin-clasificar",
           "peso": "mayoritaria",
           "nota": "Los textos hititas dan nombres de reyes y lugares de Hayasa-Azzi, pero no hay textos propios. Se propuso, sin pruebas firmes, un vínculo con los antepasados de los armenios; el armenio se documenta recién en el siglo V d. C."
+        },
+        {
+          "desde": -1199,
+          "hasta": -861,
+          "nombre": "Lenguas sin documentar (Nairi y Diauehi)",
+          "familia": "sin-clasificar",
+          "peso": "mayoritaria",
+          "nota": "No hay textos propios. Se propuso que hablaran lenguas hurrito-urartianas o un antepasado del armenio, sin pruebas firmes. Las primeras inscripciones de Sarduri I (hacia 830 a. C.) están en asirio; el urarteo se escribe desde Ishpuini, hacia 820 a. C."
+        },
+        {
+          "desde": 1921,
+          "hasta": null,
+          "nombre": "Armenio",
+          "familia": "armenio",
+          "peso": "mayoritaria",
+          "nota": "Armenio oriental, lengua oficial de la república."
+        },
+        {
+          "desde": 1921,
+          "hasta": 1991,
+          "nombre": "Ruso (lengua de comunicación entre pueblos)",
+          "familia": "ruso",
+          "peso": "minoritaria",
+          "nota": "Obligatorio en la escuela soviética; ya no lo es desde 1991."
+        },
+        {
+          "desde": 1921,
+          "hasta": 1991,
+          "nombre": "Azerí",
+          "familia": "turcas",
+          "peso": "minoritaria"
         }
       ],
       "demografia": [

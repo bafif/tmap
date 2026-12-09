@@ -4984,6 +4984,523 @@
         "es": "Pueblo albanés",
         "en": "Albanians"
       }
+    },
+    {
+      "capa": "religiones",
+      "id": "maniqueismo",
+      "nombre": "Maniqueísmo",
+      "padre": null,
+      "color": "#8e5a9b",
+      "nota": "Religión dualista fundada por Mani en el siglo III en el Imperio sasánida; se difundió por Asia central hasta China.",
+      "wikipedia": {
+        "es": "Maniqueísmo",
+        "en": "Manichaeism"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "georgiana",
+      "nombre": "Georgiana (kartveliana)",
+      "padre": null,
+      "color": "#3d5fa8",
+      "nota": "Pueblos kartvelianos: cólquidos, iberos de Kartli y georgianos.",
+      "wikipedia": {
+        "es": "Pueblo georgiano",
+        "en": "Georgians"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "caucasica-del-norte",
+      "nombre": "Pueblos del Cáucaso norte",
+      "padre": null,
+      "color": "#7a8f4d",
+      "nota": "Adigueses, najs (chechenos e ingusetios), daguestaníes y otros pueblos de lenguas caucásicas del norte.",
+      "wikipedia": {
+        "en": "Ethnic groups in the Caucasus"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "irania-oriental",
+      "nombre": "Iranios orientales",
+      "padre": null,
+      "color": "#c28a2e",
+      "nota": "Bactrios, sogdianos, corasmios, sakas de Jotán y otros pueblos de lenguas iranias orientales.",
+      "wikipedia": {
+        "en": "Iranian peoples"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "pastun",
+      "nombre": "Pastún",
+      "padre": null,
+      "color": "#a0453a",
+      "nota": "Pueblo de lengua pastún, mayoritario hoy en el sur y el este de Afganistán y el oeste de Pakistán.",
+      "wikipedia": {
+        "es": "Pastunes",
+        "en": "Pashtuns"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "tocaria",
+      "nombre": "Tocaria",
+      "padre": null,
+      "color": "#a3584a",
+      "nota": "Pueblos de la cuenca del Tarim que hablaban lenguas tocarias (Kucha, Karasahr, Turfán).",
+      "wikipedia": {
+        "es": "Tocarios",
+        "en": "Tocharians"
+      }
+    },
+    {
+      "capa": "idiomas",
+      "id": "kartvelianas",
+      "nombre": "Lenguas kartvelianas",
+      "padre": null,
+      "color": "#3d5fa8",
+      "nota": "Familia del georgiano, el mingreliano, el laz y el svano.",
+      "wikipedia": {
+        "es": "Lenguas kartvelianas",
+        "en": "Kartvelian languages"
+      }
+    },
+    {
+      "capa": "idiomas",
+      "id": "caucasicas-del-norte",
+      "nombre": "Lenguas caucásicas del norte",
+      "padre": null,
+      "color": "#7a8f4d",
+      "nota": "Agrupación geográfica de las lenguas del noroeste (abjasio, adigués) y del noreste (nakh, daguestaníes); no se ha demostrado que sean una sola familia.",
+      "wikipedia": {
+        "en": "North Caucasian languages"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "baluchi",
+      "nombre": "Baluchi",
+      "padre": null,
+      "color": "#4f5f9a",
+      "nota": "Pueblo de lengua baluchi (irania occidental) del Baluchistán de Pakistán, Irán y Afganistán.",
+      "wikipedia": {
+        "en": "Baloch people"
+      }
+    },
+    {
+      "capa": "religiones",
+      "id": "chamanismo",
+      "nombre": "Chamanismo",
+      "padre": null,
+      "color": "#5c7f2e",
+      "nota": "Conjunto de prácticas rituales de pueblos de Siberia, Mongolia y Manchuria en las que un especialista media con los espíritus; no es una religión única.",
+      "wikipedia": {
+        "es": "Chamanismo",
+        "en": "Shamanism"
+      }
+    },
+    {
+      "capa": "religiones",
+      "id": "bon",
+      "nombre": "Bön",
+      "padre": null,
+      "color": "#9a5b7a",
+      "nota": "Tradición religiosa tibetana que se presenta como anterior al budismo y que se organiza con textos y monasterios desde el siglo XI; comparte mucho con el budismo tibetano.",
+      "wikipedia": {
+        "es": "Bön",
+        "en": "Bon"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "tibetana",
+      "nombre": "Tibetana",
+      "padre": null,
+      "color": "#b5483a",
+      "wikipedia": {
+        "es": "Pueblo tibetano",
+        "en": "Tibetans"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "tungusica",
+      "nombre": "Pueblos tunguses y manchúes",
+      "padre": null,
+      "color": "#5f8a6a",
+      "nota": "Pueblos de lengua tungús: evenkis, nanai, yurchen, manchúes y otros; para épocas sin textos se usa solo donde la arqueología o las fuentes chinas lo respaldan.",
+      "wikipedia": {
+        "es": "Pueblos tunguses",
+        "en": "Tungusic peoples"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "coreana",
+      "nombre": "Coreana",
+      "padre": null,
+      "color": "#e67e22",
+      "nota": "Cultura de los coreanos.",
+      "wikipedia": {
+        "es": "Pueblo coreano",
+        "en": "Koreans"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "pueblos-de-siberia",
+      "nombre": "Pueblos indígenas de Siberia",
+      "padre": null,
+      "color": "#7fa6a0",
+      "nota": "Pueblos urálicos, yeniseicos, túrquicos, tunguses y paleosiberianos del norte de Asia, de cazadores, pescadores y criadores de renos y de ganaderos.",
+      "wikipedia": {
+        "es": "Pueblos indígenas de Siberia",
+        "en": "Indigenous peoples of Siberia"
+      }
+    },
+    {
+      "capa": "idiomas",
+      "id": "tunguses",
+      "nombre": "Lenguas tunguses",
+      "padre": null,
+      "color": "#5aa07a",
+      "wikipedia": {
+        "es": "Lenguas tunguses",
+        "en": "Tungusic languages"
+      }
+    },
+    {
+      "capa": "idiomas",
+      "id": "paleosiberianas",
+      "nombre": "Lenguas paleosiberianas",
+      "padre": null,
+      "color": "#5f5f9f",
+      "nota": "Agrupación geográfica, no una familia demostrada: chukoto-kamchatkas, yukaguir, nivjí, yeniseicas (ket) y otras.",
+      "wikipedia": {
+        "es": "Lenguas paleosiberianas",
+        "en": "Paleo-Siberian languages"
+      }
+    },
+    {
+      "capa": "religiones",
+      "id": "sintoismo",
+      "nombre": "Sintoísmo",
+      "padre": null,
+      "color": "#c0392b",
+      "nota": "Culto de los kami de Japón.",
+      "wikipedia": {
+        "es": "Sintoísmo",
+        "en": "Shinto"
+      }
+    },
+    {
+      "capa": "religiones",
+      "id": "religion-tradicional-coreana",
+      "nombre": "Religión tradicional coreana (chamanismo)",
+      "padre": null,
+      "color": "#8e44ad",
+      "nota": "Culto a espíritus y antepasados con chamanes (mudang); también llamado muismo.",
+      "wikipedia": {
+        "es": "Chamanismo coreano",
+        "en": "Korean shamanism"
+      }
+    },
+    {
+      "capa": "religiones",
+      "id": "religion-ainu",
+      "nombre": "Religión ainu",
+      "padre": null,
+      "color": "#16a085",
+      "nota": "Culto a los kamuy.",
+      "wikipedia": {
+        "en": "Ainu religion"
+      }
+    },
+    {
+      "capa": "religiones",
+      "id": "religiones-austronesias",
+      "nombre": "Religiones tradicionales de los pueblos austronesios",
+      "padre": null,
+      "color": "#2980b9",
+      "nota": "Animismo, culto de los antepasados y chamanes de los pueblos austronesios, en Taiwán (las sacerdotisas inib de los siraya) y fuera de él.",
+      "wikipedia": {
+        "en": "Ethnic religion"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "pueblos-no-han-del-sur",
+      "nombre": "Pueblos baiyue y no han del sur de China",
+      "padre": null,
+      "color": "#1abc9c",
+      "nota": "Pueblos baiyue y minorías del suroeste de China.",
+      "wikipedia": {
+        "es": "Baiyue",
+        "en": "Baiyue"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "ainu",
+      "nombre": "Ainu",
+      "padre": null,
+      "color": "#3498db",
+      "nota": "Pueblo indígena de Hokkaido, Sajalín y las Kuriles.",
+      "wikipedia": {
+        "es": "Pueblo ainu",
+        "en": "Ainu people"
+      }
+    },
+    {
+      "capa": "idiomas",
+      "id": "coreano",
+      "nombre": "Coreano",
+      "padre": null,
+      "color": "#e67e22",
+      "nota": "El idioma de Corea.",
+      "wikipedia": {
+        "es": "Idioma coreano",
+        "en": "Korean language"
+      }
+    },
+    {
+      "capa": "idiomas",
+      "id": "ainu",
+      "nombre": "Ainu",
+      "padre": null,
+      "color": "#3498db",
+      "nota": "Lengua aislada del norte de Japón.",
+      "wikipedia": {
+        "es": "Idioma ainu",
+        "en": "Ainu language"
+      }
+    },
+    {
+      "capa": "idiomas",
+      "id": "tai-kadai",
+      "nombre": "Lenguas tai-kadai",
+      "padre": null,
+      "color": "#16a085",
+      "nota": "Zhuang, thai, lao, dong y otras.",
+      "wikipedia": {
+        "es": "Lenguas tai-kadai",
+        "en": "Kra–Dai languages"
+      }
+    },
+    {
+      "capa": "idiomas",
+      "id": "hmong-mien",
+      "nombre": "Lenguas hmong-mien",
+      "padre": null,
+      "color": "#8e44ad",
+      "nota": "Miao y yao.",
+      "wikipedia": {
+        "es": "Lenguas hmong-mien",
+        "en": "Hmong–Mien languages"
+      }
+    },
+    {
+      "capa": "religiones",
+      "id": "cheondoismo",
+      "nombre": "Cheondoísmo",
+      "padre": null,
+      "color": "#d4ac0d",
+      "nota": "Religión coreana nacida del movimiento Donghak de Choe Je-u (1860).",
+      "wikipedia": {
+        "es": "Cheondogyo",
+        "en": "Cheondoism"
+      }
+    },
+    {
+      "capa": "religiones",
+      "id": "animismo",
+      "nombre": "Religiones tradicionales y animistas",
+      "padre": null,
+      "color": "#7a8f4a",
+      "nota": "Cultos locales a espíritus, antepasados y lugares; se usa donde la mayoría sigue la religión de su pueblo y no una religión con textos.",
+      "wikipedia": {
+        "es": "Animismo",
+        "en": "Animism"
+      }
+    },
+    {
+      "capa": "idiomas",
+      "id": "dravidianas",
+      "nombre": "Lenguas drávidas",
+      "padre": null,
+      "color": "#2e8b8b",
+      "nota": "Familia del sur de la India (tamil, telugu, kannada, malayalam) y de bolsas del centro y el norte.",
+      "wikipedia": {
+        "es": "Lenguas drávidas",
+        "en": "Dravidian languages"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "cingales",
+      "nombre": "Cingalesa",
+      "padre": null,
+      "color": "#d4a017",
+      "nota": "Pueblo mayoritario de Sri Lanka, de lengua indoaria y budismo theravada.",
+      "wikipedia": {
+        "es": "Cingalés",
+        "en": "Sinhalese people"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "vietnamita",
+      "nombre": "Vietnamita (viet)",
+      "padre": null,
+      "color": "#c94c4c",
+      "nota": "Pueblo viet, mayoritario en Vietnam, nacido en el delta del río Rojo.",
+      "wikipedia": {
+        "es": "Pueblo vietnamita",
+        "en": "Viet people"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "jemer",
+      "nombre": "Jemer",
+      "padre": null,
+      "color": "#8c5fb0",
+      "nota": "Pueblo mayoritario de Camboya, constructor de Angkor; se le atribuye también Funan, con dudas.",
+      "wikipedia": {
+        "es": "Pueblo jemer",
+        "en": "Khmer people"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "tai",
+      "nombre": "Tai (tailandesa, lao, shan, ahom)",
+      "padre": null,
+      "color": "#d98fb8",
+      "nota": "Pueblos de lengua tai que bajaron del sur de China desde el siglo X aproximadamente.",
+      "wikipedia": {
+        "es": "Pueblos tai",
+        "en": "Tai peoples"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "birmana",
+      "nombre": "Birmana (bamar y pyu)",
+      "padre": null,
+      "color": "#5b8fc9",
+      "nota": "Pueblos tibeto-birmanos del valle del Irawadi: los pyu y, desde el siglo IX, los bamar.",
+      "wikipedia": {
+        "es": "Pueblo birmano",
+        "en": "Bamar people"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "mon",
+      "nombre": "Mon",
+      "padre": null,
+      "color": "#4fa38a",
+      "nota": "Pueblo austroasiático del sur de Birmania y el centro de Tailandia, de Dvaravati y Thaton.",
+      "wikipedia": {
+        "es": "Pueblo mon",
+        "en": "Mon people"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "pueblos-de-las-colinas-del-noreste",
+      "nombre": "Pueblos de las colinas del noreste de la India",
+      "padre": null,
+      "color": "#9a7b4f",
+      "nota": "Pueblos tibeto-birmanos (naga, mizo, garo, meitei, bodo) y khasi-jaintia (austroasiáticos) del noreste de la India.",
+      "wikipedia": {
+        "en": "Hill tribes of Northeast India"
+      }
+    },
+    {
+      "capa": "idiomas",
+      "id": "tocarias",
+      "nombre": "Lenguas tocarias",
+      "padre": "indoeuropeas",
+      "color": "#a3584a",
+      "nota": "Tocario A y B, rama extinta del indoeuropeo, atestiguada en la cuenca del Tarim.",
+      "wikipedia": {
+        "es": "Idioma tocario",
+        "en": "Tocharian languages"
+      }
+    },
+    {
+      "capa": "idiomas",
+      "id": "pastun",
+      "nombre": "Pastún (pashtó)",
+      "padre": "iranias",
+      "color": "#a0453a",
+      "nota": "Lengua irania oriental de los pastunes.",
+      "wikipedia": {
+        "es": "Idioma pastún",
+        "en": "Pashto"
+      }
+    },
+    {
+      "capa": "idiomas",
+      "id": "tibetano",
+      "nombre": "Tibetano",
+      "padre": "tibetobirmanas",
+      "color": "#c0644a",
+      "wikipedia": {
+        "es": "Idioma tibetano",
+        "en": "Tibetan language"
+      }
+    },
+    {
+      "capa": "religiones",
+      "id": "religiones-etnicas-del-sur-de-china",
+      "nombre": "Religiones de los pueblos no han del sur de China",
+      "padre": "animismo",
+      "color": "#27ae60",
+      "nota": "Religiones tradicionales de los pueblos no han del sur y el suroeste de China: el mo de los zhuang, el bimo de los yi, el dongba de los naxi, la religión popular miao y otras.",
+      "wikipedia": {
+        "en": "Ethnic minorities in China"
+      }
+    },
+    {
+      "capa": "religiones",
+      "id": "budismo-theravada",
+      "nombre": "Budismo theravada",
+      "padre": "budismo",
+      "color": "#c98a1e",
+      "nota": "Escuela del budismo del sur y el sudeste de Asia (Sri Lanka, Birmania, Tailandia, Laos, Camboya), con el canon en pali.",
+      "wikipedia": {
+        "es": "Theravada",
+        "en": "Theravada"
+      }
+    },
+    {
+      "capa": "religiones",
+      "id": "budismo-mahayana",
+      "nombre": "Budismo mahayana",
+      "padre": "budismo",
+      "color": "#b5651d",
+      "nota": "Rama del budismo de Asia oriental (China, Corea, Japón, Vietnam) y de la que sale el budismo tibetano.",
+      "wikipedia": {
+        "es": "Mahāyāna",
+        "en": "Mahayana"
+      }
+    },
+    {
+      "capa": "idiomas",
+      "id": "tibetobirmanas",
+      "nombre": "Lenguas tibeto-birmanas",
+      "padre": "sinotibetanas",
+      "color": "#b0633f",
+      "nota": "Rama de las lenguas sinotibetanas hablada en el Himalaya, el noreste de la India y Birmania (birmano, meitei, bodo, naga).",
+      "wikipedia": {
+        "es": "Lenguas tibeto-birmanas",
+        "en": "Tibeto-Burman languages"
+      }
     }
   ]
 }

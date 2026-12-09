@@ -222,11 +222,12 @@
           "peso": "mayoritaria"
         },
         {
-          "desde": 250,
+          "desde": 251,
           "hasta": 637,
           "nombre": "Cristianismo siríaco y otras religiones",
           "familia": "cristianismo",
-          "peso": "importante"
+          "peso": "mayoritaria",
+          "nota": "No hay recuentos: en la Mesopotamia sasánida la Iglesia del Oriente es la religión más extendida desde el siglo V, con grandes minorías de judíos, zoroastrianos, mandeos y paganos (Harrán)."
         },
         {
           "desde": 637,
@@ -266,6 +267,21 @@
           "familia": "judaismo",
           "peso": "minoritaria",
           "nota": "Las deportaciones de 597 y 587/586 llevan a Babilonia a la corte de Judá; las tablillas de raciones de Joaquín y las de Al-Yahudu atestiguan su presencia."
+        },
+        {
+          "desde": -538,
+          "hasta": 1951,
+          "nombre": "Judaísmo babilónico (academias de Sura y Pumbedita, Talmud de Babilonia)",
+          "familia": "judaismo",
+          "peso": "importante",
+          "nota": "Los judíos se quedan en Babilonia después del edicto de Ciro; la comunidad dura hasta la emigración a Israel de 1950-1951."
+        },
+        {
+          "desde": 224,
+          "hasta": 651,
+          "nombre": "Zoroastrismo (religión de los Sasánidas)",
+          "familia": "zoroastrismo",
+          "peso": "minoritaria"
         }
       ],
       "culturas": [
@@ -977,6 +993,22 @@
           "familia": "politeismo-cananeo",
           "peso": "minoritaria",
           "nota": "Santuarios con elementos egeos (Tell Qasile, Ecrón) y dioses cananeos; la inscripción de Ecrón nombra a una diosa Ptgyh."
+        },
+        {
+          "desde": -585,
+          "hasta": -333,
+          "nombre": "Religiones semíticas del Levante persa (fenicia, aramea, edomita y nabatea)",
+          "familia": "politeismo-cananeo",
+          "peso": "mayoritaria",
+          "nota": "Después de la caída de Jerusalén el yahvismo sigue en Judá y en la diáspora (importante); en el resto del Levante siguen los cultos de Baal, Melqart, Astarté, Hadad y Qos."
+        },
+        {
+          "desde": -332,
+          "hasta": 70,
+          "nombre": "Cultos paganos sincréticos del Levante helenístico y romano (Baal Shamín, Atargatis, Zeus de Heliópolis)",
+          "familia": "religion-grecorromana",
+          "peso": "mayoritaria",
+          "nota": "Los dioses semíticos se adoran con nombres e imágenes griegos; el judaísmo es mayoritario en Judea y Galilea, no en el conjunto del Levante."
         }
       ],
       "culturas": [
@@ -1075,6 +1107,14 @@
           "nombre": "Asiria (gobernadores y deportados)",
           "familia": "mesopotamica",
           "peso": "minoritaria"
+        },
+        {
+          "desde": -331,
+          "hasta": 635,
+          "nombre": "Aramea y siríaca, con fenicios, judíos y árabes nabateos",
+          "familia": "aramea",
+          "peso": "mayoritaria",
+          "nota": "Bajo los Seléucidas, Roma y Bizancio la cultura griega es la de las ciudades y las élites (importante); la mayoría de la población del campo habla arameo y, desde el siglo II, escribe en siríaco."
         }
       ],
       "idiomas": [
@@ -3860,7 +3900,7 @@
         },
         {
           "desde": 1925,
-          "hasta": 2000,
+          "hasta": null,
           "nombre": "Irán moderno",
           "resumen": "Dinastía Pahlavi y, desde 1979, República Islámica."
         },
@@ -3932,7 +3972,7 @@
         },
         {
           "desde": 1501,
-          "hasta": 2000,
+          "hasta": null,
           "nombre": "Islam chiita",
           "familia": "islam-chii",
           "peso": "mayoritaria"
@@ -3949,7 +3989,7 @@
           "hasta": -801,
           "nombre": "Religiones iranias de medos y persas",
           "familia": "politeismo-iranio",
-          "peso": "importante",
+          "peso": "mayoritaria",
           "nota": "Los pueblos iranios llegan a la meseta hacia 1000 a. C."
         },
         {
@@ -3966,6 +4006,54 @@
           "familia": "religiones-prehistoricas",
           "peso": "mayoritaria",
           "nota": "Hasta el tratado de Naram-Sin con Awan (hacia 2250) no hay textos legibles que nombren dioses elamitas; lo que se conserva son tumbas, figurillas y vasijas de clorita con escenas (Jiroft, Tepe Yahya)."
+        },
+        {
+          "desde": 652,
+          "hasta": 999,
+          "nombre": "Zoroastrismo",
+          "familia": "zoroastrismo",
+          "peso": "importante",
+          "nota": "Tras la conquista árabe el Estado es musulmán, pero la conversión de la población fue lenta: la estimación de Bulliet, a partir de los nombres de las biografías, pone la mitad de la población convertida hacia mediados del siglo IX, y la literatura zoroastriana en pahlavi se fija todavía en los siglos IX y X. El corte en 999 es aproximado."
+        },
+        {
+          "desde": 1844,
+          "hasta": null,
+          "nombre": "Babismo y fe bahá'í (minoría)",
+          "familia": "bahaismo",
+          "peso": "minoritaria",
+          "nota": "El Báb proclama su mensaje en 1844 (babismo); Bahá'u'lláh funda la fe bahá'í en 1863. Es la mayor minoría religiosa no reconocida de Irán y sufre persecución."
+        },
+        {
+          "desde": 1000,
+          "hasta": null,
+          "nombre": "Zoroastrismo (minoría)",
+          "familia": "zoroastrismo",
+          "peso": "minoritaria",
+          "nota": "Comunidades de Yazd y Kermán; parte de los zoroastrianos emigró a la India (los parsis). Hoy son unas decenas de miles, reconocidos por la Constitución."
+        },
+        {
+          "desde": -539,
+          "hasta": null,
+          "nombre": "Judaísmo (judíos persas)",
+          "familia": "judaismo",
+          "peso": "minoritaria",
+          "nota": "Comunidades judías en Ecbatana (Hamadán), Susa e Isfahán desde la época aqueménida; hoy quedan unos pocos miles."
+        },
+        {
+          "desde": 300,
+          "hasta": null,
+          "nombre": "Cristianismo (Iglesia del Oriente y, después, armenios y asirios)",
+          "familia": "cristianismo",
+          "peso": "minoritaria",
+          "nota": "Bajo los sasánidas la Iglesia del Oriente tuvo obispados en todo Irán; desde el siglo XVII, con la deportación de Abás I, los armenios de Nueva Julfa (Isfahán) son la comunidad cristiana mayor."
+        },
+        {
+          "desde": 240,
+          "hasta": 999,
+          "nombre": "Maniqueísmo",
+          "familia": "maniqueismo",
+          "peso": "minoritaria",
+          "nota": "Mani predica en el Imperio sasánida desde hacia 240 y muere preso hacia 274-277; sus seguidores son perseguidos por sasánidas y abasíes y desaparecen de Irán hacia el siglo X."
         }
       ],
       "culturas": [
@@ -3979,7 +4067,7 @@
         },
         {
           "desde": -550,
-          "hasta": 2000,
+          "hasta": null,
           "nombre": "Persa",
           "familia": "persa",
           "peso": "mayoritaria"
@@ -4028,6 +4116,30 @@
           "nombre": "Escitas",
           "familia": "escita",
           "peso": "minoritaria"
+        },
+        {
+          "desde": 1037,
+          "hasta": null,
+          "nombre": "Azerí y otros pueblos túrquicos (selyúcidas, qizilbash, qashqai)",
+          "familia": "turca",
+          "peso": "importante",
+          "nota": "Los turcos llegan con los selyúcidas (1037-1040) y los safávidas se apoyaron en tribus turcomanas (qizilbash). Hoy los azeríes son la mayor minoría de Irán, con una proporción que las estimaciones sitúan entre una sexta y una cuarta parte."
+        },
+        {
+          "desde": 1000,
+          "hasta": null,
+          "nombre": "Kurdos (oeste de Irán)",
+          "familia": "kurda",
+          "peso": "minoritaria",
+          "nota": "Los kurdos aparecen en las fuentes árabes desde el siglo VII-X en los Zagros; hoy son cerca de una décima parte de la población de Irán."
+        },
+        {
+          "desde": 1200,
+          "hasta": null,
+          "nombre": "Baluchis (sudeste)",
+          "familia": "baluchi",
+          "peso": "minoritaria",
+          "nota": "Los baluchis se asientan en el Makrán y el Sistán entre los siglos XI y XV, en sucesivas migraciones desde el norte de Irán; fechas aproximadas."
         }
       ],
       "idiomas": [
@@ -4087,7 +4199,7 @@
         },
         {
           "desde": 800,
-          "hasta": 2000,
+          "hasta": null,
           "nombre": "Persa moderno",
           "familia": "persa",
           "peso": "mayoritaria"
@@ -4097,7 +4209,7 @@
           "hasta": -2900,
           "nombre": "Protoelamita (sin descifrar)",
           "familia": "sin-clasificar",
-          "peso": "importante",
+          "peso": "mayoritaria",
           "nota": "No se sabe si anotaba la misma lengua que el elamita posterior."
         },
         {
@@ -4144,6 +4256,22 @@
           "nombre": "Persa antiguo, antes de su escritura",
           "familia": "persa",
           "peso": "importante"
+        },
+        {
+          "desde": 1037,
+          "hasta": null,
+          "nombre": "Azerí y lenguas túrquicas",
+          "familia": "turcas",
+          "peso": "importante",
+          "nota": "El azerí es la lengua materna de la mayor minoría de Irán, y fue lengua de la corte safávida y qayar."
+        },
+        {
+          "desde": 1000,
+          "hasta": null,
+          "nombre": "Kurdo",
+          "familia": "iranias",
+          "peso": "minoritaria",
+          "nota": "Lengua irania occidental de los Zagros; con textos literarios desde el siglo XVI."
         }
       ],
       "demografia": [
@@ -4845,7 +4973,7 @@
           "hasta": -1601,
           "nombre": "Ritos de Erlitou (adivinación con huesos, vasos rituales de bronce)",
           "familia": "religion-tradicional-china",
-          "peso": "importante",
+          "peso": "mayoritaria",
           "nota": "Sin textos de la época: los bronces rituales y los palacios de Erlitou sugieren un culto organizado; lo que se sabe de los antepasados y de Di viene de los huesos oraculares Shang (hacia 1250 a. C.), y el Cielo (Tian) es un concepto de los Zhou."
         },
         {
@@ -4853,7 +4981,7 @@
           "hasta": -1251,
           "nombre": "Ritos Shang tempranos (sin textos)",
           "familia": "religion-tradicional-china",
-          "peso": "importante"
+          "peso": "mayoritaria"
         },
         {
           "desde": -1250,
@@ -4924,7 +5052,7 @@
           "hasta": -1601,
           "nombre": "Erlitou y culturas del bronce temprano",
           "familia": "china",
-          "peso": "importante",
+          "peso": "mayoritaria",
           "nota": "La identificación con los Xia es discutida; la continuidad cultural con los Shang es lo que permite ponerla en esta familia."
         },
         {
@@ -5014,7 +5142,7 @@
           "hasta": -1251,
           "nombre": "Protochino (sin escritura conservada)",
           "familia": "chino",
-          "peso": "importante",
+          "peso": "mayoritaria",
           "nota": "Se supone que las gentes de Erlitou y de los primeros Shang hablaban un antecesor del chino antiguo, pero no hay textos: la primera escritura es la de los huesos oraculares de Wu Ding (hacia 1250 a. C.)."
         },
         {
