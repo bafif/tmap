@@ -4900,6 +4900,90 @@
         "es": "Imperio incaico",
         "en": "Inca Empire"
       }
+    },
+    {
+      "capa": "culturas",
+      "id": "romani",
+      "nombre": "Romaní",
+      "padre": null,
+      "color": "#b5651d",
+      "nota": "Pueblo de origen indio llegado a Europa en la Edad Media; también se lo llama gitano.",
+      "wikipedia": {
+        "es": "Pueblo gitano",
+        "en": "Romani people"
+      }
+    },
+    {
+      "capa": "religiones",
+      "id": "viejos-creyentes",
+      "nombre": "Viejos creyentes",
+      "padre": "cristianismo-ortodoxo",
+      "color": "#8a62b8",
+      "nota": "Cristianos ortodoxos rusos que rechazaron las reformas litúrgicas del patriarca Nikon (concilio de 1666-1667) y conservaron el rito anterior.",
+      "wikipedia": {
+        "es": "Viejos creyentes",
+        "en": "Old Believers"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "hierro-europa-oriental",
+      "nombre": "Culturas arqueológicas del Hierro de Europa oriental",
+      "padre": null,
+      "color": "#8c8a58",
+      "nota": "Culturas de la Edad del Hierro de los bosques y la estepa boscosa de Europa oriental (Milograd, Zarubintsy, Dyakovo, Ananyino y otras), conocidas por la arqueología y de afiliación étnica y lingüística discutida.",
+      "wikipedia": {
+        "es": "Edad del Hierro",
+        "en": "Iron Age"
+      }
+    },
+    {
+      "capa": "idiomas",
+      "id": "mongolicas",
+      "nombre": "Lenguas mongólicas",
+      "padre": null,
+      "color": "#8a6aa0",
+      "nota": "Familia de lenguas de Mongolia y regiones vecinas, con el calmuco (oirat) como única lengua mongólica de Europa.",
+      "wikipedia": {
+        "es": "Lenguas mongólicas",
+        "en": "Mongolic languages"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "sami",
+      "nombre": "Sami",
+      "padre": null,
+      "color": "#6f9b8a",
+      "nota": "Pueblo del norte de Escandinavia, Finlandia y la península de Kola, de lengua urálica.",
+      "wikipedia": {
+        "es": "Samis",
+        "en": "Sámi people"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "gitana",
+      "nombre": "Romaní (gitana)",
+      "padre": null,
+      "color": "#a4698f",
+      "nota": "Pueblo de origen indio que llega a Europa en la Edad Media.",
+      "wikipedia": {
+        "es": "Pueblo gitano",
+        "en": "Romani people"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "albanesa",
+      "nombre": "Albanesa",
+      "padre": null,
+      "color": "#b8473e",
+      "nota": "Los albaneses de Albania, Kosovo y las regiones vecinas, y su diáspora histórica en Grecia (arvanitas).",
+      "wikipedia": {
+        "es": "Pueblo albanés",
+        "en": "Albanians"
+      }
     }
   ]
 }

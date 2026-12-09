@@ -2249,7 +2249,7 @@
         },
         {
           "desde": 1821,
-          "hasta": 2000,
+          "hasta": null,
           "nombre": "Grecia moderna",
           "resumen": "Guerra de independencia (1821) y creación del Estado griego en 1832."
         },
@@ -2285,7 +2285,7 @@
         },
         {
           "desde": 393,
-          "hasta": 2000,
+          "hasta": null,
           "nombre": "Cristianismo ortodoxo",
           "familia": "cristianismo-ortodoxo",
           "peso": "mayoritaria"
@@ -2313,6 +2313,62 @@
           "familia": "religiones-prehistoricas",
           "peso": "mayoritaria",
           "nota": "Sin textos en el continente hasta las tablillas en lineal B; se conoce por las tumbas. Creta tiene su propia entrada."
+        },
+        {
+          "desde": 50,
+          "hasta": 392,
+          "nombre": "Cristianismo (comunidades de Corinto, Filipos, Tesalónica y Atenas)",
+          "familia": "cristianismo",
+          "peso": "minoritaria",
+          "nota": "Pablo funda o visita comunidades en Filipos, Tesalónica, Atenas y Corinto hacia 49-52; el cristianismo crece en los siglos siguientes y pasa a ser la religión oficial del Imperio con los edictos de Teodosio (380-392)."
+        },
+        {
+          "desde": -300,
+          "hasta": 1943,
+          "nombre": "Judaísmo (romaniotas y, desde 1492, sefardíes de Salónica)",
+          "familia": "judaismo",
+          "peso": "minoritaria",
+          "nota": "Comunidades judías de habla griega (romaniotas) en Delos, Atenas, Corinto y Tesalónica desde la época helenística. Tras la expulsión de España (1492) llegan sefardíes: en 1519 eran el 56 % de Salónica y en 1613 el 68 %. En 1943-1944 fue deportada y asesinada la gran mayoría de los judíos de Grecia."
+        },
+        {
+          "desde": 1944,
+          "hasta": null,
+          "nombre": "Judaísmo (comunidades que sobrevivieron a la Shoá)",
+          "familia": "judaismo",
+          "peso": "minoritaria",
+          "nota": "Quedaron unos miles de judíos, sobre todo en Atenas y Salónica; la mayoría de los sobrevivientes emigró a Israel y a Estados Unidos."
+        },
+        {
+          "desde": 824,
+          "hasta": 961,
+          "nombre": "Islam sunita (Emirato de Creta)",
+          "familia": "islam-sunni",
+          "peso": "minoritaria",
+          "nota": "Un grupo de andalusíes expulsado de Córdoba toma Creta hacia 824 y funda un emirato que Bizancio recupera en 961 con Nicéforo Focas. Fuera de Creta, no hay población musulmana estable en estos siglos."
+        },
+        {
+          "desde": 1204,
+          "hasta": null,
+          "nombre": "Catolicismo (latinos, venecianos y comunidades de las Cícladas y las islas Jónicas)",
+          "familia": "catolicismo",
+          "peso": "minoritaria",
+          "nota": "Tras la Cuarta Cruzada, francos y venecianos dominan partes de Grecia (Atenas, Morea, Creta, las Cícladas, las islas Jónicas); sus comunidades católicas sobreviven al fin de esos dominios, sobre todo en las islas (Siros, Tinos)."
+        },
+        {
+          "desde": 1458,
+          "hasta": 1922,
+          "nombre": "Islam sunita (turcos y conversos)",
+          "familia": "islam-sunni",
+          "peso": "importante",
+          "nota": "Colonos turcos y conversos de la región, concentrados en Macedonia, Tracia, Tesalia, Creta y las ciudades. Una estimación del consulado griego de Salónica de 1884 cuenta unos 565.000 musulmanes frente a 1.073.000 griegos en la actual Macedonia griega; en el Peloponeso y en el sur eran una minoría menor."
+        },
+        {
+          "desde": 1923,
+          "hasta": null,
+          "nombre": "Islam sunita (minoría de Tracia occidental)",
+          "familia": "islam-sunni",
+          "peso": "minoritaria",
+          "nota": "El intercambio de poblaciones del tratado de Lausana (1923) sacó de Grecia a casi todos los musulmanes salvo los de Tracia occidental (turcos, pomacos y romaníes), a quienes el tratado reconoce como minoría religiosa."
         }
       ],
       "culturas": [
@@ -2325,7 +2381,7 @@
         },
         {
           "desde": -1600,
-          "hasta": 2000,
+          "hasta": null,
           "nombre": "Griega",
           "familia": "griega",
           "peso": "mayoritaria"
@@ -2352,6 +2408,102 @@
           "nombre": "Neolítica final y calcolítica del Egeo",
           "familia": "neolitica-europea",
           "peso": "mayoritaria"
+        },
+        {
+          "desde": -300,
+          "hasta": 1491,
+          "nombre": "Judía romaniota",
+          "familia": "judia",
+          "peso": "minoritaria",
+          "nota": "Judíos de habla griega, presentes desde la época helenística."
+        },
+        {
+          "desde": 1492,
+          "hasta": 1943,
+          "nombre": "Sefardí (Salónica y otras ciudades)",
+          "familia": "sefardi",
+          "peso": "minoritaria",
+          "nota": "Judíos expulsados de España y Portugal que se instalan en el Imperio otomano; en Salónica son mayoría de la ciudad hasta 1912."
+        },
+        {
+          "desde": 1944,
+          "hasta": null,
+          "nombre": "Judía (romaniotas y sefardíes tras la Shoá)",
+          "familia": "judia",
+          "peso": "minoritaria",
+          "nota": "Comunidades que quedan después de la deportación de 1943-1944."
+        },
+        {
+          "desde": 580,
+          "hasta": 900,
+          "nombre": "Eslava (sklaviniai del Peloponeso, Tesalia y Macedonia)",
+          "familia": "eslava-meridional",
+          "peso": "minoritaria",
+          "nota": "Comunidades eslavas instaladas desde fines del siglo VI; Bizancio las somete y las helleniza desde el siglo IX (Fine 1983)."
+        },
+        {
+          "desde": 1913,
+          "hasta": null,
+          "nombre": "Eslavófona de Macedonia (norte de Grecia)",
+          "familia": "eslava-meridional",
+          "peso": "minoritaria",
+          "nota": "El censo de 1928 contó 81.984 hablantes de «eslavo-macedonio»; cuánta gente se identifica como macedonia, búlgara o griega se discute y desde 1951 no hay censo de lenguas."
+        },
+        {
+          "desde": 1204,
+          "hasta": 1797,
+          "nombre": "Latina (francos y venecianos en Creta, las Cícladas y las islas Jónicas)",
+          "familia": "italiana",
+          "peso": "minoritaria",
+          "nota": "Dominios francos y venecianos surgidos tras la Cuarta Cruzada; Venecia gobierna las islas Jónicas hasta 1797 y Creta hasta 1669."
+        },
+        {
+          "desde": 1300,
+          "hasta": 1989,
+          "nombre": "Albanesa (arvanitas)",
+          "familia": "albanesa",
+          "peso": "minoritaria",
+          "nota": "Soldados y campesinos albaneses se instalan en Ática, Beocia y el Peloponeso desde el siglo XIII-XIV; muchos arvanitas se destacan en la guerra de independencia. Hoy la mayoría se identifica como griega."
+        },
+        {
+          "desde": 1990,
+          "hasta": null,
+          "nombre": "Albanesa (inmigración reciente)",
+          "familia": "albanesa",
+          "peso": "minoritaria",
+          "nota": "Tras 1990 llega una inmigración albanesa grande: el censo de 2011 registró unos 480.000 ciudadanos albaneses (cerca del 4,4 % de la población)."
+        },
+        {
+          "desde": 1000,
+          "hasta": null,
+          "nombre": "Valaca (arrumanos del Pindo y de Tesalia)",
+          "familia": "rumana",
+          "peso": "minoritaria",
+          "nota": "Pastores de lengua romance, documentados en Tesalia desde el siglo XI. En el censo de 1951 figuraban unos 40.000 hablantes de arrumano en Grecia; casi todos se consideran griegos."
+        },
+        {
+          "desde": 1350,
+          "hasta": null,
+          "nombre": "Romaní (gitana)",
+          "familia": "gitana",
+          "peso": "minoritaria",
+          "nota": "Grupos romaníes aparecen en las islas y en el Peloponeso desde el siglo XIV; las estimaciones actuales van de 200.000 a 300.000 personas en todo el país."
+        },
+        {
+          "desde": 1458,
+          "hasta": 1922,
+          "nombre": "Turca otomana",
+          "familia": "turca",
+          "peso": "minoritaria",
+          "nota": "Funcionarios, guarniciones y colonos turcos del Imperio otomano."
+        },
+        {
+          "desde": 1923,
+          "hasta": null,
+          "nombre": "Turca (minoría de Tracia occidental)",
+          "familia": "turca",
+          "peso": "minoritaria",
+          "nota": "Minoría musulmana reconocida por el tratado de Lausana."
         }
       ],
       "idiomas": [
@@ -2360,7 +2512,7 @@
           "hasta": -1451,
           "nombre": "Protogriego y lenguas del sustrato prehelénico",
           "familia": "griego",
-          "peso": "importante",
+          "peso": "mayoritaria",
           "nota": "El griego se atestigua desde los textos en lineal B (hacia 1450 a. C.); antes no hay escritura continental, y el sustrato prehelénico (topónimos terminados en -nthos o -ssos) indica que se hablaban otras lenguas, cuya naturaleza se discute."
         },
         {
@@ -2373,7 +2525,7 @@
         },
         {
           "desde": -1450,
-          "hasta": 2000,
+          "hasta": null,
           "nombre": "Griego",
           "familia": "griego",
           "peso": "mayoritaria"
@@ -2385,6 +2537,86 @@
           "familia": "preindoeuropeas",
           "peso": "mayoritaria",
           "nota": "Lo que queda son topónimos terminados en -nthos o -ssos (Corinto, Cnosos); no se sabe qué lenguas eran ni si eran una sola."
+        },
+        {
+          "desde": 580,
+          "hasta": 900,
+          "nombre": "Eslavo (sklaviniai)",
+          "familia": "eslavas-meridionales",
+          "peso": "minoritaria",
+          "nota": "Lengua de los eslavos instalados desde fines del siglo VI, hasta su helenización."
+        },
+        {
+          "desde": 1913,
+          "hasta": null,
+          "nombre": "Eslavo de Macedonia (búlgaro-macedonio)",
+          "familia": "eslavas-meridionales",
+          "peso": "minoritaria",
+          "nota": "El censo de 1928 contó 81.984 hablantes; algunos estudios de campo de 1993 hallaron que se mantiene en decenas de aldeas de Florina y Kastoria. Las cifras actuales van de 10.000 a 300.000."
+        },
+        {
+          "desde": 1204,
+          "hasta": 1797,
+          "nombre": "Italiano y véneto (Creta e islas Jónicas)",
+          "familia": "italiano",
+          "peso": "minoritaria",
+          "nota": "Lengua de la administración y de la élite veneciana."
+        },
+        {
+          "desde": 1300,
+          "hasta": 1989,
+          "nombre": "Albanés (arvanítika)",
+          "familia": "albanes",
+          "peso": "minoritaria",
+          "nota": "Dialecto albanés de los arvanitas; en retroceso y hoy casi sin transmisión a los jóvenes."
+        },
+        {
+          "desde": 1990,
+          "hasta": null,
+          "nombre": "Albanés (inmigrantes)",
+          "familia": "albanes",
+          "peso": "minoritaria",
+          "nota": "Lengua de la inmigración albanesa desde 1990."
+        },
+        {
+          "desde": 1000,
+          "hasta": null,
+          "nombre": "Arrumano (valaco)",
+          "familia": "rumano",
+          "peso": "minoritaria",
+          "nota": "Lengua romance de los pastores del Pindo y de Macedonia."
+        },
+        {
+          "desde": 1350,
+          "hasta": null,
+          "nombre": "Romaní",
+          "familia": "indoarias",
+          "peso": "minoritaria",
+          "nota": "Lengua indoaria de los romaníes."
+        },
+        {
+          "desde": 1492,
+          "hasta": 1943,
+          "nombre": "Judeoespañol (ladino)",
+          "familia": "espanol",
+          "peso": "minoritaria",
+          "nota": "Lengua de los sefardíes de Salónica y de otras ciudades; la Shoá terminó con su comunidad de hablantes."
+        },
+        {
+          "desde": 1458,
+          "hasta": 1922,
+          "nombre": "Turco otomano",
+          "familia": "turco",
+          "peso": "minoritaria",
+          "nota": "Lengua de la administración y de los musulmanes turcos."
+        },
+        {
+          "desde": 1923,
+          "hasta": null,
+          "nombre": "Turco (Tracia occidental)",
+          "familia": "turco",
+          "peso": "minoritaria",
+          "nota": "Lengua de la minoría musulmana de Tracia occidental."
         }
       ],
       "demografia": [
@@ -2788,9 +3020,9 @@
         },
         {
           "desde": 1861,
-          "hasta": null,
-          "nombre": "Italia unificada",
-          "resumen": "Reino de Italia desde 1861 y República desde 1946. La República Italiana en el siglo XXI, dentro de la Unión Europea y de la zona euro."
+          "hasta": 1922,
+          "nombre": "Reino de Italia",
+          "resumen": "Unificación bajo la casa de Saboya en 1861, con Venecia en 1866 y Roma, capital desde 1871; Italia entra en la Primera Guerra Mundial en 1915."
         },
         {
           "desde": -2200,
@@ -2809,6 +3041,24 @@
           "hasta": -900,
           "nombre": "Bronce reciente y final",
           "resumen": "Fase subapenínica en el sur y Canegrate en el noroeste; las terramare se abandonan hacia 1150 a. C. y desde hacia 1175 a. C. se extiende la cultura protovillanoviana, de los campos de urnas."
+        },
+        {
+          "desde": 1922,
+          "hasta": 1943,
+          "nombre": "Italia fascista",
+          "resumen": "Mussolini es nombrado jefe de gobierno en 1922; régimen de partido único, conquista de Etiopía (1935-1936), leyes raciales de 1938 y entrada en la guerra en 1940."
+        },
+        {
+          "desde": 1943,
+          "hasta": 1946,
+          "nombre": "Guerra, ocupación alemana y fin de la monarquía",
+          "resumen": "Armisticio de septiembre de 1943, ocupación alemana del centro y el norte con la República Social Italiana, Resistencia y liberación en abril de 1945; el referéndum de junio de 1946 elige la república."
+        },
+        {
+          "desde": 1946,
+          "hasta": null,
+          "nombre": "República Italiana",
+          "resumen": "Constitución de 1948; miembro fundador de la Comunidad Económica Europea (1957), de la actual Unión Europea y de la zona euro."
         }
       ],
       "religiones": [
@@ -2870,6 +3120,46 @@
           "nombre": "Incineración en urnas (subapenínica, Canegrate y campos de urnas)",
           "familia": "religiones-prehistoricas",
           "peso": "mayoritaria"
+        },
+        {
+          "desde": -139,
+          "hasta": null,
+          "nombre": "Judaísmo (Roma, el sur y las ciudades del norte)",
+          "familia": "judaismo",
+          "peso": "minoritaria",
+          "nota": "Hay judíos en Roma desde el siglo II a. C. (Valerio Máximo cuenta una expulsión en 139 a. C.); Pablo IV crea el gueto de Roma en 1555; las leyes raciales de 1938 los excluyen de la vida pública y desde 1943 se los deporta. El año -139 sigue a Valerio Máximo (1.3.3), que cuenta la expulsión de los judíos de Roma de ese año."
+        },
+        {
+          "desde": 489,
+          "hasta": 680,
+          "nombre": "Arrianismo (ostrogodos y longobardos)",
+          "familia": "arrianismo",
+          "peso": "minoritaria",
+          "nota": "Era la religión de las élites germánicas; los longobardos pasan al catolicismo en el siglo VII."
+        },
+        {
+          "desde": 1180,
+          "hasta": null,
+          "nombre": "Protestantismo (valdenses y otras iglesias)",
+          "familia": "protestantismo",
+          "peso": "minoritaria",
+          "nota": "Los valdenses nacen de la predicación de Valdo de Lyon hacia 1170 y se refugian en los valles alpinos del Piamonte; en 1532 adhieren a la Reforma y reciben derechos civiles en 1848."
+        },
+        {
+          "desde": 1990,
+          "hasta": null,
+          "nombre": "Islam sunita (inmigrantes)",
+          "familia": "islam-sunni",
+          "peso": "minoritaria",
+          "nota": "Comunidad formada sobre todo por inmigrantes de Marruecos, Albania, Egipto y otros países desde los años 1990. Antes hubo presencia musulmana en el sur (emirato de Bari, hacia 847-871)."
+        },
+        {
+          "desde": 1224,
+          "hasta": 1300,
+          "nombre": "Islam sunita (colonia de Lucera)",
+          "familia": "islam-sunni",
+          "peso": "minoritaria",
+          "nota": "Colonia de los musulmanes de Sicilia deportados por Federico II desde 1224; Carlos II de Anjou la destruye en 1300."
         }
       ],
       "culturas": [
@@ -3003,6 +3293,22 @@
           "familia": "campos-de-urnas",
           "peso": "importante",
           "nota": "Cultura del Bronce final con incineración en urnas, parte del sistema de los campos de urnas. Que llevara el protoitálico es una hipótesis sin textos que la respalden."
+        },
+        {
+          "desde": -139,
+          "hasta": null,
+          "nombre": "Judía (italkim, sefardí y asquenazí)",
+          "familia": "judia",
+          "peso": "minoritaria",
+          "nota": "Los judíos italianos son una de las comunidades más antiguas de Europa; a la tradición propia, llamada italkim, se sumaron sefardíes expulsados de España y asquenazíes."
+        },
+        {
+          "desde": 489,
+          "hasta": 774,
+          "nombre": "Germánica (ostrogodos y longobardos)",
+          "familia": "germanica",
+          "peso": "minoritaria",
+          "nota": "Los ostrogodos gobiernan desde 489-493 hasta 553 y los longobardos desde 568 hasta 774; los romanizados seguían siendo la mayoría."
         }
       ],
       "idiomas": [
@@ -3112,10 +3418,50 @@
         },
         {
           "desde": 900,
-          "hasta": 2000,
+          "hasta": null,
           "nombre": "Italiano (con dialectos regionales)",
           "familia": "italiano",
           "peso": "mayoritaria"
+        },
+        {
+          "desde": 568,
+          "hasta": 800,
+          "nombre": "Longobardo",
+          "familia": "germanicas",
+          "peso": "minoritaria",
+          "nota": "Lengua germánica de los longobardos, que se pierde en pocas generaciones por el latín; dejó préstamos en el italiano."
+        },
+        {
+          "desde": 600,
+          "hasta": null,
+          "nombre": "Alemán (Tirol del Sur y valles alpinos)",
+          "familia": "aleman",
+          "peso": "minoritaria",
+          "nota": "Los bávaros se asientan en el Tirol del Sur desde fines del siglo VI; la ley 482 de 1999 reconoce a las poblaciones germánicas como minoría histórica. El año 600 es aproximado."
+        },
+        {
+          "desde": 600,
+          "hasta": null,
+          "nombre": "Esloveno (Trieste y Friuli oriental)",
+          "familia": "eslavas-meridionales",
+          "peso": "minoritaria",
+          "nota": "Los eslovenos viven en el este de Friuli y en Trieste desde la Alta Edad Media; la ley 482 de 1999 los reconoce como minoría histórica. Los eslavos se asientan en el Friuli oriental y el Carso desde fines del siglo VI; el año 600 es aproximado."
+        },
+        {
+          "desde": 900,
+          "hasta": null,
+          "nombre": "Friulano, ladino y otras lenguas romances de los Alpes",
+          "familia": "romances",
+          "peso": "minoritaria",
+          "nota": "El friulano y el ladino de los Dolomitas son lenguas romances distintas del italiano, reconocidas por la ley 482 de 1999. La ley reconoce que la minoría existe hoy, no desde cuándo; el año 900 es aproximado y marca la formación de la lengua, cuyos textos escritos aparecen entre los siglos XIII y XIV."
+        },
+        {
+          "desde": 1450,
+          "hasta": null,
+          "nombre": "Albanés (arbëreshë)",
+          "familia": "albanes",
+          "peso": "minoritaria",
+          "nota": "Se habla en comunidades del sur y de Sicilia fundadas por refugiados albaneses desde el siglo XV; la ley 482 de 1999 las reconoce como minoría histórica. Las migraciones albanesas al sur de Italia son del siglo XV, tras el avance otomano en los Balcanes; el año 1450 es aproximado."
         }
       ],
       "demografia": [
@@ -11417,6 +11763,455 @@
         "en": "Chalcedonian Definition"
       },
       "confianza": "alta"
+    },
+    {
+      "id": "storia-degli-ebrei-in-italia-milano-1963",
+      "titulo": "Historia de los judíos en Italia",
+      "titulo_original": "Storia degli ebrei in Italia",
+      "autor": "Attilio Milano",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "historia",
+      "escrita": {
+        "anio": 1963,
+        "aprox": false,
+        "lugar": "Turín",
+        "lon": 7.676,
+        "lat": 45.079
+      },
+      "trata": {
+        "regiones": [
+          "italia",
+          "galia-cisalpina",
+          "sicilia",
+          "cerdena-corcega"
+        ],
+        "desde": -139,
+        "hasta": 1963
+      },
+      "idioma_original": "Italiano",
+      "soporte": "Libro",
+      "resumen": "Historia de las comunidades judías de la península y las islas desde la Antigüedad hasta las leyes raciales de 1938 y la persecución de 1943-1945. Sigue el asentamiento judío en Roma, en el sur, en Sicilia y Cerdeña y en las ciudades del norte, los guetos y la emancipación.",
+      "por_que_importa": "Es la obra de conjunto clásica sobre los judíos de Italia, con la que se sitúan sus comunidades en cada región y cada siglo.",
+      "leer": [],
+      "confianza": "alta"
+    },
+    {
+      "id": "i-valdesi-tourn-1977",
+      "titulo": "Los valdenses",
+      "titulo_original": "I valdesi",
+      "autor": "Giorgio Tourn",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "historia",
+      "escrita": {
+        "anio": 1977,
+        "aprox": false,
+        "lugar": "Turín",
+        "lon": 7.676,
+        "lat": 45.079
+      },
+      "trata": {
+        "regiones": [
+          "italia",
+          "galia-cisalpina"
+        ],
+        "desde": 1170,
+        "hasta": 1977
+      },
+      "idioma_original": "Italiano",
+      "soporte": "Libro",
+      "resumen": "Historia del movimiento valdense desde Valdo de Lyon, hacia 1170, hasta el siglo XX: su expansión por los valles alpinos del Piamonte, las persecuciones, la adhesión a la Reforma suiza en 1532 y la emancipación civil de 1848.",
+      "por_que_importa": "Sostiene que hubo comunidades valdenses en el Piamonte y Lombardía desde fines del siglo XII y sirve de base para ubicar el protestantismo italiano más antiguo.",
+      "leer": [],
+      "confianza": "alta"
+    },
+    {
+      "id": "legge-482-1999-minoranze-linguistiche",
+      "titulo": "Ley 482 de 1999: normas de tutela de las minorías lingüísticas históricas",
+      "titulo_original": "Legge 15 dicembre 1999, n. 482: Norme in materia di tutela delle minoranze linguistiche storiche",
+      "autor": "Parlamento de la República Italiana",
+      "autor_id": null,
+      "tipo": "primaria",
+      "genero": "legal",
+      "escrita": {
+        "anio": 1999,
+        "aprox": false,
+        "lugar": "Roma",
+        "lon": 12.4964,
+        "lat": 41.9028
+      },
+      "trata": {
+        "regiones": [
+          "italia",
+          "galia-cisalpina",
+          "sicilia",
+          "cerdena-corcega"
+        ],
+        "desde": 1999,
+        "hasta": 1999
+      },
+      "idioma_original": "Italiano",
+      "soporte": "Ley",
+      "resumen": "Ley italiana que reconoce y protege a las minorías lingüísticas históricas del país: las poblaciones albanesas, catalana, germánicas, griegas, eslovenas y croatas, y las que hablan francés, franco-provenzal, friulano, ladino, occitano y sardo.",
+      "por_que_importa": "Es la lista oficial de las minorías lingüísticas históricas de Italia, con la que se ubican en la península y las islas.",
+      "leer": [],
+      "confianza": "alta"
+    },
+    {
+      "id": "a-concise-history-of-italy-duggan-1994",
+      "titulo": "Breve historia de Italia",
+      "titulo_original": "A Concise History of Italy",
+      "autor": "Christopher Duggan",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "historia",
+      "escrita": {
+        "anio": 1994,
+        "aprox": false,
+        "lugar": "Cambridge",
+        "lon": 0.122,
+        "lat": 52.208
+      },
+      "trata": {
+        "regiones": [
+          "italia",
+          "galia-cisalpina"
+        ],
+        "desde": 1400,
+        "hasta": 2014
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Libro",
+      "resumen": "Historia de Italia desde el Renacimiento hasta el siglo XXI, en la edición de 2014: las guerras de Italia, el dominio español y austríaco, el Risorgimento y la unificación, el fascismo, la Segunda Guerra Mundial y la República.",
+      "por_que_importa": "Es una síntesis académica de la historia moderna de Italia, útil para fijar cuándo cambió el régimen político.",
+      "leer": [],
+      "wikipedia": {
+        "en": "Christopher Duggan"
+      },
+      "confianza": "media"
+    },
+    {
+      "id": "a-short-history-of-the-jews-brenner-2010",
+      "titulo": "Breve historia de los judíos",
+      "titulo_original": "A Short History of the Jews",
+      "autor": "Michael Brenner",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "historia",
+      "escrita": {
+        "anio": 2010,
+        "aprox": false,
+        "lugar": "Princeton",
+        "lon": -74.657,
+        "lat": 40.352
+      },
+      "trata": {
+        "regiones": [
+          "italia",
+          "alemania",
+          "norico",
+          "bohemia",
+          "polonia",
+          "hungria"
+        ],
+        "desde": 300,
+        "hasta": 2010
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Libro",
+      "resumen": "Historia de los judíos desde la Antigüedad hasta hoy, con atención a Europa: las comunidades de Renania, el mundo asquenazí, el yidis, los judíos de Europa central y oriental, la emancipación, la Shoá y las comunidades de posguerra.",
+      "por_que_importa": "Es una síntesis académica reciente de la historia judía, útil para fechar el asentamiento y la desaparición de las comunidades de Europa.",
+      "leer": [],
+      "confianza": "media"
+    },
+    {
+      "id": "renfrew-emergence-of-civilisation-1972",
+      "titulo": "El surgimiento de la civilización: las Cícladas y el Egeo en el tercer milenio a. C.",
+      "titulo_original": "The Emergence of Civilisation: The Cyclades and the Aegean in the Third Millennium BC",
+      "autor": "Colin Renfrew",
+      "autor_id": "colin-renfrew",
+      "tipo": "secundaria",
+      "genero": "arqueologia",
+      "escrita": {
+        "anio": 1972,
+        "aprox": false,
+        "lugar": "Londres",
+        "lon": -0.128,
+        "lat": 51.507
+      },
+      "trata": {
+        "regiones": [
+          "grecia"
+        ],
+        "desde": -3500,
+        "hasta": -2000
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Libro",
+      "resumen": "Estudio de la transición del Neolítico a la Edad del Bronce en las Cícladas y el Egeo. Propone que la cultura cicládica, la minoica y la heládica se explican por procesos locales de intensificación agrícola y comercio, no por difusión desde el Oriente.",
+      "por_que_importa": "Es la obra que fijó el marco para estudiar el Neolítico final y el Bronce antiguo del Egeo.",
+      "leer": [],
+      "wikipedia": {
+        "es": "Colin Renfrew",
+        "en": "Colin Renfrew"
+      },
+      "confianza": "alta"
+    },
+    {
+      "id": "runciman-great-church-in-captivity-1968",
+      "titulo": "La Gran Iglesia cautiva",
+      "titulo_original": "The Great Church in Captivity",
+      "autor": "Steven Runciman",
+      "autor_id": "runciman",
+      "tipo": "secundaria",
+      "genero": "historia",
+      "escrita": {
+        "anio": 1968,
+        "aprox": false,
+        "lugar": "Cambridge",
+        "lon": 0.122,
+        "lat": 52.208
+      },
+      "trata": {
+        "regiones": [
+          "grecia",
+          "balcanes",
+          "rumania"
+        ],
+        "desde": 1453,
+        "hasta": 1821
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Libro",
+      "resumen": "Historia del Patriarcado de Constantinopla desde la caída de Bizancio hasta la guerra de independencia griega. Trata a las comunidades ortodoxas bajo el dominio otomano, el sistema de millet y los fanariotas.",
+      "por_que_importa": "Muestra cómo vivían los ortodoxos del Imperio otomano.",
+      "leer": [],
+      "wikipedia": {
+        "es": "Steven Runciman",
+        "en": "Steven Runciman"
+      },
+      "confianza": "alta"
+    },
+    {
+      "id": "fraser-the-gypsies-1992",
+      "titulo": "Los gitanos",
+      "titulo_original": "The Gypsies",
+      "autor": "Angus Fraser",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "historia",
+      "escrita": {
+        "anio": 1992,
+        "aprox": false,
+        "lugar": "Oxford",
+        "lon": -1.258,
+        "lat": 51.752
+      },
+      "trata": {
+        "regiones": [
+          "grecia",
+          "balcanes",
+          "rumania",
+          "baltico",
+          "escandinavia"
+        ],
+        "desde": 1300,
+        "hasta": 1990
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Libro",
+      "resumen": "Historia de los romaníes desde su origen en la India y su llegada a Europa en la Edad Media hasta el siglo XX. Atiende a la esclavitud en los principados rumanos, a las persecuciones y al genocidio nazi.",
+      "por_que_importa": "Es la historia general más usada de los romaníes.",
+      "leer": [],
+      "confianza": "alta"
+    },
+    {
+      "id": "mazower-salonica-city-of-ghosts-2004",
+      "titulo": "Salónica, ciudad de fantasmas: cristianos, musulmanes y judíos, 1430-1950",
+      "titulo_original": "Salonica, City of Ghosts: Christians, Muslims and Jews 1430–1950",
+      "autor": "Mark Mazower",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "historia",
+      "escrita": {
+        "anio": 2004,
+        "aprox": false,
+        "lugar": "Londres",
+        "lon": -0.128,
+        "lat": 51.507
+      },
+      "trata": {
+        "regiones": [
+          "grecia"
+        ],
+        "desde": 1430,
+        "hasta": 1950
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Libro",
+      "resumen": "Historia de Salónica desde la conquista otomana hasta 1950. Muestra la convivencia de griegos, turcos y judíos sefardíes, el fin del imperio, el intercambio de poblaciones y la deportación de los judíos en 1943.",
+      "por_que_importa": "Documenta la composición religiosa y étnica de la ciudad más grande del norte de Grecia.",
+      "leer": [],
+      "wikipedia": {
+        "es": "Mark Mazower",
+        "en": "Mark Mazower"
+      },
+      "confianza": "alta"
+    },
+    {
+      "id": "clogg-minorities-in-greece-2002",
+      "titulo": "Minorías en Grecia: aspectos de una sociedad plural",
+      "titulo_original": "Minorities in Greece: Aspects of a Plural Society",
+      "autor": "Richard Clogg",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "historia",
+      "escrita": {
+        "anio": 2002,
+        "aprox": false,
+        "lugar": "Londres",
+        "lon": -0.128,
+        "lat": 51.507
+      },
+      "trata": {
+        "regiones": [
+          "grecia"
+        ],
+        "desde": 1821,
+        "hasta": 2000
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Libro colectivo",
+      "resumen": "Obra colectiva sobre las minorías de Grecia: los musulmanes de Tracia, los eslavófonos, los valacos, los arvanitas, los judíos, los romaníes. Cuenta la política del Estado hacia cada una.",
+      "por_que_importa": "Es la referencia sobre las minorías de la Grecia moderna.",
+      "leer": [],
+      "wikipedia": {
+        "es": "Richard Clogg",
+        "en": "Richard Clogg"
+      },
+      "confianza": "alta"
+    },
+    {
+      "id": "fleming-greece-a-jewish-history-2008",
+      "titulo": "Grecia: una historia judía",
+      "titulo_original": "Greece: A Jewish History",
+      "autor": "K. E. Fleming",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "historia",
+      "escrita": {
+        "anio": 2008,
+        "aprox": false,
+        "lugar": "Princeton",
+        "lon": -74.657,
+        "lat": 40.352
+      },
+      "trata": {
+        "regiones": [
+          "grecia"
+        ],
+        "desde": -300,
+        "hasta": 2000
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Libro",
+      "resumen": "Historia de los judíos de Grecia desde la Antigüedad hasta la actualidad: romaniotas, sefardíes de Salónica, la Shoá y la comunidad de hoy. Atiende al lugar de los judíos en el Estado griego.",
+      "por_que_importa": "Es la historia general de los judíos de Grecia.",
+      "leer": [],
+      "confianza": "alta"
+    },
+    {
+      "id": "treadgold-byzantine-state-and-society-1997",
+      "titulo": "Una historia del Estado y la sociedad bizantinos",
+      "titulo_original": "A History of the Byzantine State and Society",
+      "autor": "Warren Treadgold",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "historia",
+      "escrita": {
+        "anio": 1997,
+        "aprox": false,
+        "lugar": "Stanford",
+        "lon": -122.166,
+        "lat": 37.424
+      },
+      "trata": {
+        "regiones": [
+          "grecia",
+          "balcanes"
+        ],
+        "desde": 285,
+        "hasta": 1461
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Libro",
+      "resumen": "Historia del Imperio bizantino de Diocleciano a la caída de Constantinopla. Trata los árabes en Creta, los eslavos de los Balcanes, la Cuarta Cruzada y los Estados sucesores.",
+      "por_que_importa": "Es la historia general bizantina más usada en inglés.",
+      "leer": [],
+      "wikipedia": {
+        "es": "Warren Treadgold",
+        "en": "Warren Treadgold"
+      },
+      "confianza": "alta"
+    },
+    {
+      "id": "miller-latins-in-the-levant-1908",
+      "titulo": "Los latinos en el Levante: historia de la Grecia franca, 1204-1566",
+      "titulo_original": "The Latins in the Levant: A History of Frankish Greece (1204–1566)",
+      "autor": "William Miller",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "historia",
+      "escrita": {
+        "anio": 1908,
+        "aprox": false,
+        "lugar": "Londres",
+        "lon": -0.128,
+        "lat": 51.507
+      },
+      "trata": {
+        "regiones": [
+          "grecia"
+        ],
+        "desde": 1204,
+        "hasta": 1566
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Libro",
+      "resumen": "Historia de los Estados francos y venecianos de Grecia tras la Cuarta Cruzada: el ducado de Atenas, el principado de Acaya, Creta y las Cícladas. Sigue su organización y su caída ante los otomanos.",
+      "por_que_importa": "Sigue siendo la historia narrativa más completa de la Grecia latina.",
+      "leer": [],
+      "confianza": "alta"
+    },
+    {
+      "id": "censo-grecia-2011-elstat",
+      "titulo": "Censo de población y viviendas de Grecia de 2011",
+      "titulo_original": "Απογραφή Πληθυσμού–Κατοικιών 2011",
+      "autor": "Autoridad Estadística Helénica (ELSTAT)",
+      "autor_id": null,
+      "tipo": "primaria",
+      "genero": "administrativo",
+      "escrita": {
+        "anio": 2014,
+        "aprox": false,
+        "lugar": "Atenas",
+        "lon": 23.7275,
+        "lat": 37.9838
+      },
+      "trata": {
+        "regiones": [
+          "grecia"
+        ],
+        "desde": 2011,
+        "hasta": 2011
+      },
+      "idioma_original": "Griego",
+      "soporte": "Censo",
+      "resumen": "Resultados del censo de 2011 de Grecia, con la población por nacionalidad. Registró unos 480.000 ciudadanos albaneses, la mayor comunidad extranjera.",
+      "por_que_importa": "Mide la inmigración reciente de Grecia.",
+      "leer": [],
+      "confianza": "media"
     }
   ],
   "personas": [
@@ -11715,7 +12510,8 @@
       "resumen": "Nacido en Halicarnaso, en Caria, viajó por Egipto, Fenicia, Mesopotamia y el Mar Negro. Sus Historias, sobre las guerras médicas y los pueblos del mundo conocido, le valieron el título de padre de la historia.",
       "obras": [
         "historias-herodoto",
-        "historias-de-herodoto-libros-ii-iii"
+        "historias-de-herodoto-libros-ii-iii",
+        "herodoto-historias-libro-iv"
       ],
       "wikipedia": {
         "es": "Heródoto",

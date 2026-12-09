@@ -923,7 +923,7 @@
       "resumen": "Las tierras del norte de la Rusia europea, de la península de Kola y Carelia al mar Blanco y la república de Komi: taiga y tundra habitadas por pueblos urálicos como los sami, carelios, komi y nenets. Nóvgorod las exploró desde el siglo XI en busca de pieles, y Arcángel fue el gran puerto ruso hacia Europa hasta la fundación de San Petersburgo.",
       "eras": [
         {
-          "desde": -1200,
+          "desde": 750,
           "hasta": 1100,
           "nombre": "Pueblos urálicos del norte",
           "resumen": "Sami, carelios, vepsios, komi y nenets viven de la caza, la pesca y el reno."
@@ -956,23 +956,30 @@
           "desde": -3400,
           "hasta": -2000,
           "nombre": "Cerámica de peine",
-          "resumen": "Cazadores, pescadores y recolectores de la cultura de la cerámica de peine (hacia 4200-2000), que dejan petroglifos en el lago Onega y el mar Blanco; hacia 2200 llegan los primeros bronces del fenómeno de Seima-Turbino."
+          "resumen": "Cazadores, pescadores y recolectores de la cultura de la cerámica de peine (hacia 4200-2000), que dejan petroglifos en el mar Blanco (Zalavruga) y en Kanozero, en Kola; hacia 2200 llegan los primeros bronces del fenómeno de Seima-Turbino."
         },
         {
           "desde": -2000,
           "hasta": -1200,
           "nombre": "Cazadores-pescadores con bronce",
           "resumen": "Cazadores y pescadores que reciben objetos de bronce y entierran a sus muertos en cementerios como el de la isla Bolshoy Oleny (hacia 1500-1400)."
+        },
+        {
+          "desde": -1199,
+          "hasta": 749,
+          "nombre": "Cazadores-pescadores del Bronce final y del Hierro",
+          "resumen": "Los cazadores, pescadores y criadores de reno del norte de Rusia reciben el hierro a lo largo del primer milenio a. C. y siguen sin Estados ni pueblos nombrados. Los hablantes de lenguas urálicas que después conocen las fuentes escritas (sami, carelios, vepsios, komis y samoyedos) son sus descendientes más probables.",
+          "nota": "Conocida solo por la arqueología y la lingüística comparada; no hay textos."
         }
       ],
       "religiones": [
         {
           "desde": -3400,
           "hasta": -2001,
-          "nombre": "Arte rupestre del lago Onega y del mar Blanco",
+          "nombre": "Arte rupestre del mar Blanco (Zalavruga, Erpin Pudas) y de Kanozero",
           "familia": "religiones-prehistoricas",
           "peso": "mayoritaria",
-          "nota": "Su sentido solo se puede inferir; no hay textos."
+          "nota": "Su sentido solo se puede inferir; no hay textos. Los petroglifos del lago Onega (Besov Nos) quedan en la región vecina. Los de Kanozero (Kola, hacia el 2.º y el 3.er milenio a. C.) no integran la lista de la UNESCO."
         },
         {
           "desde": -2000,
@@ -980,6 +987,62 @@
           "nombre": "Cementerios de cazadores (Bolshoy Oleny) y arte rupestre",
           "familia": "religiones-prehistoricas",
           "peso": "mayoritaria"
+        },
+        {
+          "desde": -1199,
+          "hasta": 749,
+          "nombre": "Arte rupestre, depósitos y entierros de cazadores-pescadores",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Sin textos: se conoce solo por la arqueología; los petroglifos y los cementerios muestran prácticas rituales, no creencias."
+        },
+        {
+          "desde": 750,
+          "hasta": 1399,
+          "nombre": "Religiones tradicionales de los pueblos urálicos (chamanismo y culto a espíritus)",
+          "familia": "paganismo-finico",
+          "peso": "mayoritaria",
+          "nota": "No hay fuentes de la época de los propios pueblos: la Vida de Esteban de Perm (Epifanio el Sabio, hacia 1396-1398) describe los ídolos y los bosques sagrados de los permios, y la etnografía posterior aporta el resto."
+        },
+        {
+          "desde": 1100,
+          "hasta": 1399,
+          "nombre": "Cristianismo ortodoxo (colonos y monasterios de Nóvgorod)",
+          "familia": "cristianismo-ortodoxo",
+          "peso": "minoritaria",
+          "nota": "Nóvgorod bautiza a carelios en 1227 y Esteban de Perm evangeliza a los komis desde 1379; el monasterio de Solovkí se funda hacia 1429-1436."
+        },
+        {
+          "desde": 1400,
+          "hasta": null,
+          "nombre": "Cristianismo ortodoxo",
+          "familia": "cristianismo-ortodoxo",
+          "peso": "mayoritaria",
+          "nota": "Con el poblamiento ruso de la costa del mar Blanco (pomores), del Dvina y de Komi, la ortodoxia se vuelve mayoritaria; los monasterios del norte (Solovkí, Kirilo-Belozerski) son centros religiosos de toda Rusia. Estimación por el poblamiento ruso y las conversiones de los komis desde 1379; no hay censos."
+        },
+        {
+          "desde": 1400,
+          "hasta": null,
+          "nombre": "Religiones tradicionales de komis, nenets y sami (con sincretismo cristiano)",
+          "familia": "paganismo-finico",
+          "peso": "minoritaria",
+          "nota": "Bautizados a la fuerza o por misión, los pueblos del norte mantuvieron el chamanismo y los cultos a espíritus mezclados con el cristianismo hasta bien entrado el siglo XX."
+        },
+        {
+          "desde": 1694,
+          "hasta": null,
+          "nombre": "Viejos creyentes (comunidades del Vyg y el Pomorie)",
+          "familia": "viejos-creyentes",
+          "peso": "minoritaria",
+          "nota": "La comunidad del Vyg, en la región del Onega, se funda en 1694 y es el centro de los viejos creyentes sin sacerdotes."
+        },
+        {
+          "desde": 1918,
+          "hasta": 1991,
+          "nombre": "Sin religión (ateísmo estatal; Solovkí como campo de prisioneros)",
+          "familia": "irreligion",
+          "peso": "importante",
+          "nota": "El monasterio de Solovkí fue campo de prisioneros en 1923-1939 y el Gulag llenó el norte de Komi y Arcángel."
         }
       ],
       "culturas": [
@@ -997,6 +1060,46 @@
           "familia": "cazadores-recolectores-del-norte",
           "peso": "mayoritaria",
           "nota": "Los primeros bronces llegan con el fenómeno de Seima-Turbino (hacia 2200-1900), un patrón de entierros con bronces parecidos y no una cultura única."
+        },
+        {
+          "desde": -1199,
+          "hasta": 749,
+          "nombre": "Cazadores-pescadores del norte con bronce y hierro",
+          "familia": "cazadores-recolectores-del-norte",
+          "peso": "mayoritaria",
+          "nota": "Sigue la tradición de cazadores y pescadores; la arqueología del norte es escasa."
+        },
+        {
+          "desde": 750,
+          "hasta": 1399,
+          "nombre": "Pueblos urálicos del norte (carelios, vepsios, komis, sami y nenets)",
+          "familia": "finesa",
+          "peso": "mayoritaria",
+          "nota": "Se agrupan bajo «finesa» los pueblos finoúgrios; los nenets son samoyedos, de otra rama urálica."
+        },
+        {
+          "desde": 1100,
+          "hasta": 1399,
+          "nombre": "Eslava oriental (novgorodenses)",
+          "familia": "eslava-oriental",
+          "peso": "minoritaria",
+          "nota": "Los novgorodenses cobran tributo en pieles y fundan puestos en el Dvina y el Onega."
+        },
+        {
+          "desde": 1400,
+          "hasta": null,
+          "nombre": "Rusa (pomores y colonos de Nóvgorod y Moscú)",
+          "familia": "rusa",
+          "peso": "mayoritaria",
+          "nota": "Los pomores, rusos de la costa del mar Blanco, son el núcleo de la población rusa del norte. Se discute si fue mayoritaria desde 1400: los komis se convierten desde 1379, la colonia rusa del Dvina es antigua, pero la cultura komi siguió siendo la mayoritaria en su territorio hasta el siglo XX."
+        },
+        {
+          "desde": 1400,
+          "hasta": null,
+          "nombre": "Carelios, vepsios, komis, nenets y sami",
+          "familia": "finesa",
+          "peso": "minoritaria",
+          "nota": "Pueblos urálicos que siguen en Carelia, Komi, el Nenets y Kola; en el censo ruso de 2010 los carelios, los vepsios y los komis eran minorías pequeñas dentro de sus repúblicas."
         }
       ],
       "idiomas": [
@@ -1007,6 +1110,54 @@
           "familia": "uralicas",
           "peso": "mayoritaria",
           "nota": "Se asocia la cerámica de peine con los hablantes de urálico; es una hipótesis, sin textos, y la patria del urálico se discute."
+        },
+        {
+          "desde": -1199,
+          "hasta": 749,
+          "nombre": "Lenguas sin documentar, probablemente urálicas",
+          "familia": "uralicas",
+          "peso": "mayoritaria",
+          "nota": "Hipótesis a partir de la lingüística comparada y los hidrónimos; no hay textos."
+        },
+        {
+          "desde": 750,
+          "hasta": 1399,
+          "nombre": "Lenguas urálicas: fínicas (carelio, vepsio), komi, sami y nenets",
+          "familia": "uralicas",
+          "peso": "mayoritaria",
+          "nota": "Su escritura es tardía: el único texto carelio medieval es una carta en corteza de abedul de Nóvgorod del siglo XIII, y el komi tuvo el primer alfabeto propio con Esteban de Perm (hacia 1372). El polígono incluye toda la república de Komi: los komis, o zirianos, eran probablemente el pueblo más numeroso, de modo que se agrupan las lenguas urálicas."
+        },
+        {
+          "desde": 1400,
+          "hasta": null,
+          "nombre": "Komi (permia), sami y nenets (samoyedo)",
+          "familia": "uralicas",
+          "peso": "minoritaria",
+          "nota": "Lenguas de otras ramas urálicas."
+        },
+        {
+          "desde": 1100,
+          "hasta": 1399,
+          "nombre": "Eslavo oriental antiguo (dialecto novgorodense)",
+          "familia": "eslavo-oriental",
+          "peso": "minoritaria",
+          "nota": "Las cortezas de abedul de Nóvgorod, escritas desde el siglo XI, dan el testimonio directo de ese dialecto."
+        },
+        {
+          "desde": 1400,
+          "hasta": null,
+          "nombre": "Ruso (dialectos del norte)",
+          "familia": "ruso",
+          "peso": "mayoritaria",
+          "nota": "Ruso de los pomores y de los colonos del Dvina. En el territorio komi el komi siguió siendo la lengua mayoritaria hasta el siglo XX; el peso del ruso desde 1400 es una estimación por el poblamiento ruso."
+        },
+        {
+          "desde": 1400,
+          "hasta": null,
+          "nombre": "Lenguas fínicas del norte (carelio y vepsio)",
+          "familia": "finicas",
+          "peso": "minoritaria",
+          "nota": "En 2010 el carelio y el vepsio tenían pocos hablantes y el ruso era la lengua habitual de casi todos."
         }
       ]
     },
@@ -1071,8 +1222,8 @@
       "resumen": "El curso medio del Volga y el Kama hasta los montes Urales, con Kazán, Samara, Ufá y Perm. Fue el país de la Bulgaria del Volga, que adoptó el islam en 922, y del kanato de Kazán, hasta que Iván el Terrible lo conquistó en 1552; hoy conviven allí rusos, tártaros, bashkires, chuvasios, maris y udmurtos.",
       "eras": [
         {
-          "desde": -1200,
-          "hasta": 700,
+          "desde": 400,
+          "hasta": 699,
           "nombre": "Pueblos fino-úgricos y túrquicos",
           "resumen": "Antepasados de maris, udmurtos y mordvinos en los bosques; nómadas en la estepa del sur."
         },
@@ -1129,6 +1280,27 @@
           "hasta": -1200,
           "nombre": "Srubnaya y fin de Sintashta",
           "resumen": "Srubnaya, la cultura de las tumbas de madera, ocupa la estepa del Volga y los Urales; en los Urales del sur aparece Mezhovskaya, y en los bosques del norte siguen los cazadores y pescadores."
+        },
+        {
+          "desde": -1199,
+          "hasta": -751,
+          "nombre": "Final del Bronce y comienzos del Hierro",
+          "resumen": "Termina la cultura Srubnaya en la estepa; en los Urales meridionales sigue Mezhovskaya y en los bosques del Volga y el Kama continúan los cazadores-pescadores y ganaderos de los que salen las culturas del Hierro.",
+          "nota": "Conocida solo por la arqueología."
+        },
+        {
+          "desde": -750,
+          "hasta": -251,
+          "nombre": "Hierro temprano: Ananyino, Gorodets y sauromatas",
+          "resumen": "En los bosques del Volga medio y el Kama, la cultura de Ananyino (siglos VIII a III a. C.) y la de Gorodets; en la estepa, los sauromatas de Heródoto, que hablaban escita según él (IV.117), y luego los sármatas.",
+          "nota": "Ananyino y Gorodets se atribuyen a antepasados de pueblos finoúgrios; es una hipótesis."
+        },
+        {
+          "desde": -250,
+          "hasta": 399,
+          "nombre": "Sármatas en la estepa; Pyanobor, Gorodets y Azelino en los bosques",
+          "resumen": "Los sármatas dominan la estepa del Volga y los Urales; en los bosques, la cultura de Pyanobor (siglo II a. C. a II d. C.) surgida de Ananyino, Gorodets y Azelino, con contactos comerciales con Asia oriental y el Imperio romano por las rutas de la seda.",
+          "nota": "Los bosques son conocidos por la arqueología; no hay textos."
         }
       ],
       "religiones": [
@@ -1154,6 +1326,102 @@
           "nombre": "Tumbas de madera bajo túmulos (Srubnaya)",
           "familia": "religiones-prehistoricas",
           "peso": "mayoritaria"
+        },
+        {
+          "desde": -1199,
+          "hasta": 399,
+          "nombre": "Entierros bajo túmulo, cementerios y amuletos (Ananyino, Gorodets, Pyanobor, sauromatas y sármatas)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Sin textos propios. En Pyanobor aparecen caballos en los entierros y amuletos hechos con dientes y huesos de depredadores."
+        },
+        {
+          "desde": 400,
+          "hasta": 921,
+          "nombre": "Religiones tradicionales fino-úgricas (mordvinos, maris, udmurtos, permios)",
+          "familia": "paganismo-finico",
+          "peso": "mayoritaria",
+          "nota": "Sin fuentes propias de la época; lo que se sabe viene de la etnografía y de fuentes posteriores. Los maris tienen bosques sagrados (kusoto) y los udmurtos, el culto del keremet."
+        },
+        {
+          "desde": 400,
+          "hasta": 921,
+          "nombre": "Tengrismo (búlgaros y otros pueblos túrquicos)",
+          "familia": "tengrismo",
+          "peso": "importante",
+          "nota": "Los pueblos túrquicos de la estepa veneraban a Tengri; las fuentes lo muestran tarde y de segunda mano."
+        },
+        {
+          "desde": 922,
+          "hasta": 1551,
+          "nombre": "Islam sunní (Bulgaria del Volga, Horda de Oro y kanato de Kazán)",
+          "familia": "islam-sunni",
+          "peso": "importante",
+          "nota": "El rey búlgaro Almış adopta el islam hacia 922, tras pedir al califa de Bagdad quien le enseñara; Uzbek Jan lo hace religión de la Horda de Oro en 1313. No se lo da como mayoritario: los chuvasios descienden de búlgaros que no se islamizaron, y maris, udmurtos, mordvinos y komi-permios seguían sus cultos; los bashkires, todavía paganos para Ibn Fadlan, se islamizan de forma gradual."
+        },
+        {
+          "desde": 922,
+          "hasta": 1551,
+          "nombre": "Religiones tradicionales fino-úgricas y tengrismo",
+          "familia": "paganismo-finico",
+          "peso": "importante",
+          "nota": "Con el islam en igualdad de peso, la región queda sin religión mayoritaria hasta 1799: no hay censos que digan cuál pesaba más."
+        },
+        {
+          "desde": 1552,
+          "hasta": null,
+          "nombre": "Religiones tradicionales de maris y udmurtos y cultos sincréticos",
+          "familia": "paganismo-finico",
+          "peso": "minoritaria",
+          "nota": "La conquista rusa bautizó a la fuerza a muchos; en el siglo XVIII y de nuevo en el XIX hubo conversiones masivas y recaídas («apostasías»); el paganismo mari y udmurto sobrevive hasta hoy."
+        },
+        {
+          "desde": 1552,
+          "hasta": 1799,
+          "nombre": "Islam sunní (tártaros, bashkires y otros)",
+          "familia": "islam-sunni",
+          "peso": "importante",
+          "nota": "Tras la conquista de Kazán (1552) el Estado destruyó mezquitas y bautizó a tártaros en 1740-1743; Catalina II dio libertad de culto a los musulmanes en 1773 y creó en 1788 la Administración Espiritual de Orenburgo."
+        },
+        {
+          "desde": 1552,
+          "hasta": 1799,
+          "nombre": "Cristianismo ortodoxo (rusos y conversos)",
+          "familia": "cristianismo-ortodoxo",
+          "peso": "importante",
+          "nota": "Se crea el arzobispado de Kazán en 1555; no hay censos fiables antes de 1795 y no se puede decir cuál de los dos pesaba más."
+        },
+        {
+          "desde": 1800,
+          "hasta": null,
+          "nombre": "Cristianismo ortodoxo",
+          "familia": "cristianismo-ortodoxo",
+          "peso": "mayoritaria",
+          "nota": "El censo de 1897 muestra mayoría ortodoxa en las gubernias del Volga y los Urales, con proporciones menores en Kazán, Ufá y Oremburgo, donde el islam era mucho más fuerte."
+        },
+        {
+          "desde": 1800,
+          "hasta": null,
+          "nombre": "Islam sunní (tártaros y bashkires)",
+          "familia": "islam-sunni",
+          "peso": "importante",
+          "nota": "Los tártaros y los bashkires, de origen musulmán, siguen siendo una parte importante de la población del polígono en el siglo XX; el ateísmo soviético se registra en su propia entrada."
+        },
+        {
+          "desde": 1700,
+          "hasta": null,
+          "nombre": "Viejos creyentes (Urales y Volga)",
+          "familia": "viejos-creyentes",
+          "peso": "minoritaria",
+          "nota": "Los viejos creyentes huyeron a los bosques del Volga y a los Urales; hoy siguen presentes."
+        },
+        {
+          "desde": 1918,
+          "hasta": 1991,
+          "nombre": "Sin religión (ateísmo estatal soviético)",
+          "familia": "irreligion",
+          "peso": "importante",
+          "nota": "La Iglesia y el islam fueron perseguidos; las cifras de la época son poco fiables."
         }
       ],
       "culturas": [
@@ -1231,6 +1499,116 @@
           "familia": "cordada",
           "peso": "importante",
           "nota": "Rama oriental de la cultura de Fatiánovo-Balánovo, del complejo de la cerámica cordada, con metalurgia del bronce desde hacia 2300; el conjunto se fecha hacia 2900-2050."
+        },
+        {
+          "desde": -1199,
+          "hasta": -251,
+          "nombre": "Bronce final y Hierro temprano de los bosques y los Urales (Ananyino, Gorodets)",
+          "familia": "hierro-europa-oriental",
+          "peso": "mayoritaria",
+          "nota": "Conocidas solo por la arqueología; se atribuyen a antepasados de pueblos finoúgrios, sin certeza."
+        },
+        {
+          "desde": -600,
+          "hasta": 399,
+          "nombre": "Sauromatas y sármatas de la estepa del Volga y los Urales",
+          "familia": "escita",
+          "peso": "importante",
+          "nota": "Los sauromatas (siglos VII a IV a. C.) y los sármatas son nómadas iranios orientales."
+        },
+        {
+          "desde": -250,
+          "hasta": 399,
+          "nombre": "Pyanobor, Gorodets y Azelino",
+          "familia": "hierro-europa-oriental",
+          "peso": "mayoritaria",
+          "nota": "Conocidas por la arqueología; se atribuyen a antepasados de pueblos finoúgrios."
+        },
+        {
+          "desde": 400,
+          "hasta": 749,
+          "nombre": "Pueblos fino-úgricos (mordvinos, maris, udmurtos y permios)",
+          "familia": "finesa",
+          "peso": "mayoritaria",
+          "nota": "Conocidos por la arqueología y la lingüística; en el siglo IV los hunos recorren la estepa."
+        },
+        {
+          "desde": 750,
+          "hasta": 1551,
+          "nombre": "Búlgara del Volga, tártara y bashkir",
+          "familia": "turca",
+          "peso": "mayoritaria",
+          "nota": "Los búlgaros del Volga, los kipchaks de la Horda de Oro y los tártaros de Kazán; los bashkires y los chuvasios pertenecen también al mundo túrquico."
+        },
+        {
+          "desde": 700,
+          "hasta": 1799,
+          "nombre": "Pueblos fino-úgricos (maris, udmurtos y komi-permios)",
+          "familia": "finesa",
+          "peso": "importante",
+          "nota": "Siguen en los bosques con su lengua y sus cultos, bajo la Bulgaria del Volga y luego bajo Moscú."
+        },
+        {
+          "desde": 1552,
+          "hasta": null,
+          "nombre": "Tártara (tártaros del Volga y de los Urales)",
+          "familia": "turca",
+          "peso": "importante",
+          "nota": "Hoy los tártaros, con los bashkires y los chuvasios, son una parte importante de la población de las repúblicas del Volga y los Urales (censo de 2010)."
+        },
+        {
+          "desde": 1552,
+          "hasta": 1799,
+          "nombre": "Rusa (colonos, guarniciones y ciudades)",
+          "familia": "rusa",
+          "peso": "importante",
+          "nota": "Con la conquista de Kazán y las fortalezas de Samara, Ufá y Oremburgo llegan rusos, que ya son importantes en las ciudades; sin censos fiables no se puede decir si pasaban a los tártaros y bashkires."
+        },
+        {
+          "desde": 1800,
+          "hasta": null,
+          "nombre": "Rusa",
+          "familia": "rusa",
+          "peso": "mayoritaria",
+          "nota": "El censo de 1897 da mayoría rusa en el conjunto de las gubernias, aunque en Kazán y Ufá la proporción era menor."
+        },
+        {
+          "desde": 900,
+          "hasta": null,
+          "nombre": "Bashkir",
+          "familia": "turca",
+          "peso": "importante",
+          "nota": "Ibn Fadlan los describe todavía paganos en 922; adoptan el islam de forma gradual. Se rebelan contra el dominio ruso en 1662-1664, 1681-1684, 1704-1711 y 1735-1740, esta última por la fundación de Orenburg."
+        },
+        {
+          "desde": 1552,
+          "hasta": null,
+          "nombre": "Chuvasia",
+          "familia": "turca",
+          "peso": "importante",
+          "nota": "Túrquicos de ascendencia búlgara que no adoptaron el islam: son ortodoxos tras las bautizaciones del siglo XVIII y se distinguen de tártaros y bashkires. Antes de 1552 se los cuenta entre los búlgaros del Volga."
+        },
+        {
+          "desde": 1800,
+          "hasta": null,
+          "nombre": "Pueblos fino-úgricos (maris, udmurtos y komi-permios)",
+          "familia": "finesa",
+          "peso": "minoritaria",
+          "nota": "Los maris, los udmurtos y los komi-permios, con los mordvinos, son una minoría de la población del polígono desde el siglo XIX."
+        },
+        {
+          "desde": 700,
+          "hasta": 1799,
+          "nombre": "Mordvina (erzia y moksha)",
+          "familia": "finesa",
+          "peso": "importante"
+        },
+        {
+          "desde": 1800,
+          "hasta": null,
+          "nombre": "Mordvina (erzia y moksha)",
+          "familia": "finesa",
+          "peso": "minoritaria"
         }
       ],
       "idiomas": [
@@ -1257,6 +1635,116 @@
           "familia": "uralicas",
           "peso": "importante",
           "nota": "Se asocia a los cazadores y pescadores del bosque (Volosovo y sus sucesoras) con los hablantes de urálico; es una hipótesis, sin textos."
+        },
+        {
+          "desde": 1552,
+          "hasta": 1799,
+          "nombre": "Ruso",
+          "familia": "ruso",
+          "peso": "importante",
+          "nota": "Lengua del Estado, de la Iglesia y de los colonos."
+        },
+        {
+          "desde": -1199,
+          "hasta": -601,
+          "nombre": "Lenguas sin documentar, probablemente iranias orientales (estepa)",
+          "familia": "indoeuropeas",
+          "peso": "mayoritaria",
+          "nota": "Sin textos; por continuidad con las poblaciones esteparias del Bronce y los sauromatas posteriores."
+        },
+        {
+          "desde": -1199,
+          "hasta": 399,
+          "nombre": "Lenguas sin documentar de los bosques, probablemente urálicas",
+          "familia": "uralicas",
+          "peso": "importante",
+          "nota": "Sin textos; hipótesis a partir de la lingüística comparada."
+        },
+        {
+          "desde": -600,
+          "hasta": 399,
+          "nombre": "Sauromata y sármata (iranio oriental)",
+          "familia": "iranias",
+          "peso": "mayoritaria",
+          "nota": "Heródoto (IV.117) dice que los sauromatas hablaban escita corrompido; el resto se sabe por nombres e inscripciones del Ponto."
+        },
+        {
+          "desde": 400,
+          "hasta": 749,
+          "nombre": "Lenguas urálicas de los bosques (protomordvino, protomari, protopermio)",
+          "familia": "uralicas",
+          "peso": "mayoritaria",
+          "nota": "Reconstruidas por la lingüística comparada; no hay textos."
+        },
+        {
+          "desde": 750,
+          "hasta": 1551,
+          "nombre": "Búlgaro del Volga, kipchak y tártaro de Kazán (túrquicas)",
+          "familia": "turcas",
+          "peso": "mayoritaria",
+          "nota": "El búlgaro del Volga se conoce por lápidas de los siglos XIII y XIV; el túrquico idel-ural es la lengua literaria de Kazán desde el siglo XIII (Kul Gali, 1233). Los búlgaros llegan al Volga medio en el siglo VIII; hasta 1552 se cuenta aquí a los antepasados de los chuvasios, cuya lengua es la única túrquica viva de la rama búlgara."
+        },
+        {
+          "desde": 700,
+          "hasta": 1551,
+          "nombre": "Lenguas urálicas (mari, udmurto y komi-permio)",
+          "familia": "uralicas",
+          "peso": "importante",
+          "nota": "Lenguas de los pueblos del bosque, con textos recién desde la Edad Moderna."
+        },
+        {
+          "desde": 1552,
+          "hasta": 1799,
+          "nombre": "Lenguas urálicas (mari, udmurto y komi-permio)",
+          "familia": "uralicas",
+          "peso": "importante",
+          "nota": "Tras 1917 se las escribió y enseñó; el censo ruso de 2010 las muestra en retroceso."
+        },
+        {
+          "desde": 1552,
+          "hasta": null,
+          "nombre": "Tártaro y bashkir (túrquicas)",
+          "familia": "turcas",
+          "peso": "importante",
+          "nota": "El censo de 1897 registró lengua materna: el tártaro, el bashkir y el chuvasio eran muy numerosos en el Volga medio."
+        },
+        {
+          "desde": 1800,
+          "hasta": null,
+          "nombre": "Ruso",
+          "familia": "ruso",
+          "peso": "mayoritaria",
+          "nota": "El ruso es la lengua de la mayoría desde la colonización del siglo XVIII y la lengua común de todos."
+        },
+        {
+          "desde": 1552,
+          "hasta": null,
+          "nombre": "Chuvasio (túrquica de la rama búlgara)",
+          "familia": "turcas",
+          "peso": "importante",
+          "nota": "Única lengua túrquica viva de la rama búlgara; hasta 1552 se la cuenta con el búlgaro del Volga."
+        },
+        {
+          "desde": 1800,
+          "hasta": null,
+          "nombre": "Lenguas urálicas (mari, udmurto y komi-permio)",
+          "familia": "uralicas",
+          "peso": "minoritaria",
+          "nota": "Tras 1917 se las escribió y enseñó; el censo ruso de 2010 las muestra en retroceso."
+        },
+        {
+          "desde": 700,
+          "hasta": 1799,
+          "nombre": "Erzia y moksha (mordvino)",
+          "familia": "uralicas",
+          "peso": "importante"
+        },
+        {
+          "desde": 1800,
+          "hasta": null,
+          "nombre": "Erzia y moksha (mordvino)",
+          "familia": "uralicas",
+          "peso": "minoritaria"
         }
       ]
     },
@@ -24924,7 +25412,310 @@
       ]
     }
   ],
-  "fuentes": [],
+  "fuentes": [
+    {
+      "id": "carpelan-parpola-koskikallio-contactos-uralico-indoeuropeo",
+      "titulo": "Contactos tempranos entre urálico e indoeuropeo: consideraciones lingüísticas y arqueológicas",
+      "titulo_original": "Early Contacts between Uralic and Indo-European: Linguistic and Archaeological Considerations",
+      "autor": "Christian Carpelan, Asko Parpola y Petteri Koskikallio (eds.)",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "arqueologia",
+      "escrita": {
+        "anio": 2001,
+        "aprox": false,
+        "lugar": "Helsinki",
+        "lon": 24.938,
+        "lat": 60.171
+      },
+      "trata": {
+        "regiones": [
+          "norte-ruso",
+          "volga-urales",
+          "rus",
+          "finlandia",
+          "baltico"
+        ],
+        "desde": -3400,
+        "hasta": 500
+      },
+      "idioma_original": "Inglés",
+      "soporte": null,
+      "resumen": "Tomo 242 de las Mémoires de la Société Finno-Ougrienne. Volumen que reúne las ponencias de un coloquio sobre los contactos entre hablantes de urálico y de indoeuropeo. Los capítulos arqueológicos recorren la cerámica de peine, Fatyanovo, Seima-Turbino, Ananyino, Dyakovo y otras culturas del este de Europa, con su relación con las lenguas.",
+      "por_que_importa": "Es la referencia para vincular las culturas arqueológicas del norte y el este de Europa con las lenguas urálicas, con sus cautelas.",
+      "leer": [],
+      "wikipedia": {
+        "es": "Lenguas ugrofinesas",
+        "en": "Finno-Ugric languages"
+      },
+      "confianza": "media"
+    },
+    {
+      "id": "abondolo-las-lenguas-uralicas",
+      "titulo": "Las lenguas urálicas",
+      "titulo_original": "The Uralic Languages",
+      "autor": "Daniel Abondolo (ed.)",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "historia",
+      "escrita": {
+        "anio": 1998,
+        "aprox": false,
+        "lugar": "Londres",
+        "lon": -0.128,
+        "lat": 51.507
+      },
+      "trata": {
+        "regiones": [
+          "norte-ruso",
+          "volga-urales",
+          "rus"
+        ],
+        "desde": 500,
+        "hasta": 1998
+      },
+      "idioma_original": "Inglés",
+      "soporte": null,
+      "resumen": "Descripción de las lenguas urálicas por capítulos: fínico, sami, mordvino, mari, permio (udmurto y komi), húngaro, samoyedo y otras. Cada capítulo trata fonología, gramática, la historia de la lengua y su situación social y de escritura.",
+      "por_que_importa": "Sirve para fechar y situar las lenguas urálicas del norte de Rusia y del Volga y para saber cuándo empezaron a escribirse.",
+      "leer": [],
+      "wikipedia": {
+        "es": "Lenguas urálicas",
+        "en": "Uralic languages"
+      },
+      "confianza": "alta"
+    },
+    {
+      "id": "martin-tesoro-de-la-tierra-de-la-oscuridad",
+      "titulo": "El tesoro de la tierra de la oscuridad: el comercio de pieles y su importancia en la Rusia medieval",
+      "titulo_original": "Treasure of the Land of Darkness: The Fur Trade and Its Significance for Medieval Russia",
+      "autor": "Janet Martin",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "historia",
+      "escrita": {
+        "anio": 1986,
+        "aprox": false,
+        "lugar": "Cambridge",
+        "lon": 0.122,
+        "lat": 52.208
+      },
+      "trata": {
+        "regiones": [
+          "norte-ruso",
+          "volga-urales"
+        ],
+        "desde": 900,
+        "hasta": 1584
+      },
+      "idioma_original": "Inglés",
+      "soporte": null,
+      "resumen": "Estudio del comercio de pieles de la Rusia medieval: Nóvgorod, el Dvina y la región de Perm, la Bulgaria del Volga y la Horda de Oro. Trata de los pueblos del norte, de su tributo y de la misión de Esteban de Perm.",
+      "por_que_importa": "Explica por qué Nóvgorod y Moscú fueron al norte y al Volga y cómo se relacionaron con los pueblos urálicos.",
+      "leer": [],
+      "wikipedia": {
+        "es": "Comercio de pieles",
+        "en": "Fur trade"
+      },
+      "confianza": "alta"
+    },
+    {
+      "id": "werth-en-los-margenes-de-la-ortodoxia",
+      "titulo": "En los márgenes de la ortodoxia: misión, gobierno y política confesional en la región del Volga y el Kama, 1827-1905",
+      "titulo_original": "At the Margins of Orthodoxy: Mission, Governance, and Confessional Politics in Russia's Volga-Kama Region, 1827-1905",
+      "autor": "Paul W. Werth",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "historia",
+      "escrita": {
+        "anio": 2002,
+        "aprox": false,
+        "lugar": "Ithaca",
+        "lon": -76.5,
+        "lat": 42.443
+      },
+      "trata": {
+        "regiones": [
+          "volga-urales"
+        ],
+        "desde": 1827,
+        "hasta": 1905
+      },
+      "idioma_original": "Inglés",
+      "soporte": null,
+      "resumen": "Estudia la misión ortodoxa y la política confesional del Estado ruso entre los conversos del Volga y el Kama: tártaros bautizados, maris, udmurtos, chuvasios y musulmanes. Cuenta las apostasías masivas de bautizados que volvieron al islam o al paganismo.",
+      "por_que_importa": "Muestra que la afiliación religiosa del Volga y los Urales era fluida y disputada.",
+      "leer": [],
+      "confianza": "alta"
+    },
+    {
+      "id": "crummey-viejos-creyentes-y-el-mundo-del-anticristo",
+      "titulo": "Los viejos creyentes y el mundo del Anticristo: la comunidad del Vyg y el Estado ruso, 1694-1855",
+      "titulo_original": "The Old Believers and the World of Antichrist: The Vyg Community and the Russian State, 1694-1855",
+      "autor": "Robert O. Crummey",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "historia",
+      "escrita": {
+        "anio": 1970,
+        "aprox": false,
+        "lugar": "Madison",
+        "lon": -89.384,
+        "lat": 43.075
+      },
+      "trata": {
+        "regiones": [
+          "norte-ruso",
+          "rus"
+        ],
+        "desde": 1650,
+        "hasta": 1855
+      },
+      "idioma_original": "Inglés",
+      "soporte": null,
+      "resumen": "Historia de la comunidad de viejos creyentes del Vyg, en la región del Onega: su fundación en 1694, su vida económica y su relación con el Estado ruso hasta su cierre en 1855.",
+      "por_que_importa": "Es el estudio clásico de los viejos creyentes del norte de Rusia.",
+      "leer": [],
+      "wikipedia": {
+        "es": "Viejos creyentes",
+        "en": "Old Believers"
+      },
+      "confianza": "alta"
+    },
+    {
+      "id": "frank-historiografia-islamica-e-identidad-bulgara",
+      "titulo": "Historiografía islámica e identidad «búlgara» entre los tártaros y los bashkires de Rusia",
+      "titulo_original": "Islamic Historiography and \"Bulghar\" Identity among the Tatars and Bashkirs of Russia",
+      "autor": "Allen J. Frank",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "historia",
+      "escrita": {
+        "anio": 1998,
+        "aprox": false,
+        "lugar": "Leiden",
+        "lon": 4.49,
+        "lat": 52.16
+      },
+      "trata": {
+        "regiones": [
+          "volga-urales"
+        ],
+        "desde": 900,
+        "hasta": 1900
+      },
+      "idioma_original": "Inglés",
+      "soporte": null,
+      "resumen": "Estudia las crónicas locales de los tártaros y los bashkires y cómo recuerdan la conversión al islam de los búlgaros del Volga y su pasado. Trata de las genealogías sagradas y de la identidad de los musulmanes del Volga y los Urales.",
+      "por_que_importa": "Muestra cómo los musulmanes del Volga y los Urales recordaron su conversión.",
+      "leer": [],
+      "wikipedia": {
+        "es": "Tártaros del Volga",
+        "en": "Volga Tatars"
+      },
+      "confianza": "alta"
+    },
+    {
+      "id": "ibn-fadlan-risala",
+      "titulo": "Risala (Relato de un viaje al país de los búlgaros del Volga)",
+      "titulo_original": "الرسالة",
+      "autor": "Ahmad ibn Fadlan",
+      "autor_id": null,
+      "tipo": "primaria",
+      "genero": "viajes",
+      "escrita": {
+        "anio": 922,
+        "aprox": true,
+        "lugar": "Bagdad",
+        "lon": 44.366,
+        "lat": 33.315
+      },
+      "trata": {
+        "regiones": [
+          "volga-urales"
+        ],
+        "desde": 921,
+        "hasta": 922
+      },
+      "idioma_original": "Árabe",
+      "soporte": null,
+      "resumen": "Relato de la embajada del califa al-Muqtadir al rey de los búlgaros del Volga en 921-922. Describe a los búlgaros, que se hacen musulmanes, a los bashkires, paganos, y a los rusos.",
+      "por_que_importa": "Es el testimonio contemporáneo de la conversión de la Bulgaria del Volga al islam.",
+      "leer": [],
+      "wikipedia": {
+        "es": "Ahmad ibn Fadlan",
+        "en": "Ahmad ibn Fadlan"
+      },
+      "confianza": "alta"
+    },
+    {
+      "id": "bennigsen-wimbush-musulmanes-del-imperio-sovietico",
+      "titulo": "Los musulmanes del Imperio soviético: una guía",
+      "titulo_original": "Muslims of the Soviet Empire: A Guide",
+      "autor": "Alexandre Bennigsen y S. Enders Wimbush",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "historia",
+      "escrita": {
+        "anio": 1985,
+        "aprox": false,
+        "lugar": "Londres",
+        "lon": -0.128,
+        "lat": 51.507
+      },
+      "trata": {
+        "regiones": [
+          "volga-urales",
+          "estepa-pontica",
+          "rus"
+        ],
+        "desde": 1917,
+        "hasta": 1985
+      },
+      "idioma_original": "Inglés",
+      "soporte": null,
+      "resumen": "Guía de los pueblos musulmanes de la Unión Soviética con su historia, su lengua y su situación religiosa: tártaros del Volga, bashkires, tártaros de Crimea y otros.",
+      "por_que_importa": "Describe a los musulmanes del Volga y de Crimea bajo el régimen soviético.",
+      "leer": [],
+      "wikipedia": {
+        "en": "Alexandre Bennigsen"
+      },
+      "confianza": "alta"
+    },
+    {
+      "id": "unesco-petroglifos-del-lago-onega-y-del-mar-blanco",
+      "titulo": "Petroglifos del lago Onega y del mar Blanco (expediente de inscripción en la Lista del Patrimonio Mundial)",
+      "titulo_original": "Petroglyphs of Lake Onega and the White Sea",
+      "autor": "Centro del Patrimonio Mundial de la UNESCO",
+      "autor_id": null,
+      "tipo": "primaria",
+      "genero": "administrativo",
+      "escrita": {
+        "anio": 2021,
+        "aprox": false,
+        "lugar": "París",
+        "lon": 2.352,
+        "lat": 48.857
+      },
+      "trata": {
+        "regiones": [
+          "norte-ruso",
+          "rus"
+        ],
+        "desde": -4000,
+        "hasta": -2000
+      },
+      "idioma_original": "Inglés",
+      "soporte": null,
+      "resumen": "Inscripción en la Lista del Patrimonio Mundial, en julio de 2021, de 33 sitios de arte rupestre de la República de Carelia en dos grupos: 22 en el lago Onega, con más de 1200 figuras (entre ellos Besov Nos), y 11 en el mar Blanco, con más de 3400 figuras. Los grabados tienen entre 7000 y 4000 años y muestran caza, embarcaciones y figuras animales y humanas.",
+      "por_que_importa": "Fija dónde están y de qué época son los petroglifos de los cazadores-pescadores del norte, a ambos lados del límite entre las dos regiones.",
+      "leer": [],
+      "wikipedia": {
+        "en": "Petroglyphs of Lake Onega and the White Sea"
+      },
+      "confianza": "alta"
+    }
+  ],
   "personas": [],
   "hechos": [],
   "lugares": []

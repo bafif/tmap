@@ -528,6 +528,14 @@
           "familia": "religiones-prehistoricas",
           "peso": "mayoritaria",
           "nota": "Cogotas I deja pocos entierros; lo que creían se desconoce."
+        },
+        {
+          "desde": 1526,
+          "hasta": 1610,
+          "nombre": "Islam de los moriscos",
+          "familia": "islam-sunni",
+          "peso": "minoritaria",
+          "nota": "Los mudéjares de las aljamas de la región (entre ellas la de Calatayud) fueron bautizados a la fuerza en Aragón desde 1526 y expulsados en 1610; antes de eso eran mudéjares y no moriscos."
         }
       ],
       "culturas": [
@@ -868,6 +876,14 @@
           "familia": "religiones-prehistoricas",
           "peso": "mayoritaria",
           "nota": "Qué significaban los petroglifos no se sabe."
+        },
+        {
+          "desde": -800,
+          "hasta": -138,
+          "nombre": "Religión de los pueblos castreños (conocida solo por la arqueología)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Sin textos propios: se conoce por los petroglifos (en su mayoría de la Edad del Bronce y de antes de los castros), las saunas de piedra (pedras formosas) y los depósitos. Estrabón (III.4.16) escribe que «algunos dicen que los galaicos no tienen dioses»; se lo suele leer como un desconocimiento de sus cultos y no como una prueba."
         }
       ],
       "culturas": [
@@ -1165,9 +1181,9 @@
         },
         {
           "desde": 1167,
-          "hasta": 1859,
-          "nombre": "Comunas, señoríos y dominios extranjeros",
-          "resumen": "La Liga Lombarda (1167) enfrenta a Federico Barbarroja; luego Milán de los Visconti y los Sforza, Venecia, el Piamonte saboyano, y el dominio español y austríaco."
+          "hasta": 1535,
+          "nombre": "Comunas y señoríos (Liga Lombarda, Visconti y Sforza)",
+          "resumen": "La Liga Lombarda (1167) enfrenta a Federico Barbarroja; luego gobiernan Milán los Visconti y los Sforza, y Venecia y el Piamonte saboyano crecen, hasta que Milán pasa a los Habsburgo españoles en 1535."
         },
         {
           "desde": 1859,
@@ -1186,6 +1202,24 @@
           "hasta": -900,
           "nombre": "Bronce final (Canegrate y campos de urnas)",
           "resumen": "Canegrate en el oeste de Lombardía, el este del Piamonte y el Tesino, y campos de urnas; las terramare se abandonan hacia 1150 a. C."
+        },
+        {
+          "desde": 1535,
+          "hasta": 1796,
+          "nombre": "Dominios español y austríaco, Venecia y el Piamonte saboyano",
+          "resumen": "Milán es española desde 1535 y austríaca desde 1714; Venecia sigue independiente hasta 1797 y el Piamonte, saboyano, forma desde 1720 el reino de Cerdeña."
+        },
+        {
+          "desde": 1796,
+          "hasta": 1815,
+          "nombre": "Época napoleónica",
+          "resumen": "Napoleón invade en 1796 y crea la República Cisalpina (1797) y luego el Reino de Italia (1805-1814); el Piamonte queda anexado a Francia."
+        },
+        {
+          "desde": 1815,
+          "hasta": 1859,
+          "nombre": "Restauración: Lombardía austríaca y Piamonte saboyano",
+          "resumen": "Lombardía y Venecia forman un reino bajo el emperador de Austria y el reino de Cerdeña, con sede en Turín, lidera el Risorgimento."
         }
       ],
       "religiones": [
@@ -1269,6 +1303,22 @@
           "nombre": "Incineración en urnas (Canegrate y campos de urnas)",
           "familia": "religiones-prehistoricas",
           "peso": "mayoritaria"
+        },
+        {
+          "desde": 300,
+          "hasta": null,
+          "nombre": "Judaísmo (comunidades de las ciudades del norte)",
+          "familia": "judaismo",
+          "peso": "minoritaria",
+          "nota": "Hay comunidades en Aquilea y Milán desde la Antigüedad tardía; en la Edad Moderna los guetos de Venecia (1516) y de otras ciudades las encierran, y las leyes de 1938 y la deportación de 1943-1945 las diezman. El año 300 es aproximado: las primeras inscripciones judías de Aquilea y Milán son de los siglos IV y V."
+        },
+        {
+          "desde": 1180,
+          "hasta": null,
+          "nombre": "Valdenses (Piamonte y Lombardía)",
+          "familia": "protestantismo",
+          "peso": "minoritaria",
+          "nota": "Nacen de la predicación de Valdo de Lyon hacia 1170 y se refugian en los valles alpinos del Piamonte; en 1532 adhieren a la Reforma suiza y reciben derechos civiles en 1848. Antes de 1532 los condenó la Iglesia como herejes."
         }
       ],
       "culturas": [
@@ -1496,6 +1546,14 @@
           "familia": "italiano",
           "peso": "mayoritaria",
           "nota": "El lombardo, el piamontés y el emiliano-romañol forman el grupo galoitálico; qué tanto les debe al sustrato celta se discute. El italiano estándar se impone en el siglo XX."
+        },
+        {
+          "desde": 1000,
+          "hasta": null,
+          "nombre": "Occitano (valles occitanos del Piamonte)",
+          "familia": "occitano",
+          "peso": "minoritaria",
+          "nota": "Se habla en los valles alpinos del oeste del Piamonte y está reconocido como lengua minoritaria histórica por la ley 482 de 1999. La ley reconoce que la minoría existe hoy, no desde cuándo; el año 1000 es aproximado y marca la formación de la lengua en la región."
         }
       ]
     },
@@ -1698,6 +1756,14 @@
           "familia": "religiones-prehistoricas",
           "peso": "mayoritaria",
           "nota": "Sin textos: se conoce solo por la arqueología."
+        },
+        {
+          "desde": -800,
+          "hasta": -57,
+          "nombre": "Religión de la Edad del Hierro armoricana (conocida solo por la arqueología)",
+          "familia": "religiones-prehistoricas",
+          "peso": "mayoritaria",
+          "nota": "Sin textos propios: lo que se sabe viene de santuarios, depósitos y tumbas; los nombres de los dioses galos de la región aparecen con la época romana."
         }
       ],
       "culturas": [
@@ -2078,7 +2144,7 @@
         },
         {
           "desde": 1560,
-          "hasta": null,
+          "hasta": 2011,
           "nombre": "Iglesia de Escocia (presbiteriana)",
           "familia": "protestantismo",
           "peso": "mayoritaria"
@@ -2105,6 +2171,22 @@
           "nombre": "Cistas bajo cairn y círculos de piedras con piedra acostada (noreste); Kilmartin",
           "familia": "religiones-prehistoricas",
           "peso": "mayoritaria"
+        },
+        {
+          "desde": 2011,
+          "hasta": null,
+          "nombre": "Iglesia de Escocia (presbiteriana) y otras iglesias protestantes",
+          "familia": "protestantismo",
+          "peso": "importante",
+          "nota": "Iglesia de Escocia: 20,4 % en el censo de 2022."
+        },
+        {
+          "desde": 2011,
+          "hasta": null,
+          "nombre": "Sin religión",
+          "familia": "sin-religion",
+          "peso": "mayoritaria",
+          "nota": "36,7 % en 2011 (la primera categoría) y 51,1 % en 2022. El censo pregunta a qué religión o cuerpo religioso pertenece la persona, no si practica."
         }
       ],
       "culturas": [
@@ -2394,15 +2476,33 @@
         },
         {
           "desde": 1918,
-          "hasta": null,
-          "nombre": "Austria contemporánea",
-          "resumen": "República desde 1918, anexada por Alemania entre 1938 y 1945."
+          "hasta": 1938,
+          "nombre": "Primera República de Austria",
+          "resumen": "República desde 1918, con la guerra civil de 1934 y el régimen corporativista de Dollfuss y Schuschnigg."
         },
         {
           "desde": -1300,
           "hasta": -800,
           "nombre": "Bronce final (campos de urnas)",
           "resumen": "Campos de urnas; minas de cobre en los Alpes, como el Mitterberg, y de sal en Hallstatt, que se explota desde hacia 1500 a. C."
+        },
+        {
+          "desde": 1938,
+          "hasta": 1945,
+          "nombre": "Anschluss y Alemania nazi",
+          "resumen": "Alemania anexa Austria en marzo de 1938 y la gobierna como parte del Reich hasta 1945."
+        },
+        {
+          "desde": 1945,
+          "hasta": 1955,
+          "nombre": "Austria ocupada",
+          "resumen": "Los Aliados ocupan el país por zonas hasta el Tratado de Estado de 1955."
+        },
+        {
+          "desde": 1955,
+          "hasta": null,
+          "nombre": "Segunda República de Austria",
+          "resumen": "Soberanía y neutralidad desde 1955; Austria entra en la Unión Europea en 1995."
         }
       ],
       "religiones": [
@@ -2488,6 +2588,46 @@
           "familia": "religiones-prehistoricas",
           "peso": "mayoritaria",
           "nota": "Sin textos: se conoce solo por la arqueología."
+        },
+        {
+          "desde": 1194,
+          "hasta": null,
+          "nombre": "Judaísmo (Viena y las ciudades austríacas)",
+          "familia": "judaismo",
+          "peso": "minoritaria",
+          "nota": "Hay judíos en Viena desde fines del siglo XII; la expulsión de 1421 (Gesera de Viena) y la de 1670 interrumpen la comunidad, y la Shoá la destruye en 1938-1945. Unos 65.000 judíos austríacos fueron asesinados y unos 130.000 emigraron; de más de 200.000 en 1938 quedaron unos 4.500."
+        },
+        {
+          "desde": 1912,
+          "hasta": null,
+          "nombre": "Islam sunita (reconocido por ley desde 1912)",
+          "familia": "islam-sunni",
+          "peso": "minoritaria",
+          "nota": "El Estado austríaco reconoce a los musulmanes hanafíes como comunidad religiosa en 1912, tras la anexión de Bosnia; hoy la comunidad crece con inmigrantes de Turquía y de los Balcanes. En el censo de 2021 el 8,3 % de la población era musulmana."
+        },
+        {
+          "desde": 2001,
+          "hasta": null,
+          "nombre": "Sin religión",
+          "familia": "sin-religion",
+          "peso": "importante",
+          "nota": "Eran el 4,3 % en 1971, el 12,0 % en 2001 y el 22,4 % en 2021."
+        },
+        {
+          "desde": 2001,
+          "hasta": null,
+          "nombre": "Cristianismo ortodoxo (inmigrantes de los Balcanes)",
+          "familia": "cristianismo-ortodoxo",
+          "peso": "minoritaria",
+          "nota": "Eran el 2,2 % en 2001 y el 4,9 % en 2021, sobre todo serbios, rumanos y otras comunidades llegadas de los Balcanes. Hubo comunidades ortodoxas en Viena desde antes: el año es el del primer censo con cifras."
+        },
+        {
+          "desde": 1781,
+          "hasta": null,
+          "nombre": "Protestantismo (tolerado desde 1781)",
+          "familia": "protestantismo",
+          "peso": "minoritaria",
+          "nota": "La Patente de Tolerancia de José II (1781) permite a luteranos y reformados un culto limitado; en el censo de 2021 eran el 3,8 % de la población."
         }
       ],
       "culturas": [
@@ -2650,7 +2790,139 @@
       ]
     }
   ],
-  "fuentes": [],
+  "fuentes": [
+    {
+      "id": "nrs-religion-escocia-2022",
+      "titulo": "Censo de Escocia de 2022: religión",
+      "titulo_original": "Scotland's Census 2022: Religion",
+      "autor": "National Records of Scotland",
+      "autor_id": null,
+      "tipo": "primaria",
+      "genero": "administrativo",
+      "escrita": {
+        "anio": 2024,
+        "aprox": false,
+        "lugar": "Edimburgo",
+        "lon": -3.189,
+        "lat": 55.953
+      },
+      "trata": {
+        "regiones": [
+          "caledonia",
+          "britania"
+        ],
+        "desde": 2011,
+        "hasta": 2022
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Informe oficial",
+      "resumen": "Resultados de la pregunta sobre religión del censo escocés de 2022, con comparación con 2001 y 2011: sin religión 51,1 % (36,7 % en 2011), Iglesia de Escocia 20,4 %, católicos 13,3 %, musulmanes 2,2 %.",
+      "por_que_importa": "Es la fuente oficial del paso de la Iglesia de Escocia a una minoría en el país donde nació la Reforma presbiteriana.",
+      "leer": [],
+      "wikipedia": {
+        "en": "2021–2022 United Kingdom censuses"
+      },
+      "confianza": "alta"
+    },
+    {
+      "id": "islamgesetz-1912",
+      "titulo": "Ley del Islam de 1912: reconocimiento de los seguidores del islam como comunidad religiosa",
+      "titulo_original": "Gesetz vom 15. Juli 1912 betreffend die Anerkennung der Anhänger des Islam als Religionsgesellschaft",
+      "autor": "Imperio de Austria",
+      "autor_id": null,
+      "tipo": "primaria",
+      "genero": "legal",
+      "escrita": {
+        "anio": 1912,
+        "aprox": false,
+        "lugar": "Viena",
+        "lon": 16.372,
+        "lat": 48.208
+      },
+      "trata": {
+        "regiones": [
+          "norico"
+        ],
+        "desde": 1912,
+        "hasta": 1912
+      },
+      "idioma_original": "Alemán",
+      "soporte": "Ley",
+      "resumen": "Ley austríaca de julio de 1912, tras la anexión de Bosnia, que reconoce a los musulmanes de rito hanafí como comunidad religiosa del Estado. Fue la primera ley europea de este tipo para el islam.",
+      "por_que_importa": "Fija desde cuándo el islam tiene reconocimiento legal en Austria, una fecha propia de esa región dentro de Europa central.",
+      "leer": [],
+      "wikipedia": {
+        "en": "Islam in Austria"
+      },
+      "confianza": "media"
+    },
+    {
+      "id": "austria-pelinka-1998",
+      "titulo": "Austria: fuera de la sombra del pasado",
+      "titulo_original": "Austria: Out of the Shadow of the Past",
+      "autor": "Anton Pelinka",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "historia",
+      "escrita": {
+        "anio": 1998,
+        "aprox": false,
+        "lugar": "Boulder",
+        "lon": -105.293,
+        "lat": 40.019
+      },
+      "trata": {
+        "regiones": [
+          "norico"
+        ],
+        "desde": 1918,
+        "hasta": 1998
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Libro",
+      "resumen": "Historia política de Austria en el siglo XX: la Primera República desde 1918, la guerra civil de 1934, el Anschluss de 1938, la ocupación aliada y el Tratado de Estado de 1955, que restablece la soberanía y fija la neutralidad.",
+      "por_que_importa": "Fija los cortes políticos de la historia austríaca del siglo XX.",
+      "leer": [],
+      "wikipedia": {
+        "es": "Anton Pelinka",
+        "en": "Anton Pelinka"
+      },
+      "confianza": "media"
+    },
+    {
+      "id": "statistik-austria-religionsbekenntnis-1951-2021",
+      "titulo": "Población de Austria según confesión religiosa, 1951-2021",
+      "titulo_original": null,
+      "autor": "Statistik Austria",
+      "autor_id": null,
+      "tipo": "primaria",
+      "genero": "administrativo",
+      "escrita": {
+        "anio": 2022,
+        "aprox": false,
+        "lugar": "Viena",
+        "lon": 16.372,
+        "lat": 48.208
+      },
+      "trata": {
+        "regiones": [
+          "norico"
+        ],
+        "desde": 1951,
+        "hasta": 2021
+      },
+      "idioma_original": "Alemán",
+      "soporte": "Informe oficial",
+      "resumen": "Series de la oficina de estadística de Austria sobre la población según su confesión religiosa en los censos de 1951 a 2021. Muestran la caída de la población cristiana, el crecimiento del islam y de la confesión ortodoxa y el aumento de quienes no pertenecen a ninguna religión.",
+      "por_que_importa": "Es la fuente oficial de la composición religiosa de Austria hoy y de su cambio desde la posguerra.",
+      "leer": [],
+      "wikipedia": {
+        "es": "Statistik Austria",
+        "en": "Statistics Austria"
+      },
+      "confianza": "media"
+    }
+  ],
   "personas": [],
   "hechos": [],
   "lugares": []
