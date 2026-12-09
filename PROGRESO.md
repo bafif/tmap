@@ -265,6 +265,13 @@ trae cada uno está en [la enciclopedia](docs/es/enciclopedia.md#qué-hay-hoy).
   Grupo A a Kerma, Punt, el Sahara que se seca, Tichitt, Kintampo y la expansión bantú como hipótesis; Caral-Supe,
   Valdivia, los centros en U, San Lorenzo, Paso de la Amada, Poverty Point y el Ártico paleoesquimal. Las fechas son
   de radiocarbono calibrado y lo disputado va con quién sostiene qué.
+- **Oriente Próximo, Egipto y Nubia en la Edad del Hierro (1200-539 a. C.)**: tres paquetes, del colapso de c. 1200 a
+  la toma de Babilonia por Ciro (Egipto, hasta la conquista persa de 525): Asiria y Babilonia rey por rey, con la
+  biblioteca de Asurbanipal y las fuentes que salen de ella; los filisteos, Israel y Judá, Fenicia y los reinos
+  arameos, con lo que muestran las inscripciones y la arqueología separado del relato bíblico; los neohititas, Urartu,
+  Frigia, Lidia, el Egipto libio, kushita y saíta, Kush de Napata, Elam, los medos y los persas, y Saba y los oasis de
+  Arabia. Asiria sigue la lista de epónimos, Egipto a Shaw (2000) e Israel y Judá a Thiele, con las sincronías asirias
+  como anclas; las once regiones del tramo tienen sus eras y capas de religión, cultura e idioma hasta 539.
 - **Eras y capas de todo el mundo hasta el 1200 a. C.**: cada región tiene, año por año, quién la ocupaba, sus
   creencias, su cultura y su idioma, con las fases arqueológicas con nombre donde no hay Estado. Lo que no tiene textos
   se dice así (creencias conocidas solo por tumbas y santuarios, lenguas sin documentar con su hipótesis en la nota), y

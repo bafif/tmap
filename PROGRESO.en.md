@@ -265,6 +265,14 @@ New packages reach installed copies as data updates, without waiting for an app 
   to Kerma, Punt, the drying Sahara, Tichitt, Kintampo and the Bantu expansion as a hypothesis; Caral-Supe, Valdivia,
   the U-shaped centers, San Lorenzo, Paso de la Amada, Poverty Point and the Paleo-Eskimo Arctic. Dates are calibrated
   radiocarbon, and what is disputed comes with who holds what.
+- **The Near East, Egypt and Nubia in the Iron Age (1200-539 BC)**: three packages, from the collapse of c. 1200 to
+  Cyrus's capture of Babylon (Egypt, to the Persian conquest of 525): Assyria and Babylonia king by king, with the
+  library of Ashurbanipal and the sources that come from it; the Philistines, Israel and Judah, Phoenicia and the
+  Aramean kingdoms, with what inscriptions and archaeology show kept apart from the biblical account; the Neo-Hittites,
+  Urartu, Phrygia, Lydia, Libyan, Kushite and Saite Egypt, Kush of Napata, Elam, the Medes and the Persians, and Saba
+  and the oases of Arabia. Assyria follows the eponym list, Egypt Shaw (2000) and Israel and Judah Thiele, with the
+  Assyrian synchronisms as anchors; the eleven regions of the period have their eras and layers of religion, culture
+  and language up to 539.
 - **Eras and layers for the whole world up to 1200 BC**: every region has, year by year, who lived there or ruled it,
   its beliefs, culture and language, with the named archaeological phases where there was no state. What has no texts
   is said to be so (beliefs known only from tombs and sanctuaries, undocumented languages with their hypothesis in the
