@@ -7,10 +7,10 @@
 ## By the numbers
 
 - **Regions:** 107 (81 top-level) in 59 packages.
-- **Land inside some region:** 99.6% of the map's 135.4 million km² (excluding Antarctica), measured over the map's 58,140 units.
+- **Land inside some region:** 99.6% of the map's 135.4 million km² (excluding Antarctica), measured over the map's 58,172 units.
 - **Population:** 64 regions have their own series and 43 are counted within another; 26 also have curated estimates from specialists.
 - **Layers:** 105 regions with eras and 102 with religions, cultures or languages.
-- **Items:** 4,574 sources (296 with no place of writing), 4,798 people, 5,001 events and 1,929 places.
+- **Items:** 4,576 sources (296 with no place of writing), 4,798 people, 5,003 events and 1,930 places.
 
 ## Population: how much of the world each period covers
 
@@ -109,7 +109,7 @@ Eras: count and period. Population: curated estimates and the countries the seri
 | East Africa (Great Lakes and Swahili coast) | regiones-del-mundo | 7 (3200 BC to today) | by country: KEN, UGA, TZA, RWA, BDI | 3 · 4 · 3 | 14 · 10 · 6 |
 | East Turkestan (Xinjiang) | regiones-del-mundo | 10 (3400 BC to today) | no series of its own; counted in China (Yellow River and Yangtze basins) | 4 · 5 · 2 | 4 · 9 · 1 |
 | Eastern Paraguay | regiones-del-mundo | 5 (1537 to today) | no series of its own; counted in Río de la Plata | 8 · 9 · 6 | 54 · 60 · 1 |
-| Ethiopia and the Horn of Africa | regiones-del-mundo | 8 (3400 BC to today) | by country: ETH, ERI, DJI, SOM | 1 · 2 · 3 | 11 · 10 · 2 |
+| Ethiopia and the Horn of Africa | regiones-del-mundo | 8 (3400 BC to today) | by country: ETH, ERI, DJI, SOM | 1 · 2 · 3 | 13 · 12 · 3 |
 | Gran Chaco | regiones-del-mundo | 4 (1884 to today) | no series of its own; counted in Río de la Plata | 8 · 7 · 7 | 85 · 22 · 2 |
 | Greenland | regiones-del-mundo | 6 (3400 BC to today) | by country: GRL | 8 · 4 · 5 | 30 · 25 · 6 |
 | Insulindia (Maritime Southeast Asia) | regiones-del-mundo | 5 (650 to today) | by country: IDN, MYS, SGP, BRN, PHL, TLS | 1 · 3 · 4 | 13 · 16 · 2 |
@@ -140,7 +140,7 @@ Eras: count and period. Population: curated estimates and the countries the seri
 | Tibet | regiones-del-mundo | 6 (618 to today) | no series of its own; counted in China (Yellow River and Yangtze basins) | 1 · 3 · 1 | 1 · 3 · 1 |
 | Volga and Urals | regiones-del-mundo | 10 (3400 BC to today) | no series of its own; counted in Rus' | 3 · 10 · 3 | 11 · 16 · 3 |
 | West Africa | regiones-del-mundo | 10 (3400 BC to today) | by country: SEN, GMB, GNB, GIN, SLE, LBR, CIV, GHA, TGO, BEN, NGA, BFA, MLI, NER, MRT, CPV | 1 · 4 · 3 | 14 · 11 · 9 |
-| Arabia | tierra-santa | 14 (3400 BC to today) | by country: SAU, YEM, OMN, ARE, QAT, BHR, KWT | 11 · 6 · 7 | 53 · 54 · 32 |
+| Arabia | tierra-santa | 14 (3400 BC to today) | by country: SAU, YEM, OMN, ARE, QAT, BHR, KWT | 11 · 6 · 7 | 54 · 54 · 32 |
 | Armenia (Armenian Highlands) | tierra-santa | 13 (3400 BC to today) | by country: ARM | 8 · 9 · 8 | 18 · 29 · 15 |
 | Cilicia (in Anatolia) | tierra-santa | 8 (1500 BC to today) | no series of its own; counted in Anatolia | 6 · 4 · 4 | 7 · 18 · 10 |
 | Cyprus | tierra-santa | 15 (3400 BC to today) | by country: CYP | 8 · 7 · 8 | 14 · 31 · 16 |
@@ -156,15 +156,15 @@ Eras: count and period. Population: curated estimates and the countries the seri
 
 0.4% of the map's land lies outside every region. By Cliopatria polity in 2024 (only those adding up to more than 10,000 km²):
 
-- No polity in Cliopatria: 171,801 km²
+- No polity in Cliopatria: 172,164 km²
 - Kingdom of Norway: 61,669 km²
 - People's Republic of China: 39,055 km²
-- Republic of Iraq: 30,765 km²
+- Republic of Iraq: 32,363 km²
 - Russian Federation: 22,531 km²
 - United States of America: 21,404 km²
-- Republic of Turkey: 19,471 km²
+- Republic of Turkey: 17,599 km²
 - Republic of Peru: 14,025 km²
-- Islamic Republic of Iran: 12,903 km²
+- Islamic Republic of Iran: 12,753 km²
 - Republic of India: 11,813 km²
 - Mexico: 11,483 km²
 - French Fifth Republic: 11,061 km²

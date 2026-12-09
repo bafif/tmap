@@ -7,10 +7,10 @@
 ## En números
 
 - **Regiones:** 107 (81 de primer nivel) en 59 paquetes.
-- **Tierra firme dentro de alguna región:** 99,6 % de los 135,4 millones de km² del mapa (sin la Antártida), medido con las 58 140 unidades del mapa.
+- **Tierra firme dentro de alguna región:** 99,6 % de los 135,4 millones de km² del mapa (sin la Antártida), medido con las 58 172 unidades del mapa.
 - **Población:** 64 regiones tienen serie propia y 43 se cuentan dentro de otra; 26 tienen además estimaciones curadas de especialistas.
 - **Capas:** 105 regiones con eras y 102 con religiones, culturas o idiomas.
-- **Elementos:** 4574 fuentes (296 sin lugar de escritura), 4798 personas, 5001 hechos y 1929 lugares.
+- **Elementos:** 4576 fuentes (296 sin lugar de escritura), 4798 personas, 5003 hechos y 1930 lugares.
 
 ## Población: qué parte del mundo cubre cada época
 
@@ -106,7 +106,7 @@ Eras: cantidad y período. Población: estimaciones curadas y países que suma l
 | China meridional | regiones-del-mundo | 7 (214 a. C. a hoy) | sin serie propia; cuenta en China (cuencas del Amarillo y el Yangtsé) | 1 · 1 · 1 | 5 · 11 · 0 |
 | Corea | regiones-del-mundo | 7 (57 a. C. a hoy) | por país: KOR, PRK | 2 · 2 · 1 | 10 · 4 · 1 |
 | Cáucaso | regiones-del-mundo | 12 (3400 a. C. a hoy) | por país: GEO, AZE | 6 · 10 · 4 | 9 · 15 · 7 |
-| Etiopía y el Cuerno de África | regiones-del-mundo | 8 (3400 a. C. a hoy) | por país: ETH, ERI, DJI, SOM | 1 · 2 · 3 | 11 · 10 · 2 |
+| Etiopía y el Cuerno de África | regiones-del-mundo | 8 (3400 a. C. a hoy) | por país: ETH, ERI, DJI, SOM | 1 · 2 · 3 | 13 · 12 · 3 |
 | Gran Chaco | regiones-del-mundo | 4 (1884 a hoy) | sin serie propia; cuenta en Río de la Plata | 8 · 7 · 7 | 85 · 22 · 2 |
 | Groenlandia | regiones-del-mundo | 6 (3400 a. C. a hoy) | por país: GRL | 8 · 4 · 5 | 30 · 25 · 6 |
 | Insulindia (sudeste asiático insular) | regiones-del-mundo | 5 (650 a hoy) | por país: IDN, MYS, SGP, BRN, PHL, TLS | 1 · 3 · 4 | 13 · 16 · 2 |
@@ -140,7 +140,7 @@ Eras: cantidad y período. Población: estimaciones curadas y países que suma l
 | África central | regiones-del-mundo | 7 (3400 a. C. a hoy) | por país: TCD, CMR, CAF, GNQ, GAB, COG, COD, AGO, STP | 2 · 3 · 3 | 10 · 6 · 2 |
 | África occidental | regiones-del-mundo | 10 (3400 a. C. a hoy) | por país: SEN, GMB, GNB, GIN, SLE, LBR, CIV, GHA, TGO, BEN, NGA, BFA, MLI, NER, MRT, CPV | 1 · 4 · 3 | 14 · 11 · 9 |
 | África oriental (Grandes Lagos y costa suajili) | regiones-del-mundo | 7 (3200 a. C. a hoy) | por país: KEN, UGA, TZA, RWA, BDI | 3 · 4 · 3 | 14 · 10 · 6 |
-| Arabia | tierra-santa | 14 (3400 a. C. a hoy) | por país: SAU, YEM, OMN, ARE, QAT, BHR, KWT | 11 · 6 · 7 | 53 · 54 · 32 |
+| Arabia | tierra-santa | 14 (3400 a. C. a hoy) | por país: SAU, YEM, OMN, ARE, QAT, BHR, KWT | 11 · 6 · 7 | 54 · 54 · 32 |
 | Armenia (meseta armenia) | tierra-santa | 13 (3400 a. C. a hoy) | por país: ARM | 8 · 9 · 8 | 18 · 29 · 15 |
 | Chipre | tierra-santa | 15 (3400 a. C. a hoy) | por país: CYP | 8 · 7 · 8 | 14 · 31 · 16 |
 | Cilicia (en Anatolia) | tierra-santa | 8 (1500 a. C. a hoy) | sin serie propia; cuenta en Anatolia | 6 · 4 · 4 | 7 · 18 · 10 |
@@ -156,15 +156,15 @@ Eras: cantidad y período. Población: estimaciones curadas y países que suma l
 
 0,4 % de la tierra firme del mapa queda fuera de toda región. Por entidad política de Cliopatria en 2024 (solo las que suman más de 10 000 km²):
 
-- Sin entidad política en Cliopatria: 171 801 km²
+- Sin entidad política en Cliopatria: 172 164 km²
 - Reino de Noruega: 61 669 km²
 - República Popular China: 39 055 km²
-- Irak: 30 765 km²
+- Irak: 32 363 km²
 - Rusia: 22 531 km²
 - Estados Unidos: 21 404 km²
-- Turquía: 19 471 km²
+- Turquía: 17 599 km²
 - Perú: 14 025 km²
-- Irán: 12 903 km²
+- Irán: 12 753 km²
 - India: 11 813 km²
 - México: 11 483 km²
 - Quinta República francesa: 11 061 km²

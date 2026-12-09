@@ -158,7 +158,9 @@ Lo cubierto y lo que falta, región por región, está en [el informe de cobertu
 - [ ] **Contornos de las entidades propias contra un atlas.** Los de `data/mapa/entidades_propias.json` salen de
       los sitios atestiguados y de las obras citadas, sin el mapa de cada atlas a la vista: varios tienen pocos
       vértices y las citas de libros van sin página. Cotejarlos con TAVO, Wilkinson o el atlas de cada región, y
-      sumar las etapas que faltan (Alepo entre Mursili I y Mitani, Siquem antes de Amarna, Dilmún temprano).
+      sumar las etapas que faltan (Alepo entre Mursili I y Mitani, Siquem antes de Amarna, Dilmún temprano). En la
+      Edad del Hierro, los contornos de Parsua y Ellipi son conjeturales, y el fin de Urartu, que Cliopatria lleva
+      hasta 551 a. C., no es seguro (la conquista meda se pone entre c. 610 y 585).
 
 ### Almacenamiento y descargas
 

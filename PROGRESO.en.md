@@ -156,7 +156,9 @@ What's covered and what's missing, region by region, is in [the coverage report]
 - [ ] **Own entity outlines against an atlas.** Those in `data/mapa/entidades_propias.json` come from the attested
       sites and the cited works, without each atlas's map at hand: several have few vertices and the book citations
       have no page. Check them against TAVO, Wilkinson or each region's atlas, and add the missing stages (Aleppo
-      between Mursili I and Mitanni, Shechem before Amarna, early Dilmun).
+      between Mursili I and Mitanni, Shechem before Amarna, early Dilmun). In the Iron Age, the outlines of Parsua and
+      Ellipi are conjectural, and the end of Urartu, which Cliopatria carries to 551 BC, is uncertain (the Median
+      conquest is placed between c. 610 and 585).
 
 ### Storage and downloads
 
