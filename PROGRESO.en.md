@@ -158,7 +158,9 @@ What's covered and what's missing, region by region, is in [the coverage report]
       have no page. Check them against TAVO, Wilkinson or each region's atlas, and add the missing stages (Aleppo
       between Mursili I and Mitanni, Shechem before Amarna, early Dilmun). In the Iron Age, the outlines of Parsua and
       Ellipi are conjectural, and the end of Urartu, which Cliopatria carries to 551 BC, is uncertain (the Median
-      conquest is placed between c. 610 and 585).
+      conquest is placed between c. 610 and 585). After the fall of Assyria, the own stage
+      for 611-601 BC hands the Neo-Assyrian Empire's outline whole to Babylon, without the part the Medes took or the
+      Egyptian hold on Syria and the Levant in 609-605. The Cliopatria errors corrected here are reported to it.
 
 ### Storage and downloads
 

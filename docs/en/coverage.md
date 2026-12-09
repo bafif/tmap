@@ -7,7 +7,7 @@
 ## By the numbers
 
 - **Regions:** 107 (81 top-level) in 59 packages.
-- **Land inside some region:** 99.6% of the map's 135.4 million km² (excluding Antarctica), measured over the map's 58,185 units.
+- **Land inside some region:** 99.6% of the map's 135.4 million km² (excluding Antarctica), measured over the map's 58,090 units.
 - **Population:** 64 regions have their own series and 43 are counted within another; 26 also have curated estimates from specialists.
 - **Layers:** 105 regions with eras and 102 with religions, cultures or languages.
 - **Items:** 4,576 sources (296 with no place of writing), 4,798 people, 5,003 events and 1,930 places.
@@ -156,18 +156,18 @@ Eras: count and period. Population: curated estimates and the countries the seri
 
 0.4% of the map's land lies outside every region. By Cliopatria polity in 2024 (only those adding up to more than 10,000 km²):
 
-- No polity in Cliopatria: 171,326 km²
-- Kingdom of Norway: 61,669 km²
-- People's Republic of China: 39,055 km²
-- Republic of Iraq: 31,614 km²
-- Russian Federation: 22,531 km²
-- United States of America: 21,404 km²
-- Republic of Turkey: 17,813 km²
-- Republic of Peru: 14,025 km²
-- Islamic Republic of Iran: 12,753 km²
-- Republic of India: 11,813 km²
-- Mexico: 11,483 km²
-- French Fifth Republic: 11,061 km²
+- No polity in Cliopatria: 172,697 km²
+- Kingdom of Norway: 62,031 km²
+- Republic of Iraq: 35,453 km²
+- People's Republic of China: 31,276 km²
+- Russian Federation: 22,873 km²
+- United States of America: 21,468 km²
+- Mexico: 18,730 km²
+- Republic of Turkey: 15,811 km²
+- Islamic Republic of Iran: 12,191 km²
+- French Fifth Republic: 11,012 km²
+- Republic of India: 10,513 km²
+- Kingdom of Jordan: 10,112 km²
 
 ### Countries with no region in the population data
 

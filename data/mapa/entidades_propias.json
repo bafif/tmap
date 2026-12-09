@@ -2403,6 +2403,45 @@
      "url": "https://en.wikipedia.org/wiki/Marduk-apla-iddina_II",
      "nota": "Seguro en lo político: la Crónica babilónica y la lista de reyes dan a Marduk-apla-iddina II como rey de Babilonia de 721 a 710, hasta que Sargón II la retomó; Der quedó disputada con Asiria. El contorno es el de las ciudades del sur que lo reconocían y es aproximado; el extremo sur, con los pantanos de Bit-Yakin, se ve como su tribu.",
      "nota_en": "Politically secure: the Babylonian Chronicle and the king list give Marduk-apla-iddina II as king of Babylon from 721 to 710, until Sargon II retook it; Der remained contested with Assyria. The outline covers the southern cities that recognized him and is approximate; the far south, with the Bit-Yakin marshes, shows as his tribe."
+    },
+    {
+     "desde": -650,
+     "hasta": -631,
+     "etapa": "Babilonia de Shamash-shum-ukin y Kandalanu, bajo Asiria",
+     "etapa_en": "Babylonia under Shamash-shum-ukin and Kandalanu, subject to Assyria",
+     "capital": [44.42, 32.54],
+     "sitios": [
+      ["Babilonia", 44.42, 32.54]
+     ],
+     "poligonos": [
+      [
+       [47.56, 33.136], [46.751, 33.393], [46.692, 33.522], [46.787, 33.65], [46.421, 33.779], [46.285, 33.907], [46.379, 34.036], [46.225, 34.036], [46.148, 34.036], [45.918, 34.036], [45.968, 33.843], [45.891, 33.843], [45.857, 33.586], [46.07, 33.457], [46.052, 33.329], [45.899, 33.329], [45.465, 32.943], [45.099, 33.072], [44.631, 33.007], [44.571, 33.136], [44.418, 33.136], [44.248, 33.007], [44.208, 32.686], [43.91, 32.75], [43.428, 32.557], [43.42, 32.493], [44.459, 31.593], [44.581, 31.336], [44.955, 31.272], [45.77, 30.436], [46.591, 30.308], [46.615, 29.858], [46.85, 29.922], [46.994, 29.858], [46.979, 29.729], [47.29, 29.794], [47.866, 29.537], [48.404, 29.601], [48.365, 29.922], [48.987, 30.051], [48.943, 30.308], [49.043, 30.501], [49.119, 30.501], [49.27, 30.501], [49.287, 30.629], [48.253, 31.465], [48.152, 32.429], [47.931, 32.493], [47.975, 32.814], [47.898, 32.814], [47.907, 32.879], [47.831, 32.879], [47.839, 32.943], [47.763, 32.943], [47.772, 33.007], [47.695, 33.007], [47.704, 33.072], [47.627, 33.072], [47.636, 33.136]
+      ]
+     ],
+     "fuente": "Cliopatria 0.2.1 (Seshat Global History Databank, CC BY 4.0), el contorno de Babilonia de 650-631 a. C.",
+     "url": "https://en.wikipedia.org/wiki/Shamash-shum-ukin",
+     "nota": "El mismo contorno que la base de fronteras da a Babilonia en esos años, que de otro modo quedaba tapado por la etapa del Imperio neoasirio. Shamash-shum-ukin se rebeló en 652 y Asurbanipal tomó la ciudad en 648; después reinó Kandalanu.",
+     "nota_en": "The same outline the boundary base gives Babylonia in those years, which would otherwise be covered by the Neo-Assyrian Empire stage. Shamash-shum-ukin rebelled in 652 and Ashurbanipal took the city in 648; Kandalanu reigned afterwards."
+    },
+    {
+     "desde": -626,
+     "hasta": -616,
+     "etapa": "Babilonia de Nabopolasar, independiente de Asiria",
+     "etapa_en": "Babylonia under Nabopolassar, independent of Assyria",
+     "capital": [44.42, 32.54],
+     "sitios": [
+      ["Babilonia", 44.42, 32.54],
+      ["Borsippa", 44.34, 32.39]
+     ],
+     "poligonos": [
+      [
+       [44.0, 33.15], [44.9, 33.25], [45.5, 32.75], [46.4, 32.0], [47.2, 31.3], [47.4, 30.8], [46.8, 30.5], [46.0, 30.55], [45.2, 31.0], [44.6, 31.6], [44.0, 32.3]
+      ]
+     ],
+     "fuente": "Grayson, Assyrian and Babylonian Chronicles (1975), crónica ABC 2; artículo «Nabopolassar» (Wikipedia en inglés); el contorno, el del sur de Mesopotamia que se usa para Marduk-apla-iddina II",
+     "url": "https://en.wikipedia.org/wiki/Nabopolassar",
+     "nota": "Seguro en lo político: Nabopolasar fue coronado en Babilonia en noviembre de 626 y desde entonces la ciudad no volvió a Asiria. El contorno es aproximado: Nippur y Uruk siguieron disputadas con Asiria hasta c. 616.",
+     "nota_en": "Politically secure: Nabopolassar was crowned in Babylon in November 626, and the city never returned to Assyria. The outline is approximate: Nippur and Uruk remained contested with Assyria until c. 616."
     }
    ]
   },
@@ -6392,17 +6431,18 @@
      "capital": [35.18, 32.585],
      "sitios": [
       ["Meguido", 35.18, 32.585],
-      ["Hazor", 35.57, 33.02]
+      ["Hazor", 35.57, 33.02],
+      ["Dor", 34.915, 32.617]
      ],
      "poligonos": [
       [
-       [35.88, 31.98], [36.05, 32.11], [35.9, 32.17], [35.91, 32.3], [36.31, 32.49], [36.18, 32.69], [35.95, 32.75], [36.07, 33.2], [35.77, 33.26], [35.78, 33.33], [35.45, 33.07], [35.22, 33.14], [35.22, 33.07], [35.06, 33.01], [35.02, 32.62], [34.86, 32.49], [34.855, 32.45], [35.6, 32.45], [35.6, 31.815], [35.63, 31.72], [35.78, 31.72], [35.79, 31.79], [35.86, 31.79], [35.88, 31.91], [35.8, 31.91], [35.81, 31.98]
+       [35.88, 31.98], [36.05, 32.11], [35.9, 32.17], [35.91, 32.3], [36.31, 32.49], [36.18, 32.69], [35.95, 32.75], [36.07, 33.2], [35.77, 33.26], [35.78, 33.33], [35.45, 33.07], [35.22, 33.14], [35.22, 33.07], [35.06, 33.01], [35.06, 32.9], [35.05, 32.82], [34.97, 32.78], [34.93, 32.69], [34.9, 32.6], [34.86, 32.49], [34.855, 32.45], [35.6, 32.45], [35.6, 31.815], [35.63, 31.72], [35.78, 31.72], [35.79, 31.79], [35.86, 31.79], [35.88, 31.91], [35.8, 31.91], [35.81, 31.98]
       ]
      ],
-     "fuente": "Radner, «Provinz. C. Assyrien», Reallexikon der Assyriologie 11 (2006) 42-68; Na'aman, «Tiglath-pileser III's Campaigns against Tyre and Israel (734-732 B.C.E.)», Tel Aviv 22 (1995) 268-278; el contorno, el del reino de Israel de 750-701 en Cliopatria sin las colinas de Samaria",
+     "fuente": "Radner, «Provinz. C. Assyrien», Reallexikon der Assyriologie 11 (2006) 42-68; Na'aman, «Tiglath-pileser III's Campaigns against Tyre and Israel (734-732 B.C.E.)», Tel Aviv 22 (1995) 268-278; el contorno, el del reino de Israel de 750-701 en Cliopatria sin las colinas de Samaria, con la costa del Carmelo y Dor, que Cliopatria deja afuera",
      "url": "https://en.wikipedia.org/wiki/Tiglath-Pileser_III",
-     "nota": "Seguro en lo político: tras las campañas de Tiglat-Pileser III de 734-732, Israel quedó reducido a las colinas de Samaria, y Galilea, la llanura de Jezreel, la costa de Dor y Galaad pasaron a ser provincias asirias. El corte entre lo anexado y lo que quedó (al sur de Jezreel y al oeste del Jordán) es aproximado, y la costa del Sarón queda con Israel aunque su suerte no es segura. Dor, en la costa, queda fuera del contorno de la base.",
-     "nota_en": "Politically secure: after Tiglath-Pileser III's campaigns of 734-732, Israel was reduced to the hills of Samaria, and Galilee, the Jezreel valley, the coast of Dor and Gilead became Assyrian provinces. The line between what was annexed and what remained (south of Jezreel and west of the Jordan) is approximate, and the Sharon coast stays with Israel although its fate is uncertain. Dor, on the coast, lies outside the base outline."
+     "nota": "Seguro en lo político: tras las campañas de Tiglat-Pileser III de 734-732, Israel quedó reducido a las colinas de Samaria, y Galilea, la llanura de Jezreel, la costa de Dor y Galaad pasaron a ser provincias asirias. El corte entre lo anexado y lo que quedó (al sur de Jezreel y al oeste del Jordán) es aproximado, y la costa del Sarón queda con Israel aunque su suerte no es segura.",
+     "nota_en": "Politically secure: after Tiglath-Pileser III's campaigns of 734-732, Israel was reduced to the hills of Samaria, and Galilee, the Jezreel valley, the coast of Dor and Gilead became Assyrian provinces. The line between what was annexed and what remained (south of Jezreel and west of the Jordan) is approximate, and the Sharon coast stays with Israel although its fate is uncertain."
     },
     {
      "desde": -721,
@@ -6413,19 +6453,121 @@
      "sitios": [
       ["Samaria", 35.19, 32.28],
       ["Meguido", 35.18, 32.585],
-      ["Hazor", 35.57, 33.02]
+      ["Hazor", 35.57, 33.02],
+      ["Dor", 34.915, 32.617]
      ],
      "poligonos": [
       [
-       [35.88, 31.98], [36.05, 32.11], [35.9, 32.17], [35.91, 32.3], [36.31, 32.49], [36.18, 32.69], [35.95, 32.75], [36.07, 33.2], [35.77, 33.26], [35.78, 33.33], [35.45, 33.07], [35.22, 33.14], [35.22, 33.07], [35.06, 33.01], [35.02, 32.62], [34.86, 32.49], [34.85, 32.43], [35.0, 32.43], [35.14, 32.24], [35.04, 31.91], [35.57, 31.91], [35.63, 31.72], [35.78, 31.72], [35.79, 31.79], [35.86, 31.79], [35.88, 31.91], [35.8, 31.91], [35.81, 31.98]
+       [35.88, 31.98], [36.05, 32.11], [35.9, 32.17], [35.91, 32.3], [36.31, 32.49], [36.18, 32.69], [35.95, 32.75], [36.07, 33.2], [35.77, 33.26], [35.78, 33.33], [35.45, 33.07], [35.22, 33.14], [35.22, 33.07], [35.06, 33.01], [35.06, 32.9], [35.05, 32.82], [34.97, 32.78], [34.93, 32.69], [34.9, 32.6], [34.86, 32.49], [34.85, 32.43], [35.0, 32.43], [35.14, 32.24], [35.04, 31.91], [35.57, 31.91], [35.63, 31.72], [35.78, 31.72], [35.79, 31.79], [35.86, 31.79], [35.88, 31.91], [35.8, 31.91], [35.81, 31.98]
       ]
      ],
-     "fuente": "Radner, «Provinz. C. Assyrien», Reallexikon der Assyriologie 11 (2006) 42-68; Na'aman, «The Historical Background to the Conquest of Samaria (720 BC)», Biblica 71 (1990) 206-225; el contorno, el del reino de Israel de 750-701 en Cliopatria",
+     "fuente": "Radner, «Provinz. C. Assyrien», Reallexikon der Assyriologie 11 (2006) 42-68; Na'aman, «The Historical Background to the Conquest of Samaria (720 BC)», Biblica 71 (1990) 206-225; el contorno, el del reino de Israel de 750-701 en Cliopatria, con la costa del Carmelo y Dor, que Cliopatria deja afuera",
      "url": "https://en.wikipedia.org/wiki/Samerina",
      "nota": "Seguro en lo político: Samaria cayó en 722-720 y Sargón II la hizo provincia; Galilea, la llanura de Jezreel, la costa de Dor y Galaad ya eran provincias desde las campañas de Tiglat-Pileser III de 734-732. Esta etapa corta al reino de Israel, que la base de fronteras lleva hasta 701. El contorno es el de Israel en esa base, sin cotejar con un atlas.",
      "nota_en": "Politically secure: Samaria fell in 722-720 and Sargon II made it a province; Galilee, the Jezreel valley, the coast of Dor and Gilead had been provinces since Tiglath-Pileser III's campaigns of 734-732. This stage ends the kingdom of Israel, which the boundary base carries to 701. The outline is Israel's in that base, not checked against an atlas."
+    },
+    {
+     "desde": -675,
+     "hasta": -657,
+     "etapa": "Asarhaddón y Asurbanipal, con Egipto conquistado en 671",
+     "etapa_en": "Esarhaddon and Ashurbanipal, with Egypt conquered in 671",
+     "capital": [43.153, 36.359],
+     "sitios": [
+      ["Nínive", 43.153, 36.359],
+      ["Menfis", 31.255, 29.845]
+     ],
+     "poligonos": [
+      [
+       [45.094, 40.291], [45.116, 39.967], [45.533, 40.096], [45.961, 39.838], [45.758, 39.579], [45.904, 39.514], [45.882, 39.385], [46.095, 39.256], [46.062, 39.062], [46.141, 39.062], [46.108, 38.868], [45.636, 38.868], [45.301, 38.739], [45.024, 38.481], [44.982, 38.222], [45.197, 38.093], [45.126, 37.642], [45.262, 37.513], [45.242, 37.384], [44.842, 37.319], [44.862, 36.933], [44.94, 36.933], [44.92, 36.804], [45.309, 36.804], [45.348, 36.546], [45.504, 36.546], [45.776, 36.288], [46.009, 36.288], [45.99, 36.16], [46.222, 36.16], [46.804, 35.902], [46.862, 35.773], [47.162, 35.709], [47.172, 35.258], [46.979, 35.001], [46.652, 34.872], [46.275, 34.937], [46.18, 34.808], [46.098, 34.229], [46.175, 34.229], [46.148, 34.036], [46.379, 34.036], [46.285, 33.907], [46.421, 33.779], [46.787, 33.65], [46.692, 33.522], [46.751, 33.393], [47.636, 33.136], [47.898, 32.814], [47.975, 32.814], [47.931, 32.493], [48.152, 32.429], [48.253, 31.465], [49.287, 30.629], [49.27, 30.501], [49.119, 30.501], [49.043, 30.501], [48.943, 30.308], [48.987, 30.051], [48.365, 29.922], [48.404, 29.601], [47.866, 29.537], [47.29, 29.794], [46.979, 29.729], [46.994, 29.858], [46.85, 29.922], [46.615, 29.858], [46.591, 30.308], [45.77, 30.436], [44.955, 31.272], [44.581, 31.336], [44.459, 31.593], [43.153, 32.814], [42.709, 32.943], [42.578, 33.136], [41.489, 33.65], [41.212, 33.907], [40.912, 33.972], [40.85, 34.1], [40.473, 34.165], [40.418, 34.358], [39.608, 34.679], [39.546, 34.808], [39.252, 34.937], [39.09, 34.872], [38.804, 35.065], [38.179, 35.001], [37.325, 34.229], [37.389, 34.1], [37.235, 34.1], [37.055, 33.843], [36.728, 33.65], [36.696, 33.329], [36.837, 33.2], [36.506, 32.943], [36.57, 32.814], [36.475, 32.622], [36.698, 32.557], [36.751, 32.3], [36.516, 32.236], [36.656, 32.107], [36.492, 31.979], [36.463, 31.658], [36.387, 31.658], [36.423, 31.208], [36.271, 31.208], [36.401, 30.951], [36.07, 30.629], [35.952, 30.115], [35.876, 30.115], [35.77, 29.729], [35.806, 29.215], [35.428, 29.215], [34.837, 29.408], [34.711, 28.701], [34.547, 28.508], [34.517, 28.058], [34.358, 27.93], [34.346, 27.737], [33.902, 27.865], [33.554, 28.315], [33.403, 28.315], [33.189, 28.508], [33.147, 29.022], [32.857, 29.215], [32.589, 29.729], [32.602, 29.922], [32.442, 29.794], [32.689, 28.958], [32.836, 28.894], [33.105, 28.38], [33.609, 27.994], [33.585, 27.608], [33.799, 27.415], [33.927, 27.029], [34.073, 26.965], [34.051, 26.579], [34.197, 26.515], [34.461, 25.872], [34.608, 25.808], [35.146, 24.651], [35.86, 24.008], [35.854, 23.879], [35.559, 23.943], [35.553, 23.815], [35.108, 23.879], [33.756, 23.686], [33.682, 23.686], [33.389, 23.815], [32.041, 23.686], [31.67, 23.751], [30.537, 23.365], [30.463, 23.365], [30.395, 23.558], [30.104, 23.751], [30.109, 23.879], [29.959, 23.879], [29.673, 24.201], [28.641, 24.586], [28.289, 25.165], [28.268, 26.515], [28.343, 26.515], [28.371, 27.158], [28.446, 27.158], [28.391, 27.608], [28.467, 27.608], [28.523, 28.765], [28.451, 28.83], [28.605, 28.894], [28.619, 29.151], [28.695, 29.151], [29.017, 30.822], [29.397, 30.822], [29.485, 31.015], [29.633, 30.951], [29.87, 31.079], [29.802, 31.208], [29.882, 31.272], [30.339, 31.272], [30.271, 31.4], [30.352, 31.465], [30.809, 31.465], [30.966, 31.529], [30.975, 31.658], [31.203, 31.658], [31.118, 31.529], [31.266, 31.465], [31.875, 31.465], [31.781, 31.208], [31.937, 31.272], [32.0, 31.079], [32.304, 31.079], [32.237, 31.208], [32.389, 31.208], [32.532, 31.079], [32.765, 31.143], [32.832, 31.015], [33.749, 31.079], [34.297, 31.272], [34.308, 31.4], [34.633, 31.658], [34.573, 31.85], [34.813, 31.979], [34.77, 32.365], [35.022, 32.622], [35.056, 33.007], [35.215, 33.072], [35.398, 33.393], [35.346, 33.65], [35.499, 33.65], [35.447, 33.907], [35.684, 33.972], [35.644, 34.358], [35.792, 34.293], [36.049, 34.551], [36.068, 34.744], [35.927, 34.872], [35.96, 35.194], [35.882, 35.194], [35.993, 35.516], [35.845, 35.58], [35.99, 36.224], [35.842, 36.288], [36.265, 36.61], [36.286, 36.804], [36.145, 36.933], [35.834, 36.933], [35.488, 36.61], [35.113, 36.739], [34.95, 36.675], [34.893, 36.868], [34.582, 36.868], [34.335, 36.739], [34.212, 37.062], [33.914, 37.19], [33.934, 37.384], [33.707, 37.448], [33.655, 37.706], [33.343, 37.706], [33.434, 37.835], [33.161, 38.222], [33.28, 38.61], [33.594, 38.61], [33.708, 38.933], [34.4, 38.803], [34.665, 39.062], [34.609, 39.256], [34.696, 39.32], [35.003, 39.256], [35.058, 39.062], [35.365, 38.997], [35.467, 39.191], [35.805, 39.385], [35.955, 39.32], [36.128, 39.45], [37.169, 39.579], [38.01, 39.967], [38.283, 40.226], [38.925, 40.291], [39.766, 40.096], [40.121, 40.355], [40.586, 40.291], [40.785, 40.55], [40.933, 40.485], [41.561, 40.938], [41.788, 40.874], [41.91, 41.133], [42.466, 41.133], [42.592, 40.938], [42.751, 40.938], [42.864, 41.133], [43.102, 41.133], [43.204, 41.263], [44.067, 41.198], [44.043, 41.068], [44.191, 41.003], [44.065, 40.744], [44.926, 40.679], [44.958, 40.42], [44.947, 40.355]
+      ],
+      [
+       [34.542, 35.709], [34.529, 35.58], [33.957, 35.258], [34.087, 35.001], [33.695, 34.937], [33.523, 34.744], [33.132, 34.679], [33.044, 34.551], [32.367, 34.744], [32.229, 34.937], [32.246, 35.13], [32.555, 35.13], [32.875, 35.258], [32.887, 35.387], [33.737, 35.387], [34.31, 35.709], [34.387, 35.709]
+      ]
+     ],
+     "fuente": "Cliopatria 0.2.1 (Seshat Global History Databank, CC BY 4.0), el contorno del Imperio neoasirio de 675-616 a. C.; Shaw (ed.), The Oxford History of Ancient Egypt (2000)",
+     "url": "https://en.wikipedia.org/wiki/Esarhaddon",
+     "nota": "El registro de la base de fronteras para 675-616 se descarta porque deja a Egipto como asirio hasta 616; acá se usa su contorno hasta 657. Asarhaddón tomó Menfis en 671, y Taharqa y Tantamani la disputaron hasta 664; en el valle del Nilo mandan las etapas propias de las dinastías XXV y XXVI.",
+     "nota_en": "The boundary base's record for 675-616 is discarded because it keeps Egypt Assyrian until 616; its outline is used here until 657. Esarhaddon took Memphis in 671, and Taharqa and Tanutamun contested it until 664; in the Nile valley the own stages of the 25th and 26th dynasties prevail."
+    },
+    {
+     "desde": -656,
+     "hasta": -616,
+     "etapa": "El imperio de Asurbanipal y sus sucesores, sin Egipto",
+     "etapa_en": "The empire of Ashurbanipal and his successors, without Egypt",
+     "capital": [43.153, 36.359],
+     "sitios": [
+      ["Nínive", 43.153, 36.359],
+      ["Assur", 43.262, 35.457],
+      ["Harrán", 39.025, 36.871]
+     ],
+     "poligonos": [
+      [
+       [45.094, 40.291], [45.116, 39.967], [45.533, 40.096], [45.961, 39.838], [45.758, 39.579], [45.904, 39.514], [45.882, 39.385], [46.095, 39.256], [46.062, 39.062], [46.141, 39.062], [46.108, 38.868], [45.636, 38.868], [45.301, 38.739], [45.024, 38.481], [44.982, 38.222], [45.197, 38.093], [45.126, 37.642], [45.262, 37.513], [45.242, 37.384], [44.842, 37.319], [44.862, 36.933], [44.94, 36.933], [44.92, 36.804], [45.309, 36.804], [45.348, 36.546], [45.504, 36.546], [45.776, 36.288], [46.009, 36.288], [45.99, 36.16], [46.222, 36.16], [46.804, 35.902], [46.862, 35.773], [47.162, 35.709], [47.172, 35.258], [46.979, 35.001], [46.652, 34.872], [46.275, 34.937], [46.18, 34.808], [46.098, 34.229], [46.175, 34.229], [46.148, 34.036], [46.379, 34.036], [46.285, 33.907], [46.421, 33.779], [46.787, 33.65], [46.692, 33.522], [46.751, 33.393], [47.636, 33.136], [47.898, 32.814], [47.975, 32.814], [47.931, 32.493], [48.152, 32.429], [48.253, 31.465], [49.287, 30.629], [49.27, 30.501], [49.119, 30.501], [49.043, 30.501], [48.943, 30.308], [48.987, 30.051], [48.365, 29.922], [48.404, 29.601], [47.866, 29.537], [47.29, 29.794], [46.979, 29.729], [46.994, 29.858], [46.85, 29.922], [46.615, 29.858], [46.591, 30.308], [45.77, 30.436], [44.955, 31.272], [44.581, 31.336], [44.459, 31.593], [43.153, 32.814], [42.709, 32.943], [42.578, 33.136], [41.489, 33.65], [41.212, 33.907], [40.912, 33.972], [40.85, 34.1], [40.473, 34.165], [40.418, 34.358], [39.608, 34.679], [39.546, 34.808], [39.252, 34.937], [39.09, 34.872], [38.804, 35.065], [38.179, 35.001], [37.325, 34.229], [37.389, 34.1], [37.235, 34.1], [37.055, 33.843], [36.728, 33.65], [36.696, 33.329], [36.837, 33.2], [36.506, 32.943], [36.57, 32.814], [36.475, 32.622], [36.698, 32.557], [36.751, 32.3], [36.516, 32.236], [36.656, 32.107], [36.492, 31.979], [36.463, 31.658], [36.387, 31.658], [36.423, 31.208], [36.271, 31.208], [36.401, 30.951], [36.07, 30.629], [35.952, 30.115], [35.876, 30.115], [35.77, 29.729], [35.806, 29.215], [35.428, 29.215], [35.031, 29.345], [34.272, 31.263], [34.297, 31.272], [34.308, 31.4], [34.633, 31.658], [34.573, 31.85], [34.813, 31.979], [34.77, 32.365], [35.022, 32.622], [35.056, 33.007], [35.215, 33.072], [35.398, 33.393], [35.346, 33.65], [35.499, 33.65], [35.447, 33.907], [35.684, 33.972], [35.644, 34.358], [35.792, 34.293], [36.049, 34.551], [36.068, 34.744], [35.927, 34.872], [35.96, 35.194], [35.882, 35.194], [35.993, 35.516], [35.845, 35.58], [35.99, 36.224], [35.842, 36.288], [36.265, 36.61], [36.286, 36.804], [36.145, 36.933], [35.834, 36.933], [35.488, 36.61], [35.113, 36.739], [34.95, 36.675], [34.893, 36.868], [34.582, 36.868], [34.335, 36.739], [34.212, 37.062], [33.914, 37.19], [33.934, 37.384], [33.707, 37.448], [33.655, 37.706], [33.343, 37.706], [33.434, 37.835], [33.161, 38.222], [33.28, 38.61], [33.594, 38.61], [33.708, 38.933], [34.4, 38.803], [34.665, 39.062], [34.609, 39.256], [34.696, 39.32], [35.003, 39.256], [35.058, 39.062], [35.365, 38.997], [35.467, 39.191], [35.805, 39.385], [35.955, 39.32], [36.128, 39.45], [37.169, 39.579], [38.01, 39.967], [38.283, 40.226], [38.925, 40.291], [39.766, 40.096], [40.121, 40.355], [40.586, 40.291], [40.785, 40.55], [40.933, 40.485], [41.561, 40.938], [41.788, 40.874], [41.91, 41.133], [42.466, 41.133], [42.592, 40.938], [42.751, 40.938], [42.864, 41.133], [43.102, 41.133], [43.204, 41.263], [44.067, 41.198], [44.043, 41.068], [44.191, 41.003], [44.065, 40.744], [44.926, 40.679], [44.958, 40.42], [44.947, 40.355]
+      ],
+      [
+       [34.542, 35.709], [34.529, 35.58], [33.957, 35.258], [34.087, 35.001], [33.695, 34.937], [33.523, 34.744], [33.132, 34.679], [33.044, 34.551], [32.367, 34.744], [32.229, 34.937], [32.246, 35.13], [32.555, 35.13], [32.875, 35.258], [32.887, 35.387], [33.737, 35.387], [34.31, 35.709], [34.387, 35.709]
+      ]
+     ],
+     "fuente": "Cliopatria 0.2.1 (Seshat Global History Databank, CC BY 4.0), el contorno del Imperio neoasirio de 675-616 a. C.",
+     "url": "https://en.wikipedia.org/wiki/Ashurbanipal",
+     "nota": "Reemplaza dos registros de la base de fronteras que se descartan: el «Egipto asirio» de 650-616, con el contorno de todo el imperio, y el Imperio neoasirio de 675-616, que incluye Egipto hasta 616. Se usa el contorno de ese registro sin Egipto, cortado en la línea de Rafah al golfo de Áqaba: Psamético I dejó de pagar tributo hacia 656. El contorno no muestra la pérdida de Babilonia, que tiene sus propias etapas.",
+     "nota_en": "Replaces two records of the boundary base that are discarded: the «Assyrian Egypt» of 650-616, with the outline of the whole empire, and the Neo-Assyrian Empire of 675-616, which includes Egypt until 616. That record's outline is used without Egypt, cut along a line from Rafah to the Gulf of Aqaba: Psamtik I stopped paying tribute around 656. The outline does not show the loss of Babylonia, which has its own stages."
     }
    ]
+  },
+  {
+   "nombre": "Neo-Babylonian Empire",
+   "wikipedia": "Neo-Babylonian Empire",
+   "wikidata": "Q624887",
+   "etapas": [
+    {
+     "desde": -611,
+     "hasta": -601,
+     "etapa": "Babilonia se queda con las tierras de Asiria tras la caída de Nínive",
+     "etapa_en": "Babylon takes over the lands of Assyria after the fall of Nineveh",
+     "capital": [44.42, 32.54],
+     "sitios": [
+      ["Babilonia", 44.42, 32.54],
+      ["Nínive", 43.153, 36.359],
+      ["Harrán", 39.025, 36.871]
+     ],
+     "poligonos": [
+      [
+       [44.842, 37.319], [44.628, 37.448], [44.589, 37.706], [44.306, 37.9], [44.455, 38.351], [43.281, 38.868], [43.222, 38.997], [42.898, 38.933], [42.682, 39.062], [42.005, 38.739], [41.77, 38.739], [41.72, 38.933], [41.484, 38.933], [41.387, 38.803], [40.846, 38.868], [40.749, 38.739], [40.113, 38.674], [40.016, 38.545], [39.476, 38.61], [39.181, 38.158], [38.868, 38.158], [38.658, 38.351], [38.423, 38.351], [38.312, 38.093], [38.147, 38.029], [37.842, 38.093], [37.578, 38.481], [37.28, 38.61], [37.305, 38.803], [37.226, 38.803], [36.747, 38.739], [36.551, 38.416], [36.418, 38.61], [36.261, 38.61], [36.058, 38.222], [35.644, 38.029], [35.622, 37.835], [35.317, 37.9], [35.224, 37.771], [34.99, 37.771], [34.962, 37.513], [34.884, 37.513], [34.863, 37.319], [35.168, 37.255], [35.069, 37.062], [35.211, 36.933], [35.119, 36.804], [34.886, 36.804], [34.95, 36.675], [35.113, 36.739], [35.488, 36.61], [35.834, 36.933], [36.145, 36.933], [36.286, 36.804], [36.265, 36.61], [35.849, 36.353], [35.99, 36.224], [35.956, 35.902], [35.878, 35.902], [35.916, 35.516], [35.993, 35.516], [36.232, 35.58], [36.373, 35.451], [36.353, 35.258], [36.185, 35.13], [36.165, 34.937], [36.313, 34.872], [36.203, 34.551], [36.28, 34.551], [36.235, 34.1], [36.049, 33.779], [36.043, 33.715], [36.024, 33.522], [35.445, 33.072], [35.221, 33.136], [35.215, 33.072], [35.056, 33.007], [35.022, 32.622], [34.77, 32.365], [34.813, 31.979], [34.573, 31.85], [34.639, 31.722], [34.547, 31.529], [34.308, 31.4], [34.297, 31.272], [33.983, 31.143], [33.369, 31.079], [33.293, 31.079], [33.573, 29.729], [33.782, 29.472], [33.769, 29.279], [33.978, 29.022], [34.161, 28.38], [34.442, 28.058], [34.517, 28.058], [34.547, 28.508], [34.711, 28.701], [34.837, 29.408], [35.428, 29.215], [35.806, 29.215], [35.77, 29.729], [35.876, 30.115], [35.952, 30.115], [36.07, 30.629], [36.401, 30.951], [36.271, 31.208], [36.423, 31.208], [36.387, 31.658], [36.463, 31.658], [36.492, 31.979], [36.656, 32.107], [36.516, 32.236], [36.751, 32.3], [36.698, 32.557], [36.475, 32.622], [36.57, 32.814], [36.506, 32.943], [36.837, 33.2], [36.696, 33.329], [36.728, 33.65], [37.055, 33.843], [37.235, 34.1], [37.389, 34.1], [37.325, 34.229], [38.179, 35.001], [38.804, 35.065], [39.09, 34.872], [39.252, 34.937], [39.546, 34.808], [39.608, 34.679], [40.418, 34.358], [40.473, 34.165], [40.85, 34.1], [40.912, 33.972], [41.212, 33.907], [41.489, 33.65], [42.578, 33.136], [42.709, 32.943], [43.153, 32.814], [43.351, 32.557], [43.428, 32.557], [43.91, 32.75], [44.208, 32.686], [44.172, 33.007], [43.966, 33.2], [44.28, 33.264], [44.423, 33.779], [44.594, 33.907], [45.157, 34.1], [45.5, 34.358], [46.134, 34.486], [46.275, 34.937], [46.893, 34.937], [47.172, 35.258], [47.21, 35.516], [47.133, 35.516], [47.162, 35.709], [46.862, 35.773], [46.804, 35.902], [46.222, 36.16], [45.99, 36.16], [45.931, 36.288], [45.854, 36.288], [45.504, 36.546], [45.348, 36.546], [45.309, 36.804], [44.92, 36.804], [44.832, 37.255]
+      ],
+      [
+       [49.043, 30.501], [48.943, 30.308], [48.987, 30.051], [48.365, 29.922], [48.404, 29.601], [47.866, 29.537], [47.29, 29.794], [46.979, 29.729], [46.994, 29.858], [46.85, 29.922], [46.615, 29.858], [46.591, 30.308], [45.77, 30.436], [44.955, 31.272], [44.581, 31.336], [44.459, 31.593], [43.42, 32.493], [43.428, 32.557], [43.91, 32.75], [44.208, 32.686], [44.172, 33.007], [43.966, 33.2], [44.28, 33.264], [44.423, 33.779], [44.594, 33.907], [45.157, 34.1], [45.5, 34.358], [46.134, 34.486], [46.148, 34.036], [46.71, 33.65], [46.675, 33.393], [47.415, 33.2], [47.822, 32.814], [47.975, 32.814], [47.931, 32.493], [48.152, 32.429], [48.253, 31.465], [49.287, 30.629], [49.27, 30.501], [49.119, 30.501]
+      ]
+     ],
+     "fuente": "Grayson, Assyrian and Babylonian Chronicles (1975), crónicas ABC 3-5; Cliopatria 0.2.1 (Seshat Global History Databank, CC BY 4.0), los contornos del Imperio neoasirio y de Babilonia de 615-601 a. C.",
+     "url": "https://en.wikipedia.org/wiki/Fall_of_Assyria",
+     "nota": "Corrige a la base de fronteras, que lleva al Imperio neoasirio hasta 601: Nínive cayó en 612 ante babilonios y medos, y el último rey asirio perdió Harrán en 610-609. Simplifica: los medos se quedaron con parte del norte y del este, y Egipto dominó Siria y el Levante de 609 a 605, hasta la batalla de Carquemish; ninguna de las dos cosas se dibuja.",
+     "nota_en": "Corrects the boundary base, which carries the Neo-Assyrian Empire to 601: Nineveh fell in 612 to the Babylonians and the Medes, and the last Assyrian king lost Harran in 610-609. It simplifies: the Medes took part of the north and east, and Egypt held Syria and the Levant from 609 to 605, until the battle of Carchemish; neither is drawn."
+    }
+   ]
+  }
+ ],
+ "descartados": [
+  {
+   "nombre": "Assyrian Egypt",
+   "desde": -650,
+   "hasta": -631,
+   "por_que": "Tiene el contorno de todo el Imperio neoasirio, de Egipto al Cáucaso, y tapa a Asiria; además, Egipto era independiente con Psamético I desde c. 656.",
+   "por_que_en": "It has the outline of the whole Neo-Assyrian Empire, from Egypt to the Caucasus, and covers Assyria; besides, Egypt was independent under Psamtik I from c. 656."
+  },
+  {
+   "nombre": "Assyrian Egypt",
+   "desde": -630,
+   "hasta": -616,
+   "por_que": "El mismo error que el registro de 650-631.",
+   "por_que_en": "The same error as the 650-631 record."
+  },
+  {
+   "nombre": "Neo-Assyrian Empire",
+   "desde": -675,
+   "hasta": -616,
+   "por_que": "Deja a Egipto como asirio hasta 616; lo reemplazan las etapas propias del Imperio neoasirio de 675-657 y 656-616.",
+   "por_que_en": "It keeps Egypt Assyrian until 616; the Neo-Assyrian Empire's own stages for 675-657 and 656-616 replace it."
   }
  ]
 }

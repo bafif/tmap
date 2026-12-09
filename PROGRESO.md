@@ -160,7 +160,10 @@ Lo cubierto y lo que falta, región por región, está en [el informe de cobertu
       vértices y las citas de libros van sin página. Cotejarlos con TAVO, Wilkinson o el atlas de cada región, y
       sumar las etapas que faltan (Alepo entre Mursili I y Mitani, Siquem antes de Amarna, Dilmún temprano). En la
       Edad del Hierro, los contornos de Parsua y Ellipi son conjeturales, y el fin de Urartu, que Cliopatria lleva
-      hasta 551 a. C., no es seguro (la conquista meda se pone entre c. 610 y 585).
+      hasta 551 a. C., no es seguro (la conquista meda se pone entre c. 610 y 585). Después de la caída de Asiria, la
+      etapa propia del Imperio neoasirio pasa entera a Babilonia en 611-601 a. C., sin la parte que tomaron los medos
+      ni el dominio egipcio de Siria y el Levante de 609-605. Los errores de Cliopatria que se corrigen acá se le
+      reportan.
 
 ### Almacenamiento y descargas
 
