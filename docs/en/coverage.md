@@ -7,7 +7,7 @@
 ## By the numbers
 
 - **Regions:** 107 (81 top-level) in 59 packages.
-- **Land inside some region:** 99.6% of the map's 135.4 million km² (excluding Antarctica), measured over the map's 58,090 units.
+- **Land inside some region:** 99.6% of the map's 135.4 million km² (excluding Antarctica), measured over the map's 58,214 units.
 - **Population:** 64 regions have their own series and 43 are counted within another; 26 also have curated estimates from specialists.
 - **Layers:** 105 regions with eras and 105 with religions, cultures or languages.
 - **Items:** 4,710 sources (296 with no place of writing), 4,798 people, 5,003 events and 1,930 places.
@@ -82,10 +82,10 @@ Eras: count and period. Population: curated estimates and the countries the seri
 | Greece | mundo | 12 (3400 BC to today) | by country: GRC | 13 · 17 · 14 | 138 · 174 · 123 |
 | India (Indus and Ganges basins) | mundo | 11 (3400 BC to today) | by country: IND, PAK, BGD, NPL, BTN | 7 · 10 · 5 | 56 · 78 · 38 |
 | Italy | mundo | 17 (6000 BC to today) | curated: Frier, Harper, Russell, Scheidel (14–1450); by country: ITA, SMR, VAT, MLT | 13 · 20 · 20 | 198 · 147 · 26 |
-| Levant | mundo | 16 (3500 BC to today) | sum of its subregions: ISR, PSE, LBN, SYR, JOR | 15 · 13 · 14 | 100 · 381 · 174 |
+| Levant | mundo | 16 (3500 BC to today) | sum of its subregions: ISR, PSE, LBN, SYR, JOR | 17 · 14 · 14 | 100 · 381 · 174 |
 | Mesoamerica | mundo | 9 (3400 BC to today) | by country: MEX, GTM, BLZ, SLV | 8 · 24 · 10 | 303 · 227 · 98 |
-| Mesopotamia | mundo | 22 (4000 BC to today) | by country: IRQ | 7 · 11 · 12 | 244 · 339 · 103 |
-| Persia (Iranian Plateau) | mundo | 16 (3400 BC to 2000) | by country: IRN | 8 · 8 · 15 | 96 · 146 · 32 |
+| Mesopotamia | mundo | 22 (4000 BC to today) | by country: IRQ | 9 · 11 · 12 | 244 · 339 · 103 |
+| Persia (Iranian Plateau) | mundo | 16 (3400 BC to today) | by country: IRN | 14 · 11 · 17 | 96 · 146 · 32 |
 | Río de la Plata | mundo | 7 (10000 BC to today) | by country: ARG, URY, PRY | 6 · 14 · 6 | 511 · 588 · 94 |
 | Armorica (Brittany) (in France) | mundo-celta | 8 (5000 BC to today) | no series of its own; counted in France | 7 · 11 · 10 | 9 · 16 · 5 |
 | Caledonia (in Britain) | mundo-celta | 8 (4000 BC to today) | no series of its own; counted in Britain | 10 · 10 · 11 | 10 · 30 · 17 |
@@ -94,61 +94,61 @@ Eras: count and period. Population: curated estimates and the countries the seri
 | Galatia (in Anatolia) | mundo-celta | 8 (1650 BC to today) | no series of its own; counted in Anatolia | 9 · 7 · 7 | 12 · 76 · 18 |
 | Gallaecia (Galicia) (in Iberian Peninsula) | mundo-celta | 9 (4800 BC to today) | no series of its own; counted in Iberian Peninsula | 9 · 10 · 10 | 7 · 16 · 7 |
 | Noricum (in Germany and the Low Countries) | mundo-celta | 12 (5500 BC to today) | no series of its own; counted in Germany and the Low Countries | 16 · 11 · 10 | 9 · 13 · 3 |
-| Afghanistan | regiones-del-mundo | 11 (3400 BC to today) | by country: AFG | 3 · 6 · 2 | 11 · 14 · 5 |
+| Afghanistan | regiones-del-mundo | 15 (3400 BC to today) | by country: AFG | 19 · 18 · 15 | 11 · 14 · 5 |
 | Andean Amazon (eastern Peru and Bolivia) | regiones-del-mundo | 5 (1682 to today) | no series of its own; counted in Central Andes | 6 · 8 · 9 | 33 · 44 · 6 |
 | Argentine Patagonia | regiones-del-mundo | 3 (1520 to today) | no series of its own; counted in Río de la Plata | 8 · 8 · 10 | 137 · 57 · 13 |
 | Aridoamerica (northern Mexico) | regiones-del-mundo | 4 (1546 to today) | no series of its own; counted in Mesoamerica | 5 · 8 · 6 | 32 · 37 · 4 |
 | Australia | regiones-del-mundo | 3 (1788 to today) | by country: AUS | 13 · 8 · 9 | 6 · 7 · 3 |
 | Brazil | regiones-del-mundo | 4 (1500 to today) | by country: BRA | 14 · 15 · 13 | 138 · 143 · 29 |
 | Caribbean | regiones-del-mundo | 5 (1492 to today) | by country: CUB, HTI, DOM, JAM, PRI, BHS, TTO, BRB, ATG, DMA, GRD, KNA, LCA, VCT, ABW, CUW, VIR, VGB, CYM, TCA, AIA, MSR, SXM, MAF, BLM, BES, GLP, MTQ | 14 · 22 · 23 | 171 · 127 · 29 |
-| Caucasus | regiones-del-mundo | 12 (3400 BC to today) | by country: GEO, AZE | 6 · 10 · 4 | 9 · 15 · 7 |
+| Caucasus | regiones-del-mundo | 13 (3400 BC to today) | by country: GEO, AZE | 17 · 24 · 20 | 9 · 15 · 7 |
 | Central Africa | regiones-del-mundo | 7 (3400 BC to today) | by country: TCD, CMR, CAF, GNQ, GAB, COG, COD, AGO, STP | 11 · 23 · 16 | 10 · 6 · 2 |
 | Central America (Honduras to Panama) | regiones-del-mundo | 4 (1502 to today) | by country: HND, NIC, CRI, PAN | 7 · 11 · 8 | 33 · 41 · 8 |
-| Central Asia | regiones-del-mundo | 12 (3400 BC to today) | by country: KAZ, UZB, TKM, KGZ, TJK | 12 · 14 · 8 | 18 · 29 · 9 |
+| Central Asia | regiones-del-mundo | 17 (3400 BC to today) | by country: KAZ, UZB, TKM, KGZ, TJK | 24 · 27 · 18 | 18 · 29 · 9 |
 | Chile | regiones-del-mundo | 5 (7000 BC to today) | by country: CHL | 13 · 18 · 12 | 87 · 119 · 19 |
 | East Africa (Great Lakes and Swahili coast) | regiones-del-mundo | 7 (3200 BC to today) | by country: KEN, UGA, TZA, RWA, BDI | 14 · 17 · 14 | 14 · 10 · 6 |
-| East Turkestan (Xinjiang) | regiones-del-mundo | 10 (3400 BC to today) | no series of its own; counted in China (Yellow River and Yangtze basins) | 4 · 5 · 2 | 4 · 9 · 1 |
+| East Turkestan (Xinjiang) | regiones-del-mundo | 16 (3400 BC to today) | no series of its own; counted in China (Yellow River and Yangtze basins) | 21 · 19 · 15 | 4 · 9 · 1 |
 | Eastern Paraguay | regiones-del-mundo | 5 (1537 to today) | no series of its own; counted in Río de la Plata | 8 · 9 · 6 | 54 · 60 · 1 |
 | Ethiopia and the Horn of Africa | regiones-del-mundo | 9 (3400 BC to today) | by country: ETH, ERI, DJI, SOM | 13 · 10 · 13 | 13 · 12 · 3 |
 | Gran Chaco | regiones-del-mundo | 4 (1884 to today) | no series of its own; counted in Río de la Plata | 8 · 7 · 7 | 85 · 22 · 2 |
 | Greenland | regiones-del-mundo | 6 (3400 BC to today) | by country: GRL | 9 · 6 · 6 | 30 · 25 · 6 |
-| Insulindia (Maritime Southeast Asia) | regiones-del-mundo | 5 (650 to today) | by country: IDN, MYS, SGP, BRN, PHL, TLS | 1 · 3 · 4 | 13 · 16 · 2 |
-| Japan | regiones-del-mundo | 8 (14000 BC to today) | by country: JPN | 1 · 3 · 1 | 16 · 18 · 10 |
-| Korea | regiones-del-mundo | 7 (57 BC to today) | by country: KOR, PRK | 2 · 2 · 1 | 10 · 4 · 1 |
+| Insulindia (Maritime Southeast Asia) | regiones-del-mundo | 8 (3400 BC to today) | by country: IDN, MYS, SGP, BRN, PHL, TLS | 13 · 11 · 18 | 13 · 16 · 2 |
+| Japan | regiones-del-mundo | 11 (14000 BC to today) | by country: JPN | 7 · 14 · 11 | 16 · 18 · 10 |
+| Korea | regiones-del-mundo | 8 (107 BC to today) | by country: KOR, PRK | 20 · 13 · 9 | 10 · 4 · 1 |
 | Madagascar and the Indian Ocean islands | regiones-del-mundo | 6 (3400 BC to today) | by country: MDG, COM, MUS, SYC, REU, MYT | 9 · 8 · 4 | 2 · 1 · 0 |
-| Mainland Southeast Asia | regiones-del-mundo | 9 (3400 BC to today) | by country: MMR, THA, LAO, KHM, VNM | 2 · 3 · 2 | 22 · 24 · 9 |
-| Manchuria | regiones-del-mundo | 10 (3400 BC to today) | no series of its own; counted in China (Yellow River and Yangtze basins) | 2 · 4 · 1 | 3 · 7 · 1 |
+| Mainland Southeast Asia | regiones-del-mundo | 13 (3400 BC to today) | by country: MMR, THA, LAO, KHM, VNM | 15 · 20 · 13 | 22 · 24 · 9 |
+| Manchuria | regiones-del-mundo | 18 (3400 BC to today) | no series of its own; counted in China (Yellow River and Yangtze basins) | 10 · 20 · 10 | 3 · 7 · 1 |
 | Melanesia | regiones-del-mundo | 4 (1350 BC to today) | by country: PNG, SLB, VUT, NCL, FJI | 9 · 9 · 8 | 8 · 10 · 2 |
 | Micronesia | regiones-del-mundo | 5 (3400 BC to today) | by country: FSM, PLW, GUM, MNP, MHL, NRU, KIR | 8 · 8 · 9 | 7 · 7 · 1 |
-| Mongolia | regiones-del-mundo | 12 (3400 BC to today) | by country: MNG | 2 · 6 · 2 | 4 · 5 · 0 |
+| Mongolia | regiones-del-mundo | 15 (3400 BC to today) | by country: MNG | 16 · 17 · 13 | 4 · 5 · 0 |
 | New Zealand (Aotearoa) | regiones-del-mundo | 5 (3400 BC to today) | by country: NZL | 16 · 9 · 8 | 0 · 1 · 0 |
 | North America (United States and Canada) | regiones-del-mundo | 8 (3400 BC to today) | by country: USA, CAN, BMU, SPM | 21 · 23 · 15 | 475 · 483 · 113 |
-| Northeast India | regiones-del-mundo | 5 (3400 BC to today) | no series of its own; counted in India (Indus and Ganges basins) | 1 · 1 · 1 | 3 · 1 · 0 |
+| Northeast India | regiones-del-mundo | 6 (3400 BC to today) | no series of its own; counted in India (Indus and Ganges basins) | 10 · 5 · 8 | 3 · 1 · 0 |
 | Northern Russia | regiones-del-mundo | 8 (3400 BC to today) | no series of its own; counted in Rus' | 9 · 7 · 7 | 17 · 4 · 0 |
 | Northern South America | regiones-del-mundo | 5 (3800 BC to today) | by country: COL, VEN, ECU, GUY, SUR, GUF | 11 · 20 · 13 | 126 · 166 · 46 |
 | Northwestern Argentina and Cuyo | regiones-del-mundo | 4 (1480 to today) | no series of its own; counted in Río de la Plata | 10 · 12 · 6 | 164 · 142 · 21 |
 | Polynesia | regiones-del-mundo | 5 (3400 BC to today) | by country: WSM, ASM, TON, NIU, WLF, TKL, COK, PYF, TUV | 10 · 7 · 7 | 15 · 16 · 6 |
-| Russian Far East | regiones-del-mundo | 4 (1632 to today) | no series of its own; counted in Rus' | 1 · 1 · 1 | 9 · 4 · 0 |
+| Russian Far East | regiones-del-mundo | 13 (700 BC to today) | no series of its own; counted in Rus' | 13 · 10 · 10 | 9 · 4 · 0 |
 | Sahara (north) | regiones-del-mundo | 7 (9000 BC to today) | no series of its own; counted in Maghreb | 6 · 8 · 10 | 13 · 7 · 4 |
-| Siberia | regiones-del-mundo | 8 (3400 BC to today) | no series of its own; counted in Rus' | 5 · 9 · 3 | 11 · 19 · 1 |
-| South China | regiones-del-mundo | 7 (214 BC to today) | no series of its own; counted in China (Yellow River and Yangtze basins) | 1 · 1 · 1 | 5 · 11 · 0 |
-| South India (Deccan) | regiones-del-mundo | 9 (3400 BC to today) | no series of its own; counted in India (Indus and Ganges basins) | 3 · 5 · 1 | 4 · 8 · 6 |
+| Siberia | regiones-del-mundo | 14 (3400 BC to today) | no series of its own; counted in Rus' | 18 · 17 · 13 | 11 · 19 · 1 |
+| South China | regiones-del-mundo | 10 (214 BC to today) | no series of its own; counted in China (Yellow River and Yangtze basins) | 11 · 5 · 7 | 5 · 11 · 0 |
+| South India (Deccan) | regiones-del-mundo | 13 (3400 BC to today) | no series of its own; counted in India (Indus and Ganges basins) | 14 · 11 · 12 | 4 · 8 · 6 |
 | Southern Africa | regiones-del-mundo | 7 (200 BC to today) | by country: ZAF, NAM, BWA, ZWE, MOZ, ZMB, MWI, LSO, SWZ | 12 · 17 · 11 | 8 · 2 · 1 |
-| Sri Lanka | regiones-del-mundo | 6 (3400 BC to today) | by country: LKA, MDV | 1 · 1 · 1 | 1 · 0 · 0 |
+| Sri Lanka | regiones-del-mundo | 8 (3400 BC to today) | by country: LKA, MDV | 8 · 6 · 6 | 1 · 0 · 0 |
 | Sudan and South Sudan | regiones-del-mundo | 15 (3400 BC to today) | by country: SDN, SSD | 16 · 21 · 15 | 11 · 10 · 2 |
-| Taiwan | regiones-del-mundo | 6 (1624 to today) | by country: TWN | 1 · 3 · 1 | 4 · 8 · 0 |
-| Tibet | regiones-del-mundo | 6 (618 to today) | no series of its own; counted in China (Yellow River and Yangtze basins) | 1 · 3 · 1 | 1 · 3 · 1 |
+| Taiwan | regiones-del-mundo | 7 (1624 to today) | by country: TWN | 12 · 12 · 10 | 4 · 8 · 0 |
+| Tibet | regiones-del-mundo | 8 (499 BC to today) | no series of its own; counted in China (Yellow River and Yangtze basins) | 7 · 8 · 6 | 1 · 3 · 1 |
 | Volga and Urals | regiones-del-mundo | 13 (3400 BC to today) | no series of its own; counted in Rus' | 16 · 24 · 17 | 33 · 16 · 3 |
 | West Africa | regiones-del-mundo | 10 (3400 BC to today) | by country: SEN, GMB, GNB, GIN, SLE, LBR, CIV, GHA, TGO, BEN, NGA, BFA, MLI, NER, MRT, CPV | 9 · 31 · 14 | 14 · 11 · 9 |
-| Arabia | tierra-santa | 14 (3400 BC to today) | by country: SAU, YEM, OMN, ARE, QAT, BHR, KWT | 11 · 6 · 7 | 54 · 54 · 32 |
-| Armenia (Armenian Highlands) | tierra-santa | 13 (3400 BC to today) | by country: ARM | 8 · 9 · 8 | 18 · 29 · 15 |
+| Arabia | tierra-santa | 14 (3400 BC to today) | by country: SAU, YEM, OMN, ARE, QAT, BHR, KWT | 12 · 7 · 8 | 54 · 54 · 32 |
+| Armenia (Armenian Highlands) | tierra-santa | 14 (3400 BC to today) | by country: ARM | 12 · 11 · 12 | 18 · 29 · 15 |
 | Cilicia (in Anatolia) | tierra-santa | 8 (1500 BC to today) | no series of its own; counted in Anatolia | 6 · 4 · 4 | 7 · 18 · 10 |
 | Cyprus | tierra-santa | 15 (3400 BC to today) | by country: CYP | 8 · 7 · 8 | 14 · 31 · 16 |
 | Holy Land (in Levant) | tierra-santa | 26 (12500 BC to today) | curated: Censos del Mandato británico de Palestina, DellaPergola, Oficina Central de Estadística de Israel, Village Statistics del gobierno del Mandato (1–2023); by country: ISR, PSE | 20 · 14 · 16 | 252 · 258 · 101 |
-| Lebanon (in Levant) | tierra-santa | 9 (3000 BC to today) | by country: LBN | 5 · 3 · 4 | 49 · 53 · 10 |
+| Lebanon (in Levant) | tierra-santa | 9 (3000 BC to today) | by country: LBN | 5 · 5 · 4 | 49 · 53 · 10 |
 | Maghreb | tierra-santa | 15 (3400 BC to today) | by country: MAR, DZA, TUN, LBY, ESH | 10 · 8 · 8 | 26 · 35 · 18 |
 | Syria (in Levant) | tierra-santa | 22 (3500 BC to today) | by country: SYR | 13 · 11 · 18 | 155 · 200 · 49 |
-| Transjordan (in Levant) | tierra-santa | 11 (1200 BC to today) | by country: JOR | 4 · 3 · 3 | 17 · 21 · 23 |
+| Transjordan (in Levant) | tierra-santa | 11 (1200 BC to today) | by country: JOR | 4 · 4 · 3 | 17 · 21 · 23 |
 
 ## What's missing
 
@@ -156,14 +156,14 @@ Eras: count and period. Population: curated estimates and the countries the seri
 
 0.4% of the map's land lies outside every region. By Cliopatria polity in 2024 (only those adding up to more than 10,000 km²):
 
-- No polity in Cliopatria: 172,697 km²
+- No polity in Cliopatria: 172,372 km²
 - Kingdom of Norway: 62,031 km²
-- Republic of Iraq: 35,453 km²
+- Republic of Iraq: 34,672 km²
 - People's Republic of China: 31,276 km²
 - Russian Federation: 22,873 km²
 - United States of America: 21,468 km²
 - Mexico: 18,730 km²
-- Republic of Turkey: 15,811 km²
+- Republic of Turkey: 15,640 km²
 - Islamic Republic of Iran: 12,191 km²
 - French Fifth Republic: 11,012 km²
 - Republic of India: 10,513 km²

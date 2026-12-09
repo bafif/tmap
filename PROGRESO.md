@@ -82,10 +82,6 @@ Lo cubierto y lo que falta, región por región, está en [el informe de cobertu
       Antequera en el Paraguay, el ataque de L'Hermite al Callao (1624) y las exploraciones del Pacífico sur del siglo
       XVI; la cultura Chorrera; y la expedición de Franklin con los testimonios inuit. Fuera de América, Qibya (1953) y
       el caso Lavon en Tierra Santa, y la crisis de Suez y la guerra civil rusa como hechos propios en las guerras.
-- [ ] **Religiones, culturas e idiomas de las regiones del mundo.** Las 32 regiones de
-      `regiones-del-mundo.json` de Asia fuera de Asia central (Siberia, Japón…) tienen resumen, eras y población, pero no
-      esas tres capas en todos los años: el modo de religión, cultura o idioma las deja rayadas. Falta la familia del
-      sintoísmo, entre otras. África y Oceanía ya las tienen.
 - [ ] **Pueblos originarios de América: lo que quedó por confirmar.** Las cifras que los revisores no pudieron cotejar
       con el texto quedaron atribuidas y con confianza media: los torturados y muertos del auto de fe de Maní (unas
       4500 y 158, según Clendinnen), las «más de cuarenta mil» personas de un día del sitio de Tenochtitlan en la
@@ -307,6 +303,13 @@ trae cada uno está en [la enciclopedia](docs/es/enciclopedia.md#qué-hay-hoy).
   protestantes, viejos creyentes, los sin religión de los censos, lenguas regionales y de la inmigración, alemanes del
   Volga, calmucos, sami y romaníes. Cada entrada tiene una fuente que trata esa región en esos años; donde ninguna
   dice qué pesaba más, el tramo queda sin mayoritaria y la nota lo explica.
+- **Asia, con capas en todos los años**: las regiones de Asia tienen era, religión, cultura e idioma en cada año de
+  3400 a. C. a hoy: el Cáucaso, Asia central, Xinjiang, el Tíbet, Mongolia, Manchuria, Siberia, Corea, Japón, Taiwán,
+  el sur y el noreste de la India, Sri Lanka, el Sudeste asiático e Insulindia, con los cambios de mayoría (la
+  islamización, la sinización del sur, la llegada de los rusos) fechados por la bibliografía y explicados en la nota
+  cuando fueron graduales, y las minorías con peso (maniqueos, nestorianos, budistas, ainu, han de Manchuria). Las
+  eras gruesas se partieron en sus dinastías y en Oriente Próximo se taparon los años sin mayoritaria después de
+  539 a. C.
 - **Lo incierto se ve distinto**: de quien no tiene años conocidos se da el tramo más estrecho que permiten las
   fuentes («en algún punto entre 2200 y 2150 a. C.»), sin repartir años entre los reyes de una lista; lo que conoce
   solo la tradición lo dice, y un hecho que cuentan solo textos posteriores va como de fuente débil. Cada caso lleva un

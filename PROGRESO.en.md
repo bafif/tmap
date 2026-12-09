@@ -81,10 +81,6 @@ What's covered and what's missing, region by region, is in [the coverage report]
       Paraguay, L'Hermite's attack on Callao (1624) and the 16th-century explorations of the South Pacific; the Chorrera
       culture; and the Franklin expedition with the Inuit testimony. Outside the Americas, Qibya (1953) and the Lavon
       affair in the Holy Land, and the Suez Crisis and the Russian Civil War as events of their own in the wars.
-- [ ] **Religions, cultures and languages for the world regions.** The 32 regions in
-      `regiones-del-mundo.json` in Asia outside Central Asia (Siberia, Japan…) have a summary, eras and population, but
-      not those three layers in every year: religion, culture or language mode leaves them hatched. The Shinto family
-      is missing, among others. Africa and Oceania already have them.
 - [ ] **Indigenous peoples of the Americas: what is left to confirm.** Figures the reviewers could not check against
       the text were left attributed and with medium confidence: those tortured and killed at the Maní auto-da-fé (about
       4,500 and 158, according to Clendinnen), the “more than forty thousand” people of one day of the siege of
@@ -308,6 +304,13 @@ New packages reach installed copies as data updates, without waiting for an app 
   Islam, Protestants, Old Believers, the non-religious of the censuses, regional and immigrant languages, Volga
   Germans, Kalmyks, Sámi and Roma. Every entry has a source that covers that region in those years; where none says
   which group weighed more, the span has no majority entry and the note explains why.
+- **Asia, with layers in every year**: the regions of Asia have an era, religion, culture and language in every year
+  from 3400 BC to today: the Caucasus, Central Asia, Xinjiang, Tibet, Mongolia, Manchuria, Siberia, Korea, Japan,
+  Taiwan, southern and northeastern India, Sri Lanka, mainland Southeast Asia and Insular Southeast Asia, with the
+  changes of majority (Islamisation, the sinicisation of the south, the arrival of the Russians) dated from the
+  literature and explained in the note when they were gradual, and the minorities that carried weight (Manichaeans,
+  Nestorians, Buddhists, Ainu, the Han of Manchuria). Coarse eras were split into their dynasties, and in the Near
+  East the years without a majority entry after 539 BC were filled.
 - **What's uncertain looks different**: for someone with no known years, the narrowest span the sources allow is
   given ("at some point between 2200 and 2150 BC"), without sharing out years among the kings of a list; what only
   tradition knows says so, and an event told only by later texts is marked as weakly sourced. Each case carries a seal
