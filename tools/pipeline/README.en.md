@@ -58,6 +58,11 @@ it according to the texts, the reach of a conquest); where control is doubtful i
 The map has pixels of about 5 km and merges pieces smaller than about 600 km²: an outline smaller than ~1000 km² may
 not show.
 
+When a Cliopatria record is wrong at the root (for example, an outline that is not that entity's), adding stages on
+top is not enough: it goes in the `descartados` list, with `nombre`, `desde` and `hasta` exactly as in Cliopatria and
+the reason in `por_que` and `por_que_en`, and step 2 does not use it. If a discarded entry matches no record, step 2
+stops. What it no longer covers is replaced with own stages. Cliopatria's errors are reported to it.
+
 `python3 entidades_propias.py` validates it (it runs in CI): years in order and within range, non-overlapping
 stages, simple polygons, capital and sites inside the outline, links, source and note in both languages, and the
 Spanish name. With `--resumen` it lists the entities with their stages and area. After changing it, steps 2, 2b and 4

@@ -58,10 +58,17 @@ def t():
 def leer_registros():
     with open(CACHE / "cliopatria.geojson", encoding="utf-8") as f:
         datos = json.load(f)
+    propias = entidades_propias.cargar()
+    descartados = entidades_propias.descartados(propias)
+    usados = set()
     registros = []
     for feat in datos["features"]:
         p = feat["properties"]
         if p.get("Type") != "POLITY" or not feat.get("geometry"):
+            continue
+        clave = (p["Name"], int(p["FromYear"]), int(p["ToYear"]))
+        if clave in descartados:
+            usados.add(clave)
             continue
         polis = []
         for poli in poligonos_geojson(feat["geometry"]):
@@ -84,11 +91,12 @@ def leer_registros():
                 "propia": False,
             }
         )
-    datos = entidades_propias.cargar()
-    errores, _ = entidades_propias.validar(datos)
+    if descartados - usados:
+        sys.exit(f"entidades_propias.json descarta registros que Cliopatria no tiene: {sorted(descartados - usados)}")
+    errores, _ = entidades_propias.validar(propias)
     if errores:
         sys.exit("entidades_propias.json tiene errores: corré python3 entidades_propias.py")
-    registros += entidades_propias.registros(datos, anillo_a_px)
+    registros += entidades_propias.registros(propias, anillo_a_px)
     # Orden estable: por año y nombre. La firma depende del orden, así que tiene que ser reproducible.
     registros.sort(key=lambda r: (r["desde"], r["nombre"], r["hasta"]))
     return registros

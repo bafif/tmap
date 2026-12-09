@@ -59,6 +59,11 @@ ella según los textos, el alcance de una conquista); donde el control es dudoso
 mapa tiene píxeles de unos 5 km y funde los pedazos de menos de unos 600 km²: un contorno más chico que ~1000 km²
 puede no verse.
 
+Cuando un registro de Cliopatria está mal de raíz (por ejemplo, un contorno que no es el de esa entidad), sumarle
+etapas encima no alcanza: va en la lista `descartados`, con `nombre`, `desde` y `hasta` tal como están en Cliopatria
+y el motivo en `por_que` y `por_que_en`, y el paso 2 no lo usa. Si un descartado no coincide con ningún registro, el
+paso 2 se detiene. Lo que deja de cubrir se reemplaza con etapas propias. Los errores de Cliopatria se le reportan.
+
 `python3 entidades_propias.py` lo valida (corre en el CI): años en orden y dentro del rango, etapas sin superponerse,
 polígonos simples, capital y sitios dentro del contorno, enlaces, fuente y nota en los dos idiomas, y el nombre en
 español. Con `--resumen` lista las entidades con sus etapas y su área. Después de cambiarlo hay que rehacer los pasos

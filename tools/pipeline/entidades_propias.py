@@ -2,7 +2,8 @@
 
 `data/mapa/entidades_propias.json` se revisa a mano, como `correcciones.json`: una entrada por entidad, con sus etapas
 (años, contorno, fuente y nota). `p2_politico.py` las suma a los registros de Cliopatria y, donde se pisan, gana la
-propia; entre dos propias que se pisan en el mismo año gana la más chica (un vasallo dentro de una hegemonía).
+propia; entre dos propias que se pisan en el mismo año gana la más chica (un vasallo dentro de una hegemonía). Un
+registro de Cliopatria que está mal de raíz va en «descartados», con el motivo, y el paso 2 no lo usa.
 
     python3 entidades_propias.py           # valida el archivo (también corre en el CI)
     python3 entidades_propias.py --resumen # además lista las entidades con sus etapas
@@ -25,6 +26,7 @@ AÑO_MIN, AÑO_MAX = -3400, 2024
 RADIO_TIERRA_KM = 6371.0
 
 CLAVES_ENTIDAD = {"nombre", "wikipedia", "wikidata", "etapas"}
+CLAVES_DESCARTADO = {"nombre", "desde", "hasta", "por_que", "por_que_en"}
 CLAVES_ETAPA = {"desde", "hasta", "etapa", "etapa_en", "capital", "sitios", "poligonos", "fuente", "url", "nota", "nota_en"}
 
 
@@ -214,7 +216,24 @@ def validar(datos: dict, nombres_es: dict | None = None, ingles: bool = True):
         for (a1, b1, j1), (a2, b2, j2) in zip(tramos, tramos[1:]):
             if a2 <= b1:
                 errores.append(f"{donde}: las etapas {j1} y {j2} se superponen ({a1}..{b1} y {a2}..{b2})")
+    for k, d in enumerate(datos.get("descartados", [])):
+        de = f"descartado {k}"
+        if not isinstance(d, dict) or set(d) != CLAVES_DESCARTADO:
+            errores.append(f"{de}: lleva exactamente {sorted(CLAVES_DESCARTADO)}")
+            continue
+        de = f"descartado «{d['nombre']}» {d['desde']}..{d['hasta']}"
+        if not isinstance(d["nombre"], str) or not d["nombre"].strip():
+            errores.append(f"{de}: sin nombre")
+        if not all(isinstance(d[c], int) for c in ("desde", "hasta")) or d["desde"] > d["hasta"]:
+            errores.append(f"{de}: años enteros, «desde» antes que «hasta»")
+        if ingles and not all(isinstance(d[c], str) and d[c].strip() for c in ("por_que", "por_que_en")):
+            errores.append(f"{de}: falta «por_que» o «por_que_en»")
     return errores, avisos
+
+
+def descartados(datos: dict) -> set[tuple[str, int, int]]:
+    """Registros de Cliopatria que el paso 2 no usa: (nombre, desde, hasta)."""
+    return {(d["nombre"], d["desde"], d["hasta"]) for d in datos.get("descartados", [])}
 
 
 # ---------------------------------------------------------------------------------------------------------------
