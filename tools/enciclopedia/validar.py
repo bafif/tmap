@@ -203,6 +203,9 @@ def main():
         d = f"{arch}/fuentes/{i}"
         if f.get("tipo") not in ("primaria", "secundaria"):
             errores.append(f"{d}: tipo inválido {f.get('tipo')!r}")
+        sueltas = [k for k in ("anio", "anio_hasta", "aprox", "lugar", "lon", "lat") if k in f]
+        if sueltas:
+            errores.append(f"{d}: {', '.join(sueltas)} va dentro de «escrita», no suelto en la fuente")
         e = f.get("escrita", {})
         anio(e.get("anio"), d + "/escrita")
         anio(e.get("anio_hasta"), d + "/escrita")

@@ -271,7 +271,9 @@
       "escrita": {
         "anio": -604,
         "aprox": true,
-        "lugar": "Levante (probablemente Ecrón)"
+        "lugar": "Levante (probablemente Ecrón)",
+        "lon": 34.8519,
+        "lat": 31.7775
       },
       "trata": {
         "regiones": [
@@ -289,12 +291,7 @@
       "wikipedia": {
         "en": "Adon Papyrus"
       },
-      "confianza": "media",
-      "anio": -604,
-      "aprox": true,
-      "lugar": "Levante (probablemente Ecrón)",
-      "lon": 34.8519,
-      "lat": 31.7775
+      "confianza": "media"
     },
     {
       "id": "tablilla-de-nebo-sarsekim",
@@ -378,7 +375,9 @@
       "escrita": {
         "anio": -735,
         "aprox": true,
-        "lugar": "Limasol (Chipre)"
+        "lugar": "Limasol (Chipre)",
+        "lon": 33.0442,
+        "lat": 34.6747
       },
       "trata": {
         "regiones": [
@@ -403,12 +402,7 @@
       "wikipedia": {
         "en": "Baal Lebanon inscription"
       },
-      "confianza": "media",
-      "anio": -735,
-      "aprox": true,
-      "lugar": "Limasol (Chipre)",
-      "lon": 33.0442,
-      "lat": 34.6747
+      "confianza": "media"
     },
     {
       "id": "inscripcion-de-abibaal",
@@ -516,7 +510,9 @@
       "escrita": {
         "anio": 2020,
         "aprox": false,
-        "lugar": "Jerusalén"
+        "lugar": "Jerusalén (Universidad Hebrea)",
+        "lon": 35.2256,
+        "lat": 31.7789
       },
       "trata": {
         "regiones": [
@@ -530,12 +526,7 @@
       "resumen": "Primer volumen de la publicación de las excavaciones de Tel Rehov, que contiene las introducciones, la síntesis y las excavaciones del montículo superior; la publicación completa consta de cinco volúmenes en la serie Qedem.",
       "por_que_importa": "Es la edición de referencia del sitio y de sus colmenas.",
       "leer": [],
-      "confianza": "alta",
-      "anio": 2020,
-      "aprox": false,
-      "lugar": "Jerusalén (Universidad Hebrea)",
-      "lon": 35.2256,
-      "lat": 31.7789
+      "confianza": "alta"
     },
     {
       "id": "aubet-fenicios-y-occidente",
@@ -2121,7 +2112,9 @@
         "anio": 1960,
         "anio_hasta": 1964,
         "aprox": false,
-        "lugar": "Alemania"
+        "lugar": "Wiesbaden (editorial Harrassowitz)",
+        "lon": 8.24,
+        "lat": 50.0825
       },
       "trata": {
         "regiones": [
@@ -2138,13 +2131,7 @@
       "wikipedia": {
         "en": "Kanaanäische und Aramäische Inschriften"
       },
-      "confianza": "alta",
-      "anio": 1960,
-      "anio_hasta": 1964,
-      "aprox": false,
-      "lugar": "Wiesbaden (editorial Harrassowitz)",
-      "lon": 8.24,
-      "lat": 50.0825
+      "confianza": "alta"
     },
     {
       "id": "feldman-adn-de-ascalon-2019",
@@ -2263,7 +2250,9 @@
       "escrita": {
         "anio": 2014,
         "aprox": false,
-        "lugar": "Estados Unidos"
+        "lugar": "Los Ángeles (editorial Cotsen Institute of Archaeology Press)",
+        "lon": -118.25,
+        "lat": 34.05
       },
       "trata": {
         "regiones": [
@@ -2280,12 +2269,7 @@
       "wikipedia": {
         "en": "Khirbet en-Nahas"
       },
-      "confianza": "media",
-      "anio": 2014,
-      "aprox": false,
-      "lugar": "Los Ángeles (editorial Cotsen Institute of Archaeology Press)",
-      "lon": -118.25,
-      "lat": 34.05
+      "confianza": "media"
     },
     {
       "id": "sukenik-purpura-real-en-timna",
@@ -2298,7 +2282,9 @@
       "escrita": {
         "anio": 2021,
         "aprox": false,
-        "lugar": "Estados Unidos"
+        "lugar": "San Francisco (editorial PLOS)",
+        "lon": -122.4164,
+        "lat": 37.7775
       },
       "trata": {
         "regiones": [
@@ -2323,12 +2309,7 @@
         "es": "Púrpura de Tiro",
         "en": "Tyrian purple"
       },
-      "confianza": "media",
-      "anio": 2021,
-      "aprox": false,
-      "lugar": "San Francisco (editorial PLOS)",
-      "lon": -122.4164,
-      "lat": 37.7775
+      "confianza": "media"
     },
     {
       "id": "libro-de-abdias",

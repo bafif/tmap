@@ -652,7 +652,9 @@
       "escrita": {
         "anio": 2022,
         "aprox": false,
-        "lugar": "Berlín"
+        "lugar": "Berlín (Freie Universität)",
+        "lon": 13.405,
+        "lat": 52.52
       },
       "trata": {
         "regiones": [
@@ -674,12 +676,7 @@
           "dominio_publico": false
         }
       ],
-      "confianza": "media",
-      "anio": 2022,
-      "aprox": false,
-      "lugar": "Berlín (Freie Universität)",
-      "lon": 13.405,
-      "lat": 52.52
+      "confianza": "media"
     },
     {
       "id": "deng-first-crops-taiwan-2022",
@@ -938,7 +935,9 @@
       "escrita": {
         "anio": 2015,
         "aprox": false,
-        "lugar": "Nueva Zelanda"
+        "lugar": "Auckland (University of Auckland)",
+        "lon": 174.7653,
+        "lat": -36.8492
       },
       "trata": {
         "regiones": [
@@ -959,12 +958,7 @@
           "dominio_publico": false
         }
       ],
-      "confianza": "media",
-      "anio": 2015,
-      "aprox": false,
-      "lugar": "Auckland (University of Auckland)",
-      "lon": 174.7653,
-      "lat": -36.8492
+      "confianza": "media"
     },
     {
       "id": "ross-kimberley-rock-art-chronology-2016",
@@ -1180,7 +1174,10 @@
       "genero": "arqueologia",
       "escrita": {
         "anio": 2008,
-        "aprox": false
+        "aprox": false,
+        "lugar": "Canberra (University of Canberra)",
+        "lon": 149.1269,
+        "lat": -35.2931
       },
       "trata": {
         "regiones": [
@@ -1194,12 +1191,7 @@
       "resumen": "Cuenta la historia de la piedra de Ambum, una escultura de unos 3000 años hallada en Nueva Guinea. Trata del objeto, de su paso a manos de coleccionistas y marchands fuera del país y de la discusión sobre su procedencia y propiedad.",
       "por_que_importa": "Es la referencia de la piedra de Ambum.",
       "leer": [],
-      "confianza": "media",
-      "anio": 2008,
-      "aprox": false,
-      "lugar": "Canberra (University of Canberra)",
-      "lon": 149.1269,
-      "lat": -35.2931
+      "confianza": "media"
     }
   ],
   "personas": [],
