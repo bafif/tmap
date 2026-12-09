@@ -128,21 +128,22 @@
         },
         {
           "desde": -1154,
-          "hasta": -912,
-          "nombre": "Babilonia posterior a los casitas y Asiria media",
-          "resumen": "Tras la caída casita ante Elam (1155 a. C.) reinan en Babilonia la segunda dinastía de Isin (con Nabucodonosor I) y otras dinastías breves, mientras arameos y caldeos se asientan; Asiria, potencia desde hacia 1365 a. C., se repliega hasta su recuperación neoasiria en 911."
+          "hasta": -1027,
+          "nombre": "Segunda dinastía de Isin y Asiria media tardía",
+          "resumen": "Tras la caída casita ante Elam (1155 a. C.) reina en Babilonia la segunda dinastía de Isin, con Nabucodonosor I; en Asiria, Tiglat-Pileser I (1114-1076) lleva sus campañas hasta el Mediterráneo y choca con los arameos."
         },
         {
           "desde": -911,
-          "hasta": -609,
-          "nombre": "Imperio neoasirio",
-          "resumen": "Asiria domina el Próximo Oriente desde Nínive, Nimrud y Dur-Sharrukin."
+          "hasta": -745,
+          "nombre": "Recuperación neoasiria",
+          "resumen": "Desde Adad-nirari II (911-891) Asiria recobra el valle del Tigris y el Khabur; Asurnasirpal II traslada la capital a Kalhu y Salmanasar III hace campañas anuales hasta el Levante, seguidas de medio siglo de reyes débiles y gobernadores fuertes.",
+          "nota": "Fechas absolutas por la lista de epónimos, anclada en el eclipse de 763 a. C."
         },
         {
           "desde": -626,
           "hasta": -539,
           "nombre": "Imperio neobabilónico",
-          "resumen": "Nabucodonosor II reconstruye Babilonia; el imperio cae ante Ciro."
+          "resumen": "Nabopolasar se proclama rey en Babilonia (626), toma Nínive con los medos (612) y acaba con Asiria en Harrán (609); Nabucodonosor II domina el Levante y reconstruye Babilonia, y el imperio cae ante Ciro II en 539."
         },
         {
           "desde": -539,
@@ -197,6 +198,19 @@
           "hasta": null,
           "nombre": "Irak posterior a la invasión de 2003",
           "resumen": "La invasión liderada por Estados Unidos derriba al régimen en 2003 y abre un período de ocupación, insurgencia, guerra sectaria y la lucha contra el Estado Islámico."
+        },
+        {
+          "desde": -1026,
+          "hasta": -912,
+          "nombre": "Crisis aramea y dinastías breves",
+          "resumen": "En Babilonia se suceden las dinastías del País del Mar, de Bazi y una elamita, en medio de la llegada de arameos y caldeos; Asiria pierde el Éufrates medio y se repliega a su núcleo.",
+          "nota": "Época con pocas fuentes: los reyes de Babilonia se conocen sobre todo por listas y crónicas posteriores."
+        },
+        {
+          "desde": -744,
+          "hasta": -627,
+          "nombre": "Imperio neoasirio",
+          "resumen": "Tiglat-Pileser III convierte los reinos vasallos en provincias y generaliza las deportaciones; con Sargón II, Senaquerib, Asarhaddon y Asurbanipal, Asiria domina del Zagros a Egipto, con capital en Dur-Sharrukin y luego en Nínive."
         }
       ],
       "religiones": [
@@ -236,6 +250,22 @@
           "familia": "religion-hurrita",
           "peso": "minoritaria",
           "nota": "Teshub y Kumarbi en el norte, desde Urkesh (hacia 2300 a. C.) hasta la conquista asiria de Mitani."
+        },
+        {
+          "desde": -1100,
+          "hasta": -539,
+          "nombre": "Cultos de los arameos y los caldeos",
+          "familia": "politeismo-cananeo",
+          "peso": "minoritaria",
+          "nota": "Dioses semíticos occidentales como Hadad y Sin de Harrán junto a los mesopotámicos; los caldeos adoptan pronto los cultos de Babilonia."
+        },
+        {
+          "desde": -597,
+          "hasta": -539,
+          "nombre": "Yahvismo de los deportados de Judá (exilio de Babilonia)",
+          "familia": "judaismo",
+          "peso": "minoritaria",
+          "nota": "Las deportaciones de 597 y 587/586 llevan a Babilonia a la corte de Judá; las tablillas de raciones de Joaquín y las de Al-Yahudu atestiguan su presencia."
         }
       ],
       "culturas": [
@@ -299,6 +329,29 @@
           "familia": "casita",
           "peso": "importante",
           "nota": "La dinastía casita adopta la lengua, la religión y las letras babilónicas."
+        },
+        {
+          "desde": -1100,
+          "hasta": -539,
+          "nombre": "Aramea (tribus y deportados)",
+          "familia": "aramea",
+          "peso": "importante",
+          "nota": "Tribus arameas en el Éufrates medio y el Tigris desde la época de Tiglat-Pileser I; las deportaciones asirias las reparten por todo el imperio."
+        },
+        {
+          "desde": -880,
+          "hasta": -539,
+          "nombre": "Caldea (Bit-Yakin, Bit-Dakkuri y Bit-Amukkani)",
+          "familia": "semitica",
+          "peso": "importante",
+          "nota": "Tribus del sur de Babilonia mencionadas desde Asurnasirpal II; de ellas salen Marduk-apla-iddina II y, probablemente, la dinastía de Nabopolasar."
+        },
+        {
+          "desde": -597,
+          "hasta": -539,
+          "nombre": "Judía (exilio de Babilonia)",
+          "familia": "judia",
+          "peso": "minoritaria"
         }
       ],
       "idiomas": [
@@ -319,11 +372,12 @@
           "nota": "Desde hacia 2000 a. C. reemplaza al sumerio como lengua hablada en el sur; en el norte ya lo era antes."
         },
         {
-          "desde": -800,
-          "hasta": 650,
-          "nombre": "Arameo",
+          "desde": -1100,
+          "hasta": -745,
+          "nombre": "Arameo (tribus arameas)",
           "familia": "arameo",
-          "peso": "mayoritaria"
+          "peso": "importante",
+          "nota": "Lengua de las tribus que se asientan en el Éufrates medio y en el norte desde hacia 1100 a. C."
         },
         {
           "desde": 637,
@@ -380,6 +434,22 @@
           "familia": "sin-clasificar",
           "peso": "mayoritaria",
           "nota": "Las tablillas protocuneiformes de Uruk (hacia 3350-3300) son sobre todo cuentas y no se pueden leer como lengua; se supone sumerio por la continuidad con los textos posteriores."
+        },
+        {
+          "desde": -744,
+          "hasta": 650,
+          "nombre": "Arameo, lengua franca",
+          "familia": "arameo",
+          "peso": "mayoritaria",
+          "nota": "Con las deportaciones y la administración asiria se vuelve la lengua común del imperio, junto al acadio escrito; los relieves muestran escribas que escriben en tinta junto a los de tablilla."
+        },
+        {
+          "desde": -1200,
+          "hasta": -100,
+          "nombre": "Sumerio (lengua de culto y de escuela)",
+          "familia": "sumerio",
+          "peso": "minoritaria",
+          "nota": "Ya sin hablantes, se copia en himnos, lamentaciones y listas léxicas, a menudo con traducción acadia."
         }
       ],
       "demografia": [
@@ -705,15 +775,15 @@
         },
         {
           "desde": -1200,
-          "hasta": -586,
-          "nombre": "Reinos de la Edad del Hierro",
-          "resumen": "Surgen Israel, Judá, los reinos arameos y las ciudades fenicias."
+          "hasta": -1000,
+          "nombre": "Hierro I",
+          "resumen": "Tras el colapso caen Ugarit y las ciudades cananeas de la costa; los filisteos se asientan en el sur, surgen cientos de aldeas en las tierras altas y los arameos se extienden por Siria."
         },
         {
-          "desde": -586,
+          "desde": -604,
           "hasta": -332,
           "nombre": "Dominio babilonio y persa",
-          "resumen": "Exilio de Babilonia y regreso bajo el Imperio aqueménida."
+          "resumen": "Nabucodonosor II toma Ascalón (604) y Jerusalén (597 y 587/586) y sitia Tiro; desde 539 el Levante pasa a los persas."
         },
         {
           "desde": -332,
@@ -780,6 +850,18 @@
           "hasta": -1200,
           "nombre": "Bronce Tardío",
           "resumen": "Ciudades-estado bajo la hegemonía egipcia en el sur y mitania y luego hitita en el norte, conocidas por las cartas de Amarna y los archivos de Ugarit; termina con el colapso de hacia 1200 a. C."
+        },
+        {
+          "desde": -999,
+          "hasta": -733,
+          "nombre": "Reinos del Hierro II",
+          "resumen": "Israel, Judá, las ciudades fenicias, Amón, Moab, Edom y los reinos arameos de Damasco, Hamat y Arpad, aliados y enfrentados, frente a las campañas asirias desde Salmanasar III."
+        },
+        {
+          "desde": -732,
+          "hasta": -605,
+          "nombre": "Dominio asirio",
+          "resumen": "Tiglat-Pileser III toma Damasco (732), Samaria cae en 722 y el Levante se reparte entre provincias asirias y reinos vasallos como Judá, Tiro y las ciudades filisteas."
         }
       ],
       "religiones": [
@@ -865,6 +947,36 @@
           "nombre": "Culto egipcio de las guarniciones (Bet Shean, Jaffa)",
           "familia": "politeismo-egipcio",
           "peso": "minoritaria"
+        },
+        {
+          "desde": -1200,
+          "hasta": -332,
+          "nombre": "Religión fenicia (Baal, Melqart, Astarté, Eshmún)",
+          "familia": "politeismo-cananeo",
+          "peso": "importante"
+        },
+        {
+          "desde": -1100,
+          "hasta": -332,
+          "nombre": "Religión aramea (Hadad, Baal Shamín, Ilu-wer)",
+          "familia": "politeismo-cananeo",
+          "peso": "importante"
+        },
+        {
+          "desde": -1000,
+          "hasta": -586,
+          "nombre": "Yahvismo (Israel y Judá)",
+          "familia": "judaismo",
+          "peso": "importante",
+          "nota": "Culto de Yahvé como dios nacional, junto a otros dioses y a Asherá en inscripciones como las de Kuntillet Ajrud; el culto centralizado en Jerusalén es de fines de la monarquía."
+        },
+        {
+          "desde": -1175,
+          "hasta": -604,
+          "nombre": "Culto filisteo",
+          "familia": "politeismo-cananeo",
+          "peso": "minoritaria",
+          "nota": "Santuarios con elementos egeos (Tell Qasile, Ecrón) y dioses cananeos; la inscripción de Ecrón nombra a una diosa Ptgyh."
         }
       ],
       "culturas": [
@@ -926,6 +1038,42 @@
           "hasta": -1150,
           "nombre": "Egipcia (administración y guarniciones)",
           "familia": "egipcia",
+          "peso": "minoritaria"
+        },
+        {
+          "desde": -1200,
+          "hasta": -332,
+          "nombre": "Fenicia",
+          "familia": "fenicia",
+          "peso": "importante",
+          "nota": "Tiro, Sidón, Biblos y Arwad, con colonias en Chipre y todo el Mediterráneo."
+        },
+        {
+          "desde": -1100,
+          "hasta": -332,
+          "nombre": "Aramea",
+          "familia": "aramea",
+          "peso": "importante"
+        },
+        {
+          "desde": -1175,
+          "hasta": -604,
+          "nombre": "Filistea",
+          "familia": "filistea",
+          "peso": "minoritaria"
+        },
+        {
+          "desde": -1180,
+          "hasta": -700,
+          "nombre": "Neohitita (Carquemish, Hamat, Pattina)",
+          "familia": "neohitita",
+          "peso": "minoritaria"
+        },
+        {
+          "desde": -732,
+          "hasta": -612,
+          "nombre": "Asiria (gobernadores y deportados)",
+          "familia": "mesopotamica",
           "peso": "minoritaria"
         }
       ],
@@ -995,6 +1143,42 @@
           "hasta": -1150,
           "nombre": "Egipcio (administración)",
           "familia": "egipcio",
+          "peso": "minoritaria"
+        },
+        {
+          "desde": -1100,
+          "hasta": -332,
+          "nombre": "Fenicio",
+          "familia": "fenicio",
+          "peso": "importante",
+          "nota": "Su alfabeto, atestiguado en el sarcófago de Ahiram (hacia 1000 a. C.), es el antepasado del griego, del arameo y del paleohebreo."
+        },
+        {
+          "desde": -1000,
+          "hasta": -501,
+          "nombre": "Arameo",
+          "familia": "arameo",
+          "peso": "importante"
+        },
+        {
+          "desde": -1000,
+          "hasta": -500,
+          "nombre": "Hebreo antiguo",
+          "familia": "hebreo",
+          "peso": "importante"
+        },
+        {
+          "desde": -1180,
+          "hasta": -700,
+          "nombre": "Luvita jeroglífico (Carquemish, Hamat)",
+          "familia": "luvita",
+          "peso": "minoritaria"
+        },
+        {
+          "desde": -732,
+          "hasta": -539,
+          "nombre": "Acadio (administración asiria y babilónica)",
+          "familia": "acadio",
           "peso": "minoritaria"
         }
       ],
@@ -1210,9 +1394,9 @@
         },
         {
           "desde": -1180,
-          "hasta": -546,
-          "nombre": "Reinos frigio, lidio y neohitita",
-          "resumen": "Tras el colapso de la Edad del Bronce surgen Frigia (Midas) y Lidia (Creso)."
+          "hasta": -951,
+          "nombre": "Reinos neohititas y edad oscura",
+          "resumen": "Tras la caída de Hattusa el centro de Anatolia casi no deja textos; en el sudeste siguen reinos luvitas como Tabal, Melid y Gurgum, y en la costa del Egeo se asientan griegos."
         },
         {
           "desde": -546,
@@ -1261,6 +1445,18 @@
           "hasta": -1950,
           "nombre": "Bronce Antiguo",
           "resumen": "Ciudadelas como Troya I-II y tumbas reales con estandartes de bronce en Alaca Höyük; metalurgia y comercio a larga distancia."
+        },
+        {
+          "desde": -950,
+          "hasta": -696,
+          "nombre": "Frigia, Urartu y los reinos neohititas",
+          "resumen": "Frigia, con capital en Gordion, domina el centro; Urartu, el este; los reinos neohititas del sudeste pasan a vasallos y provincias asirias."
+        },
+        {
+          "desde": -695,
+          "hasta": -547,
+          "nombre": "Lidia y los cimerios",
+          "resumen": "Los cimerios saquean Gordion y Sardes; Lidia, con los Mermnadas, domina el oeste hasta el río Halis y cae ante Ciro II en 546."
         }
       ],
       "religiones": [
@@ -1364,6 +1560,34 @@
           "familia": "religiones-prehistoricas",
           "peso": "mayoritaria",
           "nota": "Arslantepe, en el alto Éufrates, tiene edificios de culto y un palacio; los nombres de los dioses no se conocen."
+        },
+        {
+          "desde": -1000,
+          "hasta": -200,
+          "nombre": "Religión frigia (Matar, la Madre)",
+          "familia": "politeismo-anatolio",
+          "peso": "importante"
+        },
+        {
+          "desde": -1180,
+          "hasta": -700,
+          "nombre": "Religión luvita del sudeste (Tarhunza, Kubaba)",
+          "familia": "politeismo-anatolio",
+          "peso": "importante"
+        },
+        {
+          "desde": -1050,
+          "hasta": 390,
+          "nombre": "Religión griega (Jonia, Eolia y Dóride)",
+          "familia": "politeismo-griego",
+          "peso": "importante"
+        },
+        {
+          "desde": -860,
+          "hasta": -590,
+          "nombre": "Religión urartea (Haldi), en el este",
+          "familia": "religiones-del-antiguo-oriente-proximo",
+          "peso": "importante"
         }
       ],
       "culturas": [
@@ -1440,6 +1664,55 @@
           "nombre": "Hurrita (Kizzuwatna y el sudeste)",
           "familia": "hurrita",
           "peso": "importante"
+        },
+        {
+          "desde": -1180,
+          "hasta": -700,
+          "nombre": "Neohitita (Tabal, Melid, Gurgum, Kummuh, Quwê)",
+          "familia": "neohitita",
+          "peso": "importante"
+        },
+        {
+          "desde": -1000,
+          "hasta": -546,
+          "nombre": "Frigia",
+          "familia": "frigia",
+          "peso": "importante"
+        },
+        {
+          "desde": -700,
+          "hasta": -546,
+          "nombre": "Lidia",
+          "familia": "lidia",
+          "peso": "importante"
+        },
+        {
+          "desde": -1050,
+          "hasta": -334,
+          "nombre": "Griega (Jonia, Eolia y Dóride)",
+          "familia": "griega",
+          "peso": "importante"
+        },
+        {
+          "desde": -860,
+          "hasta": -590,
+          "nombre": "Urartea (el este)",
+          "familia": "urartea",
+          "peso": "importante"
+        },
+        {
+          "desde": -700,
+          "hasta": -600,
+          "nombre": "Cimerios y escitas",
+          "familia": "escita",
+          "peso": "minoritaria"
+        },
+        {
+          "desde": -700,
+          "hasta": -334,
+          "nombre": "Caria y Licia",
+          "familia": "anatolia-antigua",
+          "peso": "minoritaria"
         }
       ],
       "idiomas": [
@@ -1542,6 +1815,56 @@
           "familia": "sin-clasificar",
           "peso": "mayoritaria",
           "nota": "Los textos de Kültepe (hacia 1950) dan los primeros nombres hititas, luvitas y háticos; antes no hay textos. Se discute cuándo llegaron los hablantes de lenguas anatolias: con la expansión desde la estepa (hipótesis de los kurganes) o con los primeros agricultores (hipótesis anatolia)."
+        },
+        {
+          "desde": -1180,
+          "hasta": -700,
+          "nombre": "Luvita jeroglífico",
+          "familia": "luvita",
+          "peso": "importante"
+        },
+        {
+          "desde": -800,
+          "hasta": -300,
+          "nombre": "Frigio",
+          "familia": "frigio",
+          "peso": "importante",
+          "nota": "Las inscripciones en frigio antiguo empiezan hacia 800 a. C., en Gordion."
+        },
+        {
+          "desde": -700,
+          "hasta": -300,
+          "nombre": "Lidio",
+          "familia": "lidio",
+          "peso": "importante"
+        },
+        {
+          "desde": -1050,
+          "hasta": -300,
+          "nombre": "Griego (Jonia y Eolia)",
+          "familia": "griego",
+          "peso": "importante"
+        },
+        {
+          "desde": -830,
+          "hasta": -590,
+          "nombre": "Urarteo (el este)",
+          "familia": "urarteo",
+          "peso": "importante"
+        },
+        {
+          "desde": -700,
+          "hasta": -300,
+          "nombre": "Cario y licio",
+          "familia": "anatolias",
+          "peso": "minoritaria"
+        },
+        {
+          "desde": -900,
+          "hasta": -600,
+          "nombre": "Fenicio y arameo (Cilicia y Sam'al)",
+          "familia": "fenicio",
+          "peso": "minoritaria"
         }
       ],
       "demografia": [
@@ -3143,9 +3466,9 @@
       "eras": [
         {
           "desde": -1100,
-          "hasta": -550,
-          "nombre": "Elam y los reinos medos",
-          "resumen": "Elam al sudoeste; medos y persas aparecen en las fuentes asirias desde el siglo IX a. C."
+          "hasta": -744,
+          "nombre": "Período neoelamita I",
+          "resumen": "Tras Hutelutush-Inshushinak casi no hay fuentes sobre Elam durante tres siglos; en el oeste de la meseta, Hasanlu es destruida hacia 800 a. C. y aparecen los manneos, los medos y los persas en los textos asirios."
         },
         {
           "desde": -550,
@@ -3224,6 +3547,18 @@
           "hasta": -1100,
           "nombre": "Elam medio",
           "resumen": "Dinastías de los Kidinuidas, los Igihalkidas y los Shutrukidas; Untash-Napirisha construye Chogha Zanbil y Shutruk-Nahhunte saquea Babilonia."
+        },
+        {
+          "desde": -743,
+          "hasta": -647,
+          "nombre": "Período neoelamita II",
+          "resumen": "Elam, aliado de Babilonia contra Asiria, enfrenta a Sargón II, Senaquerib y Asurbanipal, que lo derrota en el río Ulai (653) y saquea Susa (647)."
+        },
+        {
+          "desde": -646,
+          "hasta": -551,
+          "nombre": "Medos y persas tras la caída de Susa",
+          "resumen": "Los medos, con Ciaxares, llegan a ser potencia y destruyen Asiria junto a Babilonia; en Anshan reinan los antepasados de Ciro II."
         }
       ],
       "religiones": [
@@ -3318,6 +3653,35 @@
           "familia": "mesopotamica",
           "peso": "minoritaria",
           "nota": "Godin Tepe es un asentamiento fortificado del Uruk tardío, considerado un puesto comercial."
+        },
+        {
+          "desde": -1100,
+          "hasta": -539,
+          "nombre": "Elamita",
+          "familia": "elamita",
+          "peso": "importante"
+        },
+        {
+          "desde": -850,
+          "hasta": -550,
+          "nombre": "Meda",
+          "familia": "meda",
+          "peso": "importante",
+          "nota": "Los medos aparecen en los textos asirios desde Salmanasar III (835 a. C.)."
+        },
+        {
+          "desde": -700,
+          "hasta": -551,
+          "nombre": "Persa (Anshan y Parsua)",
+          "familia": "persa",
+          "peso": "importante"
+        },
+        {
+          "desde": -650,
+          "hasta": -600,
+          "nombre": "Escitas",
+          "familia": "escita",
+          "peso": "minoritaria"
         }
       ],
       "idiomas": [
@@ -3420,6 +3784,20 @@
           "familia": "sin-clasificar",
           "peso": "importante",
           "nota": "No hay textos legibles; la escritura «geométrica» de Konar Sandal es discutida."
+        },
+        {
+          "desde": -850,
+          "hasta": -550,
+          "nombre": "Medo",
+          "familia": "medo",
+          "peso": "importante"
+        },
+        {
+          "desde": -700,
+          "hasta": -521,
+          "nombre": "Persa antiguo, antes de su escritura",
+          "familia": "persa",
+          "peso": "importante"
         }
       ],
       "demografia": [
@@ -6748,7 +7126,7 @@
       },
       "idioma_original": "Acadio (con precedentes sumerios)",
       "soporte": "Tablillas de arcilla con escritura cuneiforme",
-      "resumen": "Poema épico sobre Gilgamesh, rey de Uruk, su amistad con Enkidu y su búsqueda de la inmortalidad. Existe en versiones sumerias, una paleobabilónica (hacia 1800 a. C.) y la llamada versión estándar, conocida sobre todo por las tablillas de la biblioteca de Asurbanipal en Nínive.",
+      "resumen": "Poema épico sobre Gilgamesh, rey de Uruk, su amistad con Enkidu y su búsqueda de la inmortalidad. Existe en versiones sumerias, una paleobabilónica (hacia 1800 a. C.) y la llamada versión estándar, en doce tablillas, que la tradición atribuye al exorcista Sîn-lēqi-unninni y que se conoce sobre todo por las tablillas de la biblioteca de Asurbanipal en Nínive.",
       "por_que_importa": "Es una de las obras literarias más antiguas conservadas y contiene un relato del diluvio que se compara con el del Génesis. La fecha de escritura abarca siglos de versiones sucesivas.",
       "leer": [
         {
@@ -10842,7 +11220,9 @@
         "coleccionista de textos"
       ],
       "resumen": "Último gran rey del Imperio neoasirio (669-631 a. C. aprox.). Reunió en Nínive una biblioteca de miles de tablillas, entre ellas la versión estándar de la Epopeya de Gilgamesh.",
-      "obras": [],
+      "obras": [
+        "cilindro-de-rassam"
+      ],
       "wikipedia": {
         "es": "Asurbanipal",
         "en": "Ashurbanipal"
@@ -10869,7 +11249,9 @@
         "constructor"
       ],
       "resumen": "Rey de Babilonia (605-562 a. C.). Reconstruyó la capital con sus murallas y la puerta de Ishtar, y tomó Jerusalén en 597 y 587/586 a. C.",
-      "obras": [],
+      "obras": [
+        "inscripcion-de-la-casa-de-la-india-oriental"
+      ],
       "wikipedia": {
         "es": "Nabucodonosor II",
         "en": "Nebuchadnezzar II"
@@ -10981,6 +11363,14 @@
       "wikipedia": {
         "es": "Creso",
         "en": "Croesus"
+      },
+      "activo": {
+        "lugar": "Sardes",
+        "lon": 28.04,
+        "lat": 38.488,
+        "desde": -560,
+        "hasta": -546,
+        "aprox": true
       }
     },
     {

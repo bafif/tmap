@@ -110,15 +110,16 @@
         },
         {
           "desde": -1069,
-          "hasta": -664,
-          "nombre": "Tercer Período Intermedio",
-          "resumen": "Reyes en Tanis, sumos sacerdotes de Amón en Tebas, dinastías libias y la dinastía kushita (XXV) que gobierna Egipto hasta la invasión asiria."
+          "hasta": -946,
+          "nombre": "Dinastía XXI y los sumos sacerdotes de Tebas",
+          "resumen": "Los reyes de Tanis gobiernan el norte y los sumos sacerdotes de Amón el sur, con lazos de familia entre las dos cortes; empiezan el Tercer Período Intermedio.",
+          "nota": "Fechas de Shaw (2000)."
         },
         {
           "desde": -664,
-          "hasta": -332,
-          "nombre": "Período Tardío",
-          "resumen": "Renacimiento saíta (dinastía XXVI), dominio persa aqueménida, última dinastía nativa (XXX) y reconquista persa antes de Alejandro."
+          "hasta": -526,
+          "nombre": "Dinastía XXVI saíta",
+          "resumen": "Psamético I, rey de Sais y vasallo asirio, reunifica Egipto; los saítas usan mercenarios griegos y carios, abren Naucratis y caen ante Cambises II en 525."
         },
         {
           "desde": -332,
@@ -198,6 +199,24 @@
           "nombre": "Nagada III o dinastía 0",
           "resumen": "Reyes del Alto Egipto anteriores a la unificación, como Escorpión y Ka, con las primeras inscripciones jeroglíficas en Abidos.",
           "nota": "Fechas de Shaw (2000); el Período Dinástico Temprano empieza hacia 3000 a. C."
+        },
+        {
+          "desde": -945,
+          "hasta": -728,
+          "nombre": "Dinastías libias (XXII-XXIV)",
+          "resumen": "Sheshonq I, de una familia de jefes libios, funda la dinastía XXII en Bubastis; desde el siglo IX el país se fragmenta entre reyes y jefes libios de Tanis, Leontópolis, Sais y otras ciudades."
+        },
+        {
+          "desde": -727,
+          "hasta": -665,
+          "nombre": "Dinastía XXV kushita y conquista asiria",
+          "resumen": "Piye, rey de Kush, somete a los príncipes del delta; sus sucesores gobiernan Egipto hasta que Asarhaddon y Asurbanipal toman Menfis (671) y Tebas (663)."
+        },
+        {
+          "desde": -525,
+          "hasta": -332,
+          "nombre": "Dominio persa y últimas dinastías",
+          "resumen": "Egipto es satrapía persa, con un intervalo independiente de las dinastías XXVIII a XXX."
         }
       ],
       "demografia": [
@@ -554,6 +573,13 @@
           "familia": "politeismo-egipcio",
           "peso": "minoritaria",
           "nota": "Akenatón cierra el culto de Amón y los demás dioses para adorar solo al disco solar; tras su muerte se restaura la religión tradicional."
+        },
+        {
+          "desde": -620,
+          "hasta": -332,
+          "nombre": "Religión griega (Naucratis)",
+          "familia": "politeismo-griego",
+          "peso": "minoritaria"
         }
       ],
       "culturas": [
@@ -627,6 +653,28 @@
           "familia": "amorrea",
           "peso": "minoritaria",
           "nota": "Población de origen levantino asentada en Avaris desde fines de la dinastía XII; sus reyes, los hicsos (dinastía XV), gobernaron el norte hacia 1650-1550 a. C."
+        },
+        {
+          "desde": -1070,
+          "hasta": -715,
+          "nombre": "Libia (los ma y los libu)",
+          "familia": "bereber",
+          "peso": "importante",
+          "nota": "Descendientes de los libios asentados como soldados en el Imperio Nuevo; sus jefes fundan las dinastías XXII a XXIV y se egiptizan."
+        },
+        {
+          "desde": -747,
+          "hasta": -656,
+          "nombre": "Kushita (dinastía XXV)",
+          "familia": "nubia",
+          "peso": "minoritaria"
+        },
+        {
+          "desde": -664,
+          "hasta": -332,
+          "nombre": "Griega (Naucratis y mercenarios jonios y carios)",
+          "familia": "griega",
+          "peso": "minoritaria"
         }
       ],
       "idiomas": [
@@ -681,6 +729,28 @@
           "familia": "afroasiaticas",
           "peso": "mayoritaria",
           "nota": "El egipcio se atestigua desde las etiquetas de la tumba U-j de Abidos, hacia 3250; antes no hay textos."
+        },
+        {
+          "desde": -1070,
+          "hasta": -715,
+          "nombre": "Libio (nombres y títulos de los jefes)",
+          "familia": "bereberes",
+          "peso": "minoritaria"
+        },
+        {
+          "desde": -664,
+          "hasta": -332,
+          "nombre": "Griego (Naucratis y mercenarios)",
+          "familia": "griego",
+          "peso": "minoritaria"
+        },
+        {
+          "desde": -664,
+          "hasta": -525,
+          "nombre": "Cario (mercenarios)",
+          "familia": "anatolias",
+          "peso": "minoritaria",
+          "nota": "Conocido por grafitos y estelas funerarias de Menfis y Abu Simbel."
         }
       ]
     },
@@ -908,9 +978,9 @@
         },
         {
           "desde": -1070,
-          "hasta": -270,
-          "nombre": "Reino de Kush en Napata",
-          "resumen": "Tras el colapso egipcio, Kush se reorganiza en Napata; Kashta y Piye fundan la dinastía XXV (siglo VIII a. C.), que gobierna Egipto hasta la invasión asiria de mediados del siglo VII a. C."
+          "hasta": -786,
+          "nombre": "Nubia tras el virreinato egipcio",
+          "resumen": "Con el fin del virreinato de Kush la Nubia sale de las fuentes escritas; las tumbas de El-Kurru muestran a los antepasados de la dinastía kushita."
         },
         {
           "desde": -270,
@@ -942,6 +1012,24 @@
           "nombre": "Grupo A",
           "resumen": "Jefaturas de la Baja Nubia que comercian con el Egipto predinástico; en Qustul hay tumbas de élite con objetos de prestigio.",
           "nota": "El Grupo A empieza hacia 3800 a. C.; desaparece de la Baja Nubia hacia 2900, quizá por las campañas egipcias de la dinastía I."
+        },
+        {
+          "desde": -785,
+          "hasta": -656,
+          "nombre": "Kush de Napata y la dinastía XXV",
+          "resumen": "Alara y Kashta unifican Kush desde Napata; Piye, Shabaka, Shebitku, Taharqa y Tantamani gobiernan también Egipto."
+        },
+        {
+          "desde": -655,
+          "hasta": -594,
+          "nombre": "Kush de Napata",
+          "resumen": "Expulsados de Egipto, los reyes kushitas siguen en Napata, con sus pirámides en Nuri."
+        },
+        {
+          "desde": -593,
+          "hasta": -270,
+          "nombre": "Kush entre Napata y Meroe",
+          "resumen": "Tras la campaña de Psamético II (593) la residencia real se desplaza hacia Meroe, mientras Napata sigue siendo la sede religiosa."
         }
       ],
       "religiones": [
@@ -1098,6 +1186,14 @@
           "familia": "egipcia",
           "peso": "importante",
           "nota": "Guarniciones del Imperio Medio en Buhen, Mirgissa y Semna, que controlan el comercio con Kerma."
+        },
+        {
+          "desde": -760,
+          "hasta": -270,
+          "nombre": "Egipcia (corte y templos kushitas)",
+          "familia": "egipcia",
+          "peso": "importante",
+          "nota": "La realeza kushita adopta títulos, escritura, pirámides y cultos egipcios."
         }
       ],
       "idiomas": [

@@ -112,9 +112,9 @@
         },
         {
           "desde": -1200,
-          "hasta": -586,
-          "nombre": "Israel y Judá",
-          "resumen": "Tras el colapso del Bronce surgen los israelitas en las montañas y los filisteos en la costa. Israel, con capital en Samaria, cae ante Asiria en 722 a. C.; Judá, con Jerusalén y su templo, ante Babilonia en 586 a. C."
+          "hasta": -1000,
+          "nombre": "Hierro I",
+          "resumen": "Cientos de aldeas nuevas en las tierras altas, la población que la estela de Merneptah (hacia 1208 a. C.) llama Israel, y los filisteos en la costa sur."
         },
         {
           "desde": -586,
@@ -229,6 +229,18 @@
           "hasta": -1200,
           "nombre": "Bronce Tardío",
           "resumen": "Canaán bajo dominio egipcio, con reyes locales que escriben al faraón (cartas de Amarna); termina con el colapso de hacia 1200 a. C."
+        },
+        {
+          "desde": -999,
+          "hasta": -723,
+          "nombre": "Israel y Judá",
+          "resumen": "Dos reinos: Israel, con capital en Samaria desde Omri, y Judá, en Jerusalén; el relato bíblico de un reino unido de David y Salomón antes de ellos se discute en la arqueología."
+        },
+        {
+          "desde": -722,
+          "hasta": -587,
+          "nombre": "Judá y las provincias asirias",
+          "resumen": "Caída de Samaria (722): el norte pasa a provincias asirias y Judá queda como reino vasallo, primero de Asiria y desde 604 de Babilonia, hasta la destrucción de Jerusalén."
         }
       ],
       "demografia": [
@@ -453,6 +465,13 @@
           "familia": "religiones-prehistoricas",
           "peso": "mayoritaria",
           "nota": "El santuario de En Gedi y el tesoro de Nahal Mishmar son del Calcolítico ghassuliense, anterior a 3500; de estos siglos de transición no hay santuarios conocidos ni textos."
+        },
+        {
+          "desde": -1175,
+          "hasta": -604,
+          "nombre": "Culto filisteo",
+          "familia": "politeismo-cananeo",
+          "peso": "minoritaria"
         }
       ],
       "culturas": [
@@ -550,6 +569,13 @@
           "familia": "semitica",
           "peso": "mayoritaria",
           "nota": "La cultura ghassuliense termina hacia 3800-3500; lo que sigue es el Bronce Antiguo I, que el radiocarbono hace empezar antes de 3300. Va en la familia de la cultura cananea que sigue desde 3300; no hay textos."
+        },
+        {
+          "desde": -732,
+          "hasta": -612,
+          "nombre": "Asiria (provincias de Samaria y Megido)",
+          "familia": "mesopotamica",
+          "peso": "minoritaria"
         }
       ],
       "idiomas": [
@@ -655,6 +681,21 @@
           "familia": "sin-clasificar",
           "peso": "mayoritaria",
           "nota": "No hay textos; el cananeo se atestigua mucho después."
+        },
+        {
+          "desde": -732,
+          "hasta": -501,
+          "nombre": "Arameo (administración y diplomacia)",
+          "familia": "arameo",
+          "peso": "minoritaria"
+        },
+        {
+          "desde": -1175,
+          "hasta": -1000,
+          "nombre": "Filisteo",
+          "familia": "sin-clasificar",
+          "peso": "minoritaria",
+          "nota": "Lengua de los primeros filisteos, probablemente egea; quedan unos pocos nombres y palabras, y pronto adoptan el cananeo."
         }
       ]
     },
@@ -1145,24 +1186,28 @@
           36.86
         ],
         [
+          38.5,
+          36.95
+        ],
+        [
           39.0,
-          36.71
+          37.0
         ],
         [
           39.5,
-          36.7
+          37.0
         ],
         [
-          40.07,
-          36.88
+          40.0,
+          37.0
         ],
         [
           41.0,
-          37.07
+          37.12
         ],
         [
-          41.2,
-          37.06
+          41.3,
+          37.12
         ],
         [
           40.5,
@@ -1231,9 +1276,9 @@
         },
         {
           "desde": -1200,
-          "hasta": -332,
-          "nombre": "Reinos arameos y dominio asirio y persa",
-          "resumen": "Damasco es la capital de Aram; los asirios la toman en 732 a. C."
+          "hasta": -857,
+          "nombre": "Reinos neohititas y arameos",
+          "resumen": "En Carquemish, Melid, Hamat y Pattina reinan dinastías luvitas herederas de los hititas; en el resto surgen reinos arameos como Bit-Adini, Bit-Agusi, Sam'al y Damasco."
         },
         {
           "desde": -312,
@@ -1330,6 +1375,30 @@
           "hasta": -1200,
           "nombre": "Dominio hitita y Ugarit",
           "resumen": "Suppiluliuma I somete Siria; Carquemish es sede de un virrey hitita, y Ugarit, puerto rico y vasallo, guarda archivos en varias lenguas hasta su destrucción hacia 1185 a. C."
+        },
+        {
+          "desde": -856,
+          "hasta": -721,
+          "nombre": "Los reinos sirios frente a Asiria",
+          "resumen": "Salmanasar III anexa Bit-Adini (856) y enfrenta en Qarqar (853) a una coalición de reinos sirios y levantinos; Tiglat-Pileser III toma Arpad (740) y Damasco (732) y Sargón II, Hamat (720)."
+        },
+        {
+          "desde": -720,
+          "hasta": -610,
+          "nombre": "Provincias asirias",
+          "resumen": "Siria entera queda dividida en provincias asirias."
+        },
+        {
+          "desde": -609,
+          "hasta": -540,
+          "nombre": "Dominio babilónico",
+          "resumen": "Tras la batalla de Carquemish (605), Nabucodonosor II controla Siria hasta la conquista persa."
+        },
+        {
+          "desde": -539,
+          "hasta": -332,
+          "nombre": "Dominio persa",
+          "resumen": "Siria forma parte del imperio aqueménida."
         }
       ],
       "religiones": [
@@ -1421,6 +1490,13 @@
           "familia": "vedismo",
           "peso": "minoritaria",
           "nota": "Aparecen entre los dioses garantes de un tratado de Mitani con los hititas (hacia 1350); no hay más rastro de culto indoario en Siria."
+        },
+        {
+          "desde": -1180,
+          "hasta": -700,
+          "nombre": "Religión luvita de los reinos neohititas (Tarhunza, Kubaba)",
+          "familia": "politeismo-anatolio",
+          "peso": "importante"
         }
       ],
       "culturas": [
@@ -1428,7 +1504,7 @@
           "desde": -1200,
           "hasta": 700,
           "nombre": "Aramea",
-          "familia": "semitica",
+          "familia": "aramea",
           "peso": "mayoritaria"
         },
         {
@@ -1485,6 +1561,20 @@
           "hasta": -1185,
           "nombre": "Hitita (Carquemish y la administración imperial)",
           "familia": "anatolia-antigua",
+          "peso": "minoritaria"
+        },
+        {
+          "desde": -1180,
+          "hasta": -700,
+          "nombre": "Neohitita (Carquemish, Melid, Hamat, Pattina)",
+          "familia": "neohitita",
+          "peso": "importante"
+        },
+        {
+          "desde": -856,
+          "hasta": -610,
+          "nombre": "Asiria (provincias y deportados)",
+          "familia": "mesopotamica",
           "peso": "minoritaria"
         }
       ],
@@ -1593,6 +1683,35 @@
           "familia": "indoarias",
           "peso": "minoritaria",
           "nota": "Solo se conocen nombres reales y palabras sueltas, dentro de textos hurritas y acadios; no hay textos en esa lengua."
+        },
+        {
+          "desde": -1200,
+          "hasta": -1001,
+          "nombre": "Arameo antiguo y otras lenguas semíticas del noroeste",
+          "familia": "arameo",
+          "peso": "mayoritaria",
+          "nota": "Las primeras inscripciones arameas son del siglo X o IX a. C. (Tell Halaf, Tell Fekheriye)."
+        },
+        {
+          "desde": -1180,
+          "hasta": -700,
+          "nombre": "Luvita jeroglífico",
+          "familia": "luvita",
+          "peso": "importante"
+        },
+        {
+          "desde": -900,
+          "hasta": -700,
+          "nombre": "Fenicio (inscripciones reales de Sam'al)",
+          "familia": "fenicio",
+          "peso": "minoritaria"
+        },
+        {
+          "desde": -856,
+          "hasta": -610,
+          "nombre": "Acadio (administración asiria)",
+          "familia": "acadio",
+          "peso": "minoritaria"
         }
       ],
       "demografia": [
@@ -2458,9 +2577,9 @@
       "eras": [
         {
           "desde": -1000,
-          "hasta": 525,
-          "nombre": "Reinos del sur y de las caravanas",
-          "resumen": "Saba, Ma'in y Himyar en Yemen; nabateos y ciudades del Hiyaz en la ruta del incienso. En el siglo VI el rey himyarita Du Nuwas, convertido al judaísmo, persigue a los cristianos de Nayrán."
+          "hasta": -551,
+          "nombre": "Saba, los oasis del norte y la ruta del incienso",
+          "resumen": "En el sur, Saba, con Marib, domina con sus mukarribs; en el norte, Dedán, Tayma y los qedaritas controlan las caravanas, y Nabonido reside diez años en Tayma."
         },
         {
           "desde": 525,
@@ -2527,6 +2646,18 @@
           "hasta": -3200,
           "nombre": "Pastores y pescadores del Neolítico final",
           "resumen": "Pastores y pescadores del Neolítico final, con túmulos de piedra; casi no hay sitios excavados y fechados de estos siglos."
+        },
+        {
+          "desde": -1200,
+          "hasta": -1001,
+          "nombre": "Edad del Hierro temprana",
+          "resumen": "En el sudeste los primeros falaj (canales subterráneos) permiten oasis nuevos; se generaliza el camello doméstico, base de las caravanas."
+        },
+        {
+          "desde": -550,
+          "hasta": 525,
+          "nombre": "Reinos del sur y de las caravanas",
+          "resumen": "Saba, Qataban, Ma'in, Hadramaut y luego Himyar en el sur; los reinos de los oasis y los nabateos en el norte."
         }
       ],
       "religiones": [
@@ -2597,6 +2728,21 @@
           "familia": "religiones-prehistoricas",
           "peso": "mayoritaria",
           "nota": "Omán y la costa de los Emiratos; las tumbas colectivas siguen en Wadi Suq y en el Bronce Tardío. No se conocen nombres de dioses."
+        },
+        {
+          "desde": -1200,
+          "hasta": -544,
+          "nombre": "Cultos de Dilmún tardío (Inzak)",
+          "familia": "religiones-del-antiguo-oriente-proximo",
+          "peso": "importante",
+          "nota": "Inzak sigue siendo el dios de Dilmún en inscripciones de la época neobabilónica."
+        },
+        {
+          "desde": -800,
+          "hasta": 275,
+          "nombre": "Culto de Almaqah en Saba",
+          "familia": "religion-arabe-preislamica",
+          "peso": "importante"
         }
       ],
       "culturas": [
@@ -2628,6 +2774,20 @@
           "nombre": "Neolítico final del golfo y de la península",
           "familia": "dilmun",
           "peso": "mayoritaria"
+        },
+        {
+          "desde": -1200,
+          "hasta": -300,
+          "nombre": "Culturas del golfo en la Edad del Hierro (Dilmún tardío y Omán)",
+          "familia": "dilmun",
+          "peso": "importante"
+        },
+        {
+          "desde": -1000,
+          "hasta": 275,
+          "nombre": "Sudarábiga (Saba, Qataban, Ma'in, Hadramaut)",
+          "familia": "sudarabiga",
+          "peso": "importante"
         }
       ],
       "idiomas": [
@@ -2660,6 +2820,28 @@
           "familia": "sin-clasificar",
           "peso": "mayoritaria",
           "nota": "Los textos sumerios y acadios nombran Dilmún y Magán pero no dan su lengua. El sudarábigo se escribe desde hacia 1000 a. C.; el parentesco de las lenguas semíticas del sur con las de este tramo no se puede comprobar."
+        },
+        {
+          "desde": -1200,
+          "hasta": -1001,
+          "nombre": "Lenguas sin registro (golfo y Omán)",
+          "familia": "sin-clasificar",
+          "peso": "mayoritaria",
+          "nota": "No hay escritura local en esta época: no se sabe qué lenguas se hablaban."
+        },
+        {
+          "desde": -800,
+          "hasta": -100,
+          "nombre": "Árabe del norte antiguo (dadanítico, taymanítico)",
+          "familia": "arabe-del-norte-antiguo",
+          "peso": "importante"
+        },
+        {
+          "desde": -1200,
+          "hasta": -539,
+          "nombre": "Acadio (Dilmún tardío y Tayma de Nabonido)",
+          "familia": "acadio",
+          "peso": "minoritaria"
         }
       ],
       "demografia": [
@@ -3582,9 +3764,9 @@
       "eras": [
         {
           "desde": -1100,
-          "hasta": -58,
-          "nombre": "Reinos griegos y fenicios",
-          "resumen": "Ciudades-reino como Salamina, Pafos y Kition, bajo asirios, egipcios y persas."
+          "hasta": -708,
+          "nombre": "Reinos chipriotas: griegos y fenicios",
+          "resumen": "Ciudades-reino de lengua griega (Salamina, Pafos, Curio) y eteochipriota (Amatunte); desde el siglo IX los fenicios de Tiro se instalan en Kition."
         },
         {
           "desde": -58,
@@ -3651,6 +3833,24 @@
           "hasta": -1100,
           "nombre": "Bronce Tardío: Alashiya",
           "resumen": "Ciudades portuarias como Enkomi y Kition exportan cobre en lingotes; el rey de Alashiya escribe al faraón en las cartas de Amarna."
+        },
+        {
+          "desde": -707,
+          "hasta": -570,
+          "nombre": "Reyes chipriotas tributarios de Asiria",
+          "resumen": "La estela de Sargón II en Kition (707) y el prisma de Asarhaddon (673) nombran a diez reyes de Chipre que pagan tributo."
+        },
+        {
+          "desde": -569,
+          "hasta": -526,
+          "nombre": "Dominio egipcio de Amasis",
+          "resumen": "Heródoto cuenta que Amasis conquistó Chipre e impuso tributo."
+        },
+        {
+          "desde": -525,
+          "hasta": -58,
+          "nombre": "Reinos chipriotas bajo persas y ptolomeos",
+          "resumen": "Los reinos pasan a los persas y, tras Alejandro, a los ptolomeos."
         }
       ],
       "religiones": [
@@ -3697,6 +3897,20 @@
           "familia": "religiones-prehistoricas",
           "peso": "mayoritaria",
           "nota": "Las figurillas cruciformes de picrolita son lo más característico; no se conocen nombres de dioses."
+        },
+        {
+          "desde": -850,
+          "hasta": -312,
+          "nombre": "Culto fenicio de Astarté y Melqart (Kition)",
+          "familia": "politeismo-cananeo",
+          "peso": "importante"
+        },
+        {
+          "desde": -1100,
+          "hasta": -300,
+          "nombre": "Cultos eteochipriotas (Amatunte)",
+          "familia": "religiones-del-antiguo-oriente-proximo",
+          "peso": "minoritaria"
         }
       ],
       "culturas": [
@@ -3735,6 +3949,20 @@
           "familia": "griega",
           "peso": "importante",
           "nota": "Grupos del Egeo se instalan en la isla desde hacia 1200 a. C.; de ahí viene el griego chipriota."
+        },
+        {
+          "desde": -850,
+          "hasta": -312,
+          "nombre": "Fenicia (Kition y Lapethos)",
+          "familia": "fenicia",
+          "peso": "importante"
+        },
+        {
+          "desde": -1100,
+          "hasta": -300,
+          "nombre": "Eteochipriota (Amatunte)",
+          "familia": "chipriota-antigua",
+          "peso": "minoritaria"
         }
       ],
       "idiomas": [
@@ -3781,6 +4009,21 @@
           "familia": "sin-clasificar",
           "peso": "mayoritaria",
           "nota": "No hay textos hasta el chipro-minoico, que se escribe desde hacia 1550 y sigue sin descifrar."
+        },
+        {
+          "desde": -850,
+          "hasta": -300,
+          "nombre": "Fenicio (Kition)",
+          "familia": "fenicio",
+          "peso": "importante"
+        },
+        {
+          "desde": -800,
+          "hasta": -300,
+          "nombre": "Eteochipriota (silabario chipriota)",
+          "familia": "sin-clasificar",
+          "peso": "minoritaria",
+          "nota": "Lengua de Amatunte escrita en el silabario chipriota; se lee pero no se entiende y no tiene parientes conocidos."
         }
       ],
       "demografia": [
@@ -5822,7 +6065,20 @@
       "soporte": "Roca del túnel",
       "resumen": "Inscripción del túnel que lleva el agua del manantial de Guijón a la piscina de Siloé: cuenta cómo los dos equipos de excavadores, que cavaban desde los extremos, se encontraron.",
       "por_que_importa": "Es una de las pocas inscripciones monumentales en hebreo antiguo y confirma la obra que la Biblia atribuye a Ezequías.",
-      "leer": [],
+      "leer": [
+        {
+          "titulo": "Texto y traducción en la gramática hebrea de Gesenius (Wikisource)",
+          "url": "https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/Siloam_inscription",
+          "idioma": "en",
+          "dominio_publico": true
+        },
+        {
+          "titulo": "The Siloam and Later Palestinian Inscriptions, Palestine Exploration Fund, 1894 (Wikisource)",
+          "url": "https://en.wikisource.org/wiki/Palestine_Exploration_Fund_-_Quarterly_Statement_for_1894/The_Siloam_and_Later_Palestinian_Inscriptions",
+          "idioma": "en",
+          "dominio_publico": true
+        }
+      ],
       "wikipedia": {
         "es": "Inscripción de Siloé",
         "en": "Siloam inscription"
@@ -15645,9 +15901,10 @@
         "lugar": "Jerusalén",
         "lon": 35.2137,
         "lat": 31.7683,
-        "desde": -1000,
-        "hasta": -1000,
-        "aprox": true
+        "desde": -1010,
+        "hasta": -970,
+        "aprox": true,
+        "tramo": "tradicion"
       },
       "roles": [
         "rey"
@@ -15672,7 +15929,7 @@
         "lon": 35.2137,
         "lat": 31.7683,
         "desde": -970,
-        "hasta": 931,
+        "hasta": -931,
         "aprox": true
       },
       "roles": [
@@ -15702,14 +15959,16 @@
         "lon": 35.2137,
         "lat": 31.7683,
         "desde": -715,
-        "hasta": 687,
+        "hasta": -687,
         "aprox": true
       },
       "roles": [
         "rey"
       ],
       "resumen": "Rey de Judá que resistió el asedio asirio de Senaquerib en 701 a. C. e hizo excavar el túnel de Siloé para llevar agua dentro de las murallas. Su sello real apareció en Jerusalén en 2015.",
-      "obras": [],
+      "obras": [
+        "bula-de-ezequias"
+      ],
       "wikipedia": {
         "es": "Ezequías",
         "en": "Hezekiah"
@@ -22707,7 +22966,7 @@
       "id": "roboam",
       "nombre": "Roboam",
       "muerte": {
-        "anio": -913,
+        "anio": -914,
         "aprox": true
       },
       "activo": {
@@ -22715,8 +22974,8 @@
         "lon": 35.2137,
         "lat": 31.7683,
         "desde": -931,
-        "hasta": -913,
-        "aprox": false
+        "hasta": -914,
+        "aprox": true
       },
       "roles": [
         "rey"
@@ -23658,13 +23917,14 @@
       "lon": 35.195,
       "lat": 32.276,
       "tipo": "batalla",
-      "resumen": "Los asirios tomaron Samaria tras tres años de asedio y deportaron a parte de su población; el reino de Israel desapareció y en la región se asentaron pueblos traídos de otras provincias. De ahí nacen las «diez tribus perdidas» de la tradición.",
+      "resumen": "Los asirios tomaron Samaria tras tres años de asedio y deportaron a parte de su población; el reino de Israel desapareció y en la región se asentaron pueblos traídos de otras provincias. La Crónica babilónica y la Biblia atribuyen el asedio y la toma a Salmanasar V, mientras que Sargón II dice en sus inscripciones que la conquistó él; se discute si Sargón terminó un asedio que su predecesor había empezado. De ahí nacen las «diez tribus perdidas» de la tradición.",
       "regiones": [
         "tierra-santa",
         "levante"
       ],
       "fuentes": [
-        "tanaj"
+        "tanaj",
+        "cronica-babilonica-1"
       ],
       "wikipedia": {
         "es": "Reino de Israel",
@@ -23688,7 +23948,9 @@
       ],
       "fuentes": [
         "prisma-de-senaquerib",
-        "tanaj"
+        "tanaj",
+        "relieves-de-laquis",
+        "inscripcion-de-azeka"
       ],
       "wikipedia": {
         "en": "Sennacherib's campaign in the Levant"
@@ -30232,7 +30494,7 @@
       "aprox": true,
       "tipo": "capital",
       "importancia": 3,
-      "resumen": "Una de las ciudades habitadas más antiguas del mundo, capital aramea y luego del califato omeya. Fue el gran centro del yihad contra los cruzados con Nur al-Din y Saladino, que está enterrado junto a su mezquita mayor. Se pobló en el III milenio a. C.; en las afueras, Tell Ramad estuvo ocupado desde c. 6300 a. C.",
+      "resumen": "Una de las ciudades habitadas más antiguas del mundo, capital aramea y luego del califato omeya. Fue el gran centro del yihad contra los cruzados con Nur al-Din y Saladino, que está enterrado junto a su mezquita mayor. Se pobló en el III milenio a. C.; en las afueras, Tell Ramad estuvo ocupado desde c. 6300 a. C. Como capital del reino de Aram-Damasco, Tiglatpileser III la saqueó en 732 a. C. y anexó el reino, con la muerte de Rezín.",
       "regiones": [
         "siria",
         "levante"

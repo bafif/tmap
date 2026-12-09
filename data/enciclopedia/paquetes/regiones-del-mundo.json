@@ -212,9 +212,9 @@
       "eras": [
         {
           "desde": -1200,
-          "hasta": -300,
-          "nombre": "Cólquida y los pueblos del Cáucaso",
-          "resumen": "La Cólquida, en la costa del mar Negro, es la tierra del vellocino de oro del mito griego; los griegos fundan colonias en su costa."
+          "hasta": -651,
+          "nombre": "Koban, la Cólquida y el Hierro del Cáucaso",
+          "resumen": "Culturas sin escritura: Koban en el norte y el centro, la colquídea en el oeste; el sur del Cáucaso queda en el borde de Urartu, que llega al lago Sevan en el siglo VIII a. C."
         },
         {
           "desde": -300,
@@ -275,6 +275,12 @@
           "hasta": -1200,
           "nombre": "Bronce Tardío",
           "resumen": "Fortalezas y cementerios de Lchashen-Metsamor en Armenia y comienzos de la cultura colquídea al oeste."
+        },
+        {
+          "desde": -650,
+          "hasta": -300,
+          "nombre": "Cólquida, escitas y persas",
+          "resumen": "Los escitas cruzan el Cáucaso en el siglo VII a. C.; en la costa del mar Negro se fundan colonias griegas y el sur pasa a la órbita meda y persa."
         }
       ],
       "demografia": [
@@ -576,6 +582,20 @@
           "familia": "colquida",
           "peso": "importante",
           "nota": "Fase protocolquídea de la cultura colquídea del oeste de Georgia, hacia 2700-1600; la sigue la colquídea antigua."
+        },
+        {
+          "desde": -1100,
+          "hasta": -400,
+          "nombre": "Koban (norte y centro)",
+          "familia": "koban",
+          "peso": "importante"
+        },
+        {
+          "desde": -750,
+          "hasta": -600,
+          "nombre": "Cimerios y escitas",
+          "familia": "escita",
+          "peso": "minoritaria"
         }
       ],
       "religiones": [
@@ -617,6 +637,14 @@
           "familia": "religiones-prehistoricas",
           "peso": "mayoritaria",
           "nota": "Complejo religioso de Metsamor en Armenia; en la Cólquida, montículos como los de Ergeta."
+        },
+        {
+          "desde": -1200,
+          "hasta": 300,
+          "nombre": "Cultos antiguos del Cáucaso",
+          "familia": "religiones-del-caucaso",
+          "peso": "mayoritaria",
+          "nota": "Se conocen solo por santuarios, depósitos de bronces y tumbas."
         }
       ],
       "idiomas": [
@@ -643,6 +671,14 @@
           "familia": "indoeuropeas",
           "peso": "minoritaria",
           "nota": "Yamna y las catacumbas son parte de la expansión de las estepas pónticas que se asocia con el protoindoeuropeo; no hay textos."
+        },
+        {
+          "desde": -1200,
+          "hasta": -300,
+          "nombre": "Lenguas del Cáucaso sin escritura",
+          "familia": "sin-clasificar",
+          "peso": "mayoritaria",
+          "nota": "No hay textos locales; se supone que se hablaban antepasados de las lenguas caucásicas actuales (kartvelianas, abjasio-adigués y nakh-daguestanas), sin pruebas directas."
         }
       ]
     },

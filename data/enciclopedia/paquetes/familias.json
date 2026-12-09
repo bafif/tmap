@@ -4209,6 +4209,172 @@
         "es": "Lenguas cushitas",
         "en": "Cushitic languages"
       }
+    },
+    {
+      "capa": "religiones",
+      "id": "religiones-del-caucaso",
+      "nombre": "Religiones antiguas del Cáucaso",
+      "padre": null,
+      "color": "#7a7a5a",
+      "nota": "Cultos anteriores al cristianismo, sin textos propios: se conocen por santuarios, ofrendas y tumbas.",
+      "wikipedia": {
+        "en": "Caucasian mythology"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "aramea",
+      "nombre": "Aramea",
+      "padre": "semitica",
+      "color": "#b09a5a",
+      "wikipedia": {
+        "es": "Arameos",
+        "en": "Arameans"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "fenicia",
+      "nombre": "Fenicia",
+      "padre": "semitica",
+      "color": "#8a5a9a",
+      "wikipedia": {
+        "es": "Fenicia",
+        "en": "Phoenicia"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "neohitita",
+      "nombre": "Neohitita (luvita)",
+      "padre": "anatolia-antigua",
+      "color": "#6a8aa0",
+      "wikipedia": {
+        "es": "Estados neohititas",
+        "en": "Syro-Hittite states"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "urartea",
+      "nombre": "Urartea",
+      "padre": null,
+      "color": "#9a7a6a",
+      "wikipedia": {
+        "es": "Urartu",
+        "en": "Urartu"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "frigia",
+      "nombre": "Frigia",
+      "padre": "anatolia-antigua",
+      "color": "#a07a5a",
+      "wikipedia": {
+        "es": "Frigia",
+        "en": "Phrygia"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "lidia",
+      "nombre": "Lidia",
+      "padre": "anatolia-antigua",
+      "color": "#b08a4a",
+      "wikipedia": {
+        "es": "Lidia",
+        "en": "Lydia"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "meda",
+      "nombre": "Meda",
+      "padre": null,
+      "color": "#8a9a6a",
+      "wikipedia": {
+        "es": "Medos",
+        "en": "Medes"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "sudarabiga",
+      "nombre": "Sudarábiga",
+      "padre": "arabe",
+      "color": "#c0a060",
+      "wikipedia": {
+        "es": "Arabia del Sur preislámica",
+        "en": "Ancient South Arabia"
+      }
+    },
+    {
+      "capa": "culturas",
+      "id": "koban",
+      "nombre": "Koban",
+      "padre": null,
+      "color": "#6a7a6a",
+      "wikipedia": {
+        "es": "Cultura de Koban",
+        "en": "Koban culture"
+      }
+    },
+    {
+      "capa": "idiomas",
+      "id": "fenicio",
+      "nombre": "Fenicio",
+      "padre": "cananeas",
+      "color": "#8a5a9a",
+      "wikipedia": {
+        "es": "Idioma fenicio",
+        "en": "Phoenician language"
+      }
+    },
+    {
+      "capa": "idiomas",
+      "id": "lidio",
+      "nombre": "Lidio",
+      "padre": "anatolias",
+      "color": "#b08a4a",
+      "wikipedia": {
+        "es": "Idioma lidio",
+        "en": "Lydian language"
+      }
+    },
+    {
+      "capa": "idiomas",
+      "id": "urarteo",
+      "nombre": "Urarteo",
+      "padre": "hurrourarteas",
+      "color": "#9a7a6a",
+      "wikipedia": {
+        "es": "Idioma urarteo",
+        "en": "Urartian language"
+      }
+    },
+    {
+      "capa": "idiomas",
+      "id": "medo",
+      "nombre": "Medo",
+      "padre": "iranias",
+      "color": "#8a9a6a",
+      "nota": "Lengua irania de los medos: no dejó textos propios; se conoce por nombres y préstamos en el persa antiguo.",
+      "wikipedia": {
+        "es": "Idioma medo",
+        "en": "Median language"
+      }
+    },
+    {
+      "capa": "idiomas",
+      "id": "arabe-del-norte-antiguo",
+      "nombre": "Árabe del norte antiguo",
+      "padre": "semiticas",
+      "color": "#b0a070",
+      "nota": "Dadanítico, taymanítico, dumaítico y otros dialectos de los oasis del norte de Arabia, escritos en alfabetos sudarábigos.",
+      "wikipedia": {
+        "en": "Ancient North Arabian"
+      }
     }
   ]
 }
