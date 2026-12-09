@@ -287,6 +287,12 @@ trae cada uno está en [la enciclopedia](docs/es/enciclopedia.md#qué-hay-hoy).
   del Pacífico, la colonia y las independencias), y las tierras todavía sin gente llevan «Sin población humana». En
   América, las entradas de miles de años antes de la conquista se parten en sus culturas y horizontes, con los
   Estados y las culturas regionales como importantes donde no ocupaban toda la región.
+- **Europa, con capas en todos los años**: las regiones de Europa tienen era, religión, cultura e idioma en cada año
+  de 3400 a. C. a hoy (el norte ruso y el Volga-Urales en el Hierro y la Edad Media, Rus, Polonia, el Báltico y
+  Finlandia en la Edad del Hierro), con las minorías y los cambios que faltaban: judíos y la Shoá, islam,
+  protestantes, viejos creyentes, los sin religión de los censos, lenguas regionales y de la inmigración, alemanes del
+  Volga, calmucos, sami y romaníes. Cada entrada tiene una fuente que trata esa región en esos años; donde ninguna
+  dice qué pesaba más, el tramo queda sin mayoritaria y la nota lo explica.
 - **Lo incierto se ve distinto**: de quien no tiene años conocidos se da el tramo más estrecho que permiten las
   fuentes («en algún punto entre 2200 y 2150 a. C.»), sin repartir años entre los reyes de una lista; lo que conoce
   solo la tradición lo dice, y un hecho que cuentan solo textos posteriores va como de fuente débil. Cada caso lleva un

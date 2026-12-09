@@ -10,7 +10,7 @@
 - **Tierra firme dentro de alguna región:** 99,6 % de los 135,4 millones de km² del mapa (sin la Antártida), medido con las 58 090 unidades del mapa.
 - **Población:** 64 regiones tienen serie propia y 43 se cuentan dentro de otra; 26 tienen además estimaciones curadas de especialistas.
 - **Capas:** 105 regiones con eras y 105 con religiones, culturas o idiomas.
-- **Elementos:** 4576 fuentes (296 sin lugar de escritura), 4798 personas, 5003 hechos y 1930 lugares.
+- **Elementos:** 4710 fuentes (296 sin lugar de escritura), 4798 personas, 5003 hechos y 1930 lugares.
 
 ## Población: qué parte del mundo cubre cada época
 
@@ -54,24 +54,24 @@ Eras: cantidad y período. Población: estimaciones curadas y países que suma l
 | Suroeste norteamericano (en Norteamérica (Estados Unidos y Canadá)) | areas-culturales-de-america | 10 (21000 a. C. a hoy) | curada: Ubelaker (1500–1500); sin serie propia; cuenta en Norteamérica (Estados Unidos y Canadá) | 6 · 17 · 11 | 16 · 37 · 15 |
 | Área maya (en Mesoamérica) | areas-culturales-de-america | 8 (11000 a. C. a hoy) | curada: Canuto et al. (750–750); sin serie propia; cuenta en Mesoamérica | 9 · 11 · 8 | 5 · 59 · 37 |
 | Ártico norteamericano (en Norteamérica (Estados Unidos y Canadá)) | areas-culturales-de-america | 6 (11000 a. C. a hoy) | curada: Ubelaker (1500–1500); sin serie propia; cuenta en Norteamérica (Estados Unidos y Canadá) | 7 · 10 · 10 | 18 · 30 · 6 |
-| Alemania y los Países Bajos | edad-media | 14 (5500 a. C. a hoy) | curada: Urlanis (1000–1500); por país: DEU, AUT, NLD, BEL, CHE, LUX, LIE | 15 · 16 · 12 | 249 · 206 · 40 |
-| Balcanes | edad-media | 12 (6500 a. C. a hoy) | por país: SRB, HRV, BIH, MNE, MKD, ALB, BGR, SVN, OWID_KOS | 12 · 18 · 12 | 67 · 56 · 5 |
-| Bohemia y Moravia | edad-media | 15 (5500 a. C. a hoy) | por país: CZE | 14 · 14 · 8 | 38 · 33 · 4 |
-| Britania | edad-media | 13 (5500 a. C. a hoy) | curada: Alcock, Harper, Urlanis (150–1500); por país: GBR, IMN, GGY, JEY | 12 · 16 · 14 | 397 · 349 · 94 |
-| Cerdeña y Córcega | edad-media | 9 (3400 a. C. a hoy) | sin serie propia; cuenta en Italia | 6 · 13 · 7 | 6 · 20 · 8 |
-| Escandinavia | edad-media | 10 (3400 a. C. a hoy) | curada: Urlanis (1000–1500); por país: SWE, NOR, DNK, FRO, SJM | 9 · 8 · 7 | 63 · 60 · 17 |
-| Estepa póntica | edad-media | 13 (3400 a. C. a hoy) | sin serie propia; cuenta en Rus | 13 · 18 · 8 | 45 · 44 · 3 |
-| Finlandia | edad-media | 8 (3400 a. C. a hoy) | por país: FIN | 7 · 7 · 7 | 6 · 7 · 2 |
-| Francia | edad-media | 13 (5800 a. C. a hoy) | curada: Frier, Harper, Russell (14–1450); por país: FRA, MCO | 14 · 19 · 17 | 375 · 300 · 55 |
-| Hungría | edad-media | 14 (6000 a. C. a hoy) | curada: Russell (500–1450); por país: HUN, SVK | 21 · 25 · 15 | 34 · 44 · 9 |
-| Irlanda | edad-media | 11 (5500 a. C. a hoy) | curada: Urlanis (1000–1500); por país: IRL | 8 · 8 · 10 | 133 · 72 · 35 |
-| Islandia | edad-media | 7 (3400 a. C. a hoy) | curada: Censo de Islandia de 1703 (1703–1703); por país: ISL | 3 · 2 · 2 | 8 · 6 · 2 |
-| Península ibérica | edad-media | 13 (5600 a. C. a hoy) | curada: Frier, Harper, Russell (14–1450); por país: ESP, PRT, AND, GIB | 20 · 25 · 22 | 239 · 239 · 77 |
-| Polonia | edad-media | 13 (5500 a. C. a hoy) | curada: Russell (1000–1450); por país: POL | 7 · 12 · 6 | 41 · 46 · 8 |
-| Prusia, Lituania y Livonia | edad-media | 9 (3400 a. C. a hoy) | por país: EST, LVA, LTU | 8 · 6 · 7 | 11 · 13 · 3 |
-| Rus | edad-media | 10 (3400 a. C. a hoy) | curada: Russell (1000–1450); por país: RUS, UKR, BLR | 10 · 13 · 12 | 91 · 69 · 9 |
-| Sicilia y Malta | edad-media | 14 (3400 a. C. a hoy) | sin serie propia; cuenta en Italia | 12 · 16 · 10 | 16 · 22 · 15 |
-| Valaquia y Moldavia | edad-media | 10 (6000 a. C. a hoy) | por país: ROU, MDA | 12 · 21 · 12 | 14 · 21 · 0 |
+| Alemania y los Países Bajos | edad-media | 19 (5500 a. C. a hoy) | curada: Urlanis (1000–1500); por país: DEU, AUT, NLD, BEL, CHE, LUX, LIE | 24 · 18 · 15 | 257 · 206 · 40 |
+| Balcanes | edad-media | 12 (6500 a. C. a hoy) | por país: SRB, HRV, BIH, MNE, MKD, ALB, BGR, SVN, OWID_KOS | 14 · 25 · 18 | 81 · 56 · 5 |
+| Bohemia y Moravia | edad-media | 18 (5500 a. C. a hoy) | por país: CZE | 19 · 15 · 8 | 43 · 33 · 4 |
+| Britania | edad-media | 15 (5500 a. C. a hoy) | curada: Alcock, Harper, Urlanis (150–1500); por país: GBR, IMN, GGY, JEY | 18 · 18 · 15 | 403 · 349 · 94 |
+| Cerdeña y Córcega | edad-media | 9 (3400 a. C. a hoy) | sin serie propia; cuenta en Italia | 8 · 17 · 10 | 13 · 20 · 8 |
+| Escandinavia | edad-media | 10 (3400 a. C. a hoy) | curada: Urlanis (1000–1500); por país: SWE, NOR, DNK, FRO, SJM | 12 · 9 · 7 | 70 · 60 · 17 |
+| Estepa póntica | edad-media | 13 (3400 a. C. a hoy) | sin serie propia; cuenta en Rus | 18 · 24 · 12 | 68 · 44 · 3 |
+| Finlandia | edad-media | 8 (3400 a. C. a hoy) | por país: FIN | 10 · 10 · 8 | 12 · 7 · 2 |
+| Francia | edad-media | 17 (5800 a. C. a hoy) | curada: Frier, Harper, Russell (14–1450); por país: FRA, MCO | 21 · 21 · 22 | 382 · 300 · 55 |
+| Hungría | edad-media | 17 (6000 a. C. a hoy) | curada: Russell (500–1450); por país: HUN, SVK | 24 · 29 · 16 | 40 · 44 · 9 |
+| Irlanda | edad-media | 12 (5500 a. C. a hoy) | curada: Urlanis (1000–1500); por país: IRL | 10 · 8 · 10 | 136 · 72 · 35 |
+| Islandia | edad-media | 7 (3400 a. C. a hoy) | curada: Censo de Islandia de 1703 (1703–1703); por país: ISL | 8 · 4 · 4 | 11 · 6 · 2 |
+| Península ibérica | edad-media | 16 (5600 a. C. a hoy) | curada: Frier, Harper, Russell (14–1450); por país: ESP, PRT, AND, GIB | 23 · 27 · 23 | 243 · 239 · 77 |
+| Polonia | edad-media | 16 (5500 a. C. a hoy) | curada: Russell (1000–1450); por país: POL | 12 · 16 · 10 | 48 · 46 · 8 |
+| Prusia, Lituania y Livonia | edad-media | 9 (3400 a. C. a hoy) | por país: EST, LVA, LTU | 14 · 13 · 11 | 23 · 13 · 3 |
+| Rus | edad-media | 13 (3400 a. C. a hoy) | curada: Russell (1000–1450); por país: RUS, UKR, BLR | 18 · 25 · 21 | 122 · 69 · 9 |
+| Sicilia y Malta | edad-media | 16 (3400 a. C. a hoy) | sin serie propia; cuenta en Italia | 12 · 16 · 14 | 23 · 22 · 15 |
+| Valaquia y Moldavia | edad-media | 10 (6000 a. C. a hoy) | por país: ROU, MDA | 15 · 30 · 21 | 31 · 21 · 0 |
 | Alto Egipto (en Egipto) | egipto | — | sin serie propia; cuenta en Egipto | — · — · — | 10 · 166 · 99 |
 | Bajo Egipto (en Egipto) | egipto | — | sin serie propia; cuenta en Egipto | — · — · — | 8 · 156 · 25 |
 | Egipto | egipto | 27 (5300 a. C. a hoy) | curada: Butzer (3000 a. C.–150 a. C.); por país: EGY | 12 · 13 · 10 | 285 · 333 · 168 |
@@ -79,21 +79,21 @@ Eras: cantidad y período. Población: estimaciones curadas y países que suma l
 | Anatolia | mundo | 13 (3400 a. C. a hoy) | curada: Frier, Harper (14–164); por país: TUR | 17 · 17 · 20 | 204 · 276 · 82 |
 | Andes centrales | mundo | 10 (3400 a. C. a hoy) | por país: PER, BOL | 10 · 25 · 10 | 268 · 224 · 74 |
 | China (cuencas del Amarillo y el Yangtsé) | mundo | 15 (3400 a. C. a hoy) | curada: Hanshu, Sima Biao (2–140); por país: CHN, HKG, MAC | 10 · 11 · 6 | 62 · 86 · 26 |
-| Grecia | mundo | 12 (3400 a. C. a 2000) | por país: GRC | 6 · 5 · 4 | 124 · 174 · 123 |
+| Grecia | mundo | 12 (3400 a. C. a hoy) | por país: GRC | 13 · 17 · 14 | 138 · 174 · 123 |
 | India (cuencas del Indo y el Ganges) | mundo | 11 (3400 a. C. a hoy) | por país: IND, PAK, BGD, NPL, BTN | 7 · 10 · 5 | 56 · 78 · 38 |
-| Italia | mundo | 14 (6000 a. C. a hoy) | curada: Frier, Harper, Russell, Scheidel (14–1450); por país: ITA, SMR, VAT, MLT | 8 · 18 · 15 | 190 · 147 · 26 |
+| Italia | mundo | 17 (6000 a. C. a hoy) | curada: Frier, Harper, Russell, Scheidel (14–1450); por país: ITA, SMR, VAT, MLT | 13 · 20 · 20 | 198 · 147 · 26 |
 | Levante | mundo | 16 (3500 a. C. a hoy) | suma de sus hijas: ISR, PSE, LBN, SYR, JOR | 15 · 13 · 14 | 100 · 381 · 174 |
 | Mesoamérica | mundo | 9 (3400 a. C. a hoy) | por país: MEX, GTM, BLZ, SLV | 8 · 24 · 10 | 303 · 227 · 98 |
 | Mesopotamia | mundo | 22 (4000 a. C. a hoy) | por país: IRQ | 7 · 11 · 12 | 244 · 339 · 103 |
 | Persia (meseta iraní) | mundo | 16 (3400 a. C. a 2000) | por país: IRN | 8 · 8 · 15 | 96 · 146 · 32 |
 | Río de la Plata | mundo | 7 (10000 a. C. a hoy) | por país: ARG, URY, PRY | 6 · 14 · 6 | 511 · 588 · 94 |
-| Armórica (Bretaña) (en Francia) | mundo-celta | 8 (5000 a. C. a hoy) | sin serie propia; cuenta en Francia | 6 · 11 · 10 | 9 · 16 · 5 |
-| Caledonia (en Britania) | mundo-celta | 8 (4000 a. C. a hoy) | sin serie propia; cuenta en Britania | 8 · 10 · 11 | 9 · 30 · 17 |
-| Celtiberia (en Península ibérica) | mundo-celta | 9 (5500 a. C. a hoy) | sin serie propia; cuenta en Península ibérica | 12 · 8 · 9 | 14 · 35 · 8 |
+| Armórica (Bretaña) (en Francia) | mundo-celta | 8 (5000 a. C. a hoy) | sin serie propia; cuenta en Francia | 7 · 11 · 10 | 9 · 16 · 5 |
+| Caledonia (en Britania) | mundo-celta | 8 (4000 a. C. a hoy) | sin serie propia; cuenta en Britania | 10 · 10 · 11 | 10 · 30 · 17 |
+| Celtiberia (en Península ibérica) | mundo-celta | 9 (5500 a. C. a hoy) | sin serie propia; cuenta en Península ibérica | 13 · 8 · 9 | 15 · 35 · 8 |
 | Galacia (en Anatolia) | mundo-celta | 8 (1650 a. C. a hoy) | sin serie propia; cuenta en Anatolia | 9 · 7 · 7 | 12 · 76 · 18 |
-| Galecia (Gallaecia) (en Península ibérica) | mundo-celta | 9 (4800 a. C. a hoy) | sin serie propia; cuenta en Península ibérica | 8 · 10 · 10 | 7 · 16 · 7 |
-| Galia Cisalpina (en Italia) | mundo-celta | 12 (5500 a. C. a hoy) | sin serie propia; cuenta en Italia | 11 · 18 · 12 | 6 · 35 · 4 |
-| Nórico (en Alemania y los Países Bajos) | mundo-celta | 9 (5500 a. C. a hoy) | sin serie propia; cuenta en Alemania y los Países Bajos | 11 · 11 · 10 | 1 · 13 · 3 |
+| Galecia (Gallaecia) (en Península ibérica) | mundo-celta | 9 (4800 a. C. a hoy) | sin serie propia; cuenta en Península ibérica | 9 · 10 · 10 | 7 · 16 · 7 |
+| Galia Cisalpina (en Italia) | mundo-celta | 15 (5500 a. C. a hoy) | sin serie propia; cuenta en Italia | 13 · 18 · 13 | 10 · 35 · 4 |
+| Nórico (en Alemania y los Países Bajos) | mundo-celta | 12 (5500 a. C. a hoy) | sin serie propia; cuenta en Alemania y los Países Bajos | 16 · 11 · 10 | 9 · 13 · 3 |
 | Afganistán | regiones-del-mundo | 11 (3400 a. C. a hoy) | por país: AFG | 3 · 6 · 2 | 11 · 14 · 5 |
 | Amazonía andina (oriente peruano y boliviano) | regiones-del-mundo | 5 (1682 a hoy) | sin serie propia; cuenta en Andes centrales | 6 · 8 · 9 | 33 · 44 · 6 |
 | Aridoamérica (norte de México) | regiones-del-mundo | 4 (1546 a hoy) | sin serie propia; cuenta en Mesoamérica | 5 · 8 · 6 | 32 · 37 · 4 |
@@ -119,7 +119,7 @@ Eras: cantidad y período. Población: estimaciones curadas y países que suma l
 | Mongolia | regiones-del-mundo | 12 (3400 a. C. a hoy) | por país: MNG | 2 · 6 · 2 | 4 · 5 · 0 |
 | Noreste de la India | regiones-del-mundo | 5 (3400 a. C. a hoy) | sin serie propia; cuenta en India (cuencas del Indo y el Ganges) | 1 · 1 · 1 | 3 · 1 · 0 |
 | Noroeste argentino y Cuyo | regiones-del-mundo | 4 (1480 a hoy) | sin serie propia; cuenta en Río de la Plata | 10 · 12 · 6 | 164 · 142 · 21 |
-| Norte de Rusia | regiones-del-mundo | 7 (3400 a. C. a hoy) | sin serie propia; cuenta en Rus | 2 · 2 · 1 | 2 · 4 · 0 |
+| Norte de Rusia | regiones-del-mundo | 8 (3400 a. C. a hoy) | sin serie propia; cuenta en Rus | 9 · 7 · 7 | 17 · 4 · 0 |
 | Norte de Sudamérica | regiones-del-mundo | 5 (3800 a. C. a hoy) | por país: COL, VEN, ECU, GUY, SUR, GUF | 11 · 20 · 13 | 126 · 166 · 46 |
 | Norteamérica (Estados Unidos y Canadá) | regiones-del-mundo | 8 (3400 a. C. a hoy) | por país: USA, CAN, BMU, SPM | 21 · 23 · 15 | 475 · 483 · 113 |
 | Nueva Zelanda (Aotearoa) | regiones-del-mundo | 5 (3400 a. C. a hoy) | por país: NZL | 16 · 9 · 8 | 0 · 1 · 0 |
@@ -135,7 +135,7 @@ Eras: cantidad y período. Población: estimaciones curadas y países que suma l
 | Taiwán | regiones-del-mundo | 6 (1624 a hoy) | por país: TWN | 1 · 3 · 1 | 4 · 8 · 0 |
 | Turquestán oriental (Xinjiang) | regiones-del-mundo | 10 (3400 a. C. a hoy) | sin serie propia; cuenta en China (cuencas del Amarillo y el Yangtsé) | 4 · 5 · 2 | 4 · 9 · 1 |
 | Tíbet | regiones-del-mundo | 6 (618 a hoy) | sin serie propia; cuenta en China (cuencas del Amarillo y el Yangtsé) | 1 · 3 · 1 | 1 · 3 · 1 |
-| Volga y Urales | regiones-del-mundo | 10 (3400 a. C. a hoy) | sin serie propia; cuenta en Rus | 3 · 10 · 3 | 11 · 16 · 3 |
+| Volga y Urales | regiones-del-mundo | 13 (3400 a. C. a hoy) | sin serie propia; cuenta en Rus | 16 · 24 · 17 | 33 · 16 · 3 |
 | África austral | regiones-del-mundo | 7 (200 a. C. a hoy) | por país: ZAF, NAM, BWA, ZWE, MOZ, ZMB, MWI, LSO, SWZ | 12 · 17 · 11 | 8 · 2 · 1 |
 | África central | regiones-del-mundo | 7 (3400 a. C. a hoy) | por país: TCD, CMR, CAF, GNQ, GAB, COG, COD, AGO, STP | 11 · 23 · 16 | 10 · 6 · 2 |
 | África occidental | regiones-del-mundo | 10 (3400 a. C. a hoy) | por país: SEN, GMB, GNB, GIN, SLE, LBR, CIV, GHA, TGO, BEN, NGA, BFA, MLI, NER, MRT, CPV | 9 · 31 · 14 | 14 · 11 · 9 |

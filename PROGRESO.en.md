@@ -287,6 +287,12 @@ New packages reach installed copies as data updates, without waiting for an app 
   the settlement of the Pacific, colonial rule and independence), and lands still without people carry “No human
   population”. In the Americas, the entries spanning thousands of years before the conquest are split into their
   cultures and horizons, with states and regional cultures as important where they did not cover the whole region.
+- **Europe, with layers in every year**: the regions of Europe have an era, religion, culture and language in every
+  year from 3400 BC to today (the Russian North and the Volga-Urals in the Iron and Middle Ages, Rus, Poland, the
+  Baltic and Finland in the Iron Age), with the minorities and changes that were missing: Jews and the Holocaust,
+  Islam, Protestants, Old Believers, the non-religious of the censuses, regional and immigrant languages, Volga
+  Germans, Kalmyks, Sámi and Roma. Every entry has a source that covers that region in those years; where none says
+  which group weighed more, the span has no majority entry and the note explains why.
 - **What's uncertain looks different**: for someone with no known years, the narrowest span the sources allow is
   given ("at some point between 2200 and 2150 BC"), without sharing out years among the kings of a list; what only
   tradition knows says so, and an event told only by later texts is marked as weakly sourced. Each case carries a seal
