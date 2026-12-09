@@ -8276,6 +8276,12 @@
           "url": "http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0200",
           "idioma": "en",
           "dominio_publico": true
+        },
+        {
+          "titulo": "The History of the Peloponnesian War, traducción inglesa de R. Crawley (Proyecto Gutenberg)",
+          "url": "https://www.gutenberg.org/ebooks/7142",
+          "idioma": "en",
+          "dominio_publico": true
         }
       ],
       "wikipedia": {
@@ -12338,6 +12344,227 @@
       "soporte": "Censo",
       "resumen": "Resultados del censo de 2011 de Grecia, con la población por nacionalidad. Registró unos 480.000 ciudadanos albaneses, la mayor comunidad extranjera.",
       "por_que_importa": "Mide la inmigración reciente de Grecia.",
+      "leer": [],
+      "confianza": "media"
+    },
+    {
+      "id": "actas-del-concilio-de-efeso-ii",
+      "titulo": "Actas del Segundo Concilio de Éfeso",
+      "titulo_original": null,
+      "autor": "Segundo concilio de Éfeso",
+      "autor_id": null,
+      "tipo": "primaria",
+      "genero": "legal",
+      "escrita": {
+        "anio": 449,
+        "aprox": false,
+        "lugar": "Éfeso",
+        "lon": 27.3417,
+        "lat": 37.9411
+      },
+      "trata": {
+        "regiones": [
+          "anatolia"
+        ],
+        "desde": 449,
+        "hasta": 449
+      },
+      "idioma_original": "Griego (se conservan en una traducción siríaca)",
+      "soporte": "Acta",
+      "resumen": "Actas del concilio reunido en Éfeso en agosto de 449 bajo la presidencia de Dióscoro de Alejandría. Se conocen por una traducción siríaca copiada en 535 (Museo Británico, Add. 14530) que no tiene la primera sesión. Registran la lectura de las actas del sínodo de Constantinopla de 448 contra Eutiques, los 114 votos que lo absuelven y la deposición de Flaviano y Eusebio de Dorilea.",
+      "por_que_importa": "Es el texto mismo del concilio que Calcedonia repudió; su relato de la escena final difiere de los testimonios dados en Calcedonia, que hablan de violencia contra Flaviano.",
+      "leer": [
+        {
+          "titulo": "The Second Synod of Ephesus (S. G. F. Perry, 1881), traducción inglesa de las actas siríacas, en Internet Archive",
+          "url": "https://archive.org/details/secondsynodofeph00perruoft",
+          "idioma": "en",
+          "dominio_publico": true
+        }
+      ],
+      "wikipedia": {
+        "es": "Concilio de Éfeso II",
+        "en": "Second Council of Ephesus"
+      },
+      "confianza": "media"
+    },
+    {
+      "id": "actas-del-concilio-de-constantinopla-ii",
+      "titulo": "Actas del Segundo Concilio de Constantinopla",
+      "titulo_original": null,
+      "autor": "Quinto concilio ecuménico",
+      "autor_id": null,
+      "tipo": "primaria",
+      "genero": "legal",
+      "escrita": {
+        "anio": 553,
+        "aprox": false,
+        "lugar": "Constantinopla",
+        "lon": 28.976,
+        "lat": 41.012
+      },
+      "trata": {
+        "regiones": [
+          "anatolia"
+        ],
+        "desde": 553,
+        "hasta": 553
+      },
+      "idioma_original": "Griego (se conserva una antigua versión latina)",
+      "soporte": "Acta",
+      "resumen": "Actas de las ocho sesiones de mayo y junio de 553 convocadas por Justiniano I. Contienen la condena de los Tres Capítulos (Teodoro de Mopsuestia, Teodoreto de Ciro e Ibas de Edesa) en catorce anatemas, diez doctrinales y cuatro contra esas personas y sus escritos. El original griego se perdió y se conserva una antigua versión latina, quizá hecha para el papa Vigilio.",
+      "por_que_importa": "Es el texto mismo del quinto concilio ecuménico y define con más precisión la cristología calcedoniana: dos naturalezas en una sola persona.",
+      "leer": [
+        {
+          "titulo": "Extractos de las actas (sesión VII), la sentencia y los capítulos, en la traducción de NPNF (1900), en el Medieval Sourcebook de Fordham",
+          "url": "https://sourcebooks.fordham.edu/basis/const2.asp",
+          "idioma": "en",
+          "dominio_publico": true
+        }
+      ],
+      "wikipedia": {
+        "es": "Concilio de Constantinopla II",
+        "en": "Second Council of Constantinople"
+      },
+      "confianza": "alta"
+    },
+    {
+      "id": "actas-del-concilio-de-constantinopla-iii",
+      "titulo": "Actas del Tercer Concilio de Constantinopla",
+      "titulo_original": null,
+      "autor": "Sexto concilio ecuménico",
+      "autor_id": null,
+      "tipo": "primaria",
+      "genero": "legal",
+      "escrita": {
+        "anio": 681,
+        "aprox": false,
+        "lugar": "Constantinopla",
+        "lon": 28.976,
+        "lat": 41.012
+      },
+      "trata": {
+        "regiones": [
+          "anatolia"
+        ],
+        "desde": 680,
+        "hasta": 681
+      },
+      "idioma_original": "Griego",
+      "soporte": "Acta",
+      "resumen": "Actas de las dieciocho sesiones celebradas entre noviembre de 680 y septiembre de 681, con la carta del papa Agatón al emperador, la del sínodo romano y la definición de fe que establece en Cristo dos voluntades y dos energías. Hay edición crítica de Riedinger (Acta Conciliorum Oecumenicorum, serie 2, 1990-1992).",
+      "por_que_importa": "Es el texto mismo del concilio que condenó el monotelismo, incluida la condena del papa Honorio I.",
+      "leer": [
+        {
+          "titulo": "Extractos de las actas y la definición de fe, en la traducción de NPNF (1900), en el Medieval Sourcebook de Fordham",
+          "url": "https://sourcebooks.fordham.edu/basis/const3.asp",
+          "idioma": "en",
+          "dominio_publico": true
+        }
+      ],
+      "wikipedia": {
+        "es": "Concilio de Constantinopla III",
+        "en": "Third Council of Constantinople"
+      },
+      "confianza": "alta"
+    },
+    {
+      "id": "actas-del-concilio-de-constantinopla-iv",
+      "titulo": "Actas del Concilio de Constantinopla de 869-870",
+      "titulo_original": null,
+      "autor": "Octavo concilio ecuménico (Iglesia católica)",
+      "autor_id": null,
+      "tipo": "primaria",
+      "genero": "legal",
+      "escrita": {
+        "anio": 870,
+        "aprox": false,
+        "lugar": "Constantinopla",
+        "lon": 28.976,
+        "lat": 41.012
+      },
+      "trata": {
+        "regiones": [
+          "anatolia"
+        ],
+        "desde": 869,
+        "hasta": 870
+      },
+      "idioma_original": "Griego (se conserva la versión latina de Anastasio Bibliotecario)",
+      "soporte": "Acta",
+      "resumen": "Actas y veintisiete cánones del concilio que depuso a Focio y restituyó a Ignacio. Los originales griegos se perdieron; Anastasio Bibliotecario, que asistió a la última sesión, las tradujo al latín por orden del papa Adriano II.",
+      "por_que_importa": "Es el texto mismo del concilio que la Iglesia católica cuenta como octavo ecuménico y que las ortodoxas no reconocen.",
+      "leer": [
+        {
+          "titulo": "Cánones en traducción inglesa, en el Medieval Sourcebook de Fordham",
+          "url": "https://sourcebooks.fordham.edu/basis/const4.asp",
+          "idioma": "en",
+          "dominio_publico": false
+        }
+      ],
+      "wikipedia": {
+        "es": "Concilio de Constantinopla de 869-870",
+        "en": "Fourth Council of Constantinople (Catholic Church)"
+      },
+      "confianza": "alta"
+    },
+    {
+      "id": "cronica-de-ibn-bibi",
+      "titulo": "Al-Awamir al-ala'iyya (Historia de los selyúcidas de Rum)",
+      "titulo_original": "الأوامر العلائية في الأمور العلائية",
+      "autor": "Ibn Bibi",
+      "autor_id": null,
+      "tipo": "primaria",
+      "genero": "historia",
+      "escrita": {
+        "anio": 1280,
+        "aprox": true,
+        "lugar": "Konya",
+        "lon": 32.492,
+        "lat": 37.873
+      },
+      "trata": {
+        "regiones": [
+          "anatolia"
+        ],
+        "desde": 1192,
+        "hasta": 1280
+      },
+      "idioma_original": "Persa",
+      "soporte": "Crónica",
+      "resumen": "Historia del sultanato selyúcida de Rum escrita en persa por Ibn Bibi, jefe de la cancillería del sultanato en Konya, que cuenta los hechos de su tiempo entre 1192 y 1280. Se conserva en un solo manuscrito, hecho para Kaykhusraw III, y en una versión abreviada de 1284-1285. La edición definitiva con traducción alemana es la de Duda (1959).",
+      "por_que_importa": "Es la fuente principal de la historia del sultanato de Rum en el siglo XIII.",
+      "leer": [],
+      "wikipedia": {
+        "en": "Ibn Bibi"
+      },
+      "confianza": "alta"
+    },
+    {
+      "id": "atlas-historico-de-asia-central",
+      "titulo": "An Historical Atlas of Central Asia",
+      "titulo_original": null,
+      "autor": "Yuri Bregel",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "historia",
+      "escrita": {
+        "anio": 2003,
+        "aprox": false,
+        "lugar": "Leiden",
+        "lon": 4.49,
+        "lat": 52.16
+      },
+      "trata": {
+        "regiones": [
+          "asia-central"
+        ],
+        "desde": 2003,
+        "hasta": 2003
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Atlas",
+      "resumen": "Atlas histórico con mapas y comentarios sobre los pueblos y los estados de Asia central, desde la antigüedad hasta el siglo XX, publicado en la serie Handbook of Oriental Studies de Brill. Su comentario sobre los oguz del Sir Daria, con la capital de invierno de su yabgu en Yangikent y el destino de Selyuq y de Shah Malik, es la base de lo que se cuenta del llamado Estado Oghuz Yabgu.",
+      "por_que_importa": "Es el estudio moderno que más se cita para el yabgu oguz del Sir Daria, del que casi no hay fuentes de la época.",
       "leer": [],
       "confianza": "media"
     }
@@ -17134,6 +17361,214 @@
       "wikipedia": {
         "es": "Concilio de Nicea II",
         "en": "Second Council of Nicaea"
+      }
+    },
+    {
+      "id": "latrocinio-de-efeso",
+      "titulo": "Latrocinio de Éfeso (Segundo Concilio de Éfeso)",
+      "anio": 449,
+      "anio_hasta": null,
+      "aprox": false,
+      "lugar": "Éfeso",
+      "lon": 27.3417,
+      "lat": 37.9411,
+      "tipo": "religioso",
+      "resumen": "Concilio cristológico reunido en agosto de 449 por orden de Teodosio II y presidido por Dióscoro de Alejandría, con unos 127 obispos presentes. Rehabilitó al archimandrita Eutiques, depuso al patriarca Flaviano de Constantinopla y a Eusebio de Dorilea, y adoptó la fórmula de Cirilo de Alejandría de una sola naturaleza encarnada de Cristo. En Calcedonia (451) los obispos declararon que Flaviano había sido golpeado y que se había impedido tomar notas, lo que las actas no cuentan; Flaviano murió pocos días después, en el destierro. León I lo llamó «latrocinium» (sínodo de ladrones) y lo declaró nulo, y Calcedonia lo repudió; las iglesias ortodoxas orientales lo consideran una continuación válida del concilio de 431, pero no lo cuentan entre los ecuménicos.",
+      "regiones": [
+        "anatolia"
+      ],
+      "fuentes": [
+        "actas-del-concilio-de-efeso-ii"
+      ],
+      "wikipedia": {
+        "es": "Concilio de Éfeso II",
+        "en": "Second Council of Ephesus"
+      }
+    },
+    {
+      "id": "concilio-de-constantinopla-ii",
+      "titulo": "Segundo Concilio de Constantinopla",
+      "anio": 553,
+      "anio_hasta": null,
+      "aprox": false,
+      "lugar": "Constantinopla",
+      "lon": 28.976,
+      "lat": 41.012,
+      "tipo": "religioso",
+      "resumen": "Quinto concilio ecuménico para las iglesias católica y ortodoxa, convocado por el emperador Justiniano I y presidido por el patriarca Eutiquio, entre el 5 de mayo y el 2 de junio de 553. Asistieron entre 152 y 168 obispos según el recuento, casi todos orientales. Confirmó la condena de los Tres Capítulos (la persona y los escritos de Teodoro de Mopsuestia, los escritos de Teodoreto de Ciro contra Cirilo y una carta de Ibas de Edesa) para acercar a calcedonianos y no calcedonianos, lo que no se logró. El papa Vigilio se negó a asistir, fue borrado de los dípticos y terminó aceptando la condena en diciembre de 553 y en febrero de 554; las provincias de Milán y Aquileya rompieron la comunión con Roma (Milán hasta fines del siglo VI, Aquileya hasta hacia 700).",
+      "regiones": [
+        "anatolia"
+      ],
+      "fuentes": [
+        "actas-del-concilio-de-constantinopla-ii"
+      ],
+      "wikipedia": {
+        "es": "Concilio de Constantinopla II",
+        "en": "Second Council of Constantinople"
+      }
+    },
+    {
+      "id": "concilio-de-constantinopla-iii",
+      "titulo": "Tercer Concilio de Constantinopla",
+      "anio": 680,
+      "anio_hasta": 681,
+      "aprox": false,
+      "lugar": "Constantinopla",
+      "lon": 28.976,
+      "lat": 41.012,
+      "tipo": "religioso",
+      "resumen": "Sexto concilio ecuménico, reunido en la sala del palacio llamada Trulo, entre el 7 de noviembre de 680 y el 16 de septiembre de 681, convocado por Constantino IV, que presidió las primeras once sesiones. Las actas de la última sesión llevan 174 firmas, según la introducción de la edición NPNF. Se leyó la carta del papa Agatón, y el concilio definió que Cristo tiene dos voluntades y dos energías, la humana sometida a la divina, y condenó el monoenergismo y el monotelismo; depuso a Macario de Antioquía, que defendió el monotelismo, y anatematizó, entre otros, al papa Honorio I y a cuatro patriarcas de Constantinopla. León II, sucesor de Agatón, confirmó los decretos.",
+      "regiones": [
+        "anatolia"
+      ],
+      "fuentes": [
+        "actas-del-concilio-de-constantinopla-iii"
+      ],
+      "wikipedia": {
+        "es": "Concilio de Constantinopla III",
+        "en": "Third Council of Constantinople"
+      }
+    },
+    {
+      "id": "concilio-de-constantinopla-iv",
+      "titulo": "Concilio de Constantinopla de 869-870",
+      "anio": 869,
+      "anio_hasta": 870,
+      "aprox": false,
+      "lugar": "Constantinopla",
+      "lon": 28.976,
+      "lat": 41.012,
+      "tipo": "religioso",
+      "resumen": "Octavo concilio ecuménico para la Iglesia católica, convocado por el emperador Basilio I con el apoyo del papa Adriano II y reunido en diez sesiones entre el 5 de octubre de 869 y el 28 de febrero de 870, con más de 103 obispos. Depuso y anatematizó a Focio, un laico nombrado patriarca de Constantinopla, restituyó a su predecesor Ignacio, reafirmó lo resuelto en Nicea II sobre los íconos y dio a Constantinopla el primer lugar entre los patriarcados orientales. Las iglesias ortodoxas no lo reconocen: cuentan como cuarto de Constantinopla el concilio de 879-880, convocado después de que Focio fuera repuesto, y veneran a Focio como santo.",
+      "regiones": [
+        "anatolia"
+      ],
+      "fuentes": [
+        "actas-del-concilio-de-constantinopla-iv"
+      ],
+      "wikipedia": {
+        "es": "Concilio de Constantinopla de 869-870",
+        "en": "Fourth Council of Constantinople (Catholic Church)"
+      }
+    },
+    {
+      "id": "sultanato-de-rum",
+      "titulo": "Sultanato de Rum",
+      "anio": 1077,
+      "anio_hasta": 1308,
+      "aprox": false,
+      "lugar": "Konya",
+      "lon": 32.492,
+      "lat": 37.873,
+      "tipo": "politico",
+      "resumen": "Estado turco selyúcida, sunní y de cultura turco-persa, formado en Anatolia sobre territorios bizantinos (Rum) después de Manzikert (1071). Se fecha desde 1077, cuando Solimán ibn Kutalmish, primo lejano de Alp Arslan, se separó del Imperio selyúcida; tomó Nicea entre 1075 y 1081 y Malikshah lo reconoció como vasallo en 1084. Su hijo Kılıç Arslan I, vencido por la Primera Cruzada, fijó la capital en Konya. Llegó a su apogeo a fines del siglo XII y comienzos del XIII; los mongoles lo vencieron en Köse Dağ (1243) y quedó como vasallo del Ilcanato, hasta el asesinato de su último sultán, Mesud II, en 1307 o 1308 según la fuente; lo sucedieron principados (beyliks), entre ellos el otomano.",
+      "regiones": [
+        "anatolia"
+      ],
+      "fuentes": [
+        "alexiada",
+        "cronica-de-ibn-bibi"
+      ],
+      "wikipedia": {
+        "es": "Sultanato de Rum",
+        "en": "Sultanate of Rum"
+      }
+    },
+    {
+      "id": "estado-oghuz-yabgu",
+      "titulo": "Estado Oghuz Yabgu",
+      "anio": 750,
+      "anio_hasta": 1043,
+      "aprox": true,
+      "lugar": "Yangikent (Jankent)",
+      "lon": 61.922,
+      "lat": 45.612,
+      "tipo": "politico",
+      "resumen": "Nombre convencional de una confederación de tribus oguz, gobernada por un yabgu, entre el mar Caspio y el Aral, en el curso medio y bajo del Sir Daria; su capital o campamento de invierno estaba en Yangikent. El comienzo se fecha hacia 750 (otros autores dicen 766), sin ninguna fuente de la época que lo documente, y el resto de lo que se cuenta (el yabgu, Selyuq, Shah Malik) viene del estudio moderno de Bregel y no de textos de su tiempo; Ibn Fadlán, que cruzó su territorio en 921-922, los describe como nómadas de tiendas de fieltro, con un régimen político de consulta entre ellos. Según Bregel, hacia 985 un jefe llamado Selyuq se separó y se convirtió al islam (el origen de los selyúcidas), el yabgu Shah Malik conquistó Corasmia en 1041 y los selyúcidas lo expulsaron en 1043, con lo que su «estado» quizá desapareció; presionados por los kipchaks, parte de los oguz fue hacia Europa oriental y otra hacia Asia Menor.",
+      "regiones": [
+        "asia-central"
+      ],
+      "fuentes": [
+        "ibn-fadlan-risala",
+        "atlas-historico-de-asia-central"
+      ],
+      "fuente_debil": true,
+      "wikipedia": {
+        "en": "Oghuz Yabgu State"
+      }
+    },
+    {
+      "id": "primera-guerra-punica",
+      "titulo": "Primera guerra púnica",
+      "anio": -264,
+      "anio_hasta": -241,
+      "aprox": false,
+      "lugar": "Mesina",
+      "lon": 15.554,
+      "lat": 38.194,
+      "tipo": "batalla",
+      "resumen": "Entre 264 y 241 a. C. Roma y Cartago se disputaron Sicilia en el conflicto continuo más largo y la mayor guerra naval de la Antigüedad. Empezó cuando los romanos acudieron a Mesina, obligaron a Siracusa a pasarse a su alianza (263) y sitiaron Agrigento; construyeron una flota, vencieron en Ecnomo e invadieron África (Régulo, derrotado en 255), perdieron varias flotas por tormentas y quedaron vencedores en las islas Egadas (241). Por el tratado de Lutacio, Cartago evacuó Sicilia, devolvió a los prisioneros y pagó 3200 talentos en diez años; Sicilia fue la primera provincia romana, y en 237 Roma sumó Cerdeña y Córcega y 1200 talentos más. Cartago tuvo que sofocar la revuelta de sus mercenarios, y la rivalidad no resuelta llevó a la segunda guerra púnica. La fuente principal es Polibio, que escribió después de 146 a. C. y a quien los historiadores modernos consideran en general fiable.",
+      "regiones": [
+        "sicilia",
+        "magreb",
+        "cerdena-corcega"
+      ],
+      "fuentes": [
+        "historias-polibio"
+      ],
+      "wikipedia": {
+        "es": "Primera guerra púnica",
+        "en": "First Punic War"
+      }
+    },
+    {
+      "id": "tercera-guerra-punica",
+      "titulo": "Tercera guerra púnica",
+      "anio": -149,
+      "anio_hasta": -146,
+      "aprox": false,
+      "lugar": "Cartago",
+      "lon": 10.323,
+      "lat": 36.853,
+      "tipo": "batalla",
+      "resumen": "Entre 149 y 146 a. C. Roma destruyó Cartago. Cartago había enviado un ejército contra Masinisa de Numidia sin permiso de Roma, que lo prohibía el tratado de 201; derrotado en Oroscopa, Roma tomó eso de pretexto y desembarcó en Útica. Pese a que los cartagineses entregaron sus armas, los romanos los sitiaron, con reveses hasta que Escipión Emiliano fue nombrado cónsul y comandante en 147. Tras el cerco y el asalto final de seis días en 146, la ciudad fue destruida y unos 50 000 prisioneros fueron vendidos como esclavos; el territorio pasó a ser la provincia romana de África. De las tres guerras púnicas, es la que menos se conoce con seguridad: el relato de Polibio, que acompañó a Escipión, se perdió en gran parte, y el único relato completo es el de Apiano, del siglo II d. C.",
+      "regiones": [
+        "magreb",
+        "italia"
+      ],
+      "fuentes": [
+        "historias-polibio",
+        "historia-romana-apiano"
+      ],
+      "wikipedia": {
+        "es": "Tercera guerra púnica",
+        "en": "Third Punic War"
+      }
+    },
+    {
+      "id": "epoca-clasica-de-grecia",
+      "titulo": "Época clásica de Grecia",
+      "anio": -480,
+      "anio_hasta": -323,
+      "aprox": true,
+      "lugar": "Atenas",
+      "lon": 23.7275,
+      "lat": 37.9838,
+      "tipo": "cultural",
+      "resumen": "Los siglos V y IV a. C., entre la época arcaica y la helenística; los autores la fechan de distinto modo, desde la caída del último tirano ateniense (510 a. C.), la revuelta jónica (499) o la derrota persa de Maratón (490) hasta la muerte de Alejandro Magno (323 a. C.), y este paquete la cuenta desde la segunda invasión persa (480), donde termina la arcaica. Abarca las guerras médicas, la Liga de Delos bajo hegemonía ateniense, la guerra del Peloponeso (431-404), las hegemonías de Esparta y de Tebas y la expansión de Macedonia con Filipo II y Alejandro. De ella viene gran parte de lo que se considera la base del teatro, la filosofía, la historiografía y la arquitectura griegos; Atenas es la ciudad mejor conocida porque dejó más textos que las demás.",
+      "regiones": [
+        "grecia",
+        "anatolia",
+        "italia"
+      ],
+      "fuentes": [
+        "historias-herodoto",
+        "guerra-del-peloponeso",
+        "helenicas-jenofonte"
+      ],
+      "wikipedia": {
+        "es": "Grecia clásica",
+        "en": "Classical Greece"
       }
     }
   ],

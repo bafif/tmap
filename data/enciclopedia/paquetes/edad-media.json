@@ -27330,6 +27330,44 @@
         "en": "2019 Belarus census"
       },
       "confianza": "media"
+    },
+    {
+      "id": "convivio",
+      "titulo": "Convivio",
+      "titulo_original": "Convivio",
+      "autor": "Dante Alighieri",
+      "autor_id": "dante-alighieri",
+      "tipo": "primaria",
+      "genero": "filosofia",
+      "escrita": {
+        "anio": 1304,
+        "anio_hasta": 1307,
+        "aprox": false
+      },
+      "trata": {
+        "regiones": [
+          "italia"
+        ],
+        "desde": 1304,
+        "hasta": 1307
+      },
+      "idioma_original": "Italiano (florentino)",
+      "soporte": "Tratado",
+      "resumen": "Tratado inconcluso escrito en el exilio, en italiano vulgar, concebido como un «banquete de sabiduría» para quienes no sabían latín. De quince tratados proyectados Dante terminó cuatro: un proemio y tres libros, cada uno con una canción y un comentario en prosa sobre el amor a la filosofía (la «dama gentil») y sobre la verdadera nobleza, que no es hereditaria.",
+      "por_que_importa": "Es una enciclopedia del saber de su tiempo en lengua vulgar y una de las primeras defensas de esa lengua; da datos autobiográficos de Dante y es el antecedente filosófico de la Comedia.",
+      "leer": [
+        {
+          "titulo": "Texto italiano en Wikisource",
+          "url": "https://it.wikisource.org/wiki/Convivio",
+          "idioma": "it",
+          "dominio_publico": true
+        }
+      ],
+      "wikipedia": {
+        "es": "Convivio",
+        "en": "Convivio"
+      },
+      "confianza": "alta"
     }
   ],
   "personas": [
@@ -31996,7 +32034,8 @@
         "divina-comedia",
         "monarquia",
         "vida-nueva",
-        "de-vulgari-eloquentia"
+        "de-vulgari-eloquentia",
+        "convivio"
       ],
       "wikipedia": {
         "es": "Dante Alighieri",
@@ -37990,6 +38029,65 @@
         "en": "Orhan"
       },
       "wikidata": "Q133168"
+    },
+    {
+      "id": "al-casim-al-mamun",
+      "nombre": "Al-Cásim al-Mamún",
+      "muerte": {
+        "anio": 1036,
+        "aprox": true
+      },
+      "activo": {
+        "lugar": "Córdoba",
+        "lon": -4.78,
+        "lat": 37.89,
+        "desde": 1018,
+        "hasta": 1023,
+        "aprox": false
+      },
+      "roles": [
+        "califa"
+      ],
+      "resumen": "Séptimo califa de Córdoba (otras cuentas lo numeran octavo) y segundo de la dinastía hammudí, hermano de Alí ben Hamud al-Násir. Se proclamó califa con el título de al-Mamún en marzo de 1018, tras el asesinato de su hermano, mientras los omeyas alzaban a Abderramán IV, que murió ese mismo año ante Guadix, abandonado por sus aliados, sin llegar a Córdoba. En agosto de 1021 su sobrino Yahya, hijo de Alí, entró en Córdoba como al-Mutali y él huyó a Sevilla; volvió a la ciudad en febrero de 1023, pero seis meses después la rebelión de los cordobeses lo obligó a huir de nuevo, a Jerez, donde Yahya lo apresó. Murió asesinado hacia 1036 según las fuentes más citadas, que no coinciden del todo en la fecha.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Al-Cásim al-Mamún",
+        "en": "Al-Qasim al-Ma'mun"
+      },
+      "wikidata": "Q285574"
+    },
+    {
+      "id": "catalina-i-de-navarra",
+      "nombre": "Catalina I de Navarra",
+      "nacimiento": {
+        "anio": 1468,
+        "aprox": false
+      },
+      "muerte": {
+        "anio": 1517,
+        "aprox": false,
+        "lugar": "Mont-de-Marsan",
+        "lon": -0.501,
+        "lat": 43.89
+      },
+      "activo": {
+        "lugar": "Pamplona",
+        "lon": -1.65,
+        "lat": 42.817,
+        "desde": 1483,
+        "hasta": 1512,
+        "aprox": false
+      },
+      "roles": [
+        "reina"
+      ],
+      "resumen": "Nacida en 1468 (Wikidata la da en 1470), hija de Gastón de Foix, príncipe de Viana, y de Magdalena de Valois, hermana de Luis XI. Reina de Navarra desde 1483, cuando murió su hermano Francisco Febo, bajo la regencia de su madre; su tío Juan de Foix reclamó el trono con la ley sálica y se reavivó la guerra entre beaumonteses y agramonteses. Se casó con Juan de Albret (en 1484 o en 1486, según la fuente) y ambos fueron coronados en Pamplona en 1494, año en que ella tomó el gobierno. En julio de 1512 el duque de Alba ocupó Pamplona en nombre de Fernando el Católico y los reyes se refugiaron en Bearne; en 1515 la Alta Navarra se incorporó a Castilla. Murió el 12 de febrero de 1517.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Catalina I de Navarra",
+        "en": "Catherine of Navarre"
+      },
+      "wikidata": "Q236896"
     }
   ],
   "hechos": [
