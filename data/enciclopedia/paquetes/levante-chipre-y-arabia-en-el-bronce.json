@@ -3019,6 +3019,94 @@
       "por_que_importa": "Es la publicación original de los hallazgos egipcios de Biblos, en que se apoya lo que se dice de sus relaciones con Egipto en el Reino Medio.",
       "leer": [],
       "confianza": "alta"
+    },
+    {
+      "id": "borchardt-das-grabdenkmal-des-konigs-sahu-re",
+      "titulo": "El monumento funerario del rey Sahure",
+      "titulo_original": "Das Grabdenkmal des Königs Sa'ḥu-re",
+      "autor": "Ludwig Borchardt",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "arqueologia",
+      "escrita": {
+        "anio": 1910,
+        "anio_hasta": 1913,
+        "aprox": false,
+        "lugar": "Leipzig",
+        "lon": 12.375,
+        "lat": 51.341
+      },
+      "trata": {
+        "regiones": [
+          "egipto",
+          "levante"
+        ],
+        "desde": -2490,
+        "hasta": -2475
+      },
+      "idioma_original": "Alemán",
+      "soporte": "Libro",
+      "resumen": "Publicación en dos tomos y tres libros (el primero, de 1910, sobre la arquitectura; el segundo, de 1913, con el texto y las láminas de los relieves) de la excavación de la pirámide y el templo funerario de Sahure en Abusir (1907-1908). Recoge los relieves del templo, entre ellos los de barcos de altura que parten, probablemente hacia Siria o Palestina, y regresan con cargamento y gente del Levante; el capítulo de los barcos es de Ernst Aßmann.",
+      "por_que_importa": "Sigue siendo la obra de referencia sobre el complejo de Sahure y la base de lo que se dice de sus expediciones marítimas al Levante.",
+      "leer": [
+        {
+          "titulo": "Tomo 1, «Der Bau» (la arquitectura), digitalizado, Biblioteca de la Universidad de Heidelberg",
+          "url": "https://digi.ub.uni-heidelberg.de/diglit/borchardt1910bd1",
+          "idioma": "de",
+          "dominio_publico": true
+        },
+        {
+          "titulo": "Tomo 2, libro 1, «Die Wandbilder: Text» (texto de los relieves, con el capítulo «Die Schiffsbilder»), digitalizado, Biblioteca de la Universidad de Heidelberg",
+          "url": "https://digi.ub.uni-heidelberg.de/diglit/borchardt1913bd2a",
+          "idioma": "de",
+          "dominio_publico": true
+        },
+        {
+          "titulo": "Tomo 2, libro 2, «Die Wandbilder: Abbildungsblätter» (láminas 1-74 de los relieves), digitalizado, Biblioteca de la Universidad de Heidelberg",
+          "url": "https://digi.ub.uni-heidelberg.de/diglit/borchardt1913bd2b",
+          "idioma": "de",
+          "dominio_publico": true
+        }
+      ],
+      "confianza": "alta"
+    },
+    {
+      "id": "sowada-egypt-in-the-eastern-mediterranean-2009",
+      "titulo": "Egipto en el Mediterráneo oriental durante el Reino Antiguo",
+      "titulo_original": "Egypt in the Eastern Mediterranean during the Old Kingdom: An Archaeological Perspective",
+      "autor": "Karin N. Sowada",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "arqueologia",
+      "escrita": {
+        "anio": 2009,
+        "aprox": false,
+        "lugar": "Friburgo",
+        "lon": 7.15,
+        "lat": 46.8
+      },
+      "trata": {
+        "regiones": [
+          "egipto",
+          "levante",
+          "libano"
+        ],
+        "desde": -2686,
+        "hasta": -2181
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Libro",
+      "resumen": "Estudio arqueológico de los contactos de Egipto con el Levante durante el Reino Antiguo, con un catálogo de los objetos egipcios hallados allí, entre ellos los vasos de piedra con nombres de reyes de Biblos. Trata las expediciones marítimas de la dinastía V y los relieves de Sahure.",
+      "por_que_importa": "Es la síntesis de referencia sobre las relaciones entre Egipto y el Levante en el Reino Antiguo.",
+      "leer": [
+        {
+          "titulo": "Libro completo en acceso abierto, Repositorio de la Universidad de Zúrich",
+          "url": "https://www.zora.uzh.ch/id/eprint/143040/",
+          "idioma": "en",
+          "dominio_publico": false
+        }
+      ],
+      "confianza": "alta"
     }
   ],
   "personas": [
@@ -7872,6 +7960,31 @@
       "wikipedia": {
         "es": "Meryra Pepy",
         "en": "Pepi I Meryre"
+      }
+    },
+    {
+      "id": "biblos-y-egipto-bajo-sahure",
+      "titulo": "Biblos y Egipto bajo Sahure",
+      "anio": -2485,
+      "anio_hasta": null,
+      "aprox": true,
+      "lugar": "Biblos",
+      "lon": 35.6428,
+      "lat": 34.12,
+      "tipo": "economico",
+      "resumen": "En el templo de Baalat Gebal, en Biblos, apareció un cuenco de alabastro con el nombre de Sahure, rey de la dinastía V. Los relieves de su templo funerario en Abusir muestran barcos de altura que parten y vuelven con carga y con «asiáticos»; el destino no está escrito en los relieves y se suele suponer Siria o Palestina.",
+      "regiones": [
+        "libano",
+        "levante",
+        "egipto"
+      ],
+      "fuentes": [
+        "borchardt-das-grabdenkmal-des-konigs-sahu-re",
+        "sowada-egypt-in-the-eastern-mediterranean-2009"
+      ],
+      "wikipedia": {
+        "es": "Sahura",
+        "en": "Sahure"
       }
     }
   ],

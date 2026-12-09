@@ -17716,7 +17716,8 @@
       "trata": {
         "regiones": [
           "italia",
-          "francia"
+          "francia",
+          "rus"
         ],
         "desde": -100,
         "hasta": 551
@@ -27368,6 +27369,65 @@
         "en": "Convivio"
       },
       "confianza": "alta"
+    },
+    {
+      "id": "kardaras-byzantine-antic-treaty-2010",
+      "titulo": "El tratado bizantino-anta (545/46) y la defensa de la Escitia Menor",
+      "titulo_original": "The Byzantine-Antic treaty (545/46 A.D.) and the defense of Scythia Minor",
+      "autor": "Georgios Kardaras",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "historia",
+      "escrita": {
+        "anio": 2010,
+        "aprox": false,
+        "lugar": "Praga",
+        "lon": 14.421,
+        "lat": 50.087
+      },
+      "trata": {
+        "regiones": [
+          "rus",
+          "balcanes"
+        ],
+        "desde": 545,
+        "hasta": 602
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Artículo",
+      "resumen": "Artículo sobre el tratado de Justiniano con los antas y la defensa del limes del Danubio inferior (Escitia Menor). Atribuye la desaparición de los antas, de cuyo título imperial Anticus hay noticia aún en 612, al derrumbe de ese limes que defendían.",
+      "por_que_importa": "Es la lectura alternativa a la de Curta sobre el fin de los antas.",
+      "leer": [],
+      "confianza": "media"
+    },
+    {
+      "id": "kazanski-middle-dnieper-area-2013",
+      "titulo": "La región del Dniéper medio en el siglo VII: un estudio arqueológico",
+      "titulo_original": "The Middle Dnieper area in the seventh century: An archaeological survey",
+      "autor": "Michel Kazanski",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "arqueologia",
+      "escrita": {
+        "anio": 2013,
+        "aprox": false,
+        "lugar": "París",
+        "lon": 2.352,
+        "lat": 48.857
+      },
+      "trata": {
+        "regiones": [
+          "rus"
+        ],
+        "desde": 550,
+        "hasta": 700
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Artículo",
+      "resumen": "Estudio arqueológico de la región del Dniéper medio en el siglo VII, en Travaux et Mémoires 17. Sitúa la caída de los antas y de la cultura de Penkovka en la primera mitad de ese siglo, con la llegada de búlgaros y luego jázaros, y el repliegue de buena parte de su población hacia el norte.",
+      "por_que_importa": "Sirve para ubicar a los antas en el Dniéper medio y es la lectura alternativa a las de Curta y Kardaras sobre su fin.",
+      "leer": [],
+      "confianza": "media"
     }
   ],
   "personas": [
@@ -41943,6 +42003,31 @@
       "wikipedia": {
         "es": "Batalla de Marcela",
         "en": "Battle of Marcellae"
+      }
+    },
+    {
+      "id": "ataque-avaro-a-los-antas",
+      "titulo": "Los ávaros atacan a los antas",
+      "anio": 602,
+      "anio_hasta": null,
+      "aprox": false,
+      "lugar": "Dniéper medio",
+      "lon": 31.8,
+      "lat": 49.5,
+      "tipo": "batalla",
+      "resumen": "En 602, según Teofilacto Simocata, los ávaros enviaron a su general Apsich a «destruir a la nación de los antas», aliados de Bizancio que según Jordanes vivían del Dniéster al Dniéper. Es la última noticia de los antas, salvo el título imperial Anticus, que aparece todavía en 612: Curta sostiene que el ataque acabó con su independencia política; Kardaras atribuye su desaparición al derrumbe del limes del Danubio inferior, y Kazanski, a la llegada posterior de búlgaros y jázaros. El lugar es aproximado: las fuentes no dicen dónde fue el ataque, y el punto marca el Dniéper medio, donde se suele ubicar a los antas.",
+      "regiones": [
+        "rus"
+      ],
+      "fuentes": [
+        "curta-making-of-the-slavs-2001",
+        "the-avars-pohl-2018",
+        "kardaras-byzantine-antic-treaty-2010",
+        "kazanski-middle-dnieper-area-2013"
+      ],
+      "wikipedia": {
+        "es": "Antes (pueblo)",
+        "en": "Antes people"
       }
     }
   ],
