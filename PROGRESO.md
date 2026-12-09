@@ -52,9 +52,8 @@ Lo cubierto y lo que falta, región por región, está en [el informe de cobertu
 - [ ] **Lo que falta de la Edad del Bronce.** Culturas y sitios que la detección con red marca y no tienen ficha
       (Véraza, Elp, Věteřov, Noua, Glasinac, Milavce, Deverel-Rimbury, Brnjica, los nuragas de Cerdeña, el período de
       Amarna como conjunto y la necrópolis tebana), las culturas que salieron por falta de fuente (Lola, Begazy-Dandybai,
-      Chust, Glazkovo, Ymyyakhtakh, Samus) y los sitios menores del Indo y de Irán. También cotejar con su fuente lo que
-      las eras de África dicen de Oued Beht, Kach Kouch y Urewe, y las fichas de reyes que no tienen enlace a Wikidata y
-      por eso la detección de series cree que faltan (Hammurabi, Adasi, Erishum III).
+      Chust, Glazkovo, Ymyyakhtakh, Samus) y los sitios menores del Indo y de Irán. También las fichas de reyes que no
+      tienen enlace a Wikidata y por eso la detección de series cree que faltan (Hammurabi, Adasi, Erishum III).
 - [ ] **La época contemporánea fuera de Europa, los Estados Unidos y la Argentina.** Faltan la historia política del
       siglo XX de Brasil, México, Chile y el resto de América Latina, China después de Mao, la India independiente,
       África después de la descolonización y el sudeste asiático, con sus fuentes propias.

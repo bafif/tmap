@@ -7,7 +7,7 @@
 ## By the numbers
 
 - **Regions:** 107 (81 top-level) in 56 packages.
-- **Land inside some region:** 99.6% of the map's 135.4 million km² (excluding Antarctica), measured over the map's 58,076 units.
+- **Land inside some region:** 99.6% of the map's 135.4 million km² (excluding Antarctica), measured over the map's 58,140 units.
 - **Population:** 64 regions have their own series and 43 are counted within another; 26 also have curated estimates from specialists.
 - **Layers:** 105 regions with eras and 102 with religions, cultures or languages.
 - **Items:** 4,417 sources (257 with no place of writing), 4,346 people, 4,704 events and 1,783 places.
@@ -156,15 +156,15 @@ Eras: count and period. Population: curated estimates and the countries the seri
 
 0.4% of the map's land lies outside every region. By Cliopatria polity in 2024 (only those adding up to more than 10,000 km²):
 
-- No polity in Cliopatria: 172,205 km²
+- No polity in Cliopatria: 171,801 km²
 - Kingdom of Norway: 61,669 km²
 - People's Republic of China: 39,055 km²
-- Republic of Iraq: 30,631 km²
+- Republic of Iraq: 30,765 km²
 - Russian Federation: 22,531 km²
 - United States of America: 21,404 km²
-- Republic of Turkey: 17,524 km²
+- Republic of Turkey: 19,471 km²
 - Republic of Peru: 14,025 km²
-- Islamic Republic of Iran: 12,622 km²
+- Islamic Republic of Iran: 12,903 km²
 - Republic of India: 11,813 km²
 - Mexico: 11,483 km²
 - French Fifth Republic: 11,061 km²

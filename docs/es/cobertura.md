@@ -7,7 +7,7 @@
 ## En números
 
 - **Regiones:** 107 (81 de primer nivel) en 56 paquetes.
-- **Tierra firme dentro de alguna región:** 99,6 % de los 135,4 millones de km² del mapa (sin la Antártida), medido con las 58 076 unidades del mapa.
+- **Tierra firme dentro de alguna región:** 99,6 % de los 135,4 millones de km² del mapa (sin la Antártida), medido con las 58 140 unidades del mapa.
 - **Población:** 64 regiones tienen serie propia y 43 se cuentan dentro de otra; 26 tienen además estimaciones curadas de especialistas.
 - **Capas:** 105 regiones con eras y 102 con religiones, culturas o idiomas.
 - **Elementos:** 4417 fuentes (257 sin lugar de escritura), 4346 personas, 4704 hechos y 1783 lugares.
@@ -156,15 +156,15 @@ Eras: cantidad y período. Población: estimaciones curadas y países que suma l
 
 0,4 % de la tierra firme del mapa queda fuera de toda región. Por entidad política de Cliopatria en 2024 (solo las que suman más de 10 000 km²):
 
-- Sin entidad política en Cliopatria: 172 205 km²
+- Sin entidad política en Cliopatria: 171 801 km²
 - Reino de Noruega: 61 669 km²
 - República Popular China: 39 055 km²
-- Irak: 30 631 km²
+- Irak: 30 765 km²
 - Rusia: 22 531 km²
 - Estados Unidos: 21 404 km²
-- Turquía: 17 524 km²
+- Turquía: 19 471 km²
 - Perú: 14 025 km²
-- Irán: 12 622 km²
+- Irán: 12 903 km²
 - India: 11 813 km²
 - México: 11 483 km²
 - Quinta República francesa: 11 061 km²

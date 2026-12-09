@@ -52,9 +52,8 @@ What's covered and what's missing, region by region, is in [the coverage report]
 - [ ] **What is still missing from the Bronze Age.** Cultures and sites that the online detection flags and that have
       no entry (Véraza, Elp, Věteřov, Noua, Glasinac, Milavce, Deverel-Rimbury, Brnjica, the nuraghi of Sardinia, the
       Amarna period as a whole and the Theban necropolis), the cultures left out for lack of a source (Lola,
-      Begazy-Dandybai, Chust, Glazkovo, Ymyyakhtakh, Samus) and the minor sites of the Indus and Iran. Also check against
-      their source what the African eras say about Oued Beht, Kach Kouch and Urewe, and the king entries without a
-      Wikidata link, which the series detection therefore thinks are missing (Hammurabi, Adasi, Erishum III).
+      Begazy-Dandybai, Chust, Glazkovo, Ymyyakhtakh, Samus) and the minor sites of the Indus and Iran. Also the king entries
+      without a Wikidata link, which the series detection therefore thinks are missing (Hammurabi, Adasi, Erishum III).
 - [ ] **The contemporary era outside Europe, the United States and Argentina.** Still missing are the 20th-century
       political history of Brazil, Mexico, Chile and the rest of Latin America, China after Mao, independent India,
       Africa after decolonization and Southeast Asia, with their own sources.
