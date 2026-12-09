@@ -1184,6 +1184,65 @@
       "por_que_importa": "Es la síntesis académica de referencia del mundo aqueménida.",
       "leer": [],
       "confianza": "alta"
+    },
+    {
+      "id": "japp-2011-yeha-y-hawelti",
+      "titulo": "Yeha and Hawelti: cultural contacts between Sabaʾ and DʿMT. New research by the German Archaeological Institute in Ethiopia",
+      "titulo_original": null,
+      "autor": "Sarah Japp, Iris Gerlach, Holger Hitgen y Mike Schnelle",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "arqueologia",
+      "escrita": {
+        "anio": 2011,
+        "aprox": false,
+        "lugar": "Berlín",
+        "lon": 13.405,
+        "lat": 52.52
+      },
+      "trata": {
+        "regiones": [
+          "cuerno-de-africa",
+          "arabia"
+        ],
+        "desde": -900,
+        "hasta": -400
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Artículo de revista (Proceedings of the Seminar for Arabian Studies 41)",
+      "resumen": "Presenta las excavaciones del Instituto Arqueológico Alemán en Yeha y Hawelti: el Gran Templo, el palacio de Grat Beʿal Gebri y las inscripciones sabeas y de los reyes de Dʿmt, con su cronología.",
+      "por_que_importa": "Es la excavación de referencia del sitio y la base de la fecha del Gran Templo.",
+      "leer": [],
+      "confianza": "alta"
+    },
+    {
+      "id": "phillipson-2012-foundations",
+      "titulo": "Foundations of an African Civilisation: Aksum and the Northern Horn, 1000 BC - AD 1300",
+      "titulo_original": null,
+      "autor": "David W. Phillipson",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "arqueologia",
+      "escrita": {
+        "anio": 2012,
+        "aprox": false,
+        "lugar": "Cambridge",
+        "lon": 0.122,
+        "lat": 52.208
+      },
+      "trata": {
+        "regiones": [
+          "cuerno-de-africa"
+        ],
+        "desde": -1000,
+        "hasta": 1300
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Libro (James Currey)",
+      "resumen": "Síntesis de la arqueología del norte de Etiopía y Eritrea desde el primer milenio a. C. hasta la Edad Media, con el período anterior a Aksum, Yeha y el reino de Dʿmt.",
+      "por_que_importa": "Discute qué parte de la cultura de Dʿmt es sabea y qué parte es local, y por qué su cronología sigue abierta.",
+      "leer": [],
+      "confianza": "alta"
     }
   ],
   "personas": [
@@ -8059,6 +8118,50 @@
         "es": "Reino de Saba",
         "en": "Sheba"
       }
+    },
+    {
+      "id": "gran-templo-de-yeha",
+      "titulo": "Construcción del Gran Templo de Yeha",
+      "anio": -700,
+      "anio_hasta": null,
+      "aprox": true,
+      "lugar": "Yeha",
+      "lon": 39.017,
+      "lat": 14.283,
+      "tipo": "construccion",
+      "resumen": "Templo de sillares al dios Almaqah, el dios principal de Saba, con la planta y la técnica de los templos del sur de Arabia. Las excavaciones alemanas lo fechan hacia el 700 a. C.; es el edificio en pie más antiguo de Etiopía.",
+      "regiones": [
+        "cuerno-de-africa"
+      ],
+      "fuentes": [
+        "japp-2011-yeha-y-hawelti",
+        "phillipson-2012-foundations"
+      ],
+      "wikipedia": {
+        "en": "Yeha"
+      }
+    },
+    {
+      "id": "reino-de-dmt",
+      "titulo": "Reino de Dʿmt",
+      "anio": -750,
+      "anio_hasta": -400,
+      "aprox": true,
+      "lugar": "Yeha",
+      "lon": 39.017,
+      "lat": 14.283,
+      "tipo": "politico",
+      "resumen": "Reino del norte de Etiopía y Eritrea que se conoce solo por inscripciones de sus reyes, que se titulan mukarrib de Dʿmt y de Saba. Sus fechas son aproximadas y se discute cuánto de su cultura llegó de Saba y cuánto era local.",
+      "regiones": [
+        "cuerno-de-africa"
+      ],
+      "fuentes": [
+        "japp-2011-yeha-y-hawelti",
+        "phillipson-2012-foundations"
+      ],
+      "wikipedia": {
+        "en": "Dʿmt"
+      }
     }
   ],
   "lugares": [
@@ -9249,6 +9352,24 @@
       "wikipedia": {
         "es": "Lihyan",
         "en": "Lihyan"
+      }
+    },
+    {
+      "id": "yeha",
+      "nombre": "Yeha",
+      "lon": 39.017,
+      "lat": 14.283,
+      "fundacion": -800,
+      "abandono": null,
+      "aprox": true,
+      "tipo": "ciudad",
+      "importancia": 2,
+      "resumen": "El mayor centro del norte de Etiopía antes de Aksum, en Tigray. Tiene el Gran Templo de piedra, de estilo sabeo, y el edificio monumental de Grat Beʿal Gebri.",
+      "regiones": [
+        "cuerno-de-africa"
+      ],
+      "wikipedia": {
+        "en": "Yeha"
       }
     }
   ]
