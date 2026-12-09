@@ -289,7 +289,12 @@
       "wikipedia": {
         "en": "Adon Papyrus"
       },
-      "confianza": "media"
+      "confianza": "media",
+      "anio": -604,
+      "aprox": true,
+      "lugar": "Levante (probablemente Ecrón)",
+      "lon": 34.8519,
+      "lat": 31.7775
     },
     {
       "id": "tablilla-de-nebo-sarsekim",
@@ -387,11 +392,23 @@
       "soporte": "Ocho fragmentos de bronce",
       "resumen": "Inscripción fenicia hallada en Limasol, en Chipre, en ocho fragmentos de bronce en la década de 1870 (KAI 31). Fue comprada por un comerciante de Limasol, y Ernest Renan la publicó completa en 1877 tras su adquisición por el Gabinete de Medallas. Es notable por nombrar a Hiram II.",
       "por_que_importa": "Es un testimonio contemporáneo del rey Hiram II de Tiro y de la presencia fenicia en Chipre.",
-      "leer": [],
+      "leer": [
+        {
+          "titulo": "Texto fenicio y traducción inglesa (Cooke, A Text-Book of North-Semitic Inscriptions, 1903, n.º 11), Internet Archive",
+          "url": "https://archive.org/details/textbookofnorths00cookuoft",
+          "idioma": "en",
+          "dominio_publico": true
+        }
+      ],
       "wikipedia": {
         "en": "Baal Lebanon inscription"
       },
-      "confianza": "media"
+      "confianza": "media",
+      "anio": -735,
+      "aprox": true,
+      "lugar": "Limasol (Chipre)",
+      "lon": 33.0442,
+      "lat": 34.6747
     },
     {
       "id": "inscripcion-de-abibaal",
@@ -470,7 +487,9 @@
       "escrita": {
         "anio": 2007,
         "aprox": false,
-        "lugar": "Atlanta"
+        "lugar": "Atlanta (editorial Society of Biblical Literature)",
+        "lon": -84.388,
+        "lat": 33.749
       },
       "trata": {
         "regiones": [
@@ -511,7 +530,12 @@
       "resumen": "Primer volumen de la publicación de las excavaciones de Tel Rehov, que contiene las introducciones, la síntesis y las excavaciones del montículo superior; la publicación completa consta de cinco volúmenes en la serie Qedem.",
       "por_que_importa": "Es la edición de referencia del sitio y de sus colmenas.",
       "leer": [],
-      "confianza": "alta"
+      "confianza": "alta",
+      "anio": 2020,
+      "aprox": false,
+      "lugar": "Jerusalén (Universidad Hebrea)",
+      "lon": 35.2256,
+      "lat": 31.7789
     },
     {
       "id": "aubet-fenicios-y-occidente",
@@ -524,7 +548,9 @@
       "escrita": {
         "anio": 2001,
         "aprox": false,
-        "lugar": "Cambridge"
+        "lugar": "Cambridge (editorial Cambridge University Press)",
+        "lon": 0.1218,
+        "lat": 52.2053
       },
       "trata": {
         "regiones": [
@@ -568,7 +594,14 @@
       "soporte": "Tablilla de piedra caliza",
       "resumen": "Pequeña tablilla de caliza con una inscripción en cananeo temprano, hallada por Macalister en 1908 en Gezer; se la fecha por lo común en el siglo X a. C., pero la excavación no fue estratificada y la datación es incierta. Describe las estaciones agrícolas del año sin fechas precisas, por lo que no es un calendario formal.",
       "por_que_importa": "Es uno de los textos más antiguos en escritura alfabética del sur del Levante; los especialistas discuten si su lengua es hebreo del norte (Koller) o fenicio (Pardee) y si la escritura es fenicia, paleohebrea o protocananea.",
-      "leer": [],
+      "leer": [
+        {
+          "titulo": "R. A. S. Macalister, The Excavation of Gezer, vol. II (1912), pp. 24-28: «The Calendar Tablet», Internet Archive",
+          "url": "https://archive.org/details/cu31924084684046",
+          "idioma": "en",
+          "dominio_publico": true
+        }
+      ],
       "wikipedia": {
         "es": "Calendario de Gézer",
         "en": "Gezer calendar"
@@ -1309,7 +1342,14 @@
       "soporte": "Sarcófago de piedra con relieves",
       "resumen": "Sarcófago hallado en 1923 por Pierre Montet en la tumba V de la necrópolis real de Biblos, con relieves de influencia asiria y una inscripción en fenicio. Se la considera el ejemplo más antiguo del alfabeto fenicio plenamente desarrollado; la mayoría de los especialistas la fecha hacia 1000 a. C.",
       "por_que_importa": "Es una pieza clave para la historia del alfabeto, porque se lo tiene por modelo de las escrituras griega y latina.",
-      "leer": [],
+      "leer": [
+        {
+          "titulo": "R. Dussaud, «Les inscriptions phéniciennes du tombeau d'Ahiram, roi de Byblos», Syria 5 (1924), Persée",
+          "url": "https://www.persee.fr/doc/syria_0039-7946_1924_num_5_2_3038",
+          "idioma": "fr",
+          "dominio_publico": true
+        }
+      ],
       "wikipedia": {
         "es": "Sarcófago de Ahiram",
         "en": "Ahiram sarcophagus"
@@ -1415,7 +1455,14 @@
       "soporte": "Sarcófago de piedra con dos inscripciones",
       "resumen": "Sarcófago del rey Tabnit de Sidón, hallado en 1887 por Osman Hamdi Bey en la necrópolis de Ayaa, junto al sarcófago de Alejandro. Lleva dos inscripciones sin relación entre sí, una en jeroglíficos egipcios y otra en escritura fenicia.",
       "por_que_importa": "Es uno de los testimonios de la dinastía de Sidón en el período persa temprano.",
-      "leer": [],
+      "leer": [
+        {
+          "titulo": "Texto fenicio y traducción inglesa (Cooke, A Text-Book of North-Semitic Inscriptions, 1903, n.º 4), Internet Archive",
+          "url": "https://archive.org/details/textbookofnorths00cookuoft",
+          "idioma": "en",
+          "dominio_publico": true
+        }
+      ],
       "wikipedia": {
         "es": "Sarcófago de Tabnit",
         "en": "Tabnit sarcophagus"
@@ -1660,7 +1707,50 @@
       "soporte": "Obra histórica de la Biblia hebrea",
       "resumen": "Nombre moderno del conjunto formado por Deuteronomio, Josué, Jueces, Samuel y Reyes, que según la hipótesis de Martin Noth fue compuesto por un redactor del exilio a partir de fuentes anteriores. Cierra con la liberación del rey Joaquín en Babilonia.",
       "por_que_importa": "Es el marco con el que la Biblia cuenta la historia de Israel y Judá, y su discusión es central para separar tradición de historia.",
-      "leer": [],
+      "leer": [
+        {
+          "titulo": "Texto hebreo de los Profetas anteriores y el resto del Tanaj (Mechon Mamre)",
+          "url": "https://www.mechon-mamre.org/i/t/t0.htm",
+          "idioma": "he",
+          "dominio_publico": true
+        },
+        {
+          "titulo": "Traducción Reina-Valera (1909): Josué, Wikisource",
+          "url": "https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/Josu%C3%A9",
+          "idioma": "es",
+          "dominio_publico": true
+        },
+        {
+          "titulo": "Traducción Reina-Valera (1909): Jueces, Wikisource",
+          "url": "https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/Jueces",
+          "idioma": "es",
+          "dominio_publico": true
+        },
+        {
+          "titulo": "Traducción Reina-Valera (1909): 1 Samuel, Wikisource",
+          "url": "https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/1_Samuel",
+          "idioma": "es",
+          "dominio_publico": true
+        },
+        {
+          "titulo": "Traducción Reina-Valera (1909): 2 Samuel, Wikisource",
+          "url": "https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/2_Samuel",
+          "idioma": "es",
+          "dominio_publico": true
+        },
+        {
+          "titulo": "Traducción Reina-Valera (1909): 1 Reyes, Wikisource",
+          "url": "https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/1_Reyes",
+          "idioma": "es",
+          "dominio_publico": true
+        },
+        {
+          "titulo": "Traducción Reina-Valera (1909): 2 Reyes, Wikisource",
+          "url": "https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/2_Reyes",
+          "idioma": "es",
+          "dominio_publico": true
+        }
+      ],
       "wikipedia": {
         "es": "Tradición deuteronómica",
         "en": "Deuteronomist"
@@ -2048,7 +2138,13 @@
       "wikipedia": {
         "en": "Kanaanäische und Aramäische Inschriften"
       },
-      "confianza": "alta"
+      "confianza": "alta",
+      "anio": 1960,
+      "anio_hasta": 1964,
+      "aprox": false,
+      "lugar": "Wiesbaden (editorial Harrassowitz)",
+      "lon": 8.24,
+      "lat": 50.0825
     },
     {
       "id": "feldman-adn-de-ascalon-2019",
@@ -2061,7 +2157,9 @@
       "escrita": {
         "anio": 2019,
         "aprox": false,
-        "lugar": "Jena"
+        "lugar": "Jena (Instituto Max Planck para la Ciencia de la Historia Humana)",
+        "lon": 11.5861,
+        "lat": 50.9272
       },
       "trata": {
         "regiones": [
@@ -2182,7 +2280,12 @@
       "wikipedia": {
         "en": "Khirbet en-Nahas"
       },
-      "confianza": "media"
+      "confianza": "media",
+      "anio": 2014,
+      "aprox": false,
+      "lugar": "Los Ángeles (editorial Cotsen Institute of Archaeology Press)",
+      "lon": -118.25,
+      "lat": 34.05
     },
     {
       "id": "sukenik-purpura-real-en-timna",
@@ -2220,7 +2323,12 @@
         "es": "Púrpura de Tiro",
         "en": "Tyrian purple"
       },
-      "confianza": "media"
+      "confianza": "media",
+      "anio": 2021,
+      "aprox": false,
+      "lugar": "San Francisco (editorial PLOS)",
+      "lon": -122.4164,
+      "lat": 37.7775
     }
   ],
   "personas": [

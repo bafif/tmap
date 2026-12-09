@@ -748,7 +748,14 @@
       "soporte": "Inscripción de tumba",
       "resumen": "Texto biográfico grabado en la tumba III de Asiut, de Tefibi, nomarca de la dinastía X y gran sacerdote de Upuaut. Es la fuente principal sobre su vida.",
       "por_que_importa": "Muestra cómo un nomarca de Asiut se presentó ante los reyes de Heracleópolis, en el contexto de la guerra contra Tebas.",
-      "leer": [],
+      "leer": [
+        {
+          "titulo": "Edición y traducción inglesa de F. Ll. Griffith, The Inscriptions of Siût and Dêr Rîfeh (1889), Internet Archive",
+          "url": "https://archive.org/details/inscriptionsofsi00grifuoft",
+          "idioma": "en",
+          "dominio_publico": true
+        }
+      ],
       "wikipedia": {
         "en": "Tefibi"
       },
@@ -781,7 +788,14 @@
       "soporte": "Inscripción de tumba",
       "resumen": "Capilla y pozos de la tumba excavada en la roca de Ibi, nomarca de fines de la dinastía VI, que reúne un gran número de títulos: miembro de la élite, sellador real y sacerdote del templo funerario de Pepi II.",
       "por_que_importa": "Es testimonio del poder de los nomarcas hacia el fin del Reino Antiguo.",
-      "leer": [],
+      "leer": [
+        {
+          "titulo": "Edición y traducción inglesa de N. de G. Davies, The Rock Tombs of Deir el Gebrâwi, parte I: la tumba de Aba (1902), Internet Archive",
+          "url": "https://archive.org/details/in.gov.ignca.31957",
+          "idioma": "en",
+          "dominio_publico": true
+        }
+      ],
       "wikipedia": {
         "en": "Ibi (nomarch)"
       },
@@ -7379,7 +7393,7 @@
       "anio": -2200,
       "anio_hasta": null,
       "aprox": true,
-      "lugar": "Egipto y Oriente Próximo",
+      "lugar": "Menfis (capital del Reino Antiguo; el evento afectó a una zona más amplia)",
       "tipo": "desastre",
       "resumen": "Episodio de aridificación hacia 2200 a. C., que duró probablemente todo el siglo XXII a. C. Harvey Weiss y otros lo proponen como causa del colapso del Reino Antiguo en Egipto y del Imperio acadio, con Tell Leilan como sitio clave; otros especialistas señalan que varios sitios siguieron habitados, atribuyen el declive a causas internas y sostienen que no fue una sequía global ni tuvo una cronología clara.",
       "regiones": [
@@ -7394,7 +7408,9 @@
       "wikipedia": {
         "es": "Evento del kiloaño 4,2",
         "en": "4.2-kiloyear event"
-      }
+      },
+      "lon": 31.255,
+      "lat": 29.8494
     },
     {
       "id": "piramide-de-qakare-ibi",

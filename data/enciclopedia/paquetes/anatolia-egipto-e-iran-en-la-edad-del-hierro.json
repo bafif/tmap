@@ -207,7 +207,14 @@
       "soporte": "Losa de basalto (Museo Británico EA 498)",
       "resumen": "Losa de piedra que Shabaka hizo grabar con un texto religioso menfita, la llamada Teología menfita, a partir de un viejo original en papiro o madera. Más tarde se usó como piedra de molino, lo que dañó los jeroglíficos.",
       "por_que_importa": "Conserva una teología en la que Ptah crea el mundo con el pensamiento y la palabra; su datación del original, entre el Reino Antiguo y la época kushita, es discutida.",
-      "leer": [],
+      "leer": [
+        {
+          "titulo": "Edición y traducción inglesa de J. H. Breasted, «The Philosophy of a Memphite Priest», Zeitschrift für ägyptische Sprache 39 (1901), pp. 39-54, Internet Archive",
+          "url": "https://archive.org/details/zeitschriftfr39brug",
+          "idioma": "en",
+          "dominio_publico": true
+        }
+      ],
       "wikipedia": {
         "es": "Piedra de Shabako",
         "en": "Shabaka Stone"
@@ -425,7 +432,14 @@
       "soporte": "Grafitos en las piernas del coloso sur de Ramsés II",
       "resumen": "Inscripciones grabadas por mercenarios griegos, carios y fenicios en las piernas de la estatua colosal de Ramsés II. El grafito griego dice que lo escribieron quienes navegaron con Psamético, hijo de Teocles, cuando el rey Psamético llegó a Elefantina, que llegaron más allá de Kerkis y que los extranjeros iban a las órdenes de Potasimto y los egipcios a las de Amasis.",
       "por_que_importa": "Son una fuente directa sobre el ejército saíta en Nubia y de las inscripciones griegas más antiguas de Egipto que se conocen con un contexto histórico claro.",
-      "leer": [],
+      "leer": [
+        {
+          "titulo": "Estudio con el texto griego y su traducción (Axon, 2018, Ca' Foscari, acceso abierto)",
+          "url": "https://edizionicafoscari.unive.it/riviste/axon/2018/1/iscrizione-dei-mercenari-greci-ad-abu-simbel/",
+          "idioma": "it",
+          "dominio_publico": false
+        }
+      ],
       "wikipedia": {
         "es": "Abu Simbel",
         "en": "Abu Simbel"
@@ -458,7 +472,14 @@
       "soporte": "Estatua naófora (Museos Vaticanos)",
       "resumen": "Estatua de un alto funcionario saíta con una larga autobiografía que cuenta cómo sirvió a Cambises II tras la conquista persa y obtuvo la expulsión de extranjeros del templo de Neit en Sais. Se halló en Roma, en una villa de Tívoli.",
       "por_que_importa": "Es la fuente egipcia principal sobre los comienzos del dominio persa en Egipto, distinta de la imagen que da Heródoto de Cambises.",
-      "leer": [],
+      "leer": [
+        {
+          "titulo": "Traducción inglesa con notas (Livius.org)",
+          "url": "https://www.livius.org/articles/person/wedjahor-resne/",
+          "idioma": "en",
+          "dominio_publico": false
+        }
+      ],
       "wikipedia": {
         "es": "Udyahorresnet",
         "en": "Udjahorresnet"
@@ -492,7 +513,14 @@
       "soporte": "Estelas votivas del Serapeo",
       "resumen": "Estelas de particulares, con fechas del nacimiento, entronización y muerte de cada Apis por años de reinado, halladas en el Serapeo de Saqqara. Dan una cadena de reinados que sirve para fechar la dinastía XXVI.",
       "por_que_importa": "Las estelas del Apis son un ancla de la cronología egipcia del primer milenio, porque relacionan reyes sucesivos con un mismo animal.",
-      "leer": [],
+      "leer": [
+        {
+          "titulo": "Traducción inglesa de J. H. Breasted, Ancient Records of Egypt, vol. 4 (1906), Internet Archive",
+          "url": "https://archive.org/details/ancientrecordse08breagoog",
+          "idioma": "en",
+          "dominio_publico": true
+        }
+      ],
       "wikipedia": {
         "es": "Serapeum de Saqqara",
         "en": "Serapeum of Saqqara"
@@ -525,7 +553,12 @@
       "resumen": "Estudio de referencia sobre la historia política y la cronología del Egipto de las dinastías XXI a XXV. La tercera edición, de 1996, agregó un suplemento con la discusión posterior.",
       "por_que_importa": "Fija la cronología convencional de las dinastías libias que siguen los manuales, que Aston, Jansen-Winkeln y Payraudeau corrigen.",
       "leer": [],
-      "confianza": "alta"
+      "confianza": "alta",
+      "anio": 1973,
+      "aprox": false,
+      "lugar": "Warminster (editorial Aris & Phillips)",
+      "lon": -2.181,
+      "lat": 51.205
     },
     {
       "id": "torok-the-kingdom-of-kush",
@@ -553,7 +586,12 @@
       "resumen": "Manual sobre el reino de Kush, de Napata y Meroe, que sintetiza las fuentes textuales y arqueológicas de la dinastía XXV y los reyes de Napata.",
       "por_que_importa": "Es la síntesis usada para la sucesión de los reyes kushitas.",
       "leer": [],
-      "confianza": "alta"
+      "confianza": "alta",
+      "anio": 1997,
+      "aprox": false,
+      "lugar": "Leiden (editorial Brill)",
+      "lon": 4.49,
+      "lat": 52.16
     },
     {
       "id": "dodson-afterglow-of-empire",
@@ -580,7 +618,12 @@
       "resumen": "Historia del Egipto del Tercer Período Intermedio y de la dinastía XXVI, con la cronología y los linajes de las casas reales y sacerdotales.",
       "por_que_importa": "Presenta una visión reciente de la cronología y del reparto del poder entre las casas reales.",
       "leer": [],
-      "confianza": "alta"
+      "confianza": "alta",
+      "anio": 2012,
+      "aprox": false,
+      "lugar": "El Cairo (editorial de la American University in Cairo)",
+      "lon": 31.2358,
+      "lat": 30.0444
     },
     {
       "id": "payraudeau-egipto-epocas-tardias",
@@ -608,7 +651,12 @@
       "resumen": "Síntesis de la historia de Egipto y Nubia entre la dinastía XXI y la conquista de Alejandro, con una revisión de la cronología y de la dinastía XXIII que baja varios reinados respecto de Kitchen.",
       "por_que_importa": "Es la propuesta reciente que reordena a los reyes de las dinastías XXII y XXIII.",
       "leer": [],
-      "confianza": "alta"
+      "confianza": "alta",
+      "anio": 2020,
+      "aprox": false,
+      "lugar": "París (editorial PUF)",
+      "lon": 2.3522,
+      "lat": 48.8567
     },
     {
       "id": "inscripciones-de-katuwa",
@@ -801,7 +849,12 @@
       "resumen": "Historia política y militar de los estados luvitas y arameos de Siria y Anatolia entre la caída del imperio hitita y la conquista asiria. Ordena a los reyes de Carquemish, Tabal, Gurgum, Kummuh, Pattin y Que.",
       "por_que_importa": "Es la síntesis de referencia para la sucesión de los reyes neohititas.",
       "leer": [],
-      "confianza": "alta"
+      "confianza": "alta",
+      "anio": 2012,
+      "aprox": false,
+      "lugar": "Oxford (editorial Oxford University Press)",
+      "lon": -1.2578,
+      "lat": 51.7519
     },
     {
       "id": "hawkins-corpus-de-inscripciones-luvitas",
@@ -829,7 +882,12 @@
       "resumen": "Edición con traducción y comentario de las inscripciones jeroglíficas luvitas de la Edad del Hierro, en tres volúmenes, de Carquemish, Karatepe, Malatya y otros sitios.",
       "por_que_importa": "Es la edición de referencia de los textos luvitas de la época.",
       "leer": [],
-      "confianza": "alta"
+      "confianza": "alta",
+      "anio": 2000,
+      "aprox": false,
+      "lugar": "Berlín (editorial De Gruyter)",
+      "lon": 13.405,
+      "lat": 52.52
     },
     {
       "id": "inscripcion-de-fundacion-de-erebuni",
@@ -894,7 +952,14 @@
       "soporte": "Inscripción cuneiforme en la roca de Van (Horhor)",
       "resumen": "Inscripción cuneiforme de Argishti I en la fortaleza de Van que cuenta sus campañas anuales de año en año, con las regiones sometidas, los botines y las deportaciones. Es la crónica real urartiana más extensa.",
       "por_que_importa": "Es la fuente principal de la expansión urartiana en el siglo VIII a. C.",
-      "leer": [],
+      "leer": [
+        {
+          "titulo": "Traducción inglesa de A. H. Sayce, The Cuneiform Inscriptions of Van (1882), Internet Archive",
+          "url": "https://archive.org/details/cuneiforminscrip00sayc",
+          "idioma": "en",
+          "dominio_publico": true
+        }
+      ],
       "wikipedia": {
         "es": "Argishti I",
         "en": "Argišti I"
@@ -928,7 +993,14 @@
       "soporte": "Inscripciones cuneiformes en rocas y estelas",
       "resumen": "Textos cuneiformes de Menua, entre ellos los de la fortaleza de Van y el canal que lleva su nombre, que registran campañas, construcciones y ofrendas al dios Haldi. Sus conquistas llegaron hasta el Éufrates.",
       "por_que_importa": "Muestran la organización del reino urartiano y su ideología del dios Haldi.",
-      "leer": [],
+      "leer": [
+        {
+          "titulo": "Traducción inglesa de A. H. Sayce, The Cuneiform Inscriptions of Van (1882), Internet Archive",
+          "url": "https://archive.org/details/cuneiforminscrip00sayc",
+          "idioma": "en",
+          "dominio_publico": true
+        }
+      ],
       "wikipedia": {
         "es": "Menua",
         "en": "Menua"
@@ -964,7 +1036,12 @@
       "wikipedia": {
         "en": "Kelashin Stele"
       },
-      "confianza": "media"
+      "confianza": "media",
+      "anio": -800,
+      "aprox": true,
+      "lugar": "Paso de Kelishin",
+      "lon": 44.933,
+      "lat": 36.9
     },
     {
       "id": "zimansky-ecology-and-empire",
@@ -992,8 +1069,20 @@
       "soporte": "Libro",
       "resumen": "Estudio de la organización del reino urartiano a partir de las fortalezas, las inscripciones y los textos asirios. Analiza el modo de gobernar un territorio de montaña con una red de fortalezas.",
       "por_que_importa": "Es una obra de referencia sobre la estructura de Urartu.",
-      "leer": [],
-      "confianza": "alta"
+      "leer": [
+        {
+          "titulo": "Ecology and Empire, PDF de libre descarga (ISAC, Universidad de Chicago, SAOC 41)",
+          "url": "https://isac.uchicago.edu/publications/ecology-and-empire-structure-urartian-state",
+          "idioma": "en",
+          "dominio_publico": false
+        }
+      ],
+      "confianza": "alta",
+      "anio": 1985,
+      "aprox": false,
+      "lugar": "Chicago (University of Chicago)",
+      "lon": -87.6278,
+      "lat": 41.8819
     },
     {
       "id": "relieve-de-ivriz",
@@ -1121,7 +1210,12 @@
       "resumen": "Serie de publicaciones del Museo de la Universidad de Pensilvania sobre las excavaciones de Hasanlu, entre ellas los volúmenes sobre el nivel IVB, destruido hacia 800 a. C. Reúnen la arquitectura, los objetos y los restos humanos del hallazgo.",
       "por_que_importa": "Son la edición de las excavaciones de Hasanlu y la base de lo que se sabe de su destrucción.",
       "leer": [],
-      "confianza": "alta"
+      "confianza": "alta",
+      "anio": 1989,
+      "aprox": false,
+      "lugar": "Filadelfia (University Museum, University of Pennsylvania)",
+      "lon": -75.1636,
+      "lat": 39.9528
     },
     {
       "id": "inscripcion-de-sirwah",
@@ -1166,7 +1260,9 @@
       "escrita": {
         "anio": 1996,
         "aprox": false,
-        "lugar": "París"
+        "lugar": "París (editorial Fayard)",
+        "lon": 2.3522,
+        "lat": 48.8567
       },
       "trata": {
         "regiones": [
@@ -2463,7 +2559,9 @@
         "rey"
       ],
       "resumen": "Fundador de la dinastía XXII, que reinó c. 945-924 a. C. (cronología de Shaw, 2000). Jefe de los ma de ascendencia libia, es el rey cuya campaña en Canaán cuenta el Pórtico bubástida de Karnak y al que se suele identificar con el Sisac de la Biblia.",
-      "obras": [],
+      "obras": [
+        "portico-bubastita-de-karnak"
+      ],
       "wikipedia": {
         "es": "Sheshonq I",
         "en": "Shoshenq I"
@@ -3214,7 +3312,9 @@
         "rey de Kush y de Egipto"
       ],
       "resumen": "Rey de Kush que reinó c. 747-716 a. C. (cronología de Shaw, 2000) y fundó la dinastía XXV al someter a los reyes y jefes del Delta tras la campaña contra Tefnajt de Sais. Su Estela de la victoria, hallada en Gebel Barkal, cuenta la campaña desde la perspectiva kushita.",
-      "obras": [],
+      "obras": [
+        "estela-de-la-victoria-de-piye"
+      ],
       "wikipedia": {
         "es": "Pianjy",
         "en": "Piye"

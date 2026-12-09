@@ -29,7 +29,14 @@
       "soporte": "Artículo de revista (Antiquity)",
       "resumen": "Artículo de Timothy Darvill, Peter Marshall, Mike Parker Pearson y Geoffrey Wainwright que reúne las dataciones por radiocarbono de las excavaciones de Stonehenge y propone una secuencia de fases para el monumento. Es una de las referencias de las fechas de los hoyos, las piedras azules y los sarsens que se usan en este tema.",
       "por_que_importa": "Fija la cronología de la construcción de Stonehenge que se cita en la mayoría de las síntesis posteriores, aunque las fechas de algunas fases siguen discutiéndose.",
-      "leer": [],
+      "leer": [
+        {
+          "titulo": "Artículo completo en acceso abierto (Antiquity)",
+          "url": "https://doi.org/10.1017/s0003598x00048225",
+          "idioma": "en",
+          "dominio_publico": false
+        }
+      ],
       "confianza": "alta"
     },
     {
@@ -58,7 +65,14 @@
       "soporte": "Artículo de revista (Antiquity)",
       "resumen": "Informe de las excavaciones en Craig Rhos-y-felin y Carn Goedog, en las colinas de Preseli (Gales), que identifica allí canteras de las que se extrajeron piedras azules de Stonehenge. Presenta la evidencia de extracción y las dataciones de las actividades en las canteras.",
       "por_que_importa": "Es la base de la atribución de las piedras azules de Stonehenge a las canteras de Preseli por extracción humana y no por transporte glaciar.",
-      "leer": [],
+      "leer": [
+        {
+          "titulo": "Artículo completo en acceso abierto (Antiquity)",
+          "url": "https://doi.org/10.15184/aqy.2018.111",
+          "idioma": "en",
+          "dominio_publico": false
+        }
+      ],
       "confianza": "alta"
     },
     {
@@ -87,7 +101,14 @@
       "soporte": "Artículo de revista (Antiquity)",
       "resumen": "Informe de las excavaciones en Waun Mawn, en Preseli, donde un equipo dirigido por Mike Parker Pearson propone que hubo un círculo de piedras de unos 110 m de diámetro, desmontado después, y que parte de sus piedras pasó a Stonehenge. Los autores exponen la evidencia de los huecos de las piedras y su datación por luminiscencia; otros arqueólogos discuten que Waun Mawn fuera un círculo completo.",
       "por_que_importa": "Es la propuesta más citada sobre un origen galés del primer círculo de Stonehenge.",
-      "leer": [],
+      "leer": [
+        {
+          "titulo": "Manuscrito aceptado en acceso abierto (repositorio de la Universidad de Bournemouth)",
+          "url": "https://eprints.bournemouth.ac.uk/35169/7/The%20original%20Stonehenge_postreferee.pdf",
+          "idioma": "en",
+          "dominio_publico": false
+        }
+      ],
       "confianza": "media"
     },
     {
@@ -116,7 +137,14 @@
       "soporte": "Artículo de revista (Science Advances)",
       "resumen": "Estudio geoquímico de los sarsens de Stonehenge, comparados con el testigo de una perforación hecha en 1958 en una de las piedras. Concluye que la mayoría de los sarsens procede de West Woods, en Wiltshire, a unos 25 km al norte del monumento.",
       "por_que_importa": "Identifica la zona de origen de las piedras grandes de Stonehenge, que antes se atribuía en general a las Marlborough Downs.",
-      "leer": [],
+      "leer": [
+        {
+          "titulo": "Artículo completo en acceso abierto (Science Advances, PubMed Central)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7439454/",
+          "idioma": "en",
+          "dominio_publico": false
+        }
+      ],
       "confianza": "alta"
     },
     {
@@ -153,7 +181,7 @@
       "titulo": "Britain Begins",
       "titulo_original": "Britain Begins",
       "autor": "Barry Cunliffe",
-      "autor_id": null,
+      "autor_id": "barry-cunliffe",
       "tipo": "secundaria",
       "genero": "arqueologia",
       "escrita": {
@@ -184,7 +212,7 @@
       "titulo": "Europe Between the Oceans: Themes and Variations: 9000 BC-AD 1000",
       "titulo_original": "Europe Between the Oceans: Themes and Variations: 9000 BC-AD 1000",
       "autor": "Barry Cunliffe",
-      "autor_id": null,
+      "autor_id": "barry-cunliffe",
       "tipo": "secundaria",
       "genero": "arqueologia",
       "escrita": {
@@ -219,7 +247,7 @@
       "titulo": "The Prehistory of Britain and Ireland",
       "titulo_original": "The Prehistory of Britain and Ireland",
       "autor": "Richard Bradley",
-      "autor_id": null,
+      "autor_id": "richard-bradley",
       "tipo": "secundaria",
       "genero": "arqueologia",
       "escrita": {
@@ -564,7 +592,20 @@
       "soporte": "Libro",
       "resumen": "Obra de Richard Colt Hoare, con las excavaciones de William Cunnington en los túmulos de Wiltshire, entre ellos Bush Barrow (1808). Describe los esqueletos y el ajuar hallados en cada túmulo, con grabados de los objetos.",
       "por_que_importa": "Es el registro contemporáneo de la apertura de Bush Barrow y otros túmulos de Wessex, hoy en gran parte perdidos o saqueados.",
-      "leer": [],
+      "leer": [
+        {
+          "titulo": "Vol. 1, edición de 1812 escaneada (Wiltshire and Swindon History Centre)",
+          "url": "https://apps.wiltshire.gov.uk/communityhistory/Book/Chapters?bookId=19",
+          "idioma": "en",
+          "dominio_publico": true
+        },
+        {
+          "titulo": "Vol. 2, escaneado (Wiltshire and Swindon History Centre)",
+          "url": "https://apps.wiltshire.gov.uk/communityhistory/Book/Chapters?bookId=20",
+          "idioma": "en",
+          "dominio_publico": true
+        }
+      ],
       "confianza": "alta"
     },
     {
@@ -572,7 +613,7 @@
       "titulo": "The Early Bronze Age in Wessex",
       "titulo_original": "The Early Bronze Age in Wessex",
       "autor": "Stuart Piggott",
-      "autor_id": null,
+      "autor_id": "stuart-piggott",
       "tipo": "secundaria",
       "genero": "arqueologia",
       "escrita": {
@@ -698,7 +739,14 @@
       "soporte": "Artículo de revista (Science Advances)",
       "resumen": "Análisis de datos genómicos de 136 individuos del sur de la península ibérica desde el Neolítico final (c. 3300 a. C.) hasta el Bronce final (c. 1200-1000 a. C.). Halló que las poblaciones del Bronce, entre ellas las de El Argar, estaban desplazadas hacia poblaciones con ascendencia relacionada con la estepa de Europa central, y que después de 2100 a. C. todos los individuos la tenían.",
       "por_que_importa": "Es la fuente de los datos de ADN antiguo del sur ibérico y de la sociedad argárica.",
-      "leer": [],
+      "leer": [
+        {
+          "titulo": "Artículo completo en acceso abierto (Science Advances, PubMed Central)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8597998/",
+          "idioma": "en",
+          "dominio_publico": false
+        }
+      ],
       "confianza": "alta"
     },
     {
@@ -731,7 +779,14 @@
       "soporte": "Artículo de revista (eLife)",
       "resumen": "Estudio con ADN antiguo de miles de individuos europeos que estima cuándo y dónde ocurrieron los grandes eventos de mezcla del Holoceno. Entre sus resultados está la estimación de la llegada de ascendencia esteparia a Cerdeña.",
       "por_que_importa": "Es la fuente de la fecha estimada de la ascendencia de la estepa en Cerdeña, c. 2600 a. C.",
-      "leer": [],
+      "leer": [
+        {
+          "titulo": "Artículo completo en acceso abierto (eLife)",
+          "url": "https://elifesciences.org/articles/77625",
+          "idioma": "en",
+          "dominio_publico": false
+        }
+      ],
       "confianza": "media"
     },
     {
@@ -760,7 +815,14 @@
       "soporte": "Artículo de revista (Antiquity)",
       "resumen": "Artículo de Mark Knight y colegas sobre el asentamiento de casas sobre pilotes de la Edad del Bronce final de Must Farm, en Cambridgeshire, que se hundió en el cauce tras un incendio. Describe el sitio excavado entre 2015 y 2016.",
       "por_que_importa": "Es la publicación académica de la excavación de Must Farm, posterior a las síntesis generales de la prehistoria británica.",
-      "leer": [],
+      "leer": [
+        {
+          "titulo": "Artículo completo en acceso abierto (Antiquity)",
+          "url": "https://doi.org/10.15184/aqy.2019.38",
+          "idioma": "en",
+          "dominio_publico": false
+        }
+      ],
       "confianza": "alta"
     },
     {
@@ -825,7 +887,14 @@
       "soporte": "Artículo de revista (Journal of Archaeological Science)",
       "resumen": "Estudio de la composición y la microestructura de los lingotes de estaño hallados en un probable naufragio de la Edad del Bronce frente a Salcombe, en Devon.",
       "por_que_importa": "Es una de las dos publicaciones científicas sobre la carga metálica del naufragio de Salcombe.",
-      "leer": [],
+      "leer": [
+        {
+          "titulo": "Artículo completo en acceso abierto (Journal of Archaeological Science)",
+          "url": "https://doi.org/10.1016/j.jas.2016.01.018",
+          "idioma": "en",
+          "dominio_publico": false
+        }
+      ],
       "confianza": "alta"
     },
     {
@@ -962,7 +1031,9 @@
       "escrita": {
         "anio": 2017,
         "aprox": false,
-        "lugar": "San Francisco"
+        "lugar": "San Francisco (editorial PLOS)",
+        "lon": -122.4164,
+        "lat": 37.7775
       },
       "trata": {
         "regiones": [
