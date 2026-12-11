@@ -164,9 +164,10 @@ Lo cubierto y lo que falta, región por región, está en [el informe de cobertu
       contornos se trazaron por valles y costas sin atlas a la vista y varias fechas de fin son convencionales (los
       mahajanapadas, las *civitates* belgas, los masilios); faltan Awsan (sin ubicación firme de su capital),
       Pataliputra entre 0 y 319, Mégara, Mesene, Eubea, Caere y los etruscos después de 500 a. C., Macedonia en
-      292-278, Judea en 167-145, Omán, Kinda y Bahréin después de 331 a. C. Constantinopla no tiene dueño en
-      Cliopatria en ningún año (salvo el Imperio latino): la capa propia la cubre hasta 500 d. C. y falta después.
-      Los errores de Cliopatria que se corrigen acá se le reportan.
+      292-278, Judea en 167-145, Omán, Kinda y Bahréin después de 331 a. C. El paso 2 funde los pedazos de menos de
+      unos 600 km² con un vecino, y por eso algunas capitales propias caen en otra entidad o sin dueño: Veyes con Roma,
+      Útica con Cartago, Kawa, Passarón de los molosos, la de los alóbroges y la de la Liga latina; hay que alinear esos
+      contornos con los vecinos o agrandarlos. Los errores de Cliopatria que se corrigen acá se le reportan.
 
 ### Almacenamiento y descargas
 
@@ -250,9 +251,9 @@ trae cada uno está en [la enciclopedia](docs/es/enciclopedia.md#qué-hay-hoy).
   entre otras). Donde se pisan con Cliopatria gana la propia, y el contorno se queda corto donde el control es
   dudoso; la ficha de la entidad muestra cada etapa con su fuente y su nota.
 - **Fronteras propias de 1200 a. C. a 500 d. C. fuera de Oriente Próximo**: donde Cliopatria deja vacía una zona con
-  fichas en la enciclopedia, el mapa suma 95 entidades nuevas y 143 etapas (con las que completan entidades que ya
-  estaban): Bizancio en toda su historia antigua, las
-  polis griegas de la época clásica con su territorio, Siracusa, Tarento, Veyes, la Roma de los reyes y la República
+  fichas en la enciclopedia, el mapa suma 103 entidades nuevas y 168 etapas (con las que completan entidades que
+  ya estaban): Bizancio y Calcedonia, a las dos orillas del Bósforo, que Cliopatria deja sin dueño en todos los años
+  (la capa propia les da quien gobernaba cada orilla, hasta hoy), las polis griegas de la época clásica con su territorio, Siracusa, Tarento, Veyes, la Roma de los reyes y la República
   temprana en el Lacio; Cartago y los fenicios de Occidente, Masalia, Tartesos, los pueblos íberos y celtíberos, las
   *civitates* de la Galia de César y los reinos britanos con moneda; Kush con Kawa y Kerma, Dʿmt, Saba antes de 800,
   los mineos, Qatabán y Lihyán; los janapadas del período védico y los mahajanapadas que faltaban, el comienzo de los

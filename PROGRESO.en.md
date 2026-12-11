@@ -162,9 +162,10 @@ What's covered and what's missing, region by region, is in [the coverage report]
       were traced along valleys and coasts without an atlas at hand and several end dates are conventional (the
       mahajanapadas, the Belgic *civitates*, the Massylii); still missing are Awsan (its capital has no firm
       location), Pataliputra between 0 and 319, Megara, Messene, Euboea, Caere and the Etruscans after 500 BC,
-      Macedonia in 292-278, Judea in 167-145, Oman, Kinda and Bahrain after 331 BC. Constantinople has no owner in
-      Cliopatria in any year (except the Latin Empire): the own layer covers it up to 500 AD and it is missing after.
-      The Cliopatria errors corrected here are reported to it.
+      Macedonia in 292-278, Judea in 167-145, Oman, Kinda and Bahrain after 331 BC. Step 2 merges pieces under about
+      600 km² into a neighbour, so some own capitals fall in another entity or without an owner: Veii with Rome, Utica
+      with Carthage, Kawa, Passaron of the Molossians, the Allobroges' and the Latin League's; those outlines need to be
+      aligned with their neighbours or enlarged. The Cliopatria errors corrected here are reported to it.
 
 ### Storage and downloads
 
@@ -249,8 +250,9 @@ New packages reach installed copies as data updates, without waiting for an app 
   others). Where they overlap with Cliopatria the own entity wins, and the outline falls short where control is
   doubtful; the entity card shows each stage with its source and note.
 - **Own borders from 1200 BC to 500 AD outside the Near East**: where Cliopatria leaves empty an area with cards in
-  the encyclopedia, the map adds 95 new entities and 143 stages (counting
-  those that complete entities already there): Byzantium throughout its ancient history, the Greek
+  the encyclopedia, the map adds 103 new entities and 168 stages (counting
+  those that complete entities already there): Byzantium and Chalcedon, on both shores of the Bosporus, which
+  Cliopatria leaves without an owner in every year (the own layer gives each shore its ruler, up to today), the Greek
   poleis of the Classical period with their territory, Syracuse, Taras, Veii, regal Rome and the early Republic in
   Latium; Carthage and the western Phoenicians, Massalia, Tartessos, the Iberian and Celtiberian peoples, the
   *civitates* of Caesar's Gaul and the British kingdoms that struck coins; Kush with Kawa and Kerma, Dʿmt, Saba before
