@@ -5501,6 +5501,30 @@
         "es": "Lenguas tibeto-birmanas",
         "en": "Tibeto-Burman languages"
       }
+    },
+    {
+      "capa": "religiones",
+      "id": "caodaismo",
+      "nombre": "Caodaísmo",
+      "padre": null,
+      "color": "#e6c229",
+      "nota": "Religión sincrética fundada en Vietnam en 1926, con elementos del budismo, el taoísmo, el confucianismo y el cristianismo.",
+      "wikipedia": {
+        "es": "Caodaísmo",
+        "en": "Caodaism"
+      }
+    },
+    {
+      "capa": "religiones",
+      "id": "hoa-hao",
+      "nombre": "Hòa Hảo",
+      "padre": "budismo",
+      "color": "#c98a2b",
+      "nota": "Movimiento budista laico fundado en el delta del Mekong en 1939 por Huỳnh Phú Sổ.",
+      "wikipedia": {
+        "es": "Hòa Hảo",
+        "en": "Hòa Hảo"
+      }
     }
   ]
 }
