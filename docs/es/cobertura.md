@@ -7,10 +7,10 @@
 ## En números
 
 - **Regiones:** 107 (81 de primer nivel) en 59 paquetes.
-- **Tierra firme dentro de alguna región:** 99,6 % de los 135,4 millones de km² del mapa (sin la Antártida), medido con las 58 214 unidades del mapa.
+- **Tierra firme dentro de alguna región:** 99,6 % de los 135,4 millones de km² del mapa (sin la Antártida), medido con las 58 235 unidades del mapa.
 - **Población:** 64 regiones tienen serie propia y 43 se cuentan dentro de otra; 26 tienen además estimaciones curadas de especialistas.
 - **Capas:** 105 regiones con eras y 105 con religiones, culturas o idiomas.
-- **Elementos:** 4738 fuentes (245 sin lugar de escritura), 4807 personas, 5067 hechos y 1939 lugares.
+- **Elementos:** 4740 fuentes (245 sin lugar de escritura), 4807 personas, 5067 hechos y 1939 lugares.
 
 ## Población: qué parte del mundo cubre cada época
 
@@ -100,9 +100,9 @@ Eras: cantidad y período. Población: estimaciones curadas y países que suma l
 | Asia central | regiones-del-mundo | 17 (3400 a. C. a hoy) | por país: KAZ, UZB, TKM, KGZ, TJK | 24 · 27 · 18 | 19 · 30 · 9 |
 | Australia | regiones-del-mundo | 3 (1788 a hoy) | por país: AUS | 13 · 8 · 9 | 6 · 7 · 3 |
 | Brasil | regiones-del-mundo | 4 (1500 a hoy) | por país: BRA | 14 · 15 · 13 | 138 · 143 · 29 |
-| Caribe | regiones-del-mundo | 5 (1492 a hoy) | por país: CUB, HTI, DOM, JAM, PRI, BHS, TTO, BRB, ATG, DMA, GRD, KNA, LCA, VCT, ABW, CUW, VIR, VGB, CYM, TCA, AIA, MSR, SXM, MAF, BLM, BES, GLP, MTQ | 14 · 22 · 23 | 171 · 127 · 29 |
+| Caribe | regiones-del-mundo | 5 (1492 a hoy) | por país: CUB, HTI, DOM, JAM, PRI, BHS, TTO, BRB, ATG, DMA, GRD, KNA, LCA, VCT, ABW, CUW, VIR, VGB, CYM, TCA, AIA, MSR, SXM, MAF, BLM, BES, GLP, MTQ | 15 · 22 · 26 | 171 · 127 · 29 |
 | Centroamérica (de Honduras a Panamá) | regiones-del-mundo | 4 (1502 a hoy) | por país: HND, NIC, CRI, PAN | 7 · 11 · 8 | 33 · 41 · 8 |
-| Chile | regiones-del-mundo | 5 (7000 a. C. a hoy) | por país: CHL | 13 · 18 · 12 | 87 · 119 · 19 |
+| Chile | regiones-del-mundo | 5 (7000 a. C. a hoy) | por país: CHL | 14 · 19 · 13 | 87 · 119 · 19 |
 | China meridional | regiones-del-mundo | 10 (214 a. C. a hoy) | sin serie propia; cuenta en China (cuencas del Amarillo y el Yangtsé) | 11 · 5 · 7 | 5 · 11 · 0 |
 | Corea | regiones-del-mundo | 8 (107 a. C. a hoy) | por país: KOR, PRK | 20 · 13 · 9 | 10 · 4 · 1 |
 | Cáucaso | regiones-del-mundo | 13 (3400 a. C. a hoy) | por país: GEO, AZE | 17 · 24 · 20 | 9 · 15 · 7 |
@@ -112,7 +112,7 @@ Eras: cantidad y período. Población: estimaciones curadas y países que suma l
 | Insulindia (sudeste asiático insular) | regiones-del-mundo | 8 (3400 a. C. a hoy) | por país: IDN, MYS, SGP, BRN, PHL, TLS | 13 · 11 · 18 | 13 · 16 · 2 |
 | Japón | regiones-del-mundo | 11 (14000 a. C. a hoy) | por país: JPN | 7 · 14 · 11 | 16 · 18 · 10 |
 | Lejano Oriente ruso | regiones-del-mundo | 13 (700 a. C. a hoy) | sin serie propia; cuenta en Rus | 13 · 10 · 10 | 9 · 4 · 0 |
-| Madagascar y las islas del Índico | regiones-del-mundo | 6 (3400 a. C. a hoy) | por país: MDG, COM, MUS, SYC, REU, MYT | 9 · 8 · 4 | 2 · 1 · 0 |
+| Madagascar y las islas del Índico | regiones-del-mundo | 6 (3400 a. C. a hoy) | por país: MDG, COM, MUS, SYC, REU, MYT | 10 · 8 · 4 | 2 · 1 · 0 |
 | Manchuria | regiones-del-mundo | 18 (3400 a. C. a hoy) | sin serie propia; cuenta en China (cuencas del Amarillo y el Yangtsé) | 10 · 20 · 10 | 3 · 7 · 1 |
 | Melanesia | regiones-del-mundo | 4 (1350 a. C. a hoy) | por país: PNG, SLB, VUT, NCL, FJI | 9 · 9 · 8 | 8 · 10 · 2 |
 | Micronesia | regiones-del-mundo | 5 (3400 a. C. a hoy) | por país: FSM, PLW, GUM, MNP, MHL, NRU, KIR | 8 · 8 · 9 | 7 · 7 · 1 |
@@ -130,7 +130,7 @@ Eras: cantidad y período. Población: estimaciones curadas y países que suma l
 | Siberia | regiones-del-mundo | 14 (3400 a. C. a hoy) | sin serie propia; cuenta en Rus | 18 · 17 · 13 | 11 · 19 · 1 |
 | Sri Lanka | regiones-del-mundo | 8 (3400 a. C. a hoy) | por país: LKA, MDV | 8 · 6 · 6 | 1 · 0 · 0 |
 | Sudeste asiático continental | regiones-del-mundo | 13 (3400 a. C. a hoy) | por país: MMR, THA, LAO, KHM, VNM | 15 · 20 · 13 | 22 · 24 · 9 |
-| Sudán y Sudán del Sur | regiones-del-mundo | 15 (3400 a. C. a hoy) | por país: SDN, SSD | 16 · 21 · 15 | 11 · 10 · 2 |
+| Sudán y Sudán del Sur | regiones-del-mundo | 15 (3400 a. C. a hoy) | por país: SDN, SSD | 17 · 21 · 15 | 11 · 10 · 2 |
 | Sur de la India (Decán) | regiones-del-mundo | 13 (3400 a. C. a hoy) | sin serie propia; cuenta en India (cuencas del Indo y el Ganges) | 14 · 11 · 12 | 4 · 8 · 6 |
 | Taiwán | regiones-del-mundo | 7 (1624 a hoy) | por país: TWN | 12 · 12 · 10 | 4 · 8 · 0 |
 | Turquestán oriental (Xinjiang) | regiones-del-mundo | 16 (3400 a. C. a hoy) | sin serie propia; cuenta en China (cuencas del Amarillo y el Yangtsé) | 21 · 19 · 15 | 4 · 9 · 1 |
@@ -139,13 +139,13 @@ Eras: cantidad y período. Población: estimaciones curadas y países que suma l
 | África austral | regiones-del-mundo | 7 (200 a. C. a hoy) | por país: ZAF, NAM, BWA, ZWE, MOZ, ZMB, MWI, LSO, SWZ | 12 · 17 · 11 | 8 · 2 · 1 |
 | África central | regiones-del-mundo | 7 (3400 a. C. a hoy) | por país: TCD, CMR, CAF, GNQ, GAB, COG, COD, AGO, STP | 11 · 23 · 16 | 10 · 6 · 2 |
 | África occidental | regiones-del-mundo | 10 (3400 a. C. a hoy) | por país: SEN, GMB, GNB, GIN, SLE, LBR, CIV, GHA, TGO, BEN, NGA, BFA, MLI, NER, MRT, CPV | 9 · 31 · 14 | 14 · 11 · 9 |
-| África oriental (Grandes Lagos y costa suajili) | regiones-del-mundo | 7 (3200 a. C. a hoy) | por país: KEN, UGA, TZA, RWA, BDI | 14 · 17 · 14 | 14 · 10 · 6 |
+| África oriental (Grandes Lagos y costa suajili) | regiones-del-mundo | 7 (3200 a. C. a hoy) | por país: KEN, UGA, TZA, RWA, BDI | 15 · 17 · 15 | 14 · 10 · 6 |
 | Arabia | tierra-santa | 14 (3400 a. C. a hoy) | por país: SAU, YEM, OMN, ARE, QAT, BHR, KWT | 12 · 7 · 8 | 54 · 54 · 32 |
 | Armenia (meseta armenia) | tierra-santa | 14 (3400 a. C. a hoy) | por país: ARM | 12 · 11 · 12 | 20 · 35 · 15 |
 | Chipre | tierra-santa | 15 (3400 a. C. a hoy) | por país: CYP | 8 · 7 · 8 | 14 · 32 · 16 |
 | Cilicia (en Anatolia) | tierra-santa | 8 (1500 a. C. a hoy) | sin serie propia; cuenta en Anatolia | 6 · 4 · 4 | 7 · 18 · 10 |
 | Líbano (en Levante) | tierra-santa | 9 (3000 a. C. a hoy) | por país: LBN | 5 · 5 · 4 | 55 · 59 · 10 |
-| Magreb | tierra-santa | 15 (3400 a. C. a hoy) | por país: MAR, DZA, TUN, LBY, ESH | 10 · 8 · 8 | 26 · 37 · 18 |
+| Magreb | tierra-santa | 15 (3400 a. C. a hoy) | por país: MAR, DZA, TUN, LBY, ESH | 10 · 8 · 8 | 28 · 37 · 18 |
 | Siria (en Levante) | tierra-santa | 22 (3500 a. C. a hoy) | por país: SYR | 13 · 11 · 18 | 161 · 208 · 49 |
 | Tierra Santa (en Levante) | tierra-santa | 26 (12500 a. C. a hoy) | curada: Censos del Mandato británico de Palestina, DellaPergola, Oficina Central de Estadística de Israel, Village Statistics del gobierno del Mandato (1–2023); por país: ISR, PSE | 20 · 14 · 16 | 255 · 259 · 101 |
 | Transjordania (en Levante) | tierra-santa | 11 (1200 a. C. a hoy) | por país: JOR | 4 · 4 · 3 | 22 · 24 · 23 |
@@ -156,18 +156,18 @@ Eras: cantidad y período. Población: estimaciones curadas y países que suma l
 
 0,4 % de la tierra firme del mapa queda fuera de toda región. Por entidad política de Cliopatria en 2024 (solo las que suman más de 10 000 km²):
 
-- Sin entidad política en Cliopatria: 172 372 km²
+- Sin entidad política en Cliopatria: 172 683 km²
 - Reino de Noruega: 62 031 km²
-- Irak: 34 672 km²
-- República Popular China: 31 276 km²
+- Irak: 34 709 km²
+- República Popular China: 31 878 km²
 - Rusia: 22 873 km²
 - Estados Unidos: 21 468 km²
 - México: 18 730 km²
-- Turquía: 15 640 km²
+- Turquía: 14 874 km²
 - Irán: 12 191 km²
 - Quinta República francesa: 11 012 km²
 - India: 10 513 km²
-- Reino de Jordania: 10 112 km²
+- Reino de Jordania: 10 092 km²
 
 ### Países sin región en la población
 
