@@ -2388,6 +2388,74 @@
         }
       ],
       "confianza": "media"
+    },
+    {
+      "id": "lopez-castro-2016-utica",
+      "titulo": "La colonización fenicia inicial en el Mediterráneo central: nuevas excavaciones arqueológicas en Utica (Túnez)",
+      "titulo_original": "La colonización fenicia inicial en el Mediterráneo Central: nuevas excavaciones arqueológicas en Utica (Túnez)",
+      "autor": "José Luis López Castro, Ahmed Ferjaoui, Alfredo Mederos Martín, Victoria Martínez Hahnmüller e Imed Ben Jerbania",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "arqueologia",
+      "escrita": {
+        "anio": 2016,
+        "aprox": false,
+        "lugar": "Madrid (revista Trabajos de Prehistoria, CSIC)",
+        "lon": -3.704,
+        "lat": 40.417
+      },
+      "trata": {
+        "regiones": [
+          "magreb"
+        ],
+        "desde": -1000,
+        "hasta": -800
+      },
+      "idioma_original": "Español",
+      "soporte": "Artículo en Trabajos de Prehistoria 73 (1), pp. 68-89",
+      "resumen": "Publica las excavaciones de Útica de 2012-2015: un pozo rellenado de una vez con los restos de un banquete da por radiocarbono (tres fechas sobre semillas) hacia 925-900 cal a. C., y su cerámica, del último cuarto del siglo IX a. C.",
+      "por_que_importa": "Es el dato arqueológico más antiguo de un asentamiento fenicio en el norte de África, unos cien años anterior a Cartago.",
+      "leer": [
+        {
+          "titulo": "Trabajos de Prehistoria (doi)",
+          "url": "https://doi.org/10.3989/tp.2016.12164"
+        }
+      ],
+      "confianza": "alta"
+    },
+    {
+      "id": "docter-2008-radiocarbono-cartago",
+      "titulo": "Nuevas fechas de radiocarbono de Cartago",
+      "titulo_original": "New radiocarbon dates from Carthage: bridging the gap between history and archaeology?",
+      "autor": "Roald F. Docter, Fethi Chelbi, Boutheina Maraoui Telmini, Albert J. Nijboer, Johannes van der Plicht y otros",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "arqueologia",
+      "escrita": {
+        "anio": 2008,
+        "aprox": false,
+        "lugar": "Lovaina (editorial Peeters)",
+        "lon": 4.701,
+        "lat": 50.879
+      },
+      "trata": {
+        "regiones": [
+          "magreb"
+        ],
+        "desde": -850,
+        "hasta": -700
+      },
+      "idioma_original": "Inglés",
+      "soporte": "Capítulo en C. Sagona (ed.), Beyond the Homeland: Markers in Phoenician Chronology, pp. 379-422",
+      "resumen": "Fechas de radiocarbono de huesos de los niveles más antiguos de Cartago (Bir Massouda y otros) que dan una fundación de fines del siglo IX a. C., hacia 835-800 a. C., compatible con la fecha de la tradición.",
+      "por_que_importa": "Acerca la arqueología de Cartago a la fecha tradicional de 814 a. C., que antes parecía un siglo demasiado temprana.",
+      "leer": [
+        {
+          "titulo": "Academia.edu",
+          "url": "https://www.academia.edu/28188258"
+        }
+      ],
+      "confianza": "alta"
     }
   ],
   "personas": [
@@ -7449,16 +7517,17 @@
       "lon": 10.062,
       "lat": 37.057,
       "tipo": "exploracion",
-      "resumen": "Los primeros colonos fenicios, sobre todo mercaderes de Tiro y Sidón, llegaron al norte de África hacia 900 a. C. Las fuentes clásicas fechan la fundación de Útica hacia 1100 a. C. y la de Gadir hacia 1104, pero la arqueología no encuentra restos de Gadir anteriores al siglo IX a. C.",
+      "resumen": "Los primeros mercaderes fenicios, sobre todo de Tiro, se instalaron en la costa norte de África hacia 900 a. C.: un pozo de Útica, rellenado de una vez con los restos de un banquete, da por radiocarbono fines del siglo X o el siglo IX a. C., y su cerámica, el último cuarto del IX. Los autores clásicos fechan Útica hacia 1100 a. C. y Gadir hacia 1104, pero ningún sitio tiene restos tan antiguos.",
       "regiones": [
         "magreb",
         "libano"
       ],
       "fuentes": [
         "aubet-fenicios-y-occidente",
-        "historia-natural-plinio"
+        "historia-natural-plinio",
+        "lopez-castro-2016-utica"
       ],
-      "fuente_debil": true,
+      "fuente_debil": false,
       "wikipedia": {
         "es": "Colonización fenicia del norte de África",
         "en": "Phoenician settlement of North Africa"
@@ -7469,12 +7538,12 @@
       "titulo": "Fundación de Cartago",
       "anio": -814,
       "anio_hasta": null,
-      "aprox": false,
+      "aprox": true,
       "lugar": "Cartago",
       "lon": 10.323,
       "lat": 36.853,
       "tipo": "fundacion",
-      "resumen": "Según la tradición, Elisa (Dido), huida de Tiro tras el asesinato de su marido por su hermano Pigmalión, fundó Cartago en 814 a. C.; Pompeyo Trogo ubicaba la huida en 825 a. C. Sus fuentes son griegas y latinas muy posteriores, y los primeros restos urbanos hallados son del siglo VII a. C.",
+      "resumen": "Según la tradición, Elisa (Dido), huida de Tiro tras el asesinato de su marido por su hermano Pigmalión, fundó Cartago en 814 a. C.; Pompeyo Trogo ubicaba la huida en 825 a. C. Sus fuentes son griegas y latinas muy posteriores, pero el radiocarbono de los niveles más antiguos de Bir Massouda (hacia 835-800 a. C.) es compatible con la fecha de la tradición, y las primeras construcciones tienen cerámica griega de hacia 775-750 a. C.",
       "regiones": [
         "magreb",
         "libano"
@@ -7482,7 +7551,8 @@
       "fuentes": [
         "historia-de-tiro-de-menandro",
         "epitome-de-justino",
-        "historias-timeo"
+        "historias-timeo",
+        "docter-2008-radiocarbono-cartago"
       ],
       "fuente_debil": true,
       "wikipedia": {
@@ -8853,7 +8923,7 @@
       "aprox": true,
       "tipo": "puerto",
       "importancia": 2,
-      "resumen": "Ciudad fenicia de la costa norte de Túnez que varios autores clásicos, como Veleyo y Plinio, fundan hacia 1100 a. C. (la fecha de ocupación es una estimación arqueológica); Cartago se fundó después a unos 40 km, y hasta 540 a. C. Útica mantuvo su autonomía respecto de ella.",
+      "resumen": "Ciudad fenicia de la costa norte de Túnez que varios autores clásicos, como Veleyo y Plinio, fundan hacia 1100 a. C.; la fecha de ocupación sale del radiocarbono de un pozo excavado entre 2012 y 2015, de fines del siglo X o el siglo IX a. C. Cartago se fundó después a unos 40 km, y hasta 540 a. C. Útica mantuvo su autonomía respecto de ella.",
       "regiones": [
         "magreb"
       ],
@@ -8886,12 +8956,12 @@
       "nombre": "Lixus",
       "lon": -6.1,
       "lat": 35.2,
-      "fundacion": -750,
+      "fundacion": -800,
       "abandono": null,
       "aprox": true,
       "tipo": "puerto",
       "importancia": 1,
-      "resumen": "Ciudad fenicia en la costa atlántica de Marruecos, junto a Larache, desarrollada por fenicios entre los siglos VIII y VII a. C. sobre un asentamiento del Bronce, una de las primeras bases que la tradición ubica en esa costa, antes de Chellah y Mogador.",
+      "resumen": "Ciudad fenicia en la costa atlántica de Marruecos, junto a Larache, ocupada por fenicios desde fines del siglo IX o comienzos del VIII a. C. (radiocarbono, 820-770 a. C.), con construcciones permanentes desde fines del VIII; si hubo un asentamiento anterior del Bronce se discute. Es una de las primeras bases que la tradición ubica en esa costa, antes de Chellah y Mogador.",
       "regiones": [
         "magreb"
       ],
