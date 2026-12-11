@@ -94,7 +94,7 @@ Eras: count and period. Population: curated estimates and the countries the seri
 | Galatia (in Anatolia) | mundo-celta | 8 (1650 BC to today) | no series of its own; counted in Anatolia | 9 · 7 · 7 | 12 · 77 · 18 |
 | Gallaecia (Galicia) (in Iberian Peninsula) | mundo-celta | 9 (4800 BC to today) | no series of its own; counted in Iberian Peninsula | 9 · 10 · 10 | 7 · 16 · 7 |
 | Noricum (in Germany and the Low Countries) | mundo-celta | 12 (5500 BC to today) | no series of its own; counted in Germany and the Low Countries | 16 · 11 · 10 | 9 · 13 · 3 |
-| Afghanistan | regiones-del-mundo | 15 (3400 BC to today) | by country: AFG | 19 · 18 · 15 | 11 · 14 · 5 |
+| Afghanistan | regiones-del-mundo | 15 (3400 BC to today) | by country: AFG | 19 · 18 · 16 | 11 · 14 · 5 |
 | Andean Amazon (eastern Peru and Bolivia) | regiones-del-mundo | 5 (1682 to today) | no series of its own; counted in Central Andes | 6 · 8 · 9 | 33 · 44 · 6 |
 | Argentine Patagonia | regiones-del-mundo | 3 (1520 to today) | no series of its own; counted in Río de la Plata | 8 · 8 · 10 | 137 · 57 · 13 |
 | Aridoamerica (northern Mexico) | regiones-del-mundo | 4 (1546 to today) | no series of its own; counted in Mesoamerica | 5 · 8 · 6 | 32 · 37 · 4 |
@@ -116,7 +116,7 @@ Eras: count and period. Population: curated estimates and the countries the seri
 | Japan | regiones-del-mundo | 11 (14000 BC to today) | by country: JPN | 7 · 14 · 11 | 16 · 18 · 10 |
 | Korea | regiones-del-mundo | 8 (107 BC to today) | by country: KOR, PRK | 20 · 13 · 9 | 10 · 4 · 1 |
 | Madagascar and the Indian Ocean islands | regiones-del-mundo | 6 (3400 BC to today) | by country: MDG, COM, MUS, SYC, REU, MYT | 10 · 8 · 4 | 2 · 1 · 0 |
-| Mainland Southeast Asia | regiones-del-mundo | 13 (3400 BC to today) | by country: MMR, THA, LAO, KHM, VNM | 15 · 20 · 13 | 22 · 24 · 9 |
+| Mainland Southeast Asia | regiones-del-mundo | 13 (3400 BC to today) | by country: MMR, THA, LAO, KHM, VNM | 17 · 20 · 14 | 22 · 24 · 9 |
 | Manchuria | regiones-del-mundo | 18 (3400 BC to today) | no series of its own; counted in China (Yellow River and Yangtze basins) | 10 · 20 · 10 | 3 · 7 · 1 |
 | Melanesia | regiones-del-mundo | 4 (1350 BC to today) | by country: PNG, SLB, VUT, NCL, FJI | 9 · 9 · 8 | 8 · 10 · 2 |
 | Micronesia | regiones-del-mundo | 5 (3400 BC to today) | by country: FSM, PLW, GUM, MNP, MHL, NRU, KIR | 8 · 8 · 9 | 7 · 7 · 1 |

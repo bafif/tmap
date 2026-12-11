@@ -94,7 +94,7 @@ Eras: cantidad y período. Población: estimaciones curadas y países que suma l
 | Galecia (Gallaecia) (en Península ibérica) | mundo-celta | 9 (4800 a. C. a hoy) | sin serie propia; cuenta en Península ibérica | 9 · 10 · 10 | 7 · 16 · 7 |
 | Galia Cisalpina (en Italia) | mundo-celta | 15 (5500 a. C. a hoy) | sin serie propia; cuenta en Italia | 13 · 18 · 13 | 10 · 35 · 4 |
 | Nórico (en Alemania y los Países Bajos) | mundo-celta | 12 (5500 a. C. a hoy) | sin serie propia; cuenta en Alemania y los Países Bajos | 16 · 11 · 10 | 9 · 13 · 3 |
-| Afganistán | regiones-del-mundo | 15 (3400 a. C. a hoy) | por país: AFG | 19 · 18 · 15 | 11 · 14 · 5 |
+| Afganistán | regiones-del-mundo | 15 (3400 a. C. a hoy) | por país: AFG | 19 · 18 · 16 | 11 · 14 · 5 |
 | Amazonía andina (oriente peruano y boliviano) | regiones-del-mundo | 5 (1682 a hoy) | sin serie propia; cuenta en Andes centrales | 6 · 8 · 9 | 33 · 44 · 6 |
 | Aridoamérica (norte de México) | regiones-del-mundo | 4 (1546 a hoy) | sin serie propia; cuenta en Mesoamérica | 5 · 8 · 6 | 32 · 37 · 4 |
 | Asia central | regiones-del-mundo | 17 (3400 a. C. a hoy) | por país: KAZ, UZB, TKM, KGZ, TJK | 24 · 27 · 18 | 19 · 30 · 9 |
@@ -129,7 +129,7 @@ Eras: cantidad y período. Población: estimaciones curadas y países que suma l
 | Sahara (norte) | regiones-del-mundo | 7 (9000 a. C. a hoy) | sin serie propia; cuenta en Magreb | 6 · 8 · 10 | 13 · 7 · 4 |
 | Siberia | regiones-del-mundo | 14 (3400 a. C. a hoy) | sin serie propia; cuenta en Rus | 18 · 17 · 13 | 11 · 19 · 1 |
 | Sri Lanka | regiones-del-mundo | 8 (3400 a. C. a hoy) | por país: LKA, MDV | 8 · 6 · 6 | 1 · 0 · 0 |
-| Sudeste asiático continental | regiones-del-mundo | 13 (3400 a. C. a hoy) | por país: MMR, THA, LAO, KHM, VNM | 15 · 20 · 13 | 22 · 24 · 9 |
+| Sudeste asiático continental | regiones-del-mundo | 13 (3400 a. C. a hoy) | por país: MMR, THA, LAO, KHM, VNM | 17 · 20 · 14 | 22 · 24 · 9 |
 | Sudán y Sudán del Sur | regiones-del-mundo | 15 (3400 a. C. a hoy) | por país: SDN, SSD | 17 · 21 · 15 | 11 · 10 · 2 |
 | Sur de la India (Decán) | regiones-del-mundo | 13 (3400 a. C. a hoy) | sin serie propia; cuenta en India (cuencas del Indo y el Ganges) | 14 · 11 · 12 | 4 · 8 · 6 |
 | Taiwán | regiones-del-mundo | 7 (1624 a hoy) | por país: TWN | 12 · 12 · 10 | 4 · 8 · 0 |
