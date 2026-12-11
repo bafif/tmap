@@ -101,6 +101,54 @@ def extendida(ext, d, es_borrador):
         (avisos if es_borrador else errores).append(f"{d}/extendida: sin revisión humana (falta «revision»)")
 
 
+def controlar_respaldos(todo):
+    """Lo que sostiene cada entrada de eras y capas de las regiones (tools/enciclopedia/respaldos/capas.json).
+
+    Vive fuera de data/ porque la app no lo usa: no se empaqueta ni se descarga. Cada respaldo apunta a una entrada por
+    región, capa e índice, con su nombre para notar si la lista cambió.
+    """
+    ruta = RAIZ / "tools" / "enciclopedia" / "respaldos" / "capas.json"
+    if not ruta.exists():
+        return
+    fichas = {i for s in ("hechos", "lugares", "personas", "fuentes") for i in todo[s]}
+    vistos = set()
+    for n, r in enumerate(json.loads(ruta.read_text(encoding="utf-8"))):
+        d = f"respaldos/capas.json[{n}]"
+        reg = todo["regiones"].get(r.get("region"))
+        lista = (reg[1].get(r.get("capa")) or []) if reg and r.get("capa") in ("eras",) + CAPAS else None
+        if lista is None:
+            errores.append(f"{d}: no existe la región o la capa «{r.get('region')}/{r.get('capa')}»")
+            continue
+        i = r.get("indice")
+        if not isinstance(i, int) or not 0 <= i < len(lista):
+            errores.append(f"{d}: {r['region']}/{r['capa']} no tiene el índice {i!r}")
+            continue
+        if lista[i].get("nombre") != r.get("nombre"):
+            errores.append(f"{d}: {r['region']}/{r['capa']}[{i}] se llama «{lista[i].get('nombre')}», no "
+                           f"«{r.get('nombre')}» (¿se reordenó o se cambió el nombre?)")
+        clave = (r["region"], r["capa"], i)
+        if clave in vistos:
+            errores.append(f"{d}: {r['region']}/{r['capa']}[{i}] repetido")
+        vistos.add(clave)
+        if not r.get("respaldo"):
+            errores.append(f"{d}: {r['region']}/{r['capa']}[{i}] sin respaldo")
+        for x in r.get("respaldo") or []:
+            tipo, _, resto = str(x).partition(":")
+            if tipo == "ficha":
+                if resto not in fichas:
+                    errores.append(f"{d}: la ficha «{resto}» no existe")
+            elif tipo == "wikipedia":
+                idioma, _, titulo = resto.partition(":")
+                if idioma not in ("es", "en") or not titulo:
+                    errores.append(f"{d}: respaldo de Wikipedia mal escrito: «{x}»")
+            else:
+                errores.append(f"{d}: respaldo desconocido «{x}» (va «ficha:<id>» o «wikipedia:<es|en>:<título>»)")
+    total = sum(len(item.get(c) or []) for _, item in todo["regiones"].values() for c in ("eras",) + CAPAS)
+    if total > len(vistos):
+        avisos.append(f"{total - len(vistos)} de {total} entradas de eras y capas sin respaldo en "
+                      "tools/enciclopedia/respaldos/capas.json")
+
+
 def controlar_cobertura():
     """Avisa si la población o los informes de cobertura (docs/es/cobertura.md y docs/en/coverage.md) no están al día
     con los paquetes."""
@@ -340,6 +388,7 @@ def main():
         if sin:
             avisos.append(f"{len(sin)} enlaces de lectura sin copia archivada (corré python3 tools/enciclopedia/enlaces.py)")
 
+    controlar_respaldos(todo)
     controlar_cobertura()
 
     print("Totales:", ", ".join(f"{s}: {len(todo[s])}" for s in SECCIONES),

@@ -99,6 +99,12 @@ of the region out. The validator checks it.
   it runs: they aren't edited by hand. Curated estimates take precedence over them.
 - Any entry in `eras`, `demografia`, `religiones`, `culturas` or `idiomas` can carry a `nota` with whatever
   clarification it needs (uncertainty, debates).
+- What backs each entry in `eras`, `religiones`, `culturas` and `idiomas` (the articles and records it rests on) is not
+  kept in the package, because the app does not show it: it lives in `tools/enciclopedia/respaldos/capas.json`,
+  outside `data/`, so it is neither bundled nor downloaded. It is a list of `{"region", "capa", "indice", "nombre",
+  "respaldo"}`, where `respaldo` holds `ficha:<id>` (an event, place, person or source in the encyclopedia) or
+  `wikipedia:<es|en>:<title>`. `validar.py` checks that each index has that name (which is why entries are never
+  reordered) and that the records exist, and reports how many entries still have no backing.
 - `extendida` (optional): the extended entry, the full history in sections (level 3 of
   [the encyclopedia](../../docs/en/encyclopedia.md)). Every claim carries the `[n]` mark of its source in the text,
   and each section lists them in `citas`; every `n` is in `referencias` with its URL. It isn't published without

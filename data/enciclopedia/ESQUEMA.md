@@ -95,6 +95,12 @@ deja afuera pedazos de la región. El validador lo controla.
   corre: no se editan a mano. Las estimaciones curadas mandan sobre ellas.
 - Cualquier entrada de `eras`, `demografia`, `religiones`, `culturas` o `idiomas` puede llevar una `nota` con la
   aclaración que haga falta (incertidumbre, debates).
+- Lo que sostiene cada entrada de `eras`, `religiones`, `culturas` e `idiomas` (los artículos y las fichas en que se
+  basa) no va en el paquete, porque la app no lo muestra: va en `tools/enciclopedia/respaldos/capas.json`, fuera de
+  `data/`, así no se empaqueta ni se descarga. Es una lista de `{"region", "capa", "indice", "nombre", "respaldo"}`,
+  donde `respaldo` tiene `ficha:<id>` (un hecho, lugar, persona o fuente de la enciclopedia) o
+  `wikipedia:<es|en>:<título>`. `validar.py` comprueba que cada índice tenga ese nombre (por eso las entradas no se
+  reordenan) y que las fichas existan, y dice cuántas entradas no tienen respaldo todavía.
 - `extendida` (opcional): la ficha extendida, la historia completa por secciones (el nivel 3 de
   [la enciclopedia](../../docs/es/enciclopedia.md)). Cada afirmación lleva en el texto la marca `[n]` de su fuente, y
   cada sección la lista en `citas`; cada `n` está en `referencias` con su URL. No se publica sin `revision` (fecha y
