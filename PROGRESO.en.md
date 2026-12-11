@@ -166,6 +166,9 @@ What's covered and what's missing, region by region, is in [the coverage report]
       600 km² into a neighbour, so some own capitals fall in another entity or without an owner: Veii with Rome, Utica
       with Carthage, Kawa, Passaron of the Molossians, the Allobroges' and the Latin League's; those outlines need to be
       aligned with their neighbours or enlarged. The Cliopatria errors corrected here are reported to it.
+- [ ] **Backing for the layers of every region.** The eras and layers of Asia and the Near East list in
+      `tools/enciclopedia/respaldos/capas.json` the articles and records that back them; those of the rest of the
+      world do not yet: `validar.py` says how many are missing.
 
 ### Storage and downloads
 
@@ -188,6 +191,11 @@ is done when its threshold is crossed, not before.
       dead originals, still has to be run.
 - [ ] **Religion by country today** (Pew Research Center, 2010 and 2020) as one more series in the "Current country"
       block, and with it the religion layers of the world regions in the present era.
+- [ ] **Review what the app stores and loads.** Go through the whole app and its data looking for whatever makes no
+      sense to have there: fields and files the app loads but does not use, data shipped in `data/` (and therefore
+      bundled and downloaded) that the app never reads, and data kept in an object where it becomes inefficient
+      (repeated in every element, read whole to use a part, recomputed every year) that would be better elsewhere: a
+      separate index, a folder outside `data/`, or a file read only when needed.
 
 ### Open data at scale (0.4)
 

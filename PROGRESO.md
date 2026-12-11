@@ -168,6 +168,9 @@ Lo cubierto y lo que falta, región por región, está en [el informe de cobertu
       unos 600 km² con un vecino, y por eso algunas capitales propias caen en otra entidad o sin dueño: Veyes con Roma,
       Útica con Cartago, Kawa, Passarón de los molosos, la de los alóbroges y la de la Liga latina; hay que alinear esos
       contornos con los vecinos o agrandarlos. Los errores de Cliopatria que se corrigen acá se le reportan.
+- [ ] **Respaldo de las capas de todas las regiones.** Las eras y capas de Asia y Oriente Próximo tienen en
+      `tools/enciclopedia/respaldos/capas.json` los artículos y fichas que las sostienen; las del resto del mundo
+      todavía no: `validar.py` dice cuántas faltan.
 
 ### Almacenamiento y descargas
 
@@ -189,6 +192,11 @@ Cada paso se hace cuando se cruza su umbral, no antes.
       correrla encuentra más. Falta correr `--comprobar`, que lista los originales caídos.
 - [ ] **Religión por país hoy** (Pew Research Center, 2010 y 2020) como serie más del bloque «País actual», y con eso
       las capas de religión de las regiones del mundo en la época actual.
+- [ ] **Revisar qué guarda y qué carga la app.** Recorrer toda la app y sus datos en busca de lo que no tiene sentido
+      que esté ahí: campos y archivos que la app carga pero no usa, datos que viajan en `data/` (y se empaquetan y
+      descargan) sin que la app los lea, y datos guardados en un objeto donde se vuelven ineficientes (repetidos en
+      cada elemento, leídos enteros para usar una parte, recalculados en cada año) y que estarían mejor en otro lado:
+      un índice aparte, una carpeta fuera de `data/` o un archivo que se lee recién cuando hace falta.
 
 ### Datos abiertos a escala (0.4)
 
