@@ -10,7 +10,7 @@
 - **Tierra firme dentro de alguna región:** 99,6 % de los 135,4 millones de km² del mapa (sin la Antártida), medido con las 58 235 unidades del mapa.
 - **Población:** 64 regiones tienen serie propia y 43 se cuentan dentro de otra; 26 tienen además estimaciones curadas de especialistas.
 - **Capas:** 105 regiones con eras y 105 con religiones, culturas o idiomas.
-- **Elementos:** 4740 fuentes (245 sin lugar de escritura), 4807 personas, 5067 hechos y 1939 lugares.
+- **Elementos:** 4748 fuentes (243 sin lugar de escritura), 4828 personas, 5070 hechos y 1939 lugares.
 
 ## Población: qué parte del mundo cubre cada época
 
@@ -55,7 +55,7 @@ Eras: cantidad y período. Población: estimaciones curadas y países que suma l
 | Área maya (en Mesoamérica) | areas-culturales-de-america | 8 (11000 a. C. a hoy) | curada: Canuto et al. (750–750); sin serie propia; cuenta en Mesoamérica | 9 · 11 · 8 | 5 · 59 · 37 |
 | Ártico norteamericano (en Norteamérica (Estados Unidos y Canadá)) | areas-culturales-de-america | 6 (11000 a. C. a hoy) | curada: Ubelaker (1500–1500); sin serie propia; cuenta en Norteamérica (Estados Unidos y Canadá) | 7 · 10 · 10 | 18 · 30 · 6 |
 | Alemania y los Países Bajos | edad-media | 19 (5500 a. C. a hoy) | curada: Urlanis (1000–1500); por país: DEU, AUT, NLD, BEL, CHE, LUX, LIE | 24 · 18 · 15 | 257 · 207 · 40 |
-| Balcanes | edad-media | 12 (6500 a. C. a hoy) | por país: SRB, HRV, BIH, MNE, MKD, ALB, BGR, SVN, OWID_KOS | 14 · 25 · 18 | 83 · 57 · 5 |
+| Balcanes | edad-media | 12 (6500 a. C. a hoy) | por país: SRB, HRV, BIH, MNE, MKD, ALB, BGR, SVN, OWID_KOS | 14 · 25 · 18 | 83 · 59 · 5 |
 | Bohemia y Moravia | edad-media | 18 (5500 a. C. a hoy) | por país: CZE | 19 · 15 · 8 | 43 · 33 · 4 |
 | Britania | edad-media | 15 (5500 a. C. a hoy) | curada: Alcock, Harper, Urlanis (150–1500); por país: GBR, IMN, GGY, JEY | 18 · 18 · 15 | 403 · 352 · 95 |
 | Cerdeña y Córcega | edad-media | 9 (3400 a. C. a hoy) | sin serie propia; cuenta en Italia | 8 · 17 · 10 | 13 · 25 · 12 |
@@ -63,29 +63,29 @@ Eras: cantidad y período. Población: estimaciones curadas y países que suma l
 | Estepa póntica | edad-media | 13 (3400 a. C. a hoy) | sin serie propia; cuenta en Rus | 18 · 24 · 12 | 68 · 46 · 3 |
 | Finlandia | edad-media | 8 (3400 a. C. a hoy) | por país: FIN | 10 · 10 · 8 | 12 · 7 · 2 |
 | Francia | edad-media | 17 (5800 a. C. a hoy) | curada: Frier, Harper, Russell (14–1450); por país: FRA, MCO | 21 · 21 · 22 | 382 · 300 · 55 |
-| Hungría | edad-media | 17 (6000 a. C. a hoy) | curada: Russell (500–1450); por país: HUN, SVK | 24 · 29 · 16 | 40 · 44 · 9 |
+| Hungría | edad-media | 17 (6000 a. C. a hoy) | curada: Russell (500–1450); por país: HUN, SVK | 24 · 29 · 16 | 40 · 45 · 9 |
 | Irlanda | edad-media | 12 (5500 a. C. a hoy) | curada: Urlanis (1000–1500); por país: IRL | 10 · 8 · 10 | 136 · 72 · 35 |
 | Islandia | edad-media | 7 (3400 a. C. a hoy) | curada: Censo de Islandia de 1703 (1703–1703); por país: ISL | 8 · 4 · 4 | 11 · 6 · 2 |
 | Península ibérica | edad-media | 16 (5600 a. C. a hoy) | curada: Frier, Harper, Russell (14–1450); por país: ESP, PRT, AND, GIB | 23 · 27 · 23 | 243 · 239 · 77 |
 | Polonia | edad-media | 16 (5500 a. C. a hoy) | curada: Russell (1000–1450); por país: POL | 12 · 16 · 10 | 48 · 46 · 8 |
 | Prusia, Lituania y Livonia | edad-media | 9 (3400 a. C. a hoy) | por país: EST, LVA, LTU | 14 · 13 · 11 | 23 · 13 · 3 |
-| Rus | edad-media | 13 (3400 a. C. a hoy) | curada: Russell (1000–1450); por país: RUS, UKR, BLR | 18 · 25 · 21 | 125 · 72 · 9 |
+| Rus | edad-media | 13 (3400 a. C. a hoy) | curada: Russell (1000–1450); por país: RUS, UKR, BLR | 18 · 26 · 21 | 125 · 72 · 9 |
 | Sicilia y Malta | edad-media | 16 (3400 a. C. a hoy) | sin serie propia; cuenta en Italia | 12 · 16 · 14 | 23 · 23 · 15 |
-| Valaquia y Moldavia | edad-media | 10 (6000 a. C. a hoy) | por país: ROU, MDA | 15 · 30 · 21 | 31 · 21 · 0 |
+| Valaquia y Moldavia | edad-media | 10 (6000 a. C. a hoy) | por país: ROU, MDA | 15 · 30 · 21 | 31 · 22 · 0 |
 | Alto Egipto (en Egipto) | egipto | — | sin serie propia; cuenta en Egipto | — · — · — | 10 · 172 · 103 |
 | Bajo Egipto (en Egipto) | egipto | — | sin serie propia; cuenta en Egipto | — · — · — | 8 · 163 · 25 |
-| Egipto | egipto | 27 (5300 a. C. a hoy) | curada: Butzer (3000 a. C.–150 a. C.); por país: EGY | 12 · 13 · 10 | 292 · 353 · 172 |
+| Egipto | egipto | 27 (5300 a. C. a hoy) | curada: Butzer (3000 a. C.–150 a. C.); por país: EGY | 12 · 13 · 10 | 293 · 355 · 172 |
 | Nubia | egipto | 17 (3400 a. C. a hoy) | sin serie propia; cuenta en Sudán y Sudán del Sur | 11 · 13 · 14 | 33 · 59 · 34 |
-| Anatolia | mundo | 13 (3400 a. C. a hoy) | curada: Frier, Harper (14–164); por país: TUR | 17 · 17 · 20 | 209 · 291 · 82 |
+| Anatolia | mundo | 13 (3400 a. C. a hoy) | curada: Frier, Harper (14–164); por país: TUR | 17 · 17 · 20 | 212 · 292 · 82 |
 | Andes centrales | mundo | 10 (3400 a. C. a hoy) | por país: PER, BOL | 10 · 25 · 10 | 268 · 224 · 74 |
 | China (cuencas del Amarillo y el Yangtsé) | mundo | 15 (3400 a. C. a hoy) | curada: Hanshu, Sima Biao (2–140); por país: CHN, HKG, MAC | 10 · 11 · 6 | 62 · 87 · 26 |
-| Grecia | mundo | 12 (3400 a. C. a hoy) | por país: GRC | 13 · 17 · 14 | 138 · 175 · 123 |
+| Grecia | mundo | 12 (3400 a. C. a hoy) | por país: GRC | 13 · 17 · 14 | 140 · 176 · 123 |
 | India (cuencas del Indo y el Ganges) | mundo | 11 (3400 a. C. a hoy) | por país: IND, PAK, BGD, NPL, BTN | 7 · 10 · 5 | 56 · 78 · 38 |
-| Italia | mundo | 17 (6000 a. C. a hoy) | curada: Frier, Harper, Russell, Scheidel (14–1450); por país: ITA, SMR, VAT, MLT | 13 · 20 · 20 | 199 · 149 · 26 |
-| Levante | mundo | 16 (3500 a. C. a hoy) | suma de sus hijas: ISR, PSE, LBN, SYR, JOR | 17 · 14 · 14 | 104 · 391 · 174 |
+| Italia | mundo | 17 (6000 a. C. a hoy) | curada: Frier, Harper, Russell, Scheidel (14–1450); por país: ITA, SMR, VAT, MLT | 13 · 20 · 20 | 201 · 149 · 26 |
+| Levante | mundo | 16 (3500 a. C. a hoy) | suma de sus hijas: ISR, PSE, LBN, SYR, JOR | 17 · 14 · 14 | 104 · 392 · 174 |
 | Mesoamérica | mundo | 9 (3400 a. C. a hoy) | por país: MEX, GTM, BLZ, SLV | 8 · 24 · 10 | 303 · 227 · 98 |
-| Mesopotamia | mundo | 22 (4000 a. C. a hoy) | por país: IRQ | 9 · 11 · 12 | 246 · 346 · 103 |
-| Persia (meseta iraní) | mundo | 16 (3400 a. C. a hoy) | por país: IRN | 14 · 11 · 17 | 96 · 149 · 32 |
+| Mesopotamia | mundo | 22 (4000 a. C. a hoy) | por país: IRQ | 9 · 11 · 12 | 246 · 347 · 103 |
+| Persia (meseta iraní) | mundo | 16 (3400 a. C. a hoy) | por país: IRN | 14 · 11 · 17 | 96 · 150 · 32 |
 | Río de la Plata | mundo | 7 (10000 a. C. a hoy) | por país: ARG, URY, PRY | 6 · 14 · 6 | 511 · 588 · 94 |
 | Armórica (Bretaña) (en Francia) | mundo-celta | 8 (5000 a. C. a hoy) | sin serie propia; cuenta en Francia | 7 · 11 · 10 | 9 · 16 · 5 |
 | Caledonia (en Britania) | mundo-celta | 8 (4000 a. C. a hoy) | sin serie propia; cuenta en Britania | 10 · 10 · 11 | 10 · 31 · 17 |
@@ -105,7 +105,7 @@ Eras: cantidad y período. Población: estimaciones curadas y países que suma l
 | Chile | regiones-del-mundo | 5 (7000 a. C. a hoy) | por país: CHL | 14 · 19 · 13 | 87 · 119 · 19 |
 | China meridional | regiones-del-mundo | 10 (214 a. C. a hoy) | sin serie propia; cuenta en China (cuencas del Amarillo y el Yangtsé) | 11 · 5 · 7 | 5 · 11 · 0 |
 | Corea | regiones-del-mundo | 8 (107 a. C. a hoy) | por país: KOR, PRK | 20 · 13 · 9 | 10 · 4 · 1 |
-| Cáucaso | regiones-del-mundo | 13 (3400 a. C. a hoy) | por país: GEO, AZE | 17 · 24 · 20 | 9 · 15 · 7 |
+| Cáucaso | regiones-del-mundo | 13 (3400 a. C. a hoy) | por país: GEO, AZE | 17 · 24 · 20 | 9 · 16 · 7 |
 | Etiopía y el Cuerno de África | regiones-del-mundo | 9 (3400 a. C. a hoy) | por país: ETH, ERI, DJI, SOM | 13 · 10 · 13 | 13 · 12 · 3 |
 | Gran Chaco | regiones-del-mundo | 4 (1884 a hoy) | sin serie propia; cuenta en Río de la Plata | 8 · 7 · 7 | 85 · 22 · 2 |
 | Groenlandia | regiones-del-mundo | 6 (3400 a. C. a hoy) | por país: GRL | 9 · 6 · 6 | 30 · 25 · 6 |
@@ -140,14 +140,14 @@ Eras: cantidad y período. Población: estimaciones curadas y países que suma l
 | África central | regiones-del-mundo | 7 (3400 a. C. a hoy) | por país: TCD, CMR, CAF, GNQ, GAB, COG, COD, AGO, STP | 11 · 23 · 16 | 10 · 6 · 2 |
 | África occidental | regiones-del-mundo | 10 (3400 a. C. a hoy) | por país: SEN, GMB, GNB, GIN, SLE, LBR, CIV, GHA, TGO, BEN, NGA, BFA, MLI, NER, MRT, CPV | 9 · 31 · 14 | 14 · 11 · 9 |
 | África oriental (Grandes Lagos y costa suajili) | regiones-del-mundo | 7 (3200 a. C. a hoy) | por país: KEN, UGA, TZA, RWA, BDI | 15 · 17 · 15 | 14 · 10 · 6 |
-| Arabia | tierra-santa | 14 (3400 a. C. a hoy) | por país: SAU, YEM, OMN, ARE, QAT, BHR, KWT | 12 · 7 · 8 | 54 · 54 · 32 |
+| Arabia | tierra-santa | 14 (3400 a. C. a hoy) | por país: SAU, YEM, OMN, ARE, QAT, BHR, KWT | 12 · 7 · 8 | 54 · 55 · 32 |
 | Armenia (meseta armenia) | tierra-santa | 14 (3400 a. C. a hoy) | por país: ARM | 12 · 11 · 12 | 20 · 35 · 15 |
 | Chipre | tierra-santa | 15 (3400 a. C. a hoy) | por país: CYP | 8 · 7 · 8 | 14 · 32 · 16 |
 | Cilicia (en Anatolia) | tierra-santa | 8 (1500 a. C. a hoy) | sin serie propia; cuenta en Anatolia | 6 · 4 · 4 | 7 · 18 · 10 |
-| Líbano (en Levante) | tierra-santa | 9 (3000 a. C. a hoy) | por país: LBN | 5 · 5 · 4 | 55 · 59 · 10 |
-| Magreb | tierra-santa | 15 (3400 a. C. a hoy) | por país: MAR, DZA, TUN, LBY, ESH | 10 · 8 · 8 | 28 · 37 · 18 |
-| Siria (en Levante) | tierra-santa | 22 (3500 a. C. a hoy) | por país: SYR | 13 · 11 · 18 | 161 · 208 · 49 |
-| Tierra Santa (en Levante) | tierra-santa | 26 (12500 a. C. a hoy) | curada: Censos del Mandato británico de Palestina, DellaPergola, Oficina Central de Estadística de Israel, Village Statistics del gobierno del Mandato (1–2023); por país: ISR, PSE | 20 · 14 · 16 | 255 · 259 · 101 |
+| Líbano (en Levante) | tierra-santa | 9 (3000 a. C. a hoy) | por país: LBN | 5 · 5 · 4 | 56 · 59 · 10 |
+| Magreb | tierra-santa | 15 (3400 a. C. a hoy) | por país: MAR, DZA, TUN, LBY, ESH | 10 · 8 · 8 | 28 · 38 · 18 |
+| Siria (en Levante) | tierra-santa | 22 (3500 a. C. a hoy) | por país: SYR | 13 · 11 · 18 | 162 · 209 · 49 |
+| Tierra Santa (en Levante) | tierra-santa | 26 (12500 a. C. a hoy) | curada: Censos del Mandato británico de Palestina, DellaPergola, Oficina Central de Estadística de Israel, Village Statistics del gobierno del Mandato (1–2023); por país: ISR, PSE | 20 · 14 · 16 | 258 · 259 · 101 |
 | Transjordania (en Levante) | tierra-santa | 11 (1200 a. C. a hoy) | por país: JOR | 4 · 4 · 3 | 22 · 24 · 23 |
 
 ## Lo que falta

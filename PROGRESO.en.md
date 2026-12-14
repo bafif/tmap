@@ -49,13 +49,14 @@ What's covered and what's missing, region by region, is in [the coverage report]
       checks about fifty a day and, of the hundred checked, only returned reviews), and about 45 on sites that reject
       programs (Argentine court rulings and censuses, Gallica, HathiTrust, eScholarship, Science). From the Bronze and Iron
       Ages, 58 sources were searched while ORACC was not responding and the CDLI search was failing, and the online
-      candidate detection fails with the ancient dates of those packages. It is filled in rounds
-      until each package's report shows nothing but decided gaps.
+      candidate detection fails with the ancient dates of those packages. The succession detector takes a source's
+      Wikipedia article (usually the one about its subject: the culture, the empire) as if the source were that subject,
+      and opens links that are not missing; it has to stop counting sources. It is filled in rounds until each package's
+      report shows nothing but decided gaps.
 - [ ] **What is still missing from the Bronze Age.** Cultures and sites that the online detection flags and that have
       no entry (Véraza, Elp, Věteřov, Noua, Glasinac, Milavce, Deverel-Rimbury, Brnjica, the nuraghi of Sardinia, the
       Amarna period as a whole and the Theban necropolis), the cultures left out for lack of a source (Lola,
-      Begazy-Dandybai, Chust, Glazkovo, Ymyyakhtakh, Samus) and the minor sites of the Indus and Iran. Bogodiatar and Brogitaro
-      are the same person in two entries.
+      Begazy-Dandybai, Chust, Glazkovo, Ymyyakhtakh, Samus) and the minor sites of the Indus and Iran.
 - [ ] **The contemporary era outside Europe, the United States and Argentina.** Still missing are the 20th-century
       political history of Brazil, Mexico, Chile and the rest of Latin America, China after Mao, independent India,
       Africa after decolonization and Southeast Asia, with their own sources.

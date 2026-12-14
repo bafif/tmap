@@ -49,13 +49,14 @@ Lo cubierto y lo que falta, región por región, está en [el informe de cobertu
       de las cien revisadas, solo devolvió reseñas), y unas 45 en sitios que rechazan programas (fallos y censos
       argentinos, Gallica, HathiTrust, eScholarship, Science). De la Edad del Bronce y del Hierro quedan 58 fuentes que se
       buscaron cuando ORACC no respondía y la búsqueda de CDLI fallaba, y la detección de candidatos con red falla con las
-      fechas antiguas de esos paquetes. Se rellena por rondas hasta que el informe de cada paquete
-      no muestre nada más que lo decidido.
+      fechas antiguas de esos paquetes. El detector de sucesiones toma el artículo de Wikipedia de una fuente (que suele
+      ser el de su tema: la cultura, el imperio) como si la fuente fuera ese tema, y abre eslabones que no faltan; tiene
+      que dejar de contar las fuentes. Se rellena por rondas hasta que el informe de cada paquete no muestre nada más que
+      lo decidido.
 - [ ] **Lo que falta de la Edad del Bronce.** Culturas y sitios que la detección con red marca y no tienen ficha
       (Véraza, Elp, Věteřov, Noua, Glasinac, Milavce, Deverel-Rimbury, Brnjica, los nuragas de Cerdeña, el período de
       Amarna como conjunto y la necrópolis tebana), las culturas que salieron por falta de fuente (Lola, Begazy-Dandybai,
-      Chust, Glazkovo, Ymyyakhtakh, Samus) y los sitios menores del Indo y de Irán. Bogodiatar y Brogitaro son
-      la misma persona en dos fichas.
+      Chust, Glazkovo, Ymyyakhtakh, Samus) y los sitios menores del Indo y de Irán.
 - [ ] **La época contemporánea fuera de Europa, los Estados Unidos y la Argentina.** Faltan la historia política del
       siglo XX de Brasil, México, Chile y el resto de América Latina, China después de Mao, la India independiente,
       África después de la descolonización y el sudeste asiático, con sus fuentes propias.
