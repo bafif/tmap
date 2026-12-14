@@ -172,7 +172,9 @@ Lo cubierto y lo que falta, región por región, está en [el informe de cobertu
 - [ ] **Respaldo de las capas de todas las regiones.** Las eras y capas que se escribieron para Asia, Oriente
       Próximo, África, Oceanía y América tienen en `tools/enciclopedia/respaldos/capas.json` los artículos, fichas y
       obras que las sostienen; las de Europa y las más viejas de todas las regiones todavía no: `validar.py` dice
-      cuántas faltan.
+      cuántas faltan. De las de África, Oceanía y América, 139 no tienen fuente en lo investigado (continuaciones de
+      otra entrada, lenguas coloniales, colonos y «sin registro» sin base): hay que investigarlas en una ronda de
+      huecos.
 
 ### Almacenamiento y descargas
 

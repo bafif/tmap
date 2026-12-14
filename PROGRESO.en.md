@@ -170,7 +170,9 @@ What's covered and what's missing, region by region, is in [the coverage report]
 - [ ] **Backing for the layers of every region.** The eras and layers written for Asia, the Near East,
       Africa, Oceania and the Americas list in `tools/enciclopedia/respaldos/capas.json` the articles, records and
       works that back them; those of Europe and the older ones of every region do not yet: `validar.py` says how many
-      are missing.
+      are missing. Of those of Africa, Oceania and the Americas, 139 have no source in what was researched
+      (continuations of another entry, colonial languages, settlers and unsupported «no record» entries): a gap-filling
+      round has to research them.
 
 ### Storage and downloads
 
