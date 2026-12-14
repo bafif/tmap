@@ -12848,6 +12848,78 @@
       "por_que_importa": "Es el estudio moderno que más se cita para el yabgu oguz del Sir Daria, del que casi no hay fuentes de la época.",
       "leer": [],
       "confianza": "media"
+    },
+    {
+      "id": "pachymeres-historia",
+      "titulo": "Historia (Historia de Bizancio, 1255-1308)",
+      "titulo_original": "Συγγραφικαὶ ἱστορίαι",
+      "autor": "Jorge Paquimeres",
+      "autor_id": null,
+      "tipo": "primaria",
+      "genero": "cronica",
+      "escrita": {
+        "anio": 1308,
+        "aprox": true,
+        "lugar": "Constantinopla",
+        "lon": 28.976,
+        "lat": 41.012
+      },
+      "trata": {
+        "regiones": [
+          "anatolia",
+          "grecia"
+        ],
+        "desde": 1255,
+        "hasta": 1308
+      },
+      "idioma_original": "Griego",
+      "soporte": "Crónica en trece libros",
+      "resumen": "Historia bizantina en trece libros que retoma los hechos desde mediados de la década de 1250, donde los deja la de Jorge Acropolita, hasta 1308, y cuenta sobre todo los reinados de Miguel VIII y Andrónico II Paleólogo. Es la fuente contemporánea de los ataques turcos en Bitinia a comienzos del siglo XIV y de la batalla de Bafea contra las fuerzas de Osmán, a quien llama Atumán o Atmán.",
+      "por_que_importa": "Es el testimonio bizantino más cercano a los primeros años del principado otomano, de los que no queda ninguna fuente escrita en turco de esa época.",
+      "leer": [
+        {
+          "titulo": "Edición de Bekker (Corpus Scriptorum Historiae Byzantinae, Bonn, 1835), tomo 2, con los libros VII a XIII y la batalla de Bafea, en griego y latín, Internet Archive",
+          "url": "https://archive.org/details/georgiipachymer00pousgoog",
+          "idioma": "grc",
+          "dominio_publico": true
+        }
+      ],
+      "wikipedia": {
+        "es": "Jorge Paquimeres",
+        "en": "George Pachymeres"
+      },
+      "confianza": "alta"
+    },
+    {
+      "id": "asikpasazade-tevarih",
+      "titulo": "Tevârîh-i Âl-i Osman (Historia de la casa de Osmán)",
+      "titulo_original": "Tevârîh-i Âl-i ʿOsmân",
+      "autor": "Âşıkpaşazade",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "cronica",
+      "escrita": {
+        "anio": 1476,
+        "anio_hasta": 1484,
+        "aprox": true
+      },
+      "trata": {
+        "regiones": [
+          "anatolia",
+          "grecia"
+        ],
+        "desde": 1298,
+        "hasta": 1478
+      },
+      "idioma_original": "Turco otomano",
+      "soporte": "Crónica",
+      "resumen": "Crónica de la dinastía otomana desde su origen hacia 1298 hasta 1478 (la toma de Escútari), escrita en turco otomano por el derviche Ahmed, llamado Âşıkpaşazade, a partir de fuentes anteriores y, en lo que vivió, de lo que presenció. Es la primera crónica otomana en prosa turca que se conserva; sigue, hasta la batalla de Ankara (1402), una historia anterior, la de Yahşi Fakih, que se perdió. Halil İnalcık observó que ajusta los hechos a sus ideas previas.",
+      "por_que_importa": "Es la base de la tradición otomana sobre los orígenes del Estado, escrita más de un siglo después de Osmán I, por lo que no sirve como testimonio de su época.",
+      "leer": [],
+      "wikipedia": {
+        "en": "Aşıkpaşazade"
+      },
+      "confianza": "media"
     }
   ],
   "personas": [
@@ -15044,6 +15116,36 @@
         "en": "Abu Nuwas"
       },
       "wikidata": "Q5670"
+    },
+    {
+      "id": "jerjes-i",
+      "nombre": "Jerjes I",
+      "nacimiento": {
+        "anio": -519,
+        "aprox": true
+      },
+      "muerte": {
+        "anio": -465,
+        "aprox": false
+      },
+      "activo": {
+        "lugar": "Persépolis",
+        "lon": 52.891,
+        "lat": 29.934,
+        "desde": -486,
+        "hasta": -465,
+        "aprox": false
+      },
+      "roles": [
+        "rey"
+      ],
+      "resumen": "Cuarto Gran Rey del Imperio aqueménida (486-465 a. C.), hijo de Darío I y de Atosa, hija de Ciro II. Sofocó las revueltas de Egipto y Babilonia, invadió Grecia en 480 (Termópilas, Atenas, derrota naval en Salamina), completó las obras de Darío en Persépolis y Susa, y murió asesinado por Artabano, jefe de su guardia.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Jerjes I",
+        "en": "Xerxes I"
+      },
+      "wikidata": "Q129165"
     }
   ],
   "hechos": [
@@ -15718,7 +15820,7 @@
       "lon": 108.7,
       "lat": 34.33,
       "tipo": "politico",
-      "resumen": "El rey de Qin conquista el último de los reinos rivales y se proclama primer emperador. Se establece un Estado centralizado con prefecturas y estandarización.",
+      "resumen": "El rey de Qin conquista el último de los reinos rivales y se proclama primer emperador. Se establece un Estado centralizado con prefecturas y estandarización. La dinastía duró unos quince años: tras la muerte de Qin Shi Huang en 210 a. C., sus ministros Zhao Gao y Li Si pusieron en el trono a su hijo Huhai (Qin Er Shi); estallaron las rebeliones, Ziying se rindió a Liu Bang en 207 y Xiang Yu destruyó Xianyang en 206 a. C., fecha con que se suele dar por terminada.",
       "regiones": [
         "china"
       ],
@@ -15726,8 +15828,8 @@
         "shiji"
       ],
       "wikipedia": {
-        "es": "Qin Shi Huang",
-        "en": "Qin Shi Huang"
+        "es": "Dinastía Qin",
+        "en": "Qin dynasty"
       }
     },
     {
@@ -17850,6 +17952,63 @@
       "wikipedia": {
         "es": "Grecia clásica",
         "en": "Classical Greece"
+      }
+    },
+    {
+      "id": "ascenso-de-jerjes-i",
+      "titulo": "Jerjes I sucede a Darío I",
+      "anio": -486,
+      "anio_hasta": -484,
+      "aprox": false,
+      "lugar": "Persépolis",
+      "lon": 52.891,
+      "lat": 29.934,
+      "tipo": "politico",
+      "resumen": "Antes de partir contra Egipto, Darío I designa sucesor a Jerjes, su hijo mayor con Atosa, hija de Ciro, y muere en 486 a. C. Artobazanes, el mayor de los hijos de Darío, nacido antes de que reinara, reclamó el trono; Heródoto cuenta que Jerjes alegó su descendencia de Ciro y que lo apoyó el rey espartano exiliado Demarato. Jerjes fue coronado ese mismo año sin oposición en la corte y, en 484 a. C., sofocó la revuelta de Egipto y puso de sátrapa a su hermano Aquemenes.",
+      "regiones": [
+        "persia",
+        "egipto"
+      ],
+      "fuentes": [
+        "historias-herodoto"
+      ],
+      "wikipedia": {
+        "es": "Jerjes I",
+        "en": "Xerxes I"
+      }
+    },
+    {
+      "id": "imperio-otomano",
+      "titulo": "Imperio otomano",
+      "anio": 1299,
+      "anio_hasta": 1922,
+      "aprox": true,
+      "lugar": "Constantinopla",
+      "lon": 28.976,
+      "lat": 41.012,
+      "tipo": "politico",
+      "resumen": "Estado que nació de uno de los principados (beyliks) turcomanos que sucedieron al sultanato de Rum, el de Osmán I, en Bitinia, en el noroeste de Anatolia; tomó Constantinopla en 1453, llegó a abarcar el sureste de Europa, el Asia occidental y el norte de África, y duró hasta que se abolió el sultanato, el 1 de noviembre de 1922. La fecha de origen es convencional: 1299 es la que se le da a la fundación, pero casi no hay fuentes de la época de Osmán, y la crónica otomana en prosa más antigua que se conserva, la de Âşıkpaşazade, se escribió entre 1476 y 1484, más de siglo y medio después de la muerte de Osmán (1323 o 1324), y sigue una anterior, de Yahşi Fakih, que se perdió. El primer hecho que fecha una fuente contemporánea es la batalla de Bafea, que cuenta Paquimeres: la mayoría la pone el 27 de julio de 1302, con la cronología de Hammer, y algunos, desde Poussines y Gibbon hasta un estudio de 2017, en 1299.",
+      "regiones": [
+        "anatolia",
+        "grecia",
+        "levante",
+        "mesopotamia",
+        "balcanes",
+        "egipto",
+        "arabia",
+        "siria",
+        "magreb",
+        "hungria",
+        "rumania",
+        "caucaso"
+      ],
+      "fuentes": [
+        "pachymeres-historia",
+        "asikpasazade-tevarih"
+      ],
+      "wikipedia": {
+        "es": "Imperio otomano",
+        "en": "Ottoman Empire"
       }
     }
   ],

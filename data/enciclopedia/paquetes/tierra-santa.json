@@ -16062,7 +16062,9 @@
       "escrita": {
         "anio": 2013,
         "aprox": false,
-        "lugar": "Ginebra"
+        "lugar": "Ginebra",
+        "lon": 6.15,
+        "lat": 46.2
       },
       "trata": {
         "regiones": [
@@ -16260,6 +16262,184 @@
       "wikipedia": {
         "es": "Resolución 1403 del Consejo de Seguridad de las Naciones Unidas",
         "en": "United Nations Security Council Resolution 1403"
+      },
+      "confianza": "alta"
+    },
+    {
+      "id": "resolucion-340",
+      "titulo": "Resolución 340 del Consejo de Seguridad",
+      "titulo_original": null,
+      "autor": "Consejo de Seguridad de las Naciones Unidas",
+      "autor_id": null,
+      "tipo": "primaria",
+      "genero": "legal",
+      "escrita": {
+        "anio": 1973,
+        "aprox": false,
+        "lugar": "Nueva York",
+        "lon": -74.006,
+        "lat": 40.713
+      },
+      "trata": {
+        "regiones": [
+          "tierra-santa",
+          "egipto",
+          "siria"
+        ],
+        "desde": 1973,
+        "hasta": 1973
+      },
+      "idioma_original": "Inglés y francés",
+      "soporte": "Resolución",
+      "resumen": "Resolución del 25 de octubre de 1973, aprobada por 14 votos y sin participación de China, que ante las violaciones del alto el fuego de las resoluciones 338 y 339 exige un cese del fuego inmediato y completo y que las partes vuelvan a las posiciones que ocupaban a las 16:50 GMT del 22 de octubre. Pide al secretario general que aumente el número de observadores militares de la ONU a ambos lados y decide crear de inmediato una Fuerza de Emergencia de las Naciones Unidas, formada por personal de los Estados miembros salvo los miembros permanentes del Consejo.",
+      "por_que_importa": "Creó la segunda Fuerza de Emergencia de la ONU, que vigiló el alto el fuego entre Egipto e Israel al terminar la guerra de Yom Kipur.",
+      "leer": [
+        {
+          "titulo": "Texto inglés en Wikisource",
+          "url": "https://en.wikisource.org/wiki/United_Nations_Security_Council_Resolution_340",
+          "idioma": "en",
+          "dominio_publico": true
+        },
+        {
+          "titulo": "Texto en inglés en el sitio de documentos de la ONU",
+          "url": "https://docs.un.org/en/S/RES/340(1973)",
+          "idioma": "en",
+          "dominio_publico": false
+        }
+      ],
+      "wikipedia": {
+        "en": "United Nations Security Council Resolution 340"
+      },
+      "confianza": "alta"
+    },
+    {
+      "id": "resolucion-427",
+      "titulo": "Resolución 427 del Consejo de Seguridad",
+      "titulo_original": null,
+      "autor": "Consejo de Seguridad de las Naciones Unidas",
+      "autor_id": null,
+      "tipo": "primaria",
+      "genero": "legal",
+      "escrita": {
+        "anio": 1978,
+        "aprox": false,
+        "lugar": "Nueva York",
+        "lon": -74.006,
+        "lat": 40.713
+      },
+      "trata": {
+        "regiones": [
+          "libano"
+        ],
+        "desde": 1978,
+        "hasta": 1978
+      },
+      "idioma_original": "Inglés y francés",
+      "soporte": "Resolución",
+      "resumen": "Resolución del 3 de mayo de 1978, aprobada por 12 votos, con la abstención de Checoslovaquia y la Unión Soviética y sin participación de China, que aprueba el aumento de la Fuerza Provisional de las Naciones Unidas en el Líbano (FPNUL) de 4.000 a unos 6.000 efectivos, pedido por el secretario general. Toma nota del retiro de fuerzas israelíes hasta entonces, pide a Israel que complete su retiro de todo el territorio libanés sin más demora, deplora los ataques contra la fuerza y exige que todas las partes en el Líbano la respeten.",
+      "por_que_importa": "Reforzó a la FPNUL, creada en marzo de 1978, después de la invasión israelí del sur del Líbano.",
+      "leer": [
+        {
+          "titulo": "Texto inglés en Wikisource",
+          "url": "https://en.wikisource.org/wiki/United_Nations_Security_Council_Resolution_427",
+          "idioma": "en",
+          "dominio_publico": true
+        },
+        {
+          "titulo": "Texto en inglés en el sitio de documentos de la ONU",
+          "url": "https://docs.un.org/en/S/RES/427(1978)",
+          "idioma": "en",
+          "dominio_publico": false
+        }
+      ],
+      "wikipedia": {
+        "en": "United Nations Security Council Resolution 427"
+      },
+      "confianza": "alta"
+    },
+    {
+      "id": "edicto-de-milan",
+      "titulo": "Edicto de Milán",
+      "titulo_original": "Edictum Mediolanense",
+      "autor": "Constantino I y Licinio",
+      "autor_id": "constantino-i",
+      "tipo": "primaria",
+      "genero": "legal",
+      "escrita": {
+        "anio": 313,
+        "aprox": false,
+        "lugar": "Nicomedia",
+        "lon": 29.918,
+        "lat": 40.763
+      },
+      "trata": {
+        "regiones": [
+          "tierra-santa"
+        ],
+        "desde": 313,
+        "hasta": 313
+      },
+      "idioma_original": "Latín y griego",
+      "soporte": "Carta",
+      "resumen": "Acuerdo de febrero de 313 entre Constantino y Licinio, reunidos en Milán, de tratar con benevolencia a los cristianos y dar libertad de culto a todos, con la restitución a las iglesias de sus bienes. No se conserva como edicto: llega como una carta de Licinio a un gobernador provincial (el de Bitinia, en la versión de Lactancio), escrita en nombre de los dos emperadores y expuesta en Nicomedia el 13 de junio de 313, que Lactancio da en latín y Eusebio de Cesarea traduce al griego. El historiador Paul Veyne sostiene, en Quand notre monde est devenu chrétien (2007), que no fue un edicto sino un mandatum que ampliaba la tolerancia ya decretada por Galerio en 311.",
+      "por_que_importa": "Dio existencia legal al cristianismo en el Oriente romano, también en Siria Palestina, donde la carta que conserva Eusebio pudo copiarse de un ejemplar expuesto en Cesarea.",
+      "leer": [
+        {
+          "titulo": "Carta de Licinio en la Historia eclesiástica de Eusebio (X, 5), traducción inglesa en Wikisource",
+          "url": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers%3A_Series_II/Volume_I/Church_History_of_Eusebius/Book_X/Chapter_5",
+          "idioma": "en",
+          "dominio_publico": true
+        },
+        {
+          "titulo": "Texto latino de Lactancio en Wikisource (la carta está en el capítulo 48)",
+          "url": "https://la.wikisource.org/wiki/De_mortibus_persecutorum",
+          "idioma": "la",
+          "dominio_publico": true
+        }
+      ],
+      "wikipedia": {
+        "es": "Edicto de Milán",
+        "en": "Edict of Milan"
+      },
+      "confianza": "alta"
+    },
+    {
+      "id": "contra-los-galileos",
+      "titulo": "Contra los galileos",
+      "titulo_original": "Κατὰ Γαλιλαίων",
+      "autor": "Juliano el Apóstata",
+      "autor_id": "juliano",
+      "tipo": "primaria",
+      "genero": "ensayo",
+      "escrita": {
+        "anio": 362,
+        "anio_hasta": 363,
+        "aprox": false,
+        "lugar": "Antioquía",
+        "lon": 36.182,
+        "lat": 36.205
+      },
+      "trata": {
+        "regiones": [
+          "tierra-santa"
+        ],
+        "desde": 362,
+        "hasta": 363
+      },
+      "idioma_original": "Griego",
+      "soporte": "Tratado",
+      "resumen": "Ensayo polémico de Juliano, escrito en Antioquía durante el invierno de 362-363, que expone lo que el emperador veía como errores y peligros del cristianismo, contrapone el Génesis al Timeo de Platón y presenta a los cristianos como apóstatas del judaísmo, al que consideraba una religión antigua y digna de respeto. El texto original se perdió; se lo conoce por las extensas citas de Cirilo de Alejandría en su refutación, escrita entre 434 y 441, que cubre solo el primer libro de los tres.",
+      "por_que_importa": "Muestra la actitud de Juliano hacia el judaísmo, la misma de su proyecto de reconstruir el templo de Jerusalén (363). Cirilo lo tuvo por una de las obras anticristianas más importantes.",
+      "leer": [
+        {
+          "titulo": "Traducción inglesa de W. C. Wright (1923) en Wikisource",
+          "url": "https://en.wikisource.org/wiki/The_Works_of_the_Emperor_Julian/Against_the_Galileans",
+          "idioma": "en",
+          "dominio_publico": true
+        }
+      ],
+      "wikipedia": {
+        "en": "Against the Galileans"
       },
       "confianza": "alta"
     }
@@ -16790,7 +16970,9 @@
         "emperador"
       ],
       "resumen": "El primer emperador cristiano, que legalizó el cristianismo en 313 y presidió el concilio de Nicea. Mandó construir el Santo Sepulcro y otras basílicas, con lo que Palestina se volvió la Tierra Santa de los cristianos.",
-      "obras": [],
+      "obras": [
+        "edicto-de-milan"
+      ],
       "wikipedia": {
         "es": "Constantino I",
         "en": "Constantine the Great"
@@ -16875,7 +17057,9 @@
         "filósofo"
       ],
       "resumen": "Último emperador pagano, educado en el neoplatonismo. En 363 ordenó reconstruir el templo de Jerusalén para desmentir las profecías cristianas, pero las obras se abandonaron tras un incendio y su muerte en Persia.",
-      "obras": [],
+      "obras": [
+        "contra-los-galileos"
+      ],
       "wikipedia": {
         "es": "Juliano el Apóstata",
         "en": "Julian (emperor)"
@@ -24352,6 +24536,441 @@
         "en": "Israel Katz"
       },
       "wikidata": "Q487304"
+    },
+    {
+      "id": "walid-ii",
+      "nombre": "Al-Walid II",
+      "nacimiento": {
+        "anio": 709,
+        "aprox": true
+      },
+      "muerte": {
+        "anio": 744,
+        "aprox": false,
+        "lugar": "Al-Bakhra, cerca de Palmira",
+        "lon": 38.27,
+        "lat": 34.55
+      },
+      "activo": {
+        "lugar": "Damasco",
+        "lon": 36.292,
+        "lat": 33.513,
+        "desde": 743,
+        "hasta": 744,
+        "aprox": false
+      },
+      "roles": [
+        "califa"
+      ],
+      "resumen": "Undécimo califa omeya, hijo de Yazid II, que sucedió a su tío Hisham el 6 de febrero de 743 y reinó poco más de un año. Hisham, que quiso pasar la sucesión a su hijo Maslama, le recortó la asignación y él se retiró a una residencia remota del desierto (quizá Qasr Tuba, en el desierto de Jordania). Ya califa, encarceló a su primo Sulaymán ibn Hisham y entregó a Jálid al-Qasrí a su enemigo Yusuf ibn Umar, que lo torturó hasta matarlo; su fama de disoluto y esos actos alentaron la conspiración de su primo Yazid III. Cuando este tomó Damasco, huyó a al-Bakhra, un castillo cerca de Palmira, y allí lo mataron en abril de 744 (las fuentes no coinciden en el día: 16 o 17).",
+      "obras": [],
+      "wikipedia": {
+        "es": "Walid II",
+        "en": "Al-Walid II"
+      },
+      "wikidata": "Q128307"
+    },
+    {
+      "id": "yazid-iii",
+      "nombre": "Yazid III",
+      "nacimiento": {
+        "anio": 701,
+        "aprox": false
+      },
+      "muerte": {
+        "anio": 744,
+        "aprox": false,
+        "lugar": "Damasco",
+        "lon": 36.292,
+        "lat": 33.513
+      },
+      "activo": {
+        "lugar": "Damasco",
+        "lon": 36.292,
+        "lat": 33.513,
+        "desde": 744,
+        "hasta": 744,
+        "aprox": false
+      },
+      "roles": [
+        "califa"
+      ],
+      "resumen": "Duodécimo califa omeya, hijo de al-Walid I y de una princesa de origen iranio, apodado al-Nāqis («el que recorta») por haber reducido en un 10 % los estipendios del ejército. Encabezó el golpe contra su primo al-Walid II, al que acusaba de inmoralidad y de favorecer a los árabes qaysíes, y tomó Damasco en abril de 744; prometió gobernar según el Corán y la Sunna y no gastar en obras ni en su familia. Homs no lo reconoció y Marwán ibn Muhámmad, gobernador de Armenia, acabó aceptándolo. Murió de un tumor cerebral el 3 o el 4 de octubre de 744 (Wikidata da el 25 de septiembre) y designó heredero a su hermano Ibrahim.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Yazid III",
+        "en": "Yazid III"
+      },
+      "wikidata": "Q128413"
+    },
+    {
+      "id": "ibrahim-ibn-al-walid",
+      "nombre": "Ibrahim ibn al-Walid",
+      "muerte": {
+        "anio": 750,
+        "aprox": false
+      },
+      "activo": {
+        "lugar": "Damasco",
+        "lon": 36.292,
+        "lat": 33.513,
+        "desde": 744,
+        "hasta": 744,
+        "aprox": false
+      },
+      "roles": [
+        "califa"
+      ],
+      "resumen": "Penúltimo califa omeya, hijo de al-Walid I, designado heredero por su hermano Yazid III y califa a la muerte de este en octubre de 744. Marwán ibn Muhámmad, gobernador de Armenia, se sublevó en nombre de los hijos presos de al-Walid II; Sulaymán ibn Hisham lo enfrentó cerca de Baalbek y perdió, y Ibrahim huyó a Palmira, después de que Sulaymán hiciera ejecutar a los hijos de al-Walid II. Volvió a Damasco y se sometió a Marwán, que fue proclamado califa; los abasíes lo ejecutaron el 25 de enero de 750 en la purga de los omeyas.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Ibrahim ibn Al-Walid",
+        "en": "Ibrahim ibn al-Walid"
+      },
+      "wikidata": "Q128416"
+    },
+    {
+      "id": "marwan-ii",
+      "nombre": "Marwán II",
+      "nacimiento": {
+        "anio": 691,
+        "aprox": true
+      },
+      "muerte": {
+        "anio": 750,
+        "aprox": false,
+        "lugar": "Busir (Egipto)"
+      },
+      "roles": [
+        "califa"
+      ],
+      "resumen": "Decimocuarto y último califa omeya, hijo de Muhámmad ibn Marwán y nieto de Marwán I; nació hacia 691 (la tradición lo ubica hacia 695 y Wikidata da 688). Gobernador de Armenia desde 732-733, se proclamó califa en 744, a la muerte de Yazid III, sin reconocer al sucesor designado, Ibrahim. Su reinado se fue en sofocar revueltas: el cerco de diez meses a Homs, la jariyí y, en el verano de 745, la de los kalbíes de Palestina, que se alzaron con su gobernador Thabit ibn Nuʿaym, sitiaron Tiberíades y llevaron la revuelta por toda Siria; Marwán la fue sometiendo ciudad por ciudad, levantó el sitio de Damasco y el de Tiberíades. Mientras tanto los abasíes, sublevados en 747, ganaban Jorasán. Derrotado en el Gran Zab (enero de 750), huyó por Damasco, Transjordania y Palestina hasta Egipto, donde lo mataron en Busir el 6 de agosto de 750.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Marwan II",
+        "en": "Marwan II"
+      },
+      "wikidata": "Q128371"
+    },
+    {
+      "id": "al-mustain",
+      "nombre": "Al-Mustaín",
+      "nacimiento": {
+        "anio": 836,
+        "aprox": false
+      },
+      "muerte": {
+        "anio": 866,
+        "aprox": false,
+        "lugar": "Cerca de Samarra",
+        "lon": 43.886,
+        "lat": 34.196
+      },
+      "activo": {
+        "lugar": "Samarra",
+        "lon": 43.886,
+        "lat": 34.196,
+        "desde": 862,
+        "hasta": 865,
+        "aprox": false
+      },
+      "roles": [
+        "califa"
+      ],
+      "resumen": "Califa abasí (862-866), hijo del príncipe Muhámmad ibn al-Mutasim y sobrino de al-Mutawákkil, al que los jefes turcos eligieron en junio de 862, tras la muerte de al-Muntásir, y no a al-Mutazz, en plena «anarquía de Samarra»; el poder lo tuvieron esos jefes. En 863 los ejércitos de Armenia y Asia Menor sufrieron la derrota de Lalakaon frente a Bizancio y en 864 sus fuerzas sofocaron la rebelión alí de Yahya ibn Umar y una revuelta en Homs, en Siria. En 865 huyó de Samarra a Bagdad, donde lo sitiaron los partidarios de al-Mutazz; abdicó en enero de 866 con la promesa de retirarse al Hiyaz y por orden de al-Mutazz lo ejecutaron el 17 de octubre de 866 (Wikidata da el 16).",
+      "obras": [],
+      "wikipedia": {
+        "es": "Al-Musta'ín",
+        "en": "Al-Musta'in"
+      },
+      "wikidata": "Q284157"
+    },
+    {
+      "id": "al-mutazz",
+      "nombre": "Al-Mutazz",
+      "nacimiento": {
+        "anio": 847,
+        "aprox": false
+      },
+      "muerte": {
+        "anio": 869,
+        "aprox": false,
+        "lugar": "Samarra",
+        "lon": 43.886,
+        "lat": 34.196
+      },
+      "activo": {
+        "lugar": "Samarra",
+        "lon": 43.886,
+        "lat": 34.196,
+        "desde": 866,
+        "hasta": 869,
+        "aprox": false
+      },
+      "roles": [
+        "califa"
+      ],
+      "resumen": "Califa abasí (866-869), hijo de al-Mutawákkil, al que los jefes turcos liberaron y proclamaron en 865, durante el sitio de Bagdad, y que quedó como único califa en enero de 866 con la abdicación de al-Mustaín. En Palestina, Isa ibn al-Shaykh, gobernador de Jund Filastín, no lo reconoció y al-Nawshari salió a combatirlo junto al Jordán; Isa fue vencido y huyó a Egipto, pero en diciembre de 866 consiguió que lo volvieran a nombrar gobernador de Palestina y del Jordán, y desde Ramla armó un estado beduino casi independiente (hacia 867-870): se quedaba con los impuestos y asaltaba las caravanas de tributo de Egipto. En 868 nombró a Ahmad ibn Tulún gobernador de Egipto, origen de los tuluníes. Sin dinero para pagar a la tropa turca, lo depusieron a mediados de julio de 869 y murió preso el 16 (las fuentes no coinciden: 15 o 16 de julio).",
+      "obras": [],
+      "wikipedia": {
+        "es": "Al-Mu'tazz",
+        "en": "Al-Mu'tazz"
+      },
+      "wikidata": "Q281989"
+    },
+    {
+      "id": "al-muhtadi",
+      "nombre": "Al-Muhtadí",
+      "nacimiento": {
+        "anio": 833,
+        "aprox": false
+      },
+      "muerte": {
+        "anio": 870,
+        "aprox": false,
+        "lugar": "Samarra",
+        "lon": 43.886,
+        "lat": 34.196
+      },
+      "activo": {
+        "lugar": "Samarra",
+        "lon": 43.886,
+        "lat": 34.196,
+        "desde": 869,
+        "hasta": 870,
+        "aprox": false
+      },
+      "roles": [
+        "califa"
+      ],
+      "resumen": "Califa abasí (julio de 869 a junio de 870), hijo de al-Wathiq, al que los jefes turcos eligieron tras la muerte de al-Mutazz. Vivió con austeridad, presidió en persona los tribunales de agravios y quiso restaurar la autoridad del califa frente a los jefes turcos. En 869 ofreció a Isa ibn al-Shaykh, el gobernador de Palestina que se había hecho casi independiente, el perdón a cambio del tesoro que se había apropiado (750.000 dinares, según al-Kindi); cuando Isa se negó, mandó contra él a Ahmad ibn Tulún, gobernador de Egipto, cuyo ejército llegó a al-Arish y recibió allí la orden de volver. Lo asesinaron los turcos el 21 de junio de 870 (nació en 833, aunque Wikidata lo da en 825).",
+      "obras": [],
+      "wikipedia": {
+        "es": "Al-Muhtadi",
+        "en": "Al-Muhtadi"
+      },
+      "wikidata": "Q293458"
+    },
+    {
+      "id": "al-mutamid",
+      "nombre": "Al-Mutámid",
+      "nacimiento": {
+        "anio": 842,
+        "aprox": true
+      },
+      "muerte": {
+        "anio": 892,
+        "aprox": false
+      },
+      "activo": {
+        "lugar": "Samarra",
+        "lon": 43.886,
+        "lat": 34.196,
+        "desde": 870,
+        "hasta": 892,
+        "aprox": false
+      },
+      "roles": [
+        "califa"
+      ],
+      "resumen": "Decimoquinto califa abasí, hijo de al-Mutawákkil, cuyo reinado (870-892) cerró la «anarquía de Samarra»; el poder lo tuvo su hermano al-Muwaffaq, que mandaba el ejército. En el oeste, Ahmad ibn Tulún, gobernador de Egipto, se volvió autónomo: con el aval del califa recibió en 877-878 el gobierno de toda Siria y de la frontera con Bizancio, y en 882 el califa huyó de Samarra hacia sus dominios, con mensajeros ya en Damasco; Ishaq ibn Kundaj lo alcanzó en al-Hadita, sobre el Éufrates, y lo devolvió en febrero de 883, obligado a repudiar a Ibn Tulún. Murió el 14 de octubre de 892 (Wikidata da el 15).",
+      "obras": [],
+      "wikipedia": {
+        "es": "Al-Mu'tamid (califa)",
+        "en": "Al-Mu'tamid"
+      },
+      "wikidata": "Q284721"
+    },
+    {
+      "id": "al-mutadid",
+      "nombre": "Al-Mutádid",
+      "nacimiento": {
+        "anio": 854,
+        "aprox": true
+      },
+      "muerte": {
+        "anio": 902,
+        "aprox": false,
+        "lugar": "Bagdad",
+        "lon": 44.366,
+        "lat": 33.315
+      },
+      "activo": {
+        "lugar": "Bagdad",
+        "lon": 44.366,
+        "lat": 33.315,
+        "desde": 892,
+        "hasta": 902,
+        "aprox": false
+      },
+      "roles": [
+        "califa"
+      ],
+      "resumen": "Decimosexto califa abasí, hijo de al-Muwaffaq (nacido Talha) y sobrino del califa al-Mutámid. Su padre lo llevó a sus campañas y lo crió para la guerra, y él heredó su mando en junio de 891; nació hacia 854 o hacia 861 (las crónicas le dan 38 o 31 años al subir al trono). Como general, en 885 empujó a los tuluníes hasta Palestina, pero Khumarawayh lo derrotó en Tawahin el 6 de abril. Ya califa, en 893 reconfirmó a Khumarawayh como emir autónomo de Egipto y Siria a cambio de un tributo y se casó él mismo con su hija Qatr al-Nada; muerto Khumarawayh en 896, obtuvo del nuevo emir que le devolviera toda Siria al norte de Homs. Murió en el palacio Hasani de Bagdad el 5 de abril de 902.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Al-Mutádid (califa)",
+        "en": "Al-Mu'tadid"
+      },
+      "wikidata": "Q284567"
+    },
+    {
+      "id": "al-muktafi",
+      "nombre": "Al-Muktafí",
+      "nacimiento": {
+        "anio": 877,
+        "aprox": true
+      },
+      "muerte": {
+        "anio": 908,
+        "aprox": false,
+        "lugar": "Bagdad",
+        "lon": 44.366,
+        "lat": 33.315
+      },
+      "activo": {
+        "lugar": "Bagdad",
+        "lon": 44.366,
+        "lat": 33.315,
+        "desde": 902,
+        "hasta": 908,
+        "aprox": false
+      },
+      "roles": [
+        "califa"
+      ],
+      "resumen": "Decimoséptimo califa abasí, hijo de al-Mutádid (su reinado, 902-908). Los qarmatas, que atacaban Siria desde Palmira, sitiaron Damasco en 902; en 903 salió con el ejército a Raqqa y sus generales los derrotaron cerca de Damasco y, el 29 de noviembre de 903, cerca de Hama. En 904-905 recuperó de los tuluníes el sur de Siria y Egipto: el ejército abasí llegó a Fustat en enero de 905, la dinastía tulúní terminó y sus miembros fueron llevados a Bagdad. Una nueva incursión qarmata de beduinos kalbíes, en 906, saqueó Tiberíades.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Al-Muktafi",
+        "en": "Al-Muktafi"
+      },
+      "wikidata": "Q284701"
+    },
+    {
+      "id": "al-adil-i",
+      "nombre": "Al-Adil I",
+      "nacimiento": {
+        "anio": 1145,
+        "aprox": false
+      },
+      "muerte": {
+        "anio": 1218,
+        "aprox": false,
+        "lugar": "Damasco",
+        "lon": 36.292,
+        "lat": 33.513
+      },
+      "activo": {
+        "lugar": "Damasco",
+        "lon": 36.292,
+        "lat": 33.513,
+        "desde": 1196,
+        "hasta": 1218,
+        "aprox": false
+      },
+      "roles": [
+        "sultán"
+      ],
+      "resumen": "Sultán ayubí de Egipto y Siria, hermano menor de Saladino, a quien sirvió como gobernador de Egipto y de Alepo; a la muerte de Saladino (1193) gobernaba las provincias septentrionales, arbitró entre sus sobrinos al-Afdal y al-Aziz, tomó Damasco en 1196 y, tras vencer a al-Afdal en 1200, quedó como soberano de Egipto y Siria durante casi dos décadas. Cuidó la paz con los estados cruzados para evitar una nueva cruzada, reforzó las defensas de sus dominios (la ciudadela de Damasco) y en 1217, cuando desembarcó en Acre la Quinta Cruzada, llevó sus fuerzas a Palestina sin éxito. Murió en campaña en agosto de 1218, con los cruzados ya en Damieta, y lo sucedió su hijo al-Kámil.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Al-Adil I",
+        "en": "Al-Adil I"
+      },
+      "wikidata": "Q285133"
+    },
+    {
+      "id": "al-adil-ii",
+      "nombre": "Al-Adil II",
+      "nacimiento": {
+        "anio": 1221,
+        "aprox": true
+      },
+      "muerte": {
+        "anio": 1248,
+        "aprox": false
+      },
+      "activo": {
+        "lugar": "El Cairo",
+        "lon": 31.262,
+        "lat": 30.05,
+        "desde": 1238,
+        "hasta": 1240,
+        "aprox": false
+      },
+      "roles": [
+        "sultán"
+      ],
+      "resumen": "Sultán ayubí de Egipto (1238-1240), hijo de al-Kámil, a quien sucedió sin estar preparado para gobernar. Su medio hermano as-Salih Ayyub, que había perdido Damasco en septiembre de 1239 y estuvo preso en Kerak hasta que en abril de 1240 an-Nasir Dawud lo liberó y se alió con él, aprovechó la anarquía: las propias tropas del sultán apresaron a al-Adil II y Ayyub entró en El Cairo en junio de 1240. Al-Adil II murió preso en 1248.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Al-Adil II",
+        "en": "Al-Adil II"
+      },
+      "wikidata": "Q294314"
+    },
+    {
+      "id": "as-salih-ayyub",
+      "nombre": "As-Salih Ayyub",
+      "nacimiento": {
+        "anio": 1205,
+        "aprox": false,
+        "lugar": "El Cairo",
+        "lon": 31.262,
+        "lat": 30.05
+      },
+      "muerte": {
+        "anio": 1249,
+        "aprox": false,
+        "lugar": "Mansura",
+        "lon": 31.383,
+        "lat": 31.05
+      },
+      "activo": {
+        "lugar": "El Cairo",
+        "lon": 31.262,
+        "lat": 30.05,
+        "desde": 1240,
+        "hasta": 1249,
+        "aprox": false
+      },
+      "roles": [
+        "sultán"
+      ],
+      "resumen": "Sultán ayubí de Egipto (1240-1249), hijo de al-Kámil y de una concubina nubia, que gobernaba las tierras de su padre en la Yazira (Hasankeyf, desde 1232), tomó Damasco en 1239 y la perdió ese septiembre a manos de su tío as-Salih Ismail. Para controlar a sus rivales ayubíes de Siria compró mamelucos kipchaks, de los que salió la Bahriyya, y se apoyó en los jorezmitas, que saquearon Jerusalén en el verano de 1244 y lo ayudaron a vencer en La Forbie (17-18 de octubre de 1244). En 1245 tomó Damasco; en 1246 se volvió contra los jorezmitas, que fueron derrotados cerca de Homs (las fuentes no coinciden en quién los venció: el propio as-Salih o al-Mansur Ibrahim, emir de Homs). La pérdida de Jerusalén llevó a Luis IX a la Séptima Cruzada: murió en Mansura el 22 de noviembre de 1249, en plena invasión, cuando los cruzados ya ocupaban Damieta.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Al-Salih Ayyub",
+        "en": "As-Salih Ayyub"
+      },
+      "wikidata": "Q293559"
+    },
+    {
+      "id": "turan-shah",
+      "nombre": "Turan Shah",
+      "muerte": {
+        "anio": 1250,
+        "aprox": false
+      },
+      "activo": {
+        "lugar": "Mansura",
+        "lon": 31.383,
+        "lat": 31.05,
+        "desde": 1250,
+        "hasta": 1250,
+        "aprox": false
+      },
+      "roles": [
+        "sultán"
+      ],
+      "resumen": "Último sultán ayubí de la línea principal en Egipto, hijo de as-Salih Ayyub, que lo tenía lejos, en Hasankeyf. El 4 de enero de 1250 llegó a Qusayr, cerca de Damasco, y al día siguiente, en su entrada solemne, lo proclamaron sultán; llegó a Mansura a fines de febrero (las fuentes no coinciden en el día: 23 o 28). Sobre su papel en la batalla de Fariskur (abril de 1250), última de la Séptima Cruzada, donde cayó prisionero Luis IX, las fuentes no coinciden: unas dicen que condujo a los egipcios y otras atribuyen la victoria a los mamelucos de su padre, que ya habían vencido a los cruzados. Los mamelucos bahríes, ofendidos porque los apartó de los cargos, lo mataron el 2 de mayo de 1250 tras un banquete, a manos de mamelucos encabezados por Baybars (otros relatos dan a Faris ad-Din Aktai); Joinville describe el asesinato en detalle.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Turan Shah",
+        "en": "Al-Muazzam Turanshah"
+      },
+      "wikidata": "Q327189"
     }
   ],
   "hechos": [

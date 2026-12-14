@@ -10805,57 +10805,19 @@
       ],
       "culturas": [
         {
-          "desde": 410,
-          "hasta": 600,
-          "nombre": "Eslava (cultura de Kiev, Penkovka y Praga-Korchak)",
-          "familia": "eslava",
-          "peso": "importante",
-          "nota": "De 410 a 500 lo eslavo se apoya en la cultura de Kiev (siglos III a V), la primera cultura arqueológica identificable como eslava; desde el siglo VI, en la de Penkovka, que se identifica con los antes, y en la de Praga-Korchak, con los esclavenos. Atribuir etnias a culturas arqueológicas se discute."
-        },
-        {
-          "desde": 410,
-          "hasta": 600,
-          "nombre": "Báltica (bálticos del Dniéper)",
-          "familia": "baltica",
-          "peso": "importante",
-          "nota": "La zona del bosque era báltica (Dnieper Balts); la cultura de Kolochin se atribuye a bálticos o a eslavos."
-        },
-        {
-          "desde": 410,
-          "hasta": 600,
-          "nombre": "Finoúgria (cultura de Dyakovo)",
-          "familia": "finesa",
-          "peso": "importante",
-          "nota": "La cultura de Dyakovo, de los ríos Moscova, Oka y Volga, es una de las más antiguas culturas finoúgrias conocidas; se discute cuánto pesó la influencia báltica."
-        },
-        {
-          "desde": 600,
-          "hasta": null,
-          "nombre": "Eslava oriental",
-          "familia": "eslava-oriental",
-          "peso": "mayoritaria",
-          "nota": "Los eslavos orientales se asientan en la región entre los siglos VI y VIII."
-        },
-        {
-          "desde": 862,
-          "hasta": 1000,
-          "nombre": "Varega (escandinava)",
-          "familia": "nordica",
-          "peso": "minoritaria"
-        },
-        {
-          "desde": 1240,
-          "hasta": null,
-          "nombre": "Tártara",
-          "familia": "turca",
-          "peso": "minoritaria"
-        },
-        {
           "desde": -3400,
           "hasta": -2950,
           "nombre": "Cucuteni-Trypillia",
           "familia": "neolitica-europea",
           "peso": "mayoritaria"
+        },
+        {
+          "desde": -3400,
+          "hasta": -500,
+          "nombre": "Cazadores-recolectores de los bosques del norte (pocos sitios excavados)",
+          "familia": "cazadores-recolectores-del-norte",
+          "peso": "importante",
+          "nota": "Del norte de la región se sabe poco: lo excavado muestra cazadores y pescadores con cerámica de peine o de impresiones de tejido."
         },
         {
           "desde": -2950,
@@ -10880,11 +10842,27 @@
           "nota": "Patrón de entierros con bronces similares, de Fenoscandia a Mongolia."
         },
         {
+          "desde": -2199,
+          "hasta": -1501,
+          "nombre": "Bronce del bosque y la estepa boscosa: Babyno, Sosnitsa, Trzciniec y otras",
+          "familia": "bronce-europeo",
+          "peso": "mayoritaria",
+          "nota": "Conocida solo por la arqueología: la bibliografía agrupa varias culturas locales del Bronce. Se cubre con una entrada genérica porque ninguna cultura concreta ocupa toda la región: Babyno es del centro y el sur de Ucrania, y Komarov y Gáva-Holigrady, solo del oeste. No hay textos."
+        },
+        {
           "desde": -1500,
           "hasta": -1200,
           "nombre": "Komarov",
           "familia": "bronce-europeo",
           "peso": "importante"
+        },
+        {
+          "desde": -1500,
+          "hasta": -800,
+          "nombre": "Bronce final del bosque y la estepa boscosa (Sosnitsa, Komarov y otras)",
+          "familia": "bronce-europeo",
+          "peso": "mayoritaria",
+          "nota": "Conocida solo por la arqueología. Komarov (1500-1200) es del curso medio del Dniéster y Gáva-Holigrady, del oeste; el resto de la región es mal conocido. No hay textos."
         },
         {
           "desde": -1200,
@@ -10895,44 +10873,12 @@
           "nota": "Cultura del Bronce tardío del oeste de Ucrania, el este de Eslovaquia y el noroeste de Rumania."
         },
         {
-          "desde": -3400,
-          "hasta": -500,
-          "nombre": "Cazadores-recolectores de los bosques del norte (pocos sitios excavados)",
-          "familia": "cazadores-recolectores-del-norte",
-          "peso": "importante",
-          "nota": "Del norte de la región se sabe poco: lo excavado muestra cazadores y pescadores con cerámica de peine o de impresiones de tejido."
-        },
-        {
-          "desde": -2199,
-          "hasta": -1501,
-          "nombre": "Bronce del bosque y la estepa boscosa: Babyno, Sosnitsa, Trzciniec y otras",
-          "familia": "bronce-europeo",
-          "peso": "mayoritaria",
-          "nota": "Conocida solo por la arqueología: la bibliografía agrupa varias culturas locales del Bronce. Se cubre con una entrada genérica porque ninguna cultura concreta ocupa toda la región: Babyno es del centro y el sur de Ucrania, y Komarov y Gáva-Holigrady, solo del oeste. No hay textos."
-        },
-        {
           "desde": -799,
           "hasta": -251,
           "nombre": "Milograd, Yukhnov, Dyakovo y otras culturas del Hierro temprano",
           "familia": "hierro-europa-oriental",
           "peso": "mayoritaria",
           "nota": "Conocidas solo por la arqueología. Milograd (desde el siglo VII a. C.), en el Dniéper y el Pripiat, se atribuye a bálticos o a eslavos tempranos; Dyakovo (Moscova, Oka, Volga), a antepasados de pueblos finoúgrios con influencia báltica."
-        },
-        {
-          "desde": -250,
-          "hasta": 99,
-          "nombre": "Zarubintsy y Yukhnov",
-          "familia": "hierro-europa-oriental",
-          "peso": "mayoritaria",
-          "nota": "Zarubintsy (siglo III a. C. a I d. C.) se vincula con eslavos tempranos o bálticos, con influencia de La Tène y de los nómadas."
-        },
-        {
-          "desde": 100,
-          "hasta": 409,
-          "nombre": "Culturas de Kiev, Chernyakhov y Dyakovo tardío",
-          "familia": "hierro-europa-oriental",
-          "peso": "mayoritaria",
-          "nota": "Conocidas por la arqueología; la cultura de Kiev (siglos III a V) se considera eslava y la de Chernyakhov, multiétnica."
         },
         {
           "desde": -700,
@@ -10951,12 +10897,20 @@
           "nota": "Los hidrónimos de nombre báltico del alto Dniéper muestran que antes hubo hablantes de lenguas bálticas al norte y al este del Pripiat. Su relación con Milograd se discute. Atribución discutida: que Milograd sea báltica se discute; otros la ligan a los neuros de Heródoto."
         },
         {
-          "desde": 250,
+          "desde": -250,
+          "hasta": 99,
+          "nombre": "Zarubintsy y Yukhnov",
+          "familia": "hierro-europa-oriental",
+          "peso": "mayoritaria",
+          "nota": "Zarubintsy (siglo III a. C. a I d. C.) se vincula con eslavos tempranos o bálticos, con influencia de La Tène y de los nómadas."
+        },
+        {
+          "desde": 100,
           "hasta": 409,
-          "nombre": "Cultura de Kiev (eslava)",
-          "familia": "eslava",
-          "peso": "importante",
-          "nota": "Es la primera cultura arqueológica considerada eslava; la atribución la sostienen Sedov y otros, y hay quienes la ponen en duda."
+          "nombre": "Culturas de Kiev, Chernyakhov y Dyakovo tardío",
+          "familia": "hierro-europa-oriental",
+          "peso": "mayoritaria",
+          "nota": "Conocidas por la arqueología; la cultura de Kiev (siglos III a V) se considera eslava y la de Chernyakhov, multiétnica."
         },
         {
           "desde": 200,
@@ -10967,12 +10921,74 @@
           "nota": "La cultura de Chernyakhov (siglos II a V) se asocia con los godos que menciona Jordanes, pero reúne también poblaciones getodacias y sármatas, y su atribución étnica se discute."
         },
         {
-          "desde": 1388,
+          "desde": 250,
+          "hasta": 409,
+          "nombre": "Cultura de Kiev (eslava)",
+          "familia": "eslava",
+          "peso": "importante",
+          "nota": "Es la primera cultura arqueológica considerada eslava; la atribución la sostienen Sedov y otros, y hay quienes la ponen en duda."
+        },
+        {
+          "desde": 410,
+          "hasta": 600,
+          "nombre": "Eslava (cultura de Kiev, Penkovka y Praga-Korchak)",
+          "familia": "eslava",
+          "peso": "importante",
+          "nota": "De 410 a 500 lo eslavo se apoya en la cultura de Kiev (siglos III a V), la primera cultura arqueológica identificable como eslava; desde el siglo VI, en la de Penkovka, que se identifica con los antes, y en la de Praga-Korchak, con los esclavenos. Atribuir etnias a culturas arqueológicas se discute."
+        },
+        {
+          "desde": 410,
+          "hasta": 600,
+          "nombre": "Báltica (bálticos del Dniéper)",
+          "familia": "baltica",
+          "peso": "importante",
+          "nota": "La zona del bosque era báltica (Dnieper Balts); la cultura de Kolochin se atribuye a bálticos o a eslavos."
+        },
+        {
+          "desde": 410,
+          "hasta": 600,
+          "nombre": "Finoúgria (cultura de Dyakovo)",
+          "familia": "finesa",
+          "peso": "importante",
+          "nota": "La cultura de Dyakovo, de los ríos Moscova, Oka y Volga, es una de las más antiguas culturas finoúgrias conocidas; se discute cuánto pesó la influencia báltica."
+        },
+        {
+          "desde": 410,
+          "hasta": 599,
+          "nombre": "Kiev tardía, Kolochin, Penkovka, Tushemlia y Dyakovo",
+          "familia": "hierro-europa-oriental",
+          "peso": "mayoritaria",
+          "nota": "Conocidas solo por la arqueología. En los siglos V y VI el bosque del norte era báltico (Tushemlia-Bantserovshchina; la cultura de Kolochin se discute entre bálticos y eslavos) y fínico (Dyakovo, merios); los eslavos llegan al Volga-Oka y a Nóvgorod en los siglos VII y VIII. Que la cultura de Kiev sea eslava es la tesis de Sedov; Curta y Barford sitúan eslavos identificables desde el siglo VI. No hay una población claramente mayoritaria: se las agrupa para cubrir el tramo."
+        },
+        {
+          "desde": 600,
           "hasta": null,
-          "nombre": "Asquenazí (judíos de Polonia-Lituania y la Zona de Residencia)",
-          "familia": "askenazi",
+          "nombre": "Eslava oriental",
+          "familia": "eslava-oriental",
+          "peso": "mayoritaria",
+          "nota": "Los eslavos orientales se asientan en la región entre los siglos VI y VIII."
+        },
+        {
+          "desde": 700,
+          "hasta": 950,
+          "nombre": "Sáltovo-Mayaki (alanos, búlgaros y jázaros del Don y el Donets)",
+          "familia": "estepa-euroasiatica",
           "peso": "minoritaria",
-          "nota": "La Shoá destruyó casi todas las comunidades en 1941-1944."
+          "nota": "Cultura arqueológica de la estepa boscosa entre el Don y el Dniéper, de unos 700 a 950, que debe su nombre a Verjni Saltiv (Donets) y Mayatskoye (Don). Se conoce por la arqueología: se la asocia con alanos, búlgaros y jázaros, pero la atribución a un pueblo concreto se discute."
+        },
+        {
+          "desde": 862,
+          "hasta": 1000,
+          "nombre": "Varega (escandinava)",
+          "familia": "nordica",
+          "peso": "minoritaria"
+        },
+        {
+          "desde": 1240,
+          "hasta": null,
+          "nombre": "Tártara",
+          "familia": "turca",
+          "peso": "minoritaria"
         },
         {
           "desde": 1349,
@@ -10983,20 +10999,12 @@
           "nota": "En el oeste de Ucrania los polacos terminan con los traslados de 1944-1946; quedan en el oeste de Bielorrusia (alrededor del 3,1 % de la población de Bielorrusia, según el censo de 2019)."
         },
         {
-          "desde": -1500,
-          "hasta": -800,
-          "nombre": "Bronce final del bosque y la estepa boscosa (Sosnitsa, Komarov y otras)",
-          "familia": "bronce-europeo",
-          "peso": "mayoritaria",
-          "nota": "Conocida solo por la arqueología. Komarov (1500-1200) es del curso medio del Dniéster y Gáva-Holigrady, del oeste; el resto de la región es mal conocido. No hay textos."
-        },
-        {
-          "desde": 410,
-          "hasta": 599,
-          "nombre": "Kiev tardía, Kolochin, Penkovka, Tushemlia y Dyakovo",
-          "familia": "hierro-europa-oriental",
-          "peso": "mayoritaria",
-          "nota": "Conocidas solo por la arqueología. En los siglos V y VI el bosque del norte era báltico (Tushemlia-Bantserovshchina; la cultura de Kolochin se discute entre bálticos y eslavos) y fínico (Dyakovo, merios); los eslavos llegan al Volga-Oka y a Nóvgorod en los siglos VII y VIII. Que la cultura de Kiev sea eslava es la tesis de Sedov; Curta y Barford sitúan eslavos identificables desde el siglo VI. No hay una población claramente mayoritaria: se las agrupa para cubrir el tramo."
+          "desde": 1388,
+          "hasta": null,
+          "nombre": "Asquenazí (judíos de Polonia-Lituania y la Zona de Residencia)",
+          "familia": "askenazi",
+          "peso": "minoritaria",
+          "nota": "La Shoá destruyó casi todas las comunidades en 1941-1944."
         }
       ],
       "idiomas": [
@@ -27428,6 +27436,93 @@
       "por_que_importa": "Sirve para ubicar a los antas en el Dniéper medio y es la lectura alternativa a las de Curta y Kardaras sobre su fin.",
       "leer": [],
       "confianza": "media"
+    },
+    {
+      "id": "tomo-a-flaviano",
+      "titulo": "Tomo a Flaviano",
+      "titulo_original": "Tomus ad Flavianum",
+      "autor": "León I el Magno",
+      "autor_id": "leon-i-el-magno",
+      "tipo": "primaria",
+      "genero": "epistolar",
+      "escrita": {
+        "anio": 449,
+        "aprox": false,
+        "lugar": "Roma",
+        "lon": 12.4964,
+        "lat": 41.9028
+      },
+      "trata": {
+        "regiones": [
+          "anatolia",
+          "italia"
+        ],
+        "desde": 449,
+        "hasta": 451
+      },
+      "idioma_original": "Latín",
+      "soporte": "Carta",
+      "resumen": "Carta dogmática de León I a Flaviano, patriarca de Constantinopla, que había excomulgado a Eutiques; Eutiques apeló a Roma. El papa rechaza la postura de Eutiques y sostiene que en Cristo hay dos naturalezas, divina y humana, unidas en una sola persona. El Concilio de Calcedonia (451) la aprobó como exposición de la doctrina; varias Iglesias orientales, luego llamadas Iglesias ortodoxas orientales, la rechazaron por considerarla nestoriana.",
+      "por_que_importa": "Es el texto en que Roma fijó su posición cristológica y la base doctrinal de la definición de Calcedonia, que dividió a las Iglesias orientales.",
+      "leer": [
+        {
+          "titulo": "Texto latino en Wikisource",
+          "url": "https://la.wikisource.org/wiki/Tomus_ad_Flavianum",
+          "idioma": "la",
+          "dominio_publico": true
+        },
+        {
+          "titulo": "Traducción inglesa en Wikisource",
+          "url": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers%3A_Series_II/Volume_XIV/The_Fourth_Ecumenical_Council/The_Tome_of_St._Leo",
+          "idioma": "en",
+          "dominio_publico": true
+        }
+      ],
+      "wikipedia": {
+        "es": "Tomo a Flaviano",
+        "en": "Leo's Tome"
+      },
+      "confianza": "alta"
+    },
+    {
+      "id": "cantico-de-las-criaturas",
+      "titulo": "Cántico de las criaturas",
+      "titulo_original": "Cantico delle creature",
+      "autor": "Francisco de Asís",
+      "autor_id": "francisco-de-asis",
+      "tipo": "primaria",
+      "genero": "poesia",
+      "escrita": {
+        "anio": 1225,
+        "aprox": true,
+        "lugar": "San Damián",
+        "lon": 12.618,
+        "lat": 43.062
+      },
+      "trata": {
+        "regiones": [
+          "italia"
+        ],
+        "desde": 1224,
+        "hasta": 1226
+      },
+      "idioma_original": "Italiano (dialecto umbro)",
+      "soporte": "Poema",
+      "resumen": "Himno de alabanza compuesto por Francisco de Asís en dialecto umbro, no en latín, hacia 1225, cuando estaba gravemente enfermo y casi ciego en San Damián; las cronologías lo sitúan entre fines de 1224 y el verano de 1225. Alaba al Creador por el sol, la luna, el viento, el agua, el fuego y la tierra, y termina con la alabanza por la muerte corporal. Según la Compilación de Asís, la estrofa del perdón la agregó meses después, para reconciliar al obispo y al podestá de Asís, y la de la hermana muerte, a fines de septiembre de 1226, poco antes de morir.",
+      "por_que_importa": "Se considera una de las primeras obras de la literatura en italiano con autor conocido.",
+      "leer": [
+        {
+          "titulo": "Texto italiano en Wikisource",
+          "url": "https://it.wikisource.org/wiki/Cantico_di_Frate_Sole",
+          "idioma": "it",
+          "dominio_publico": true
+        }
+      ],
+      "wikipedia": {
+        "es": "Cántico de las criaturas",
+        "en": "Canticle of the Sun"
+      },
+      "confianza": "alta"
     }
   ],
   "personas": [
@@ -34241,7 +34336,9 @@
         "fundador"
       ],
       "resumen": "Hijo de un mercader de Asís que eligió una vida de pobreza absoluta y fundó la orden de los frailes menores. Su Cántico de las criaturas es uno de los primeros poemas en italiano.",
-      "obras": [],
+      "obras": [
+        "cantico-de-las-criaturas"
+      ],
       "wikipedia": {
         "es": "Francisco de Asís",
         "en": "Francis of Assisi"
@@ -35191,7 +35288,9 @@
         "papa"
       ],
       "resumen": "Papa de 440 a 461. Su carta a Flaviano de Constantinopla (el Tomo a Flaviano) fijó la doctrina de las dos naturalezas de Cristo en una sola persona, que el Concilio de Calcedonia (451) adoptó. Según Próspero de Aquitania, en 452 convenció a Atila de retirarse de Italia; los historiadores discuten cuánto pesó su gestión frente al hambre y las epidemias en el ejército huno. Desarrolló la idea de la autoridad del obispo de Roma como sucesor de Pedro.",
-      "obras": [],
+      "obras": [
+        "tomo-a-flaviano"
+      ],
       "wikipedia": {
         "es": "León I (papa)",
         "en": "Pope Leo I"
@@ -38141,13 +38240,217 @@
       "roles": [
         "reina"
       ],
-      "resumen": "Nacida en 1468 (Wikidata la da en 1470), hija de Gastón de Foix, príncipe de Viana, y de Magdalena de Valois, hermana de Luis XI. Reina de Navarra desde 1483, cuando murió su hermano Francisco Febo, bajo la regencia de su madre; su tío Juan de Foix reclamó el trono con la ley sálica y se reavivó la guerra entre beaumonteses y agramonteses. Se casó con Juan de Albret (en 1484 o en 1486, según la fuente) y ambos fueron coronados en Pamplona en 1494, año en que ella tomó el gobierno. En julio de 1512 el duque de Alba ocupó Pamplona en nombre de Fernando el Católico y los reyes se refugiaron en Bearne; en 1515 la Alta Navarra se incorporó a Castilla. Murió el 12 de febrero de 1517.",
+      "resumen": "Nacida en 1468 (Wikidata la da en 1470), hija de Gastón de Foix, príncipe de Viana, y de Magdalena de Valois, hermana de Luis XI. Reina de Navarra desde 1483, cuando murió su hermano Francisco Febo, bajo la regencia de su madre; su tío Juan de Foix reclamó el trono con la ley sálica y se reavivó la guerra entre beaumonteses y agramonteses. Se casó con Juan de Albret el 14 de junio de 1484 y ambos fueron coronados en Pamplona en 1494, año en que ella tomó el gobierno. En julio de 1512 el duque de Alba ocupó Pamplona en nombre de Fernando el Católico y los reyes se refugiaron en Bearne; en 1515 la Alta Navarra se incorporó a Castilla. Murió el 12 de febrero de 1517.",
       "obras": [],
       "wikipedia": {
         "es": "Catalina I de Navarra",
         "en": "Catherine of Navarre"
       },
       "wikidata": "Q236896"
+    },
+    {
+      "id": "yahya-al-muhtal",
+      "nombre": "Yahya al-Muhtal",
+      "muerte": {
+        "anio": 1036,
+        "aprox": true
+      },
+      "activo": {
+        "lugar": "Córdoba",
+        "lon": -4.78,
+        "lat": 37.89,
+        "desde": 1021,
+        "hasta": 1026,
+        "aprox": false
+      },
+      "roles": [
+        "califa"
+      ],
+      "resumen": "Tercer y último califa hammudí de Córdoba, hijo de Alí ben Hamud al-Násir y sobrino de al-Cásim al-Mamún. Se negó a reconocer a su tío, entró en Córdoba con sus bereberes y fue proclamado con el título de al-Mutalí el 13 de agosto de 1021; volvió a Málaga y en febrero de 1023 al-Cásim recuperó la ciudad, hasta que una nueva rebelión de los cordobeses lo expulsó y eligieron a un omeya. Yahya apresó a al-Cásim en Jerez, volvió a ocupar Córdoba el 9 de noviembre de 1025 y la dejó en marzo de 1026 a cargo de su visir, de modo que el trono pasó a los omeyas. Siguió usando el título de califa desde Málaga, donde fundó la taifa de Málaga y gobernó hasta su muerte, que las fuentes ponen en 1035 o 1036.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Yahya al-Muhtal",
+        "en": "Yahya ibn Ali ibn Hammud al-Mu'tali"
+      },
+      "wikidata": "Q1931590"
+    },
+    {
+      "id": "abderraman-v",
+      "nombre": "Abderramán V",
+      "nacimiento": {
+        "anio": 1001,
+        "aprox": false
+      },
+      "muerte": {
+        "anio": 1024,
+        "aprox": false
+      },
+      "activo": {
+        "lugar": "Córdoba",
+        "lon": -4.78,
+        "lat": 37.89,
+        "desde": 1023,
+        "hasta": 1024,
+        "aprox": false
+      },
+      "roles": [
+        "califa"
+      ],
+      "resumen": "Bisnieto de Abderramán III. Los cordobeses, que acababan de expulsar a al-Cásim al-Mamún y querían volver a los omeyas, lo proclamaron califa el 2 de diciembre de 1023, con el título de al-Mustázhir. Joven y sin tesoro ni ejército propio, subió los impuestos y contrató a una milicia bereber, y a las pocas semanas una multitud de obreros sin trabajo asaltó el palacio y proclamó a su primo Muhammad III, que lo mandó ejecutar. Reinó 47 días, del 2 de diciembre de 1023 al 17 de enero de 1024.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Abderramán V",
+        "en": "Abd al-Rahman V"
+      },
+      "wikidata": "Q307458"
+    },
+    {
+      "id": "muhammad-iii-de-cordoba",
+      "nombre": "Muhámmad III",
+      "muerte": {
+        "anio": 1025,
+        "aprox": false
+      },
+      "activo": {
+        "lugar": "Córdoba",
+        "lon": -4.78,
+        "lat": 37.89,
+        "desde": 1024,
+        "hasta": 1025,
+        "aprox": false
+      },
+      "roles": [
+        "califa"
+      ],
+      "resumen": "Bisnieto de Abderramán III, elegido califa el 17 de enero de 1024 por la multitud que había derrocado a Abderramán V, a quien mandó ejecutar, con el título de al-Mustakfí. Su gobierno fue inestable, y en 1025, al saber que Yahya al-Muhtal marchaba sobre Córdoba, huyó disfrazado, de cantor según unas versiones y de mujer según otras, hacia la Marca Superior. Murió poco después: unas versiones dicen que lo envenenó un cortesano que lo acompañaba y otras que lo mataron en Uclés. Fue padre de la poeta Wallada.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Muhámmad III",
+        "en": "Muhammad III of Córdoba"
+      },
+      "wikidata": "Q919001"
+    },
+    {
+      "id": "hisham-iii",
+      "nombre": "Hisham III",
+      "nacimiento": {
+        "anio": 975,
+        "aprox": false
+      },
+      "muerte": {
+        "anio": 1036,
+        "aprox": false
+      },
+      "activo": {
+        "lugar": "Córdoba",
+        "lon": -4.78,
+        "lat": 37.89,
+        "desde": 1027,
+        "hasta": 1031,
+        "aprox": false
+      },
+      "roles": [
+        "califa"
+      ],
+      "resumen": "Último califa omeya de Córdoba, hermano de Abderramán IV. Tras casi un año sin califa, la aristocracia cordobesa lo proclamó en Alpuente el 4 de junio de 1027, pero no entró en Córdoba hasta diciembre de 1029. Delegó el gobierno en su visir Hakam ben Said, cuya subida de impuestos provocó la oposición de los ulemas; el asesinato del visir (noviembre de 1031) desató una revuelta y fue desterrado, con lo que terminó el califato. Murió en 1036 en el exilio, en Lérida o en Balaguer, según las fuentes.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Hisham III",
+        "en": "Hisham III of Córdoba"
+      },
+      "wikidata": "Q962721"
+    },
+    {
+      "id": "pseudo-hisham",
+      "nombre": "Pseudo-Hisham (Jalaf)",
+      "muerte": {
+        "anio": 1044,
+        "aprox": true
+      },
+      "activo": {
+        "lugar": "Sevilla",
+        "lon": -5.995,
+        "lat": 37.389,
+        "desde": 1035,
+        "hasta": 1044,
+        "aprox": true
+      },
+      "roles": [
+        "pretendiente"
+      ],
+      "resumen": "Jalaf, un artesano de esparto que en 1035 se hizo pasar en Calatrava la Vieja por el califa Hisham II, desaparecido en 1013. Expulsado de allí, lo acogió en Sevilla Abu al-Qasim, el gobernante abadí, que lo presentó como el califa verdadero, se hizo su hayib y gobernó en su nombre; varias taifas lo reconocieron y acuñaron moneda con su nombre, mientras Córdoba retiraba su reconocimiento y sabios coetáneos como Ibn Hayyan e Ibn Hazm lo tuvieron por impostor. Abu al-Qasim murió en 1042 y su hijo Abbad II al-Mutádid mantuvo la ficción; en 1060 anunció que el califa había muerto en 1044, y esa fecha viene solo de lo que anunció al-Mutádid, parte interesada. Los historiadores lo tienen por impostor: Gil Martínez habla de una «gran farsa» que Abu al-Qasim aprovechó, y Catlos, de un trampolín ideológico para los abadíes, que carecían de autoridad califal.",
+      "obras": [],
+      "wikipedia": {
+        "en": "Pseudo-Hisham"
+      },
+      "wikidata": "Q141144592"
+    },
+    {
+      "id": "gaston-iv-de-foix",
+      "nombre": "Gastón IV de Foix",
+      "nacimiento": {
+        "anio": 1423,
+        "aprox": false
+      },
+      "muerte": {
+        "anio": 1472,
+        "aprox": false,
+        "lugar": "Roncesvalles",
+        "lon": -1.319,
+        "lat": 43.008
+      },
+      "activo": {
+        "lugar": "Pau",
+        "lon": -0.37,
+        "lat": 43.301,
+        "desde": 1436,
+        "hasta": 1472,
+        "aprox": false
+      },
+      "roles": [
+        "conde"
+      ],
+      "resumen": "Conde de Foix y de Bigorra y vizconde de Bearne desde 1436, casado en 1441 con Leonor, hija de Juan II de Navarra y Blanca I. Juan II le prometió la sucesión del trono de Navarra y le encargó el gobierno del reino; Gastón colaboró con el rey de Francia en la reconquista de Guyena y fue vizconde de Narbona desde 1447. Murió en 1472; su hijo Gastón, príncipe de Viana, había muerto en 1470, y lo sucedió su nieto Francisco Febo, de cinco años, bajo la regencia de Leonor. Las fuentes no coinciden en el año de su nacimiento: 1422 o 1423.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Gastón IV de Foix",
+        "en": "Gaston IV of Foix"
+      },
+      "wikidata": "Q372977"
+    },
+    {
+      "id": "juan-iii-de-navarra",
+      "nombre": "Juan III de Navarra",
+      "nacimiento": {
+        "anio": 1469,
+        "aprox": false
+      },
+      "muerte": {
+        "anio": 1516,
+        "aprox": false,
+        "lugar": "Monein",
+        "lon": -0.579,
+        "lat": 43.32
+      },
+      "activo": {
+        "lugar": "Pamplona",
+        "lon": -1.65,
+        "lat": 42.817,
+        "desde": 1484,
+        "hasta": 1512,
+        "aprox": false
+      },
+      "roles": [
+        "rey",
+        "conde"
+      ],
+      "resumen": "Juan de Albret, hijo de Alano de Albret, fue rey de Navarra y conde de Foix por su casamiento con Catalina I en 1484 y gobernó con ella, bajo la tutela de la madre de Catalina hasta 1494; los dos fueron coronados en Pamplona ese año. La presión de Fernando el Católico y de los beamonteses terminó en 1512, cuando el duque de Alba ocupó Navarra y los reyes se refugiaron en Bearne; en 1516 Juan reunió un ejército en Sauveterre y su intento de recuperar el reino fracasó. Murió en Monein ese año.",
+      "obras": [],
+      "wikipedia": {
+        "es": "Juan III de Albret",
+        "en": "John III of Navarre"
+      },
+      "wikidata": "Q371100"
     }
   ],
   "hechos": [
@@ -42028,6 +42331,28 @@
       "wikipedia": {
         "es": "Antes (pueblo)",
         "en": "Antes people"
+      }
+    },
+    {
+      "id": "batalla-de-pliska",
+      "titulo": "Batalla de Pliska",
+      "anio": 811,
+      "anio_hasta": null,
+      "aprox": false,
+      "lugar": "Pliska y paso de Vărbitsa",
+      "lon": 26.668,
+      "lat": 42.928,
+      "tipo": "batalla",
+      "resumen": "En julio de 811 el emperador Nicéforo I invadió Bulgaria, saqueó la capital Pliska y, al volver, su ejército quedó atrapado por el kan Krum en un paso de los Balcanes, probablemente el de Vărbitsa, donde murió casi entero (la matanza final es del 26 de julio) junto con el propio emperador. Teófanes, que escribía pocos años después, cuenta que Krum expuso la cabeza de Nicéforo en una pica y después mandó forrar el cráneo en plata y lo usó como copa para hacer brindar a los jefes eslavos. Los bizantinos no volvieron a atacar al norte de los Balcanes durante más de ciento cincuenta años.",
+      "regiones": [
+        "balcanes"
+      ],
+      "fuentes": [
+        "cronografia-de-teofanes"
+      ],
+      "wikipedia": {
+        "es": "Batalla de Pliska",
+        "en": "Battle of Pliska"
       }
     }
   ],

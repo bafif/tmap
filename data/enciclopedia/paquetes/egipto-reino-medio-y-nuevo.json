@@ -1719,21 +1719,23 @@
       "tipo": "primaria",
       "genero": "legal",
       "escrita": {
-        "anio": -1083,
+        "anio": -1118,
         "anio_hasta": -1080,
         "aprox": true,
-        "lugar": "Egipto"
+        "lugar": "Tebas",
+        "lon": 32.639,
+        "lat": 25.719
       },
       "trata": {
         "regiones": [
           "egipto"
         ],
-        "desde": -1083,
+        "desde": -1118,
         "hasta": -1080
       },
       "idioma_original": "Egipcio (hierático)",
       "soporte": "Dos papiros (Museo Mundial de Liverpool)",
-      "resumen": "Dos documentos de la dinastía 20 con actas judiciales. El Papiro Mayer A recoge las sesiones de los dos primeros años de la «era del Renacimiento», desde el año 19 de Ramsés XI, en que un tribunal interrogó a sospechosos de robo de tumbas en Deir el-Bahari y absolvió a cinco de ellos. Se lo fecha hacia 1083-1080 a. C.",
+      "resumen": "Dos documentos de la dinastía 20 con actas judiciales. El Papiro Mayer A recoge las sesiones de los dos primeros años de la «era del Renacimiento», desde el año 19 de Ramsés XI, en que un tribunal interrogó a sospechosos de robo de tumbas en Deir el-Bahari y absolvió a cinco de ellos. Se lo fecha hacia 1083-1080 a. C. El Mayer B, un fragmento que el Museo Mundial de Liverpool fecha hacia 1118 a. C., trata del robo de la tumba de Ramsés VI.",
       "por_que_importa": "Muestra el funcionamiento de la justicia ramésida y complementa a los papiros Abbott y Amherst.",
       "leer": [
         {
@@ -1948,7 +1950,9 @@
       "escrita": {
         "anio": -1940,
         "aprox": true,
-        "lugar": "Egipto"
+        "lugar": "Tinis (This), probablemente",
+        "lon": 31.9,
+        "lat": 26.333
       },
       "trata": {
         "regiones": [
