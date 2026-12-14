@@ -169,9 +169,10 @@ Lo cubierto y lo que falta, región por región, está en [el informe de cobertu
       unos 600 km² con un vecino, y por eso algunas capitales propias caen en otra entidad o sin dueño: Veyes con Roma,
       Útica con Cartago, Kawa, Passarón de los molosos, la de los alóbroges y la de la Liga latina; hay que alinear esos
       contornos con los vecinos o agrandarlos. Los errores de Cliopatria que se corrigen acá se le reportan.
-- [ ] **Respaldo de las capas de todas las regiones.** Las eras y capas de Asia y Oriente Próximo tienen en
-      `tools/enciclopedia/respaldos/capas.json` los artículos y fichas que las sostienen; las del resto del mundo
-      todavía no: `validar.py` dice cuántas faltan.
+- [ ] **Respaldo de las capas de todas las regiones.** Las eras y capas que se escribieron para Asia, Oriente
+      Próximo, África, Oceanía y América tienen en `tools/enciclopedia/respaldos/capas.json` los artículos, fichas y
+      obras que las sostienen; las de Europa y las más viejas de todas las regiones todavía no: `validar.py` dice
+      cuántas faltan.
 
 ### Almacenamiento y descargas
 

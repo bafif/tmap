@@ -141,8 +141,12 @@ def controlar_respaldos(todo):
                 idioma, _, titulo = resto.partition(":")
                 if idioma not in ("es", "en") or not titulo:
                     errores.append(f"{d}: respaldo de Wikipedia mal escrito: «{x}»")
+            elif tipo == "obra":
+                if len(resto.strip()) < 10:
+                    errores.append(f"{d}: la cita de la obra está incompleta: «{x}»")
             else:
-                errores.append(f"{d}: respaldo desconocido «{x}» (va «ficha:<id>» o «wikipedia:<es|en>:<título>»)")
+                errores.append(f"{d}: respaldo desconocido «{x}» (va «ficha:<id>», «wikipedia:<es|en>:<título>» "
+                               "u «obra:<cita>»)")
     total = sum(len(item.get(c) or []) for _, item in todo["regiones"].values() for c in ("eras",) + CAPAS)
     if total > len(vistos):
         avisos.append(f"{total - len(vistos)} de {total} entradas de eras y capas sin respaldo en "

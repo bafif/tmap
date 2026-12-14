@@ -167,9 +167,10 @@ What's covered and what's missing, region by region, is in [the coverage report]
       600 km² into a neighbour, so some own capitals fall in another entity or without an owner: Veii with Rome, Utica
       with Carthage, Kawa, Passaron of the Molossians, the Allobroges' and the Latin League's; those outlines need to be
       aligned with their neighbours or enlarged. The Cliopatria errors corrected here are reported to it.
-- [ ] **Backing for the layers of every region.** The eras and layers of Asia and the Near East list in
-      `tools/enciclopedia/respaldos/capas.json` the articles and records that back them; those of the rest of the
-      world do not yet: `validar.py` says how many are missing.
+- [ ] **Backing for the layers of every region.** The eras and layers written for Asia, the Near East,
+      Africa, Oceania and the Americas list in `tools/enciclopedia/respaldos/capas.json` the articles, records and
+      works that back them; those of Europe and the older ones of every region do not yet: `validar.py` says how many
+      are missing.
 
 ### Storage and downloads
 

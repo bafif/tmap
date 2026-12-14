@@ -102,8 +102,9 @@ of the region out. The validator checks it.
 - What backs each entry in `eras`, `religiones`, `culturas` and `idiomas` (the articles and records it rests on) is not
   kept in the package, because the app does not show it: it lives in `tools/enciclopedia/respaldos/capas.json`,
   outside `data/`, so it is neither bundled nor downloaded. It is a list of `{"region", "capa", "indice", "nombre",
-  "respaldo"}`, where `respaldo` holds `ficha:<id>` (an event, place, person or source in the encyclopedia) or
-  `wikipedia:<es|en>:<title>`. `validar.py` checks that each index has that name (which is why entries are never
+  "respaldo"}`, where `respaldo` holds `ficha:<id>` (an event, place, person or source in the encyclopedia),
+  `wikipedia:<es|en>:<title>` or `obra:<citation>` (a book, article, census or database, with author, year, title
+  and, if there is one, the page or address). `validar.py` checks that each index has that name (which is why entries are never
   reordered) and that the records exist, and reports how many entries still have no backing.
 - `extendida` (optional): the extended entry, the full history in sections (level 3 of
   [the encyclopedia](../../docs/en/encyclopedia.md)). Every claim carries the `[n]` mark of its source in the text,

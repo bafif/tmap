@@ -98,8 +98,9 @@ deja afuera pedazos de la región. El validador lo controla.
 - Lo que sostiene cada entrada de `eras`, `religiones`, `culturas` e `idiomas` (los artículos y las fichas en que se
   basa) no va en el paquete, porque la app no lo muestra: va en `tools/enciclopedia/respaldos/capas.json`, fuera de
   `data/`, así no se empaqueta ni se descarga. Es una lista de `{"region", "capa", "indice", "nombre", "respaldo"}`,
-  donde `respaldo` tiene `ficha:<id>` (un hecho, lugar, persona o fuente de la enciclopedia) o
-  `wikipedia:<es|en>:<título>`. `validar.py` comprueba que cada índice tenga ese nombre (por eso las entradas no se
+  donde `respaldo` tiene `ficha:<id>` (un hecho, lugar, persona o fuente de la enciclopedia),
+  `wikipedia:<es|en>:<título>` u `obra:<cita>` (un libro, un artículo, un censo o una base de datos, con autor, año,
+  título y, si la hay, la página o la dirección). `validar.py` comprueba que cada índice tenga ese nombre (por eso las entradas no se
   reordenan) y que las fichas existan, y dice cuántas entradas no tienen respaldo todavía.
 - `extendida` (opcional): la ficha extendida, la historia completa por secciones (el nivel 3 de
   [la enciclopedia](../../docs/es/enciclopedia.md)). Cada afirmación lleva en el texto la marca `[n]` de su fuente, y
