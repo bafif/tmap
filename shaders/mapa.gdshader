@@ -226,7 +226,7 @@ void fragment() {
 			// Sin entidad política registrada: rayado fino del color de la familia (en la diagonal opuesta al de
 			// «sin datos»), para que se distinga aunque el color se parezca al del terreno.
 			float raya = step(0.62, fract((FRAGCOORD.x - FRAGCOORD.y) / 6.0));
-			k *= mix(0.12, 0.75, raya);
+			k *= mix(0.2, 0.75, raya);
 		}
 		vec3 pintado = pc * (relieve ? clamp(mix(1.0, rel.r * 2.0, 0.5), 0.55, 1.3) : 1.0);
 		tierra = mix(tierra, pintado, k);
