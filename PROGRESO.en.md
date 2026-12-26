@@ -20,8 +20,6 @@ why. Every pending task has its GitHub issue, created by `tools/github/organizar
 - [ ] **Make the macOS app update itself too.** On macOS only the data updates; for a new app version, the notice
       leads to the download page. Changing the executable inside `TellMAP.app` invalidates its signature: the whole
       `.app` has to be downloaded (a zip), swapped in one go and reopened.
-- [ ] **Sign and notarize the macOS version** with an Apple Developer account (99 USD a year), so it opens with a
-      double click without going through Privacy & Security.
 - [ ] **See the macOS `.dmg` working.** `verificar-macos` builds with `hdiutil` a `.dmg` with `TellMAP.app` and a
       shortcut to Applications, after checking the app, and adds it to the release (if that step fails, the release
       keeps the zip). It still has to be opened on a Mac (`tools/probar-macos.sh` mounts it, compares it with the zip

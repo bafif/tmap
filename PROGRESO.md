@@ -20,8 +20,6 @@ Cada tarea pendiente tiene su issue en GitHub, que crea `tools/github/organizar.
 - [ ] **Que la app de macOS también se actualice sola.** En macOS solo se actualizan los datos; con una versión nueva
       de la app, el aviso lleva a la página de descarga. Cambiar el ejecutable de adentro de `TellMAP.app` invalida su
       firma: hay que bajar el `.app` entero (un zip), reemplazarlo de una vez y reabrir.
-- [ ] **Firmar y notarizar la versión de macOS** con una cuenta de Apple Developer (99 USD por año), para que se
-      abra con doble clic sin pasar por Privacidad y seguridad.
 - [ ] **Ver andar el `.dmg` de macOS.** `verificar-macos` arma con `hdiutil` un `.dmg` con `TellMAP.app` y un acceso a
       Aplicaciones, después de comprobar la app, y lo suma a la versión (si ese paso falla, la versión queda con el
       zip). Falta abrirlo en una Mac (`tools/probar-macos.sh` lo monta, lo compara con el zip y abre la app desde ahí);
