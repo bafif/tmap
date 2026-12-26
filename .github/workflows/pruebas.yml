@@ -20,25 +20,32 @@ jobs:
   revisar:
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    # Cada comprobación corre aunque falle otra: un error no esconde a los demás.
     steps:
       - uses: actions/checkout@v7
 
       - name: Validar la enciclopedia
+        if: ${{ !cancelled() }}
         run: python3 tools/enciclopedia/validar.py
 
       - name: Validar las entidades propias del mapa
+        if: ${{ !cancelled() }}
         run: python3 tools/pipeline/entidades_propias.py
 
       - name: Textos de la interfaz y de la página en los dos idiomas
+        if: ${{ !cancelled() }}
         run: python3 tools/traduccion/interfaz.py revisar
 
       - name: Documentación en los dos idiomas
+        if: ${{ !cancelled() }}
         run: python3 tools/traduccion/documentos.py
 
       - name: Cuánto de la enciclopedia está traducido
+        if: ${{ !cancelled() }}
         run: python3 tools/traduccion/enciclopedia.py estado
 
       - name: Instalar Godot ${{ env.GODOT_VERSION }}
+        if: ${{ !cancelled() }}
         run: |
           curl -fsSLo godot.zip "https://github.com/godotengine/godot-builds/releases/download/${GODOT_VERSION}-stable/Godot_v${GODOT_VERSION}-stable_linux.x86_64.zip"
           unzip -q godot.zip
@@ -46,15 +53,19 @@ jobs:
           godot --version
 
       - name: Importar el proyecto
+        if: ${{ !cancelled() }}
         run: godot --headless --path . --import || true
 
       - name: Compilar todos los scripts
+        if: ${{ !cancelled() }}
         run: python3 tools/godot/tmap.py revisar
 
       - name: Prueba de las traducciones de la enciclopedia
+        if: ${{ !cancelled() }}
         run: python3 tools/traduccion/probar.py
 
       - name: Prueba de las actualizaciones automáticas
+        if: ${{ !cancelled() }}
         run: python3 tools/actualizacion/probar.py
 
   probar:

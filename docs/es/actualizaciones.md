@@ -66,10 +66,11 @@ página del proyecto.
   `project.godot` igual a `X.Y.Z` (si no coinciden, el workflow falla: la app se creería vieja para siempre).
   `version.yml` exporta, sella los datos, sube los `.gz` y el manifiesto nuevo.
 - **Solo datos**: alcanza con llevar los cambios de `data/` a `main`. `datos.yml` se fija si cambiaron respecto de
-  lo publicado, valida la enciclopedia, corre la prueba automática completa **con el código de la última versión
+  lo publicado, valida la enciclopedia, corre la prueba automática completa, por partes, **con el código de la última versión
   publicada de la app** y los datos nuevos, y si pasa publica una versión `datos-AAAAMMDD-HHMMSS` y el manifiesto
-  nuevo. Si la prueba falla es porque los datos necesitan código nuevo: van con la próxima versión de la app. También
-  se puede correr a mano desde la pestaña Actions.
+  nuevo. Si la prueba falla, el registro dice en qué parte: si los datos necesitan código nuevo, van con la
+  próxima versión de la app; si el error es de la prueba, se corrige y se vuelve a correr. También se puede correr a
+  mano desde la pestaña Actions.
 - Los dos workflows suben `actualizacion.json` y comparten el grupo de `concurrency` `actualizaciones`, así que nunca
   corren a la vez: si no, un push que toca `data/` y publica una versión podría pisar el manifiesto nuevo con uno
   armado antes.

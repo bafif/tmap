@@ -67,10 +67,10 @@ send anything about the user: it's a request to GitHub, like opening the project
   `project.godot` set to `X.Y.Z` (if they don't match, the workflow fails: the app would think it's outdated forever).
   `version.yml` exports, stamps the data, uploads the `.gz` files and the new manifest.
 - **Data only**: just get the `data/` changes into `main`. `datos.yml` checks whether they changed compared to what's
-  published, validates the encyclopedia, runs the full automated test **with the code of the latest published app
+  published, validates the encyclopedia, runs the full automated test, in parts, **with the code of the latest published app
   version** and the new data, and if it passes publishes a `datos-AAAAMMDD-HHMMSS` release and the new manifest. If
-  the test fails, it's because the data needs new code: it goes out with the next app version. It can also be run
-  manually from the Actions tab.
+  the test fails, the log says in which part: if the data needs new code, it goes out with the next app version; if
+  the error is in the test itself, it gets fixed and run again. It can also be run manually from the Actions tab.
 - Both workflows upload `actualizacion.json` and share the `actualizaciones` `concurrency` group, so they never run at
   the same time: otherwise a push that touches `data/` and publishes a version could overwrite the new manifest with
   one built earlier.

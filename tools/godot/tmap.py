@@ -345,7 +345,14 @@ def main() -> int:
         orden_godot = [godot(), "--headless", "--path", str(proyecto), "--", "--prueba", f"--idioma={idioma}"]
         if "--parte" in resto:
             orden_godot.append(f"--parte={resto[resto.index('--parte') + 1]}")
-        r = subprocess.run(orden_godot, capture_output=True, text=True, timeout=2700)
+        # El tope es menor que el del trabajo del CI (45 minutos): así, si se cuelga, se ve en qué paso estaba.
+        try:
+            r = subprocess.run(orden_godot, capture_output=True, text=True, timeout=2400)
+        except subprocess.TimeoutExpired as e:
+            salida = e.stdout.decode(errors="replace") if isinstance(e.stdout, bytes) else e.stdout or ""
+            print("\n".join(salida.splitlines()[-30:]))
+            print("La prueba pasó los 40 minutos y se cortó; lo de arriba es lo último que hizo.")
+            return 1
         malas = [l for l in (r.stdout + r.stderr).splitlines() if "ERROR" in l or "[prueba]" in l]
         print("\n".join(malas[-30:]))
         bien = "TERMINADA sin cortes" in r.stdout and not any("ERROR" in l for l in malas)
