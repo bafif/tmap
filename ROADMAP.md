@@ -38,7 +38,8 @@ religión, cultura e idioma en todos los años. El resto son mejoras de uso y de
 ## Cerrar la 0.3
 
 - [ ] Probarla en más equipos. Está probada en Linux y en una Mac con Intel. Falta un Windows de verdad (con wine pasa
-      la prueba completa), una Mac con Apple Silicon, una notebook con gráficos integrados y una pantalla táctil.
+      la prueba completa), una Mac con Apple Silicon y otra con placa Radeon, una notebook con gráficos
+      integrados y una pantalla táctil.
       `tools/probar-macos.sh` prueba cualquier Mac y deja un informe.
 - [ ] La primera ficha extendida. Es la historia completa de una región, por secciones, con cada párrafo citado y
       revisada por una persona. El formato, el validador y el editor ya están.

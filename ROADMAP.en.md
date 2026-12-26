@@ -38,7 +38,8 @@ and language layers in every year. The rest is about making the app nicer to use
 ## Wrapping up 0.3
 
 - [ ] Test it on more machines. It's tested on Linux and on an Intel Mac. Still to go: a real Windows machine (it passes
-      the full test under wine), a Mac with Apple Silicon, a laptop with integrated graphics and a touchscreen.
+      the full test under wine), a Mac with Apple Silicon and one with a Radeon card, a laptop with integrated
+      graphics and a touchscreen.
       `tools/probar-macos.sh` tests any Mac and leaves a report.
 - [ ] The first extended entry. It's the full history of a region, by sections, with every paragraph cited and reviewed
       by a person. The format, the validator and the editor are ready.

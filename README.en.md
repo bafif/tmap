@@ -89,6 +89,7 @@ F1 opens the help with every shortcut. On a touchscreen, one finger moves the ma
   Silicon Mac.
 - **Windows:** it passes the full test on Linux, under wine; it still needs using on a real Windows machine.
 - **Touchscreens:** the automatic test covers the gestures; they still need trying on a real screen.
+  There is no version for Android or iPad.
 - **The encyclopedia:** some 16,600 entries on the Bronze and Iron Ages, the Celts, medieval Europe, the Holy Land, the
   Indigenous peoples of the Americas and their colonization, Argentina and the contemporary era, plus regions with their
   estimated population over almost all the land. The Bronze and Iron Ages of the whole world reach the app with the next

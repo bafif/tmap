@@ -86,7 +86,8 @@ F1 abre la ayuda con todos los atajos. Con una pantalla táctil, un dedo mueve e
   GitHub, una con Intel y otra con Apple Silicon, y en esta última se comprueba que dibuje; falta usarla en una Apple
   Silicon de verdad.
 - **Windows:** pasa la prueba completa en Linux, con wine; falta usarla en un Windows de verdad.
-- **Pantallas táctiles:** la prueba automática cubre los gestos; falta probarlas en una pantalla de verdad.
+- **Pantallas táctiles:** la prueba automática cubre los gestos; falta probarlas en una pantalla de verdad. No hay versión
+  para Android ni para iPad.
 - **La enciclopedia:** unas 16 600 fichas sobre la Edad del Bronce y la del Hierro, los celtas, la Europa medieval,
   Tierra Santa, los pueblos originarios de América y su colonización, la Argentina y la época contemporánea, y regiones
   con su población estimada sobre casi toda la tierra firme. El Bronce y el Hierro del mundo entero llegan a la app con
