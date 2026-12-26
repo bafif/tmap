@@ -267,19 +267,20 @@ func _actualizar_app(app: Dictionary) -> String:
 		return tr("la versión %s que se bajó no coincide con la publicada (sha256).") % nueva
 	var exe := ruta_ejecutable
 	var nuevo := exe + ".nuevo"
-	var f := FileAccess.open(nuevo, FileAccess.WRITE)
-	if f == null:
+	var err := Datos.guardar_entero(nuevo, bytes)
+	if err == ERR_FILE_CANT_WRITE:
+		return tr("no se pudo guardar %s (%s).") % [nuevo.get_file(), error_string(err)]
+	if err != OK:
 		aviso.emit("app", manual)
 		return ""
-	f.store_buffer(bytes)
-	f.close()
-	var err := OK
 	if OS.get_name() == "Windows":
 		# Windows no deja pisar un ejecutable abierto, pero sí renombrarlo: el viejo se borra al abrir el nuevo.
 		DirAccess.remove_absolute(exe + ".viejo")
 		err = DirAccess.rename_absolute(exe, exe + ".viejo")
 		if err == OK:
 			err = DirAccess.rename_absolute(nuevo, exe)
+			if err != OK:
+				DirAccess.rename_absolute(exe + ".viejo", exe)
 	else:
 		FileAccess.set_unix_permissions(nuevo, FileAccess.get_unix_permissions(exe))
 		# En Linux y macOS el proceso que corre sigue con el archivo viejo; el nombre pasa al nuevo de una vez.
@@ -311,11 +312,9 @@ func _actualizar_datos(datos: Dictionary) -> String:
 		if bytes.is_empty() and int(info.get("bytes", 0)) > 0:
 			return tr("%s no coincide con lo publicado (sha256).") % rel
 		var destino := BAJANDO + str(info["sha256"])
-		var f := FileAccess.open(destino, FileAccess.WRITE)
-		if f == null:
-			return tr("no se pudo guardar %s (%s).") % [rel, error_string(FileAccess.get_open_error())]
-		f.store_buffer(bytes)
-		f.close()
+		var err_f := Datos.guardar_entero(destino, bytes)
+		if err_f != OK:
+			return tr("no se pudo guardar %s (%s).") % [rel, error_string(err_f)]
 		bajados[rel] = destino
 	var err := Datos.instalar(datos, bajados)
 	if err != "":
