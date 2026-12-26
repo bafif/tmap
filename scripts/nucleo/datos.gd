@@ -130,6 +130,34 @@ static func que_bajar(archivos: Dictionary) -> Array:
 	return out
 
 
+## Escribe un archivo y comprueba que haya quedado entero: con el disco lleno, Godot lo corta sin dar error al cerrarlo.
+## Si quedó cortado lo borra y devuelve el error.
+static func guardar_entero(ruta_archivo: String, bytes: PackedByteArray) -> int:
+	var f := FileAccess.open(ruta_archivo, FileAccess.WRITE)
+	if f == null:
+		return FileAccess.get_open_error()
+	var bien := f.store_buffer(bytes)
+	f.close()
+	var escrito := FileAccess.open(ruta_archivo, FileAccess.READ)
+	if bien and escrito and escrito.get_length() == bytes.size():
+		return OK
+	escrito = null
+	DirAccess.remove_absolute(ruta_archivo)
+	return ERR_FILE_CANT_WRITE
+
+
+## Reemplaza un archivo de una sola vez: escribe al lado y recién entonces cambia el nombre. Si algo falla, el que
+## estaba queda como estaba.
+static func reemplazar(ruta_archivo: String, bytes: PackedByteArray) -> int:
+	var nuevo := ruta_archivo + ".nuevo"
+	var err := guardar_entero(nuevo, bytes)
+	if err == OK:
+		err = DirAccess.rename_absolute(ProjectSettings.globalize_path(nuevo), ProjectSettings.globalize_path(ruta_archivo))
+		if err != OK:
+			DirAccess.remove_absolute(ProjectSettings.globalize_path(nuevo))
+	return err
+
+
 ## Instala la versión `nueva` (la sección «datos» del manifiesto) con los archivos ya bajados y verificados en
 ## `bajados` (rel → archivo local). Lo que no cambió se copia de lo que se lee hoy. Devuelve "" o el error; si falla,
 ## sigue valiendo lo de antes. No cambia lo que se está leyendo: eso lo hace `activar()`.

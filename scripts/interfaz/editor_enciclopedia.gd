@@ -285,8 +285,9 @@ func abrir(tipo := "", id := "") -> void:
 	if seccion == "":
 		_mensaje(tr("Las fichas de tipo «%s» no se editan acá.") % tipo)
 		return
+	var pendiente := esta_sucio()
 	_cambiar_seccion(seccion, id)
-	if Edicion.guardar_local:
+	if Edicion.guardar_local and not pendiente:
 		_mensaje(tr("Lo que guardes queda en tu carpeta de usuario (%s) y tapa a los datos que trae el programa. Para sumarlo al proyecto, mandá esos archivos.") % ProjectSettings.globalize_path(Edicion.DIR_LOCAL))
 
 
@@ -305,6 +306,8 @@ func _al_cerrar() -> void:
 		_confirmar_cierre = true
 		_mensaje(tr("Hay cambios sin guardar. Volvé a apretar la cruz para cerrar igual, o guardalos."), true)
 		return
+	# Lo descartado no puede volver a aparecer al abrir otra ficha.
+	_vaciar()
 	cerrar()
 
 

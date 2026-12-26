@@ -105,12 +105,8 @@ static func escribir(ruta: String, datos: Dictionary) -> String:
 		# La primera copia local de un paquete: se guarda lo que había debajo, para saber después si llegó algo nuevo.
 		_copiar(Datos.ruta(original), base_de(ruta))
 	DirAccess.make_dir_recursive_absolute(ruta.get_base_dir())
-	var f := FileAccess.open(ruta, FileAccess.WRITE)
-	if f == null:
-		return Idioma.t("No se pudo escribir %s (%s).") % [ruta, error_string(FileAccess.get_open_error())]
-	f.store_string(texto)
-	f.close()
-	return ""
+	var err := Datos.reemplazar(ruta, texto.to_utf8_buffer())
+	return "" if err == OK else Idioma.t("No se pudo escribir %s (%s).") % [ruta, error_string(err)]
 
 
 static func borrar(ruta: String) -> String:
@@ -577,12 +573,7 @@ static func _copiar(desde: String, hacia: String) -> bool:
 	if not FileAccess.file_exists(desde):
 		return false
 	DirAccess.make_dir_recursive_absolute(hacia.get_base_dir())
-	var f := FileAccess.open(hacia, FileAccess.WRITE)
-	if f == null:
-		return false
-	f.store_buffer(FileAccess.get_file_as_bytes(desde))
-	f.close()
-	return true
+	return Datos.reemplazar(hacia, FileAccess.get_file_as_bytes(desde)) == OK
 
 
 ## Las copias locales de paquetes cuyo paquete cambió debajo (por una actualización de datos o una versión nueva de la
