@@ -64,6 +64,8 @@ Ver [tools/pipeline/README.md](../../tools/pipeline/README.md) para correrlo. En
 
 - Cliopatria es una versión de las fronteras: hay huecos (pueblos sin estado, regiones poco estudiadas) y fronteras
   discutidas. La app lo dice cuando no hay entidad registrada.
+- De Pleiades se ven los lugares que tienen ubicación y fechas. Los que no las tienen, y los que no son un punto, como
+  los ríos, los montes, las islas o los pueblos, quedan afuera.
 - Las unidades miden entre ~50 y ~300 km según la zona: alcanza para ciudades-estado grandes, no para las más chicas.
 - Las capas de religión, cultura e idioma solo existen donde hay regiones cargadas en la enciclopedia, y se pintan por
   región, no por unidad. El resto se ve rayado.

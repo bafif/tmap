@@ -64,6 +64,8 @@ See [tools/pipeline/README.en.md](../../tools/pipeline/README.en.md) to run it. 
 
 - Cliopatria is one version of the borders: there are gaps (stateless peoples, little-studied regions) and disputed
   borders. The app says so when there's no recorded entity.
+- From Pleiades, the app shows the places that have a location and dates. Those without them, and those that aren't a
+  point, like rivers, mountains, islands or peoples, are left out.
 - Units measure between ~50 and ~300 km depending on the area: enough for large city-states, not for the smallest ones.
 - The religion, culture and language layers only exist where there are regions loaded in the encyclopedia, and they're
   painted by region, not by unit. The rest shows up hatched.
