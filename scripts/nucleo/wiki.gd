@@ -135,7 +135,8 @@ func imagen(url: String) -> Texture2D:
 	if cuerpo.is_empty():
 		return null
 	var img := Image.new()
-	var ext := url.get_extension().to_lower()
+	# Wikipedia puede agregarle parámetros a la dirección («…/foto.jpg?utm_source=…»).
+	var ext := url.get_slice("?", 0).get_extension().to_lower()
 	var err := ERR_FILE_UNRECOGNIZED
 	if ext in ["jpg", "jpeg"]:
 		err = img.load_jpg_from_buffer(cuerpo)
