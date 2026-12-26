@@ -368,8 +368,12 @@ func _draw() -> void:
 		var x := _x(int(f["_desde"]))
 		if x < 0 or x > w:
 			continue
-		var c: Color = c_prim if f.get("tipo", "") == "primaria" else c_sec
-		draw_line(Vector2(x, y_base - 12), Vector2(x, y_base), Color(c, 0.85), 2.0)
+		# Se distinguen también por la forma: la primaria es una raya entera y la secundaria, una cortada al medio.
+		if f.get("tipo", "") == "primaria":
+			draw_line(Vector2(x, y_base - 12), Vector2(x, y_base), Color(c_prim, 0.85), 2.0)
+		else:
+			draw_line(Vector2(x, y_base - 12), Vector2(x, y_base - 8), Color(c_sec, 0.85), 2.0)
+			draw_line(Vector2(x, y_base - 4), Vector2(x, y_base), Color(c_sec, 0.85), 2.0)
 	var c_hecho := TemaUI.color("hecho")
 	for hh in Enciclopedia.hechos.values():
 		var x := _x(int(hh["_desde"]))
