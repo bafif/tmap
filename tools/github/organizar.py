@@ -8,8 +8,8 @@ Uso:  python3 tools/github/organizar.py              muestra lo que haría, sin 
 Necesita gh con sesión iniciada en la cuenta dueña del repo y permiso para proyectos:
       gh auth login        (una vez)
       gh auth refresh -s project
-Se puede correr de nuevo cuando se sumen tareas a PROGRESO.md: solo crea lo que falta (los issues se reconocen por
-el título).
+Se puede correr de nuevo cuando cambie PROGRESO.md: crea los issues que faltan y cierra los que creó para una tarea que
+ya no está pendiente (se reconocen por el título y por el final del texto). Los que abrió otra persona no se tocan.
 """
 
 from __future__ import annotations
@@ -27,7 +27,10 @@ PAGINA = "https://bafif.github.io/tmap/"
 RAIZ = Path(__file__).resolve().parents[2]
 APLICAR = "--aplicar" in sys.argv
 
-DESCRIPCION = "Atlas histórico interactivo: fronteras, pueblos y fuentes ordenadas en el espacio y el tiempo (Godot)."
+DESCRIPCION = ("Recorré la historia del mundo en un mapa, con las fuentes a mano. · "
+               "Walk through world history on a map, sources at hand.")
+# Con esto termina el texto de cada issue que crea este programa.
+ORIGEN = "Viene de [PROGRESO.md]"
 TEMAS = ["history", "historia", "atlas", "map", "historical-maps", "godot", "godot4", "gdscript", "education",
          "primary-sources", "encyclopedia", "open-data", "digital-humanities"]
 
@@ -39,7 +42,7 @@ ETIQUETAS = {
     "herramientas": ("6b7f5a", "Puente, pruebas, pipeline, GitHub"),
     "área: mapa": ("3d4a5c", "Mapa, shader, fronteras, nombres"),
     "área: interfaz": ("3d4a5c", "Panel, leyenda, línea de tiempo, ajustes"),
-    "área: enciclopedia": ("3d4a5c", "Paquetes, esquema, Wikipedia, IA"),
+    "área: enciclopedia": ("3d4a5c", "Paquetes, esquema, Wikipedia"),
     "área: rendimiento": ("3d4a5c", "Velocidad, memoria, otros equipos"),
     "área: 3D": ("3d4a5c", "Vista 3D"),
     "prioridad alta": ("e06c3c", "Va primero"),
@@ -49,7 +52,7 @@ ETIQUETAS = {
 
 VERSIONES = {
     "0.2": "Que todo lo que se ve se pueda tocar; mapa nítido de cerca; ejecutables",
-    "0.3": "Enciclopedia progresiva: editor, Wikipedia y Wikidata, IA con revisión",
+    "0.3": "Enciclopedia progresiva: editor, Wikipedia y Wikidata, revisión",
     "0.4": "Datos abiertos a escala: Pleiades, Wikidata, HYDE, vasallaje",
     "0.5": "Movimiento: migraciones, rutas, campañas y difusión animadas",
     "0.6": "Vista 3D con relieve, agua y efectos",
@@ -105,9 +108,14 @@ def tareas_pendientes() -> list[dict]:
         m = re.match(r"\*\*(.+?)\*\*", t["texto"])
         titulo = m.group(1) if m else re.split(r"(?<=[a-záéíóú)])[.:](\s|$)", t["texto"])[0]
         t["titulo"] = titulo.strip().rstrip(".")[:90]
-        t["cuerpo"] = (t["texto"] + f"\n\n---\nViene de [PROGRESO.md](https://github.com/{REPO}/blob/main/"
+        t["cuerpo"] = (t["texto"] + f"\n\n---\n{ORIGEN}(https://github.com/{REPO}/blob/main/"
                        f"PROGRESO.md), bloque «{t['bloque']}».")
     return tareas
+
+
+def terminados(abiertos: list[dict], pendientes: set[str]) -> list[dict]:
+    """Los issues abiertos que creó este programa y cuya tarea ya no está en «Por hacer»."""
+    return [i for i in abiertos if ORIGEN in (i.get("body") or "") and i["title"] not in pendientes]
 
 
 def main() -> int:
@@ -135,7 +143,14 @@ def main() -> int:
     ya = {i["title"]: i["url"] for i in json.loads(gh("issue", "list", "--repo", REPO, "--state", "all", "--limit",
                                                        "500", "--json", "title,url", leer=True) or "[]")}
     urls = []
-    for t in tareas_pendientes():
+    tareas = tareas_pendientes()
+    abiertos = json.loads(gh("issue", "list", "--repo", REPO, "--state", "open", "--limit", "500", "--json",
+                             "number,title,body", leer=True) or "[]")
+    for i in terminados(abiertos, {t["titulo"] for t in tareas}):
+        print(f"  - cierra #{i['number']} {i['title']}")
+        gh("issue", "close", str(i["number"]), "--repo", REPO, "--comment",
+           "Ya no está en lo pendiente de PROGRESO.md: lo hecho está ahí, por versión.")
+    for t in tareas:
         if t["titulo"] in ya:
             urls.append(ya[t["titulo"]])
             continue
