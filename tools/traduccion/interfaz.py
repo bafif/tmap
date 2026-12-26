@@ -16,8 +16,8 @@ Uso:  python3 tools/traduccion/interfaz.py revisar
       python3 tools/traduccion/interfaz.py faltan
           Lista los textos sin traducir en JSON, con el formato que acepta --con.
 
-`revisar` controla también la página del proyecto (docs/index.html): cada elemento marcado con data-t o data-t-alt
-tiene que tener su texto en inglés en el diccionario EN de la página, y no puede sobrar ninguno.
+`revisar` controla también la página del proyecto (docs/index.html): cada elemento marcado con data-t, data-t-alt o
+data-t-aria tiene que tener su texto en inglés en el diccionario EN de la página, y no puede sobrar ninguno.
 
 Sin dependencias: Python 3.10 o más nuevo.
 """
@@ -350,7 +350,7 @@ def _marcadores(s: str) -> list[str]:
 
 def revisar_pagina(errores: list[str]) -> None:
     html = PAGINA.read_text(encoding="utf-8")
-    claves = set(re.findall(r'data-t(?:-alt)?="([^"]+)"', html))
+    claves = set(re.findall(r'data-t(?:-alt|-aria)?="([^"]+)"', html))
     m = re.search(r"var EN = \{(.*?)\n  \};", html, re.DOTALL)
     if not m:
         errores.append("docs/index.html: no encuentro el diccionario EN")
