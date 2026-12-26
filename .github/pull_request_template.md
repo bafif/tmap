@@ -3,7 +3,9 @@
 ## Cómo lo probé · How I tested it
 
 - [ ] `tools/godot/tmap.py revisar` (compilan todos los scripts · all scripts compile)
-- [ ] `tools/godot/tmap.py prueba` y `prueba --idioma en` (terminan «sin cortes» · both end "sin cortes")
+- [ ] La parte de la prueba que toca este cambio, con `tools/godot/tmap.py prueba --parte …`, termina «sin cortes»; el CI
+      corre las tres en los dos idiomas · The part of the test this change touches ends "sin cortes"; the CI runs all
+      three in both languages
 - [ ] `tools/godot/tmap.py registros --errores` termina en «ningún nodo suelto sin liberar» · ends with "ningún nodo
       suelto sin liberar"
 - [ ] `python3 tools/enciclopedia/validar.py`, si toqué la enciclopedia · if I touched the encyclopedia

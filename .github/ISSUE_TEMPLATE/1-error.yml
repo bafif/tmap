@@ -19,13 +19,21 @@ body:
     attributes:
       label: Qué esperabas que pasara · What you expected to happen
   - type: input
+    id: version
+    attributes:
+      label: Versión · Version
+      description: Está en Ajustes. · You can find it in Settings.
+      placeholder: "0.3.6"
+    validations:
+      required: true
+  - type: input
     id: sistema
     attributes:
       label: Sistema y placa de video · System and graphics card
-      placeholder: "Arch Linux, GTX 1050 Ti, Godot 4.7.2"
+      placeholder: "Windows 11, Intel Iris Xe"
   - type: textarea
     id: registro
     attributes:
       label: Registro · Log
-      description: "La salida de `tools/godot/tmap.py registros --errores`, si la tenés. · The output of `tools/godot/tmap.py registros --errores`, if you have it."
+      description: "El archivo `logs/godot.log` de la [carpeta del usuario](https://github.com/bafif/tmap/blob/main/docs/es/instalar.md), si lo encontrás. · The file `logs/godot.log` in the [user folder](https://github.com/bafif/tmap/blob/main/docs/en/install.md), if you can find it."
       render: text
