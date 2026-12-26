@@ -30,9 +30,23 @@ func correr(interfaz: Interfaz) -> String:
 	# 2. Cada elemento, abierto en el formulario y sin tocar, queda igual.
 	var n := 0
 	for seccion in Edicion.TIPO_DE_SECCION:
-		for id in (Enciclopedia.get(seccion) as Dictionary).keys():
-			ed._vaciar()
-			ed.abrir(Edicion.TIPO_DE_SECCION[seccion], id)
+		var ids: Array = (Enciclopedia.get(seccion) as Dictionary).keys()
+		if ids.is_empty():
+			continue
+		# La primera se abre como desde su ficha, que arma la lista de la sección. Las demás, como desde la lista:
+		# rearmarla por cada una lleva la prueba de unos minutos a más de media hora.
+		ed._vaciar()
+		ed.abrir(Edicion.TIPO_DE_SECCION[seccion], ids[0])
+		var ruta_de := {}
+		for fila in ed._filas_lista:
+			ruta_de[fila[1]] = fila[0]
+		for id in ids:
+			if not ruta_de.has(id):
+				_falla("%s «%s» no está en la lista del editor" % [seccion, id])
+				continue
+			if id != ids[0]:
+				ed._vaciar()
+				ed._abrir(ruta_de[id], seccion, id)
 			ed._aplicar()
 			if ed._seccion_form != seccion:
 				_falla("no se abrió %s «%s»" % [seccion, id])

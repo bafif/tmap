@@ -67,10 +67,11 @@ jobs:
           rm -rf "$RUNNER_TEMP/app/data"
           cp -r data "$RUNNER_TEMP/app/data"
           # La prueba de la 0.3.6 abre todas las fichas sin liberar memoria y no termina con la enciclopedia de hoy. Se
-          # corre con la prueba corregida, que es lo único que cambia en esos tres archivos respecto de esa versión.
+          # corre con la prueba corregida, que es lo único que cambia en esos cuatro archivos respecto de esa versión.
           if [ "${{ steps.estado.outputs.app }}" = "v0.3.6" ]; then
             cp scripts/principal.gd "$RUNNER_TEMP/app/scripts/principal.gd"
             cp scripts/nucleo/recorrido.gd "$RUNNER_TEMP/app/scripts/nucleo/recorrido.gd"
+            cp scripts/nucleo/prueba_editor.gd "$RUNNER_TEMP/app/scripts/nucleo/prueba_editor.gd"
             cp tools/godot/tmap.py "$RUNNER_TEMP/app/tools/godot/tmap.py"
           fi
           cd "$RUNNER_TEMP/app"
