@@ -10,6 +10,7 @@ which license it can be reused.
 | Data | Source | License | Where it is |
 |---|---|---|---|
 | Political borders from 3400 BCE to 2024 | [Cliopatria](https://github.com/Seshat-Global-History-Databank/cliopatria) v0.2.1, Seshat Global History Databank ([paper](https://doi.org/10.1038/s41597-025-04516-9)) | CC BY 4.0 | Downloaded with `tools/pipeline/p0_descargar.py` |
+| Outlines Cliopatria doesn't have | The project's own, from the attested sites and the works each one cites; where they overlap with Cliopatria, these count ([how](../../tools/pipeline/README.en.md#own-entities)) | CC BY-SA 4.0 | `data/mapa/entidades_propias.json` |
 | Coastlines, lakes and rivers | [Natural Earth](https://www.naturalearthdata.com) 1:10 m | Public domain | `raw_data/ne_10m_*.zip` |
 | Present-day countries (to build the regions that fill out the world) | Natural Earth 1:10 m, *Admin 0 – countries* | Public domain | `raw_data/ne_10m_admin_0_countries_lakes.zip` |
 | Population by country, from 10,000 BCE to 2023 | [Our World in Data](https://ourworldindata.org/population-sources), which combines HYDE 3.3 (PBL, up to 1799), Gapminder v7 (1800–1949) and the UN's *World Population Prospects 2024* (from 1950) | CC BY 4.0 | `tools/enciclopedia/datos/poblacion-owid.json`, downloaded with `tools/enciclopedia/poblacion.py --descargar` |

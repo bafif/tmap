@@ -1,116 +1,86 @@
-# Storage and downloads: how TellMAP grows without becoming unmanageable
+# Storage and downloads
 
 [Español](../es/almacenamiento.md)
 
-TellMAP is going to take in a huge amount of information: people from Wikidata, population grids, books, court
-rulings, treaties. This page says how much all of that actually weighs, where each thing lives, how the app downloads
-it without bogging down anyone's computer, and in what order it gets done.
+Today everything travels with the app: the map, the encyclopedia and the series by country are downloaded in a single
+file and read from disk. What follows is the design for when that's no longer enough, because people from Wikidata or
+population grids are added. It isn't built yet.
 
-## The real numbers: it's not terabytes
+## How much it weighs
 
-TellMAP **doesn't store the texts**: it stores each work's entry (title, author, dates, place, its own summary) and
-links to where it can be read (Wikisource, Project Gutenberg, Internet Archive, the official site). It doesn't store
-Wikipedia either: it requests an article's summary when someone opens it. That's why what has to be distributed is
-small:
+TellMAP doesn't store the texts. It stores each work's entry, with title, author, dates, place and a summary of its own,
+and links to where to read it. The Wikipedia summary is requested when someone opens the entry. That's why what has to
+be distributed is measured in tens or hundreds of MB, not terabytes.
 
-| What | Today | When complete | Notes |
-|---|---|---|---|
-| Map (terrain, relief, units, borders) | 26 MB | 25-60 MB | Grows if the 3D view or finer coastlines are added |
-| Curated encyclopedia (entries) | 7.5 MB, some 6,000 items, plus 5.4 MB for the English translation | 15-150 MB | ~1.2 KB per item: 10,000 items ≈ 12 MB (3 MB compressed) |
-| Per-country series (demographics, economy) | 0.9 MB | 2-5 MB | Our World in Data, one value per year since 1950 and per decade before that |
-| Wikidata people with a date and place (0.4) | — | 60-600 MB | ~1 to 10 million people, ~60 bytes each in binary |
-| Pleiades places (0.4) | 1.5 MB, 27,279 places | ~2 MB | Those with a location and dates out of some 42,000; the description is fetched live |
-| HYDE population grids (0.4) | — | 30 MB to 1 GB | At half a degree, ~30 MB compressed; at 5 arcminutes, ~1 GB |
-| Full texts for offline reading | — | whatever each person picks | Optional: downloaded one at a time, on request |
+| What | Today | When complete |
+|---|---|---|
+| Map: terrain, relief, units and borders | 28 MB | 25 to 60 MB |
+| Encyclopedia: some 16,600 entries | 19 MB, plus 15 MB of the English translation | 15 to 150 MB |
+| Series by country | 1 MB | 2 to 5 MB |
+| Pleiades places | 1.5 MB, some 27,000 places | 2 MB |
+| People from Wikidata, with date and place | — | 60 to 600 MB, depending on whether they're one or ten million |
+| HYDE population grids | — | 30 MB at half a degree, 1 GB at 5 arc minutes |
+| Texts for offline reading | — | Whatever each person chooses, one at a time |
 
-What does weigh terabytes (book scans, full Wikipedia dumps, high-resolution grids for every year) **isn't
-distributed**: it stays at its source and the app links to it. The total that TellMAP hosts itself will be somewhere
-between tens and a few hundred MB, and nobody has to download all of it.
+Book scans, full Wikipedia dumps and high-resolution grids for every year stay at their original site, linked.
 
-## Three layers
+## The three layers
 
-1. **The core, inside the executable** (up to ~150 MB): the app, the map, the curated encyclopedia as long as it stays
-   under the threshold below, the per-country series, and an **index of everything** (id, type, years, coordinates,
-   title, which tile it's in), so search and markers work offline.
-2. **On-demand tiles**: the bulk data (Wikidata people, grids, large packages) split by era and region,
-   each tile 50 to 500 KB compressed. Downloaded the first time it's needed and kept in the user's folder.
-3. **External, live**: Wikipedia summaries and reading links. Requested one at a time, when someone taps something,
-   never in bulk.
+1. **The core, inside the app**, up to about 150 MB: the map, the encyclopedia, the series by country and an index of
+   everything else, so that search and markers work offline.
+2. **The tiles, on demand.** The bulky part will be cut by period and by macro-region, into compressed files of 50 to
+   500 KB that are downloaded the first time they're needed. There will be about twelve macro-regions, such as Europe or
+   the Near East, and the periods will be finer where there's more data: millennia before 1000 BC, centuries up to 1500,
+   25-year stretches up to 1900 and decades from there on. The packages will still be the way to write the encyclopedia;
+   the tiles are built when publishing.
+3. **What's outside, live**: the Wikipedia summaries and the reading links, one at a time and when someone taps
+   something.
 
-## Where to host each thing
+## Where it's hosted
 
-| Option | Cost | Limits | What it's for |
-|---|---|---|---|
-| **GitHub Releases** (what the updater already uses) | Free on a public repo | 2 GB per file; GitHub doesn't cap total size or release traffic | **The main location**: the executable, the data, and the tiles, with their manifest and sha256 |
-| **Internet Archive** | Free | No practical limit; slower | **Permanent mirror** of every data release and of the large datasets |
-| **Zenodo** (CERN) | Free | 50 GB per record | Publishing the datasets with a DOI, so they can be cited |
-| Cloudflare R2 | 10 GB free per month, no traffic charges; after that, ~0.015 USD per GB per month | Requires a card | Only if someday there are lots of small tiles or lots of traffic |
-| Google Drive | Free up to the account's quota | Cuts off downloads of popular files (“Download quota exceeded”), shows a warning screen before downloading large files, and depends on a personal account | **Not usable as a source the app downloads from.** Fine as a personal backup of `raw_data/` |
+The main place is GitHub releases, which the updater already uses. They're free in a public repository, accept files of
+up to 2 GB and don't limit the total or the traffic. [Internet Archive](https://archive.org) and
+[Zenodo](https://zenodo.org), also free, will hold a permanent copy of each data release, and Zenodo gives it a DOI so
+it can be cited as well. The manifest will carry both addresses for each file, and if GitHub doesn't answer, the app
+will try the copy.
 
-Decision: **GitHub Releases as the main source** (already integrated and tested: manifest, sha256, partial
-per-file downloads), **Internet Archive and Zenodo as permanent mirrors**. If GitHub stopped responding, the app
-tries the mirror: the manifest carries both addresses for each file.
+Google Drive doesn't work for this: it cuts off downloads of files in high demand, shows a warning before downloading
+large ones and depends on a personal account.
 
-### When external sources go down
+## When something outside goes down
 
-- **Reading links**: the Wayback Machine copy of every `leer` lives in `data/enciclopedia/archivo.json` (url →
-  copy), and the app offers it with a "Copy" button next to the link. It's kept apart rather than as a field in each
-  `leer` so the tool doesn't rewrite packages edited by hand or with the editor. `tools/enciclopedia/enlaces.py` looks
-  up the copy of new links, with `--guardar` asks the Wayback Machine to archive those without one, and with
-  `--comprobar` lists dead originals; it's run by hand before each release, and `validar.py` warns how many links have
-  no copy.
-- **Wikipedia**: if it doesn't respond, the entry's own content is still there; the Wikipedia summary is cached the
-  first time.
-- **Source data** (Our World in Data, Cliopatria, Natural Earth, HYDE): never queried live. Copied into the
-  repo or a release (the licenses allow it: CC BY and public domain) and everything is built from there.
+- **Reading links** have their copy in the Wayback Machine, in `data/enciclopedia/archivo.json`, and the app offers it
+  with the "Copy" button. `tools/enciclopedia/enlaces.py` looks up the copy of new links, with `--guardar` it asks for
+  the ones without one to be archived, and with `--comprobar` it lists the originals that are down. It's run by hand
+  before each release.
+- **Wikipedia:** if it doesn't answer, the project's own entry is still there, and the summary is kept from the first
+  time on.
+- **The source data** (Our World in Data, Cliopatria, Natural Earth) is never queried live: it's built once, as its
+  licenses allow, and travels with the app.
 
-## Keeping the app from stalling: download rules
+## The rules for downloading
 
-The risk isn't the total size but downloading or processing a lot at once, for example while someone is dragging the
-timeline. The rules:
+What bogs a computer down isn't the total size but downloading or processing a lot at once, for example while someone
+drags the timeline. On-demand downloads will follow these rules:
 
-1. **Moving the year downloads nothing.** While the timeline is being dragged or playing, the app uses only what it
-   already has in memory. Downloads come from an explicit action: selecting a place, opening an entry, or choosing
-   “Download this era” in Settings.
-2. **Wait for the year to settle.** Only 400 ms after the last year change can the tile for the region and era
-   being viewed be prefetched, at the lowest priority.
-3. **A single download manager** (autoload `Descargas`): a priority queue (what was tapped, what's visible, what's
-   prefetched), at most two requests at a time, cancellation of prefetches that are no longer needed,
-   retries with increasing backoff, an “Offline” notice instead of an error, and a per-server cap (Wikipedia: one
-   request per second).
-4. **Nothing heavy on the main thread.** Reading and preparing a tile happens on a separate thread
-   (`WorkerThreadPool`); the result is merged into the main thread in small chunks per frame, so the animation doesn't
-   stutter.
-5. **Disk budget**: the cache in the user's folder has a cap (500 MB by default, adjustable in Settings between 100 MB
-   and 10 GB) and evicts the least used. Settings shows how much it takes up and has “Clear cache”.
-6. **Memory budget**: loaded tiles live in a capped list (64 MB by default); the least used one is dropped and read
-   back from disk if needed.
-7. **Integrity**: every file comes with its sha256 in the manifest (as the updater does today); one that doesn't match
-   is discarded and requested again.
-8. **Never block**: if a tile fails to download, the panel says “Couldn't download” with a retry button; the rest
-   of the app carries on as usual.
+1. Moving the year doesn't download anything. A download comes from an explicit gesture: choosing a place, opening an
+   entry or asking for "Download this period".
+2. What's being looked at can be fetched ahead only once the year holds still, at the lowest priority.
+3. A single manager, with a priority queue and two requests at a time at most. It cancels what's no longer needed,
+   retries with growing waits and respects each server's limit.
+4. Reading and preparing a tile happens in a separate thread, and the result enters the map in small parts.
+5. The downloads folder has a cap, 500 MB to start with, and deletes what's least used. Settings shows how much it takes
+   up and lets you empty it.
+6. What's been read takes up 64 MB of memory at most.
+7. Every file is checked against its sha256, as the updater already does.
+8. If something doesn't download, the panel says so and offers to retry; the rest of the app carries on.
 
-## Tiles: how they're split
-
-- **Key**: era × macro-region. Finer eras where there's more data: 1000-year spans before 1000 BC,
-  one century up to 1500, 25 years up to 1900, and one decade from 1900 on. Macro-regions: about twelve (Europe,
-  Near East, North Africa, Sub-Saharan Africa, Central Asia, South Asia, East Asia, Southeast
-  Asia and Oceania, North America, Mesoamerica and the Caribbean, South America).
-- Each item goes into the tile for its main year and place (a source, where it was written; a person, where they lived).
-  The core index says which tile each one is in.
-- Thematic packages remain the way to **write** (readable JSON, with diffs in git). Tiles are the
-  way to **distribute**: they're built by a publishing step (`tools/actualizacion/publicar.py`), not edited by hand.
-
-## Work order
+## In what order
 
 | Step | When | What |
 |---|---|---|
-| 0 | Done | The per-country series are only loaded when the “Data” tab is opened (29 ms), and the app says at startup how much the encyclopedia weighs and how long it takes to open |
-| 1 | When the encyclopedia goes past **10 MB** or takes more than 1 s to open | Reading the packages on a separate thread while the loading screen is shown; compact in-memory index |
-| 2 | With the Wikidata people (0.4) or when it goes past **50 MB** | Tiles, download manager, capped cache, and the Settings section; tiles in GitHub Releases |
-| 3 | With the HYDE grids | Raster tiles per era, mirror on Internet Archive and Zenodo |
-| 4 | Before 1.0 | Texts for offline reading, one at a time. The copies of the reading links are already in |
-
-The encyclopedia loads at 40 to 110 ms per MB on a desktop PC, depending on whether the disk is cached (on an old
-laptop it could be three times that): up to the threshold of step 1, layer 1 is enough without changing anything
-else.
+| 0 | Done | The series by country are read only when the "Data" tab is opened, and on startup the app logs how much the encyclopedia weighs and how long it takes to open |
+| 1 | It's next: the encyclopedia has passed 10 MB | Reading the packages in a separate thread, while the loading screen shows, with a compact index in memory |
+| 2 | With people from Wikidata, or past 50 MB | The tiles, the download manager, the disk cap and its place in Settings |
+| 3 | With the HYDE grids | The grid tiles and the copies on Internet Archive and Zenodo |
+| 4 | Before 1.0 | Texts for offline reading |

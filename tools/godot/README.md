@@ -37,14 +37,14 @@ Con el editor abierto, `--a editor` habla con el editor en vez de la app (`estad
 `abrir ruta=scripts/principal.gd linea=40`, `ajuste_editor`, `recargar_plugin`, más los comunes). Para hablar con el
 editor de otra copia del proyecto: `--proyecto /ruta/al/proyecto`.
 
-Además: `tmap.py revisar` compila todos los scripts sin abrir la app, `tmap.py prueba` corre la prueba automática y
-`tmap.py doc Clase.metodo` (o `doc ?texto`) muestra la API exacta de la versión de Godot instalada; la primera vez
-la genera en `~/.cache/tellmap/`.
+Además: `tmap.py revisar` compila todos los scripts sin abrir la app, `tmap.py prueba` corre la prueba automática (con
+`--parte fichas`, `editor` o `interfaz`, solo ese tramo) y `tmap.py doc Clase.metodo` (o `doc ?texto`) muestra la API
+exacta de la versión de Godot instalada; la primera vez la genera en `~/.cache/tellmap/`.
 
-`tmap.py recorrido` (con la app abierta) hace clic de verdad en cada botón visible y en los gráficos tocables, en 17
-escenarios (cada pestaña de un lugar, cada tipo de ficha, modo de capa, ajustes, ayuda y búsqueda), y devuelve
-cuántos tocó y cuáles no hicieron nada; `solo="ficha de familia"` corre un escenario suelto. Mientras corre, los
-enlaces no abren el navegador. La prueba automática lo incluye y falla si un clic da error o no hace nada.
+`tmap.py recorrido` (con la app abierta) hace clic de verdad en cada botón visible y en los gráficos tocables, en una
+serie de escenarios (cada pestaña de un lugar, cada tipo de ficha, modo de capa, ajustes, ayuda y búsqueda), y devuelve
+cuántos tocó y cuáles no hicieron nada; `solo="ficha de familia"` corre un escenario suelto. Mientras corre, los enlaces
+no abren el navegador. La prueba automática lo incluye y falla si un clic da error o no hace nada.
 
 ## Registros
 

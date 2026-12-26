@@ -10,6 +10,7 @@ qué licencia se puede reusar.
 | Dato | Fuente | Licencia | Dónde está |
 |---|---|---|---|
 | Fronteras políticas de 3400 a. C. a 2024 | [Cliopatria](https://github.com/Seshat-Global-History-Databank/cliopatria) v0.2.1, Seshat Global History Databank ([artículo](https://doi.org/10.1038/s41597-025-04516-9)) | CC BY 4.0 | Se baja con `tools/pipeline/p0_descargar.py` |
+| Contornos que Cliopatria no trae | Propios, desde los sitios atestiguados y las obras que cita cada uno; donde se pisan con Cliopatria, valen estos ([cómo](../../tools/pipeline/README.md#entidades-propias)) | CC BY-SA 4.0 | `data/mapa/entidades_propias.json` |
 | Costas, lagos y ríos | [Natural Earth](https://www.naturalearthdata.com) 1:10 m | Dominio público | `raw_data/ne_10m_*.zip` |
 | Países actuales (para armar las regiones que completan el mundo) | Natural Earth 1:10 m, *Admin 0 – countries* | Dominio público | `raw_data/ne_10m_admin_0_countries_lakes.zip` |
 | Población por país, de 10 000 a. C. a 2023 | [Our World in Data](https://ourworldindata.org/population-sources), que combina HYDE 3.3 (PBL, hasta 1799), Gapminder v7 (1800-1949) y la ONU, *World Population Prospects 2024* (desde 1950) | CC BY 4.0 | `tools/enciclopedia/datos/poblacion-owid.json`, se baja con `tools/enciclopedia/poblacion.py --descargar` |

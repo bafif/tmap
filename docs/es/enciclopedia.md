@@ -72,8 +72,8 @@ controla el resultado y las [reglas editoriales](#reglas-editoriales) son las mi
    defecto; `--cola` para una lista copiada, `--wikidata Q12560` para una entidad puntual) y junta la capital, las
    personas y los hechos fechados de Wikidata, el artículo de Wikipedia por secciones y los años de Cliopatria. Lo deja
    en `data/enciclopedia/paquetes/borradores/`, marcado «sin revisar».
-3. **Se escribe la historia larga, si va a tenerla.** Cada párrafo dice con `[n]` de qué fuente sale. `validar.py
-   --borradores` rechaza una sección sin cita y una cita que no está en las referencias.
+3. **Se escribe la historia larga, si va a tenerla.** Cada párrafo dice con `[n]` de qué fuente sale.
+   `validar.py --borradores` rechaza una sección sin cita y una cita que no está en las referencias.
 4. **Una persona lo revisa.** En el editor, «Borradores» muestra cada elemento junto a sus fuentes. Al marcar «Revisé
    cada dato y cada sección contra sus fuentes» y aprobarlo, pasa a un paquete con la fecha y la nota de la revisión.
    Sin eso, una ficha extendida no pasa el validador.

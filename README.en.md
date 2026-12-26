@@ -102,7 +102,7 @@ F1 opens the help with every shortcut. On a touchscreen, one finger moves the ma
 - [Entry schema](data/enciclopedia/ESQUEMA.en.md): the format of sources, people, events, places and regions.
 - [Coverage](docs/en/coverage.md): which regions, periods and data are covered, generated from the data.
 - [Data and licenses](docs/en/data.md): where each piece of data comes from, how it's processed and its license.
-- [Plan](docs/en/plan.md): how the map is built, the technical decisions and the roadmap.
+- [How it works](docs/en/how-it-works.md): the map technique and where everything is.
 - [Storage and downloads](docs/en/storage.md): how much each thing weighs and how the app will fetch the bulk data.
 - [Roadmap](ROADMAP.en.md) and [versions](docs/en/versions.md): what's coming and what each one brought.
 - [How to work on TellMAP](docs/en/contributing.md): conventions, tests and [the bridge](tools/godot/README.en.md) to

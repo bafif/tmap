@@ -93,9 +93,9 @@ Each round takes one or more whole packages, so that the topic ends up closed.
    `construir.py <folder> --tema huecos-<package>` until the report comes out clean.
 5. **Review.** Someone who didn't write it checks it against the list and against the sources: factual errors, bias,
    badly closed gaps and reading links that don't lead to the text they claim.
-6. **Apply** with `huecos.py aplicar <folder>/huecos-<package> <package> --escribir` and `huecos.py decidir --archivo
-   …`, and run `validar.py` and `cobertura.py`. If two batches created the same id, nothing is written: the second one
-   uses the first one's.
+6. **Apply** with `huecos.py aplicar <folder>/huecos-<package> <package> --escribir` and
+   `huecos.py decidir --archivo …`, and run `validar.py` and `cobertura.py`. If two batches created the same id, nothing
+   is written: the second one uses the first one's.
 7. **Detect again.** What was tackled has to be gone. Whatever shows up new is the next round.
 
 It goes on until the chosen packages have no gap left, of any priority, except the ones decided with a reason. A round

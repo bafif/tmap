@@ -16,10 +16,9 @@ executable. On macOS, use the installer ([below](#macos)).
 | macOS with Intel | `TellMAP-<version>-macos-x86_64.dmg` (or `.zip`) | `TellMAP.app` |
 
 What the app saves (settings, the Wikipedia cache, what you edit with the encyclopedia editor and the data downloaded
-by updates) goes in the user folder: `~/.local/share/godot/app_userdata/TellMAP/` on Linux and
+by updates) goes in the user folder: `~/.local/share/godot/app_userdata/TellMAP/` on Linux,
 `%APPDATA%\Godot\app_userdata\TellMAP\` on Windows and `~/Library/Application Support/Godot/app_userdata/TellMAP/`
-on macOS. To uninstall it, delete the app's folder and, if you like, the
-user folder.
+on macOS. To uninstall it, delete the app's folder and, if you like, the user folder.
 
 ## macOS
 
@@ -69,12 +68,12 @@ turned off under **Settings → Updates**. How it works: [Automatic updates](upd
 You need [Godot 4.7](https://godotengine.org/download), which is free and weighs about 100 MB:
 
 ```bash
-git clone https://github.com/bafif/tmap.git
+git clone --depth 1 https://github.com/bafif/tmap.git
 godot --path tmap            # or open the folder from the Godot editor
 ```
 
-The first time, the app imports the project by itself and reopens. That copy doesn't look for updates: it's updated
-with `git pull`.
+Without `--depth 1`, the project's whole history is downloaded too. The first time, the app imports the project by
+itself and reopens. That copy doesn't look for updates: it's updated with `git pull`.
 
 The map data comes already generated in `data/mapa/`. To rebuild it from the original sources, or with another
 Cliopatria release, there's [the data pipeline](../../tools/pipeline/README.en.md). To test and see your changes:

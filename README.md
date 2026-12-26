@@ -101,7 +101,7 @@ F1 abre la ayuda con todos los atajos. Con una pantalla táctil, un dedo mueve e
 - [Esquema de fichas](data/enciclopedia/ESQUEMA.md): el formato de las fuentes, personas, hechos, lugares y regiones.
 - [Cobertura](docs/es/cobertura.md): qué regiones, épocas y datos están cubiertos, generado a partir de los datos.
 - [Datos y licencias](docs/es/datos.md): de dónde sale cada dato, cómo se procesa y bajo qué licencia.
-- [Plan](docs/es/plan.md): cómo está hecho el mapa, las decisiones técnicas y la hoja de ruta.
+- [Cómo está hecho](docs/es/como-esta-hecho.md): la técnica del mapa y dónde está cada cosa.
 - [Almacenamiento y descargas](docs/es/almacenamiento.md): cuánto pesa cada cosa y cómo va a bajar la app lo masivo.
 - [Hoja de ruta](ROADMAP.md) y [versiones](docs/es/versiones.md): lo que viene y lo que trajo cada una.
 - [Cómo trabajar en TellMAP](docs/es/contribuir.md): convenciones, pruebas y [el puente](tools/godot/README.md) para

@@ -48,8 +48,8 @@ layer](../../data/enciclopedia/ESQUEMA.en.md#translations) per package; whatever
 
 ## How it's filled in
 
-There are two paths, depending on whether a whole topic or a single entry is being added. In both, `python3
-tools/enciclopedia/validar.py` checks the result and the [editorial rules](#editorial-rules) are the same.
+There are two paths, depending on whether a whole topic or a single entry is being added. In both,
+`python3 tools/enciclopedia/validar.py` checks the result and the [editorial rules](#editorial-rules) are the same.
 
 ### A whole topic
 

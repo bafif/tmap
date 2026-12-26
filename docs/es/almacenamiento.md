@@ -1,112 +1,84 @@
-# Almacenamiento y descargas: cómo crece TellMAP sin volverse inmanejable
+# Almacenamiento y descargas
 
 [English](../en/storage.md)
 
-TellMAP va a sumar muchísima información: personas de Wikidata, grillas de población, libros, fallos, tratados. Esta
-página dice cuánto pesa eso de verdad, dónde se guarda cada cosa, cómo la baja la app sin trabar la computadora de
-nadie y en qué orden se hace.
+Hoy todo viaja con la app: el mapa, la enciclopedia y las series por país se bajan en un solo archivo y se leen del
+disco. Lo que sigue es el diseño para cuando eso deje de alcanzar, porque se sumen personas de Wikidata o grillas de
+población. Todavía no está construido.
 
-## La cuenta real: no son terabytes
+## Cuánto pesa
 
-TellMAP **no guarda los textos**: guarda la ficha de cada obra (título, autor, fechas, lugar, resumen propio) y enlaza
-a dónde leerla (Wikisource, Proyecto Gutenberg, Internet Archive, el sitio oficial). Tampoco guarda Wikipedia: pide
-el resumen de un artículo cuando alguien lo abre. Por eso lo que hay que distribuir es chico:
+TellMAP no guarda los textos. Guarda la ficha de cada obra, con título, autor, fechas, lugar y un resumen propio, y
+enlaza a donde leerla. El resumen de Wikipedia lo pide cuando alguien abre la ficha. Por eso lo que hay que distribuir
+se mide en decenas o cientos de MB, no en terabytes.
 
-| Qué | Hoy | Al completarse | Notas |
-|---|---|---|---|
-| Mapa (terreno, relieve, unidades, fronteras) | 26 MB | 25-60 MB | Crece si se agrega la vista 3D o costas más finas |
-| Enciclopedia curada (fichas) | 7,5 MB, unos 6000 elementos, más 5,4 MB de la traducción al inglés | 15-150 MB | ~1,2 KB por elemento: 10 000 elementos ≈ 12 MB (3 MB comprimidos) |
-| Series por país (demografía, economía) | 0,9 MB | 2-5 MB | Our World in Data, un valor por año desde 1950 y por década antes |
-| Personas de Wikidata con fecha y lugar (0.4) | — | 60-600 MB | ~1 a 10 millones de personas, ~60 bytes cada una en binario |
-| Lugares de Pleiades (0.4) | 1,5 MB, 27 279 lugares | ~2 MB | Lo que tiene ubicación y fechas de unos 42 000; la descripción se pide en vivo |
-| Grillas de población de HYDE (0.4) | — | 30 MB a 1 GB | A medio grado, ~30 MB comprimidos; a 5 minutos de arco, ~1 GB |
-| Textos completos para leer sin conexión | — | lo que elija cada uno | Opcional: se bajan de a uno, a pedido |
+| Qué | Hoy | Cuando se complete |
+|---|---|---|
+| Mapa: terreno, relieve, unidades y fronteras | 28 MB | 25 a 60 MB |
+| Enciclopedia: unas 16 600 fichas | 19 MB, más 15 MB de la traducción al inglés | 15 a 150 MB |
+| Series por país | 1 MB | 2 a 5 MB |
+| Lugares de Pleiades | 1,5 MB, unos 27 000 lugares | 2 MB |
+| Personas de Wikidata, con fecha y lugar | — | 60 a 600 MB, según sean uno o diez millones |
+| Grillas de población de HYDE | — | 30 MB a medio grado, 1 GB a 5 minutos de arco |
+| Textos para leer sin conexión | — | Lo que elija cada persona, de a uno |
 
-Lo que sí pesa terabytes (escaneos de libros, volcados completos de Wikipedia, grillas de alta resolución de todos los
-años) **no se distribuye**: queda en su sitio de origen y la app lo enlaza. El total que TellMAP aloja por sí mismo
-va a estar entre decenas y unos pocos cientos de MB, y nadie tiene que bajarlo entero.
+Los escaneos de libros, los volcados completos de Wikipedia y las grillas de alta resolución de todos los años quedan en
+su sitio de origen, enlazados.
 
-## Tres capas
+## Las tres capas
 
-1. **El núcleo, dentro del ejecutable** (hasta ~150 MB): la app, el mapa, la enciclopedia curada mientras entre en
-   el umbral de abajo, las series por país y un **índice de todo** (id, tipo, años, coordenadas, título, en qué
-   tesela está), para que la búsqueda y los marcadores funcionen sin conexión.
-2. **Teselas por demanda**: lo masivo (personas de Wikidata, grillas, paquetes grandes) cortado por época y región,
-   cada tesela de 50 a 500 KB comprimida. Se baja la primera vez que hace falta y queda en la carpeta del usuario.
-3. **Lo externo, en vivo**: resúmenes de Wikipedia y enlaces de lectura. Se piden de a uno, cuando alguien toca algo,
-   nunca en lote.
+1. **El núcleo, dentro de la app**, hasta unos 150 MB: el mapa, la enciclopedia, las series por país y un índice de todo
+   lo demás, para que la búsqueda y los marcadores funcionen sin conexión.
+2. **Las teselas, a pedido.** Lo masivo se va a cortar por época y por macrorregión, en archivos comprimidos de 50 a 500
+   KB que se bajan la primera vez que hacen falta. Las macrorregiones serán unas doce, como Europa o el Cercano Oriente,
+   y las épocas, más finas donde hay más datos: milenios antes de 1000 a. C., siglos hasta 1500, tramos de 25 años hasta
+   1900 y décadas desde ahí. Los paquetes seguirán siendo la forma de escribir la enciclopedia; las teselas las arma la
+   publicación.
+3. **Lo de afuera, en vivo**: los resúmenes de Wikipedia y los enlaces de lectura, de a uno y cuando alguien toca algo.
 
-## Dónde alojar cada cosa
+## Dónde se aloja
 
-| Opción | Costo | Límites | Para qué sirve |
-|---|---|---|---|
-| **Versiones de GitHub** (lo que ya usa el actualizador) | Gratis en un repo público | 2 GB por archivo; GitHub no limita el total ni el tráfico de las versiones | **El lugar principal**: el ejecutable, los datos y las teselas, con su manifiesto y sha256 |
-| **Internet Archive** | Gratis | Sin límite práctico; más lento | **Espejo permanente** de cada versión de datos y de los conjuntos grandes |
-| **Zenodo** (CERN) | Gratis | 50 GB por registro | Publicar los conjuntos de datos con DOI, para que se puedan citar |
-| Cloudflare R2 | 10 GB gratis por mes, sin cargo por tráfico; después, ~0,015 USD por GB y mes | Pide tarjeta | Solo si algún día hay muchas teselas chicas o mucho tráfico |
-| Google Drive | Gratis hasta la cuota de la cuenta | Corta las descargas de archivos populares («se superó la cuota de descarga»), pone una pantalla de aviso antes de bajar archivos grandes y depende de una cuenta personal | **No sirve para que la app baje de ahí.** Sí, como respaldo personal de `raw_data/` |
+El lugar principal son las versiones de GitHub, que ya usa el actualizador. Son gratis en un repositorio público,
+aceptan archivos de hasta 2 GB y no limitan el total ni el tráfico. [Internet Archive](https://archive.org) y
+[Zenodo](https://zenodo.org), también gratuitos, van a tener una copia permanente de cada versión de datos, y Zenodo le
+da además un DOI para poder citarla. El manifiesto llevará las dos direcciones de cada archivo, y si GitHub no responde,
+la app probará la copia.
 
-Decisión: **versiones de GitHub como fuente principal** (ya está integrado y probado: manifiesto, sha256, descargas
-parciales por archivo), **Internet Archive y Zenodo como espejos permanentes**. Si GitHub dejara de responder, la app
-prueba el espejo: el manifiesto lleva las dos direcciones de cada archivo.
+Google Drive no sirve para esto: corta las descargas de los archivos muy pedidos, muestra un aviso antes de bajar los
+grandes y depende de una cuenta personal.
 
-### Cuando lo de afuera se cae
+## Cuando se cae lo de afuera
 
-- **Enlaces de lectura**: la copia de cada `leer` en la Wayback Machine está en `data/enciclopedia/archivo.json`
-  (url → copia), y la app la ofrece con un botón «Copia» al lado del enlace. Va aparte y no como campo de cada `leer`
-  para que la herramienta no reescriba los paquetes que se editan a mano o con el editor.
-  `tools/enciclopedia/enlaces.py` busca la copia de los enlaces nuevos, con `--guardar` le pide a la Wayback Machine
-  que archive los que no tienen y con `--comprobar` lista los originales caídos; se corre a mano antes de cada
-  versión, y `validar.py` avisa cuántos enlaces no tienen copia.
-- **Wikipedia**: si no responde, la ficha propia sigue estando; el resumen de Wikipedia queda en caché la primera vez.
-- **Datos de origen** (Our World in Data, Cliopatria, Natural Earth, HYDE): nunca se consultan en vivo. Se copian al
-  repo o a una versión (las licencias lo permiten: CC BY y dominio público) y desde ahí se arma todo.
+- **Los enlaces de lectura** tienen su copia en la Wayback Machine, en `data/enciclopedia/archivo.json`, y la app la
+  ofrece con el botón «Copia». `tools/enciclopedia/enlaces.py` busca la de los enlaces nuevos, con `--guardar` pide que
+  archiven los que no tienen y con `--comprobar` lista los originales caídos. Se corre a mano antes de cada versión.
+- **Wikipedia:** si no responde, la ficha propia sigue estando, y el resumen queda guardado desde la primera vez.
+- **Los datos de origen** (Our World in Data, Cliopatria, Natural Earth) nunca se consultan en vivo: se arman una vez,
+  como permiten sus licencias, y viajan con la app.
 
-## Que la app no se trabe: reglas de descarga
+## Las reglas para bajar
 
-El riesgo no es el tamaño total sino bajar o procesar mucho de golpe, por ejemplo mientras alguien arrastra la línea
-de tiempo. Las reglas:
+Lo que traba una computadora no es el tamaño total sino bajar o procesar mucho de golpe, por ejemplo mientras alguien
+arrastra la línea de tiempo. Las descargas a pedido van a seguir estas reglas:
 
-1. **Mover el año no baja nada.** Mientras la línea de tiempo se arrastra o se reproduce, la app usa solo lo que ya
-   tiene en memoria. Las descargas salen de un gesto explícito: seleccionar un lugar, abrir una ficha o pedir
-   «Bajar esta época» en Ajustes.
-2. **Espera a que el año se quede quieto.** Recién 400 ms después del último cambio de año se puede adelantar la
-   tesela de la región y la época que se están mirando, con la prioridad más baja.
-3. **Un solo administrador de descargas** (autoload `Descargas`): una cola con prioridades (lo que se tocó, lo que
-   se ve, lo adelantado), como mucho dos pedidos a la vez, cancelación de lo adelantado que ya no hace falta,
-   reintentos con espera creciente, aviso de «sin conexión» en vez de error, y un tope por servidor (Wikipedia: un
-   pedido por segundo).
-4. **Nada pesado en el hilo principal.** Leer y preparar una tesela va en un hilo aparte (`WorkerThreadPool`); el
-   resultado se integra en el hilo principal de a partes chicas por cuadro, para que la animación no se corte.
-5. **Presupuesto de disco**: la caché de la carpeta del usuario tiene un tope (500 MB de entrada, se cambia en
-   Ajustes entre 100 MB y 10 GB) y borra lo menos usado. Ajustes muestra cuánto ocupa y tiene «Vaciar caché».
-6. **Presupuesto de memoria**: las teselas leídas viven en una lista con tope (64 MB de entrada); la menos usada se
-   descarta y se vuelve a leer del disco si hace falta.
-7. **Integridad**: cada archivo trae su sha256 en el manifiesto (como hoy el actualizador); uno que no coincide se
-   descarta y se vuelve a pedir.
-8. **Nunca bloquear**: si una tesela no baja, el panel dice «no se pudo bajar» con un botón para reintentar; el resto
-   de la app sigue igual.
+1. Mover el año no baja nada. Una descarga sale de un gesto explícito: elegir un lugar, abrir una ficha o pedir «Bajar
+   esta época».
+2. Lo que se está mirando se puede adelantar recién cuando el año queda quieto, con la prioridad más baja.
+3. Un solo administrador, con una cola por prioridad y dos pedidos a la vez como mucho. Cancela lo que ya no hace falta,
+   reintenta con espera creciente y respeta el límite de cada servidor.
+4. Leer y preparar una tesela va en un hilo aparte, y el resultado entra al mapa de a partes chicas.
+5. La carpeta de descargas tiene un tope, de 500 MB de entrada, y borra lo menos usado. Ajustes muestra cuánto ocupa y
+   permite vaciarla.
+6. Lo leído ocupa como mucho 64 MB de memoria.
+7. Cada archivo se comprueba con su sha256, como ya hace el actualizador.
+8. Si algo no baja, el panel lo dice y ofrece reintentar; el resto de la app sigue igual.
 
-## Teselas: cómo se corta
-
-- **Clave**: época × macrorregión. Épocas más finas donde hay más datos: de a 1000 años antes de 1000 a. C., de a un
-  siglo hasta 1500, de a 25 años hasta 1900 y de a una década desde 1900. Macrorregiones: unas doce (Europa,
-  Cercano Oriente, África del norte, África subsahariana, Asia central, Asia del sur, Asia oriental, sudeste
-  asiático y Oceanía, Norteamérica, Mesoamérica y el Caribe, Sudamérica).
-- Cada elemento va a la tesela de su año y lugar principales (la fuente, donde se escribió; la persona, donde vivió).
-  El índice del núcleo dice en qué tesela está cada uno.
-- Los paquetes temáticos siguen siendo la forma de **escribir** (JSON legible, con diff en git). Las teselas son la
-  forma de **distribuir**: las arma un paso de la publicación (`tools/actualizacion/publicar.py`), no se editan.
-
-## Orden de trabajo
+## En qué orden
 
 | Paso | Cuándo | Qué |
 |---|---|---|
-| 0 | Hecho | Las series por país se leen recién al abrir la pestaña «Datos» (29 ms), y la app dice al arrancar cuánto pesa y cuánto tarda en abrir la enciclopedia |
-| 1 | Cuando la enciclopedia pase los **10 MB** o tarde más de 1 s en abrir | Lectura de los paquetes en un hilo aparte mientras se ve la pantalla de carga; índice compacto en memoria |
-| 2 | Con las personas de Wikidata (0.4) o al pasar los **50 MB** | Teselas, administrador de descargas, caché con tope y la sección de Ajustes; las teselas en las versiones de GitHub |
-| 3 | Con las grillas de HYDE | Teselas raster por época, espejo en Internet Archive y Zenodo |
-| 4 | Antes de la 1.0 | Textos para leer sin conexión, de a uno. Las copias de los enlaces de lectura ya están |
-
-La enciclopedia se lee a razón de 40 a 110 ms por MB en una PC de escritorio, según esté el disco en caché (en una
-notebook vieja puede ser el triple): hasta el umbral del paso 1 alcanza con la capa 1, sin cambiar nada más.
+| 0 | Hecho | Las series por país se leen recién al abrir la pestaña «Datos», y la app anota al arrancar cuánto pesa la enciclopedia y cuánto tarda en abrir |
+| 1 | Es lo próximo: la enciclopedia ya pasó los 10 MB | Leer los paquetes en un hilo aparte, mientras se ve la pantalla de carga, con un índice compacto en memoria |
+| 2 | Con las personas de Wikidata, o al pasar los 50 MB | Las teselas, el administrador de descargas, el tope de disco y su lugar en Ajustes |
+| 3 | Con las grillas de HYDE | Las teselas de las grillas y las copias en Internet Archive y Zenodo |
+| 4 | Antes de la 1.0 | Los textos para leer sin conexión |

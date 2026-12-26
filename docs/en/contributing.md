@@ -3,7 +3,7 @@
 [Español](../es/contribuir.md)
 
 A short guide to contributing to the code. What the project is and how it's built: [the README](../../README.en.md)
-and [the plan](plan.md). Encyclopedia format: [ESQUEMA.en.md](../../data/enciclopedia/ESQUEMA.en.md).
+and [how it works](how-it-works.md). Encyclopedia format: [ESQUEMA.en.md](../../data/enciclopedia/ESQUEMA.en.md).
 
 ## Conventions
 

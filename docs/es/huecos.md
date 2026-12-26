@@ -92,9 +92,9 @@ Cada ronda toma uno o varios paquetes enteros, para que el tema quede cerrado.
    `construir.py <carpeta> --tema huecos-<paquete>` hasta que el informe quede limpio.
 5. **Revisar.** Lo hace alguien que no lo escribió, contra la lista y contra las fuentes: errores de hecho, sesgo,
    huecos mal cerrados y enlaces de lectura que no llevan al texto que dicen.
-6. **Aplicar** con `huecos.py aplicar <carpeta>/huecos-<paquete> <paquete> --escribir` y `huecos.py decidir --archivo
-   …`, y correr `validar.py` y `cobertura.py`. Si dos lotes crearon el mismo id, no se escribe nada: el segundo usa el
-   del primero.
+6. **Aplicar** con `huecos.py aplicar <carpeta>/huecos-<paquete> <paquete> --escribir` y
+   `huecos.py decidir --archivo …`, y correr `validar.py` y `cobertura.py`. Si dos lotes crearon el mismo id, no se
+   escribe nada: el segundo usa el del primero.
 7. **Volver a detectar.** Lo atacado tiene que haber desaparecido. Lo que aparezca nuevo es la ronda siguiente.
 
 Se sigue hasta que en los paquetes elegidos no quede ningún hueco, de ninguna prioridad, salvo los decididos con su

@@ -2,8 +2,8 @@
 
 [English](../en/contributing.md)
 
-Guía corta para colaborar con el código. Qué es el proyecto y cómo está hecho: [el README](../../README.md) y
-[el plan](plan.md). Formato de la enciclopedia: [ESQUEMA.md](../../data/enciclopedia/ESQUEMA.md).
+Guía corta para colaborar con el código. Qué es el proyecto está en [el README](../../README.md), y cómo funciona por
+dentro, en [cómo está hecho](como-esta-hecho.md). Formato de la enciclopedia: [ESQUEMA.md](../../data/enciclopedia/ESQUEMA.md).
 
 ## Convenciones
 

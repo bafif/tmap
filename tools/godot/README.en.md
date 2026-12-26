@@ -36,12 +36,12 @@ With the editor open, `--a editor` talks to the editor instead of the app (`esta
 `abrir ruta=scripts/principal.gd linea=40`, `ajuste_editor`, `recargar_plugin`, plus the common ones). To talk to the
 editor of another copy of the project: `--proyecto /ruta/al/proyecto`.
 
-Also: `tmap.py revisar` compiles every script without opening the app, `tmap.py prueba` runs the automated test and
-`tmap.py doc Clase.metodo` (or `doc ?texto`) shows the exact API for the installed version of Godot; the first time,
-it generates it in `~/.cache/tellmap/`.
+Also: `tmap.py revisar` compiles every script without opening the app, `tmap.py prueba` runs the automated test (with
+`--parte fichas`, `editor` or `interfaz`, only that part) and `tmap.py doc Clase.metodo` (or `doc ?texto`) shows the
+exact API for the installed version of Godot; the first time, it generates it in `~/.cache/tellmap/`.
 
-`tmap.py recorrido` (with the app open) actually clicks every visible button and the clickable charts, across 17
-scenarios (each tab of a place, each type of card, layer mode, settings, help and search), and reports how many it
+`tmap.py recorrido` (with the app open) actually clicks every visible button and the clickable charts, across a series
+of scenarios (each tab of a place, each type of card, layer mode, settings, help and search), and reports how many it
 clicked and which ones did nothing; `solo="ficha de familia"` runs a single scenario. While it runs, links don't open
 the browser. The automated test includes it and fails if a click throws an error or does nothing.
 
