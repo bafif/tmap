@@ -29,6 +29,9 @@ and language layers in every year. The rest is about making the app nicer to use
 - [ ] Small touches. Esc closes the welcome screen and F1 doesn't open it twice, the last year viewed is saved on exit,
       the wheel doesn't scroll the timeline once it's zoomed in all the way, and the macOS installer keeps the previous
       app until the new one is ready.
+- [ ] Clearer wording in the app. An article that doesn't exist no longer looks like a connection problem, the "Data"
+      tab talks about the place and not about the map unit, the help lives in the app and not in a repository file, and
+      requests to Wikipedia carry the version that makes them.
 - [ ] Full credits inside the app: the license of each dataset with its link, Cliopatria's adaptation notice and Godot's
       license.
 

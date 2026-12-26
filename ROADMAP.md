@@ -29,6 +29,9 @@ religión, cultura e idioma en todos los años. El resto son mejoras de uso y de
 - [ ] Detalles de uso. Que Esc cierre la bienvenida y F1 no la repita, que el último año visto se guarde al cerrar, que
       la rueda no corra la línea de tiempo cuando el acercamiento llegó al máximo y que el instalador de macOS deje la
       app anterior hasta tener lista la nueva.
+- [ ] Textos más claros en la app. Que un artículo que no existe no parezca un problema de conexión, que «Datos» hable
+      del lugar y no de la unidad del mapa, que la ayuda esté en la propia app y no en un archivo del repositorio, y que
+      las consultas a Wikipedia lleven la versión que las hace.
 - [ ] Créditos completos dentro de la app: la licencia de cada dato con su enlace, el aviso de adaptación de Cliopatria
       y la licencia de Godot.
 
