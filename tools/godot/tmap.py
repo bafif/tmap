@@ -13,7 +13,9 @@ Uso: tools/godot/tmap.py [--proyecto RUTA] [--a juego|editor|PID] ORDEN [argumen
   registros [editor] [-n N] [--errores] [--lista]
                                  el último registro guardado de la app (o del editor), en .godot/registros/
   revisar                        compila todos los scripts sin abrir la app
-  prueba [--idioma es|en]        corre la prueba automática completa (--prueba), en español si no se dice otro idioma
+  prueba [--idioma es|en] [--parte fichas|editor|interfaz]
+                                 corre la prueba automática (--prueba), en español si no se dice otro idioma, y
+                                 completa si no se dice qué parte
   COMANDO [clave=valor ...]      cualquier comando del puente; «ayuda» los lista
 
 Los valores se leen como JSON cuando se puede (anio=-1350, region=[0,0,800,600], limpiar=true).
@@ -339,9 +341,11 @@ def main() -> int:
         return orden_revisar(proyecto)
     if orden == "prueba":
         idioma = resto[resto.index("--idioma") + 1] if "--idioma" in resto else "es"
-        # Con unos 6000 elementos, abrirlos todos en el editor ya no entra en 10 minutos.
-        r = subprocess.run([godot(), "--headless", "--path", str(proyecto), "--", "--prueba", f"--idioma={idioma}"],
-                           capture_output=True, text=True, timeout=1800)
+        # La prueba completa abre cada elemento de la enciclopedia en su ficha y en el editor: son miles.
+        orden_godot = [godot(), "--headless", "--path", str(proyecto), "--", "--prueba", f"--idioma={idioma}"]
+        if "--parte" in resto:
+            orden_godot.append(f"--parte={resto[resto.index('--parte') + 1]}")
+        r = subprocess.run(orden_godot, capture_output=True, text=True, timeout=2700)
         malas = [l for l in (r.stdout + r.stderr).splitlines() if "ERROR" in l or "[prueba]" in l]
         print("\n".join(malas[-30:]))
         bien = "TERMINADA sin cortes" in r.stdout and not any("ERROR" in l for l in malas)

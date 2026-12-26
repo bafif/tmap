@@ -25,7 +25,8 @@ Guía corta para colaborar con el código. Qué es el proyecto y cómo está hec
 ## Probar y ver los cambios
 
 - `tools/godot/tmap.py revisar`: compila todos los scripts.
-- `tools/godot/tmap.py prueba`: la prueba automática completa.
+- `tools/godot/tmap.py prueba`: la prueba automática completa. Con `--parte fichas`, `--parte editor` o
+  `--parte interfaz` corre solo ese tramo, como lo hace el CI.
 - `tools/godot/tmap.py lanzar`: abre la app con el puente (sin monitor usa `cage`). Después se usan `anio`, `ir`,
   `seleccionar`, `pestana`, `captura`, `eval`, `errores`, `shader`, `recargar`, `clic` y los demás comandos
   (`ayuda`). Al terminar, `cerrar`.

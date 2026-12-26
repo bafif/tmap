@@ -12,12 +12,15 @@ extends Node
 ## Para comprobar que un ejecutable exportado trae todos sus datos: TellMAP --headless -- --verificar
 ## (carga el mapa y la enciclopedia, lo informa y sale con 0, o con 1 si falta algo).
 ##
-## La prueba automática completa: godot --headless --path . -- --prueba (o tools/godot/tmap.py prueba). Solo la parte
-## de la rueda, la línea de tiempo y la pantalla táctil, en un minuto: godot --headless --path . -- --prueba_entrada.
+## La prueba automática completa: godot --headless --path . -- --prueba (o tools/godot/tmap.py prueba). Con
+## --parte=fichas, --parte=editor o --parte=interfaz corre solo ese tramo; los tres juntos son la prueba completa. Solo
+## la rueda, la línea de tiempo y la pantalla táctil, en un minuto: godot --headless --path . -- --prueba_entrada.
 ##
 ## --idioma=es o --idioma=en fija el idioma sin guardarlo (ver Idioma). Para la prueba de las traducciones de la
 ## enciclopedia (tools/traduccion/probar.py): --traducciones=<carpeta> lee la capa de traducción de otra carpeta y
 ## --volcar=<archivo.json> guarda la enciclopedia como quedó cargada y sale.
+
+const PARTES_PRUEBA := ["fichas", "editor", "interfaz"]
 
 var vista: VistaMapa
 var interfaz: Interfaz
@@ -80,7 +83,7 @@ func _ready() -> void:
 				else "los de adentro"]])
 		get_tree().quit(0 if bien else 1)
 	elif args.has("prueba"):
-		_prueba_automatica()
+		_prueba_automatica(str(args.get("parte", "")))
 	elif args.has("prueba_entrada"):
 		# Solo la parte de la rueda, la línea de tiempo y la pantalla táctil (la prueba completa tarda minutos).
 		get_window().mode = Window.MODE_WINDOWED
@@ -222,10 +225,53 @@ func _captura_automatica(args: Dictionary) -> void:
 
 ## Recorre la app sin intervención para detectar errores: saltos de año, modos, selección, todas las fichas,
 ## búsquedas, ajustes y cambio de tema. Uso: godot --headless --path . -- --prueba
-func _prueba_automatica() -> void:
+func _prueba_automatica(parte := "") -> void:
 	var t0 := Time.get_ticks_msec()
+	if parte != "" and not parte in PARTES_PRUEBA:
+		push_error("[prueba] no existe la parte «%s»: son %s" % [parte, ", ".join(PARTES_PRUEBA)])
+		get_tree().quit(1)
+		return
 	var paso := func(texto: String) -> void:
 		print("[prueba] %s (%d ms)" % [texto, Time.get_ticks_msec() - t0])
+	if parte in ["", "fichas"]:
+		await _prueba_fichas(paso)
+	if parte in ["", "editor"]:
+		paso.call(await PruebaEditor.new().correr(interfaz))
+	if parte in ["", "interfaz"]:
+		await _prueba_interfaz(paso)
+	Estado.seleccionar_lugar(0, Vector2.ZERO)
+	await get_tree().create_timer(0.5).timeout
+	print("[prueba] TERMINADA sin cortes")
+	get_tree().quit()
+
+
+## Abre la ficha de cada elemento de la enciclopedia y la de cada religión, cultura e idioma.
+func _prueba_fichas(paso: Callable) -> void:
+	for tipo in ["fuente", "persona", "hecho", "lugar", "region"]:
+		var tabla: Dictionary = {"fuente": Enciclopedia.fuentes, "persona": Enciclopedia.personas, "hecho": Enciclopedia.hechos,
+			"lugar": Enciclopedia.lugares, "region": Enciclopedia.regiones}[tipo]
+		var abiertas := 0
+		for id in tabla.keys():
+			Estado.pedir_ficha(tipo, id)
+			abiertas += 1
+			# Los controles de la ficha anterior se liberan recién al terminar el cuadro: sin esta espera, miles de fichas
+			# seguidas se acumulan en memoria (con 16.700 elementos sumaba más de 100 MB por segundo).
+			if abiertas % 20 == 0:
+				await get_tree().process_frame
+		await get_tree().process_frame
+	paso.call("todas las fichas")
+	# Religiones, culturas e idiomas: cada ficha pasa el mapa a su modo y lo resalta.
+	for clave in Enciclopedia.familias.keys():
+		Estado.pedir_ficha("familia", clave)
+		var modo: String = Enciclopedia.MODO_DE_CAPA[clave.get_slice(":", 0)]
+		if Estado.modo != modo or Estado.resaltado() != clave:
+			push_error("[prueba] la ficha de %s no dejó el mapa en modo %s resaltándola (modo %s, resaltada «%s»)" % [
+				clave, modo, Estado.modo, Estado.resaltado()])
+		await get_tree().process_frame
+	paso.call("%d fichas de familias" % Enciclopedia.familias.size())
+
+
+func _prueba_interfaz(paso: Callable) -> void:
 	for anio in [-3400, -1350, -1, 1, 117, 476, 1492, 1810, 2024, -2500, 800]:
 		Estado.fijar_anio(anio)
 		await get_tree().process_frame
@@ -248,22 +294,6 @@ func _prueba_automatica() -> void:
 			interfaz.panel._ir_a_pestana(i)
 			await get_tree().process_frame
 	paso.call("selección y pestañas")
-	for tipo in ["fuente", "persona", "hecho", "lugar", "region"]:
-		var tabla: Dictionary = {"fuente": Enciclopedia.fuentes, "persona": Enciclopedia.personas, "hecho": Enciclopedia.hechos,
-			"lugar": Enciclopedia.lugares, "region": Enciclopedia.regiones}[tipo]
-		for id in tabla.keys():
-			Estado.pedir_ficha(tipo, id)
-		await get_tree().process_frame
-	paso.call("todas las fichas")
-	# Religiones, culturas e idiomas: cada ficha pasa el mapa a su modo y lo resalta.
-	for clave in Enciclopedia.familias.keys():
-		Estado.pedir_ficha("familia", clave)
-		var modo: String = Enciclopedia.MODO_DE_CAPA[clave.get_slice(":", 0)]
-		if Estado.modo != modo or Estado.resaltado() != clave:
-			push_error("[prueba] la ficha de %s no dejó el mapa en modo %s resaltándola (modo %s, resaltada «%s»)" % [
-				clave, modo, Estado.modo, Estado.resaltado()])
-		await get_tree().process_frame
-	paso.call("%d fichas de familias" % Enciclopedia.familias.size())
 	# Leyenda tocable y clic en el mapa según el modo.
 	# 1500: Egipto tiene entradas abiertas («hasta»: null, hasta hoy).
 	for combinacion in [[-1350, "religion"], [-1350, "cultura"], [-1350, "idioma"], [1500, "religion"], [1500, "cultura"], [1500, "idioma"]]:
@@ -426,7 +456,6 @@ func _prueba_automatica() -> void:
 	else:
 		interfaz.linea.alternar_reproduccion()
 	paso.call("atajos de teclado")
-	paso.call(await PruebaEditor.new().correr(interfaz))
 	# Clic real en cada botón visible de la interfaz, en varios escenarios: falla si alguno da error o no hace nada.
 	# Sin pantalla (--headless) la ventana mide 64×64 y casi todo quedaría afuera: se le da el tamaño del proyecto.
 	if get_viewport().get_visible_rect().size.x < 800:
@@ -469,10 +498,6 @@ func _prueba_automatica() -> void:
 		await get_tree().process_frame
 	interfaz.ajustes.cerrar()
 	paso.call("ajustes y temas")
-	Estado.seleccionar_lugar(0, Vector2.ZERO)
-	await get_tree().create_timer(0.5).timeout
-	print("[prueba] TERMINADA sin cortes")
-	get_tree().quit()
 
 
 

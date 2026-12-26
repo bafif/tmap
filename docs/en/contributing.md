@@ -25,7 +25,8 @@ and [the plan](plan.md). Encyclopedia format: [ESQUEMA.en.md](../../data/enciclo
 ## Testing and seeing your changes
 
 - `tools/godot/tmap.py revisar`: compiles all the scripts.
-- `tools/godot/tmap.py prueba`: the full automated test.
+- `tools/godot/tmap.py prueba`: the full automated test. With `--parte fichas`, `--parte editor` or
+  `--parte interfaz` it runs only that part, as the CI does.
 - `tools/godot/tmap.py lanzar`: opens the app with the bridge (without a display it uses `cage`). Then you use
   `anio`, `ir`, `seleccionar`, `pestana`, `captura`, `eval`, `errores`, `shader`, `recargar`, `clic` and the other
   commands (`ayuda`). When you're done, `cerrar`.
