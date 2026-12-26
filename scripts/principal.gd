@@ -588,6 +588,29 @@ func _prueba_entrada() -> void:
 		push_error("[prueba] la rueda sobre el mapa no lo acercó")
 	vista._zoom_objetivo = z0
 
+	# Las teclas del mapa lo mueven, salvo mientras se escribe en un campo de texto.
+	# Antes, que termine el acercamiento de la rueda, que también corre la cámara.
+	await get_tree().create_timer(1.0).timeout
+	for escribiendo in [true, false]:
+		var campo := LineEdit.new()
+		interfaz.add_child(campo)
+		if escribiendo:
+			campo.grab_focus()
+		else:
+			get_viewport().gui_release_focus()
+		await get_tree().process_frame
+		var antes := vista.camara.position
+		Input.action_press("mapa_derecha")
+		for i in 3:
+			await get_tree().process_frame
+		Input.action_release("mapa_derecha")
+		if (vista.camara.position != antes) == escribiendo:
+			push_error("[prueba] %s" % ("escribir en un campo de texto movió el mapa" if escribiendo
+				else "las teclas del mapa no lo movieron"))
+		vista.camara.position = antes
+		campo.queue_free()
+		await get_tree().process_frame
+
 	# Línea de tiempo: arrastrar corre el tramo sin cambiar la escala ni el año; un clic elige el año; Mayús + rueda
 	# corre; arrastrar la línea del año lo mueve; la rueda sola acerca.
 	var pista := interfaz.linea.pista

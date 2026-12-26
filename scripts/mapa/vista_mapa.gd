@@ -191,7 +191,9 @@ func _process(delta: float) -> void:
 		if _mouse_en_mapa:
 			_salir_hover()
 	var mover := Input.get_vector("mapa_izquierda", "mapa_derecha", "mapa_arriba", "mapa_abajo")
-	if mover != Vector2.ZERO:
+	# Mientras se escribe en un campo de texto, las letras y las flechas son del campo.
+	var foco := get_viewport().gui_get_focus_owner()
+	if mover != Vector2.ZERO and not (foco is LineEdit or foco is TextEdit):
 		camara.position += mover * 900.0 * delta / camara.zoom.x
 		_limitar()
 		_vista_cambio()
