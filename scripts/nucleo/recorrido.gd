@@ -18,6 +18,10 @@ var sin_efecto: Array = []
 var _ajustes0 := {}
 ## El idioma del principio: si un clic lo cambia, se vuelve a él antes del próximo escenario.
 var _idioma0 := ""
+## La cámara del principio: cada escenario arranca desde ahí. Si quedara donde la dejó el clic anterior, ir a un lugar
+## en el que ya está no cambiaría nada y contaría como un clic sin efecto.
+var _camara0 := Vector2.ZERO
+var _zoom0 := 1.0
 
 
 func _init(interfaz: Interfaz) -> void:
@@ -33,6 +37,8 @@ func correr(solo := "") -> Dictionary:
 	Estado.sin_animaciones = true
 	_ajustes0 = Estado.ajustes.duplicate()
 	_idioma0 = Idioma.actual
+	_camara0 = _interfaz.vista.camara.position
+	_zoom0 = _interfaz.vista._zoom_objetivo
 	# El editor de la enciclopedia ve un borrador de prueba y no escribe nada mientras se lo recorre.
 	var borradores_antes := Edicion.dir_borradores
 	Edicion.dir_borradores = "user://recorrido/borradores/"
@@ -151,6 +157,14 @@ func _preparar(escenario: Callable) -> void:
 	Estado.fijar_modo("politico")
 	Estado.fijar_anio(-1350)
 	Estado.ultima_url = ""
+	var vista := _interfaz.vista
+	if vista._vuelo and vista._vuelo.is_running():
+		vista._vuelo.kill()
+	vista._anclado = false
+	vista._zoom_objetivo = _zoom0
+	vista.camara.zoom = Vector2(_zoom0, _zoom0)
+	vista.camara.position = _camara0
+	vista._vista_cambio()
 	await _arbol.process_frame
 	escenario.call()
 	await _quieto()
