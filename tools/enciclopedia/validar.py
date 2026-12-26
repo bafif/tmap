@@ -4,9 +4,9 @@ Uso: python3 tools/enciclopedia/validar.py              (sale con código 1 si h
      python3 tools/enciclopedia/validar.py --borradores  (también los borradores de paquetes/borradores/)
 
 Revisa: JSON válido, ids únicos entre paquetes, referencias (autor_id, obras, fuentes, regiones, padre, familia), que no
-haya año 0, coordenadas dentro de rango, polígonos de al menos tres puntos que no se crucen, valores permitidos en los campos cerrados y
-la sección `familias` (capa, padre sin ciclos, color) y la ficha extendida de las regiones (cada cita apunta a una
-referencia con URL, y lo redactado con IA tiene su revisión humana).
+haya año 0, coordenadas dentro de rango, polígonos de al menos tres puntos que no se crucen, valores permitidos en los
+campos cerrados, la sección `familias` (capa, padre sin ciclos, color) y la ficha extendida de las regiones (cada cita
+apunta a una referencia con URL, y ninguna pasa sin la revisión de una persona).
 
 Un borrador puede no tener todavía el área de estudio ni la revisión: en los borradores eso es un aviso, no un error.
 """

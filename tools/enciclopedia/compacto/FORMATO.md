@@ -19,14 +19,14 @@ hasta que el informe quede limpio** (o con avisos explicados). Con `--tema` no e
 
 ## Reglas de contenido
 
-- Todo en **español rioplatense neutro**, con tildes, breve, preciso y **verificable**. Nada inventado: si un dato no
-  es seguro, se marca aproximado (`~`) y `c: media`/`baja`, o se omite. Ante la duda, `consultar.py resumen <título>`.
-- **Neutralidad**: describir qué dice cada obra y qué pasó, sin adherir. En temas disputados (peronismo,
-  kirchnerismo, sionismo, socialismo, libertarismo, guerras), decir quién sostiene qué y cuál es la crítica principal,
-  en una oración. Los fallos judiciales: tribunal, fecha, qué resolvió, penas, instancias y si está firme; si la
-  persona condenada lo denuncia como persecución, se dice.
+Valen las [reglas editoriales](../../../docs/es/enciclopedia.md#reglas-editoriales) de toda la enciclopedia. En este
+formato, además:
+
+- Todo en **español rioplatense neutro**, con tildes, breve y preciso. Lo que no es seguro se marca aproximado (`~`) y
+  `c: media`/`baja`, o se omite. Ante la duda, `consultar.py resumen <título>`.
+- En los temas disputados, quién sostiene qué y cuál es la crítica principal, en una oración.
 - Resúmenes: 2 a 4 oraciones para fuentes (`r`) y 1 a 2 para `p` (por qué importa); 1 a 3 oraciones para personas,
-  hechos y lugares. Sin adjetivos de opinión («brillante», «nefasto»).
+  hechos y lugares.
 - Hechos recientes o en curso (causas judiciales, guerras): confirmalos con `consultar.py resumen`.
 - Ids: minúsculas, sin tildes, con guiones (`teoria-general-keynes`, `keynes`). Antes de crear uno, fijate si ya
   existe en otro paquete: si existe, **usá ese id** y no lo redefinas (el constructor avisa «ID QUE YA EXISTE»). Si
@@ -141,4 +141,5 @@ escribe nada.
 ## Herramientas
 
 `python3 tools/enciclopedia/compacto/consultar.py` (sin argumentos muestra la ayuda):
-`resumen`, `buscar`, `titulos` (comprueba muchos títulos a la vez, separados por ` ;; `), `wd`, `url`, `ws`, `pg`.
+`resumen`, `texto` (el artículo completo; con `es` al final, el de la Wikipedia en español), `buscar`, `titulos`
+(comprueba muchos títulos a la vez, separados por ` ;; `), `wd`, `url`, `ws`, `pg`.

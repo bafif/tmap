@@ -19,15 +19,14 @@ and writes the packages to `data/enciclopedia/paquetes/`.
 
 ## Content rules
 
-- Everything in **neutral Rioplatense Spanish**, with accents, brief, precise and **verifiable**. Nothing made up: if
-  a fact isn't certain, mark it as approximate (`~`) and `c: media`/`baja`, or leave it out. When in doubt,
-  `consultar.py resumen <título>`.
-- **Neutrality**: describe what each work says and what happened, without taking sides. On disputed topics
-  (Peronism, Kirchnerism, Zionism, socialism, libertarianism, wars), say who holds what and what the main criticism
-  is, in one sentence. Court rulings: court, date, what it decided, sentences, instances and whether it's final; if
-  the convicted person denounces it as persecution, say so.
+The [editorial rules](../../../docs/en/encyclopedia.md#editorial-rules) of the whole encyclopedia apply. In this format,
+also:
+
+- Everything in **neutral Rioplatense Spanish**, with accents, brief and precise. What isn't certain is marked as
+  approximate (`~`) and `c: media`/`baja`, or left out. When in doubt, `consultar.py resumen <título>`.
+- On disputed topics, who holds what and what the main criticism is, in one sentence.
 - Summaries: 2 to 4 sentences for sources (`r`) and 1 to 2 for `p` (why it matters); 1 to 3 sentences for people,
-  events and places. No opinion adjectives (“brilliant”, “nefarious”).
+  events and places.
 - Recent or ongoing events (court cases, wars): confirm them with `consultar.py resumen`.
 - Ids: lowercase, no accents, with hyphens (`teoria-general-keynes`, `keynes`). Before creating one, check whether it
   already exists in another package: if it does, **use that id** and don't redefine it (the builder warns “ID QUE YA
@@ -143,4 +142,5 @@ package, it writes nothing.
 ## Tools
 
 `python3 tools/enciclopedia/compacto/consultar.py` (with no arguments it shows the help):
-`resumen`, `buscar`, `titulos` (checks many titles at once, separated by ` ;; `), `wd`, `url`, `ws`, `pg`.
+`resumen`, `texto` (the full article; with `es` at the end, the one from the Spanish Wikipedia), `buscar`, `titulos`
+(checks many titles at once, separated by ` ;; `), `wd`, `url`, `ws`, `pg`.

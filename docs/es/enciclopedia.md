@@ -2,155 +2,116 @@
 
 [English](../en/encyclopedia.md)
 
-La enciclopedia de TellMAP no se escribe de una vez: se completa por etapas, empezando por donde más se usa, y cada
-dato dice de dónde salió.
+La enciclopedia es lo que TellMAP pone sobre el mapa: los textos, las personas, los hechos, los lugares y la historia de
+cada región. Se completa por temas, empezando por lo que más se consulta, y cada dato dice de dónde salió.
 
 ## Qué hay hoy
 
-- **Fronteras y entidades** de todo el mundo (Cliopatria): cada entidad trae su artículo de Wikipedia y su id de
-  Wikidata.
-- **Resúmenes de Wikipedia en vivo**, en el idioma de la app (o el que se elija en Ajustes) y en el otro si no hay
-  artículo, guardados en caché por 30 días.
-- **Paquetes** en `data/enciclopedia/paquetes/`, más `familias.json` con las familias de religiones, culturas e
-  idiomas. Sus regiones cubren el 99,6 % de la tierra firme, y cada una tiene población estimada desde el 10 000 a. C.
-  o se cuenta dentro de otra. Cuántas fichas hay y qué falta está en [Cobertura de la enciclopedia](cobertura.md), que
-  se genera solo:
-  - `egipto`, el piloto: el antiguo Egipto, con sus eras de la unificación a la época moderna.
-  - `mundo`, una muestra de once regiones (Mesopotamia, Levante, Anatolia, Grecia, Italia, Persia, China, India,
-    Mesoamérica, Andes y Río de la Plata).
-  - `edad-media`, la Europa medieval del saqueo de Roma a 1500, con énfasis en la historia de la filosofía, y sus
-    regiones, de la península ibérica a la Rus, con eras, religiones, culturas e idiomas desde la Antigüedad. La
-    demografía sigue a Russell (1972) y a Urlanis (1941).
-  - `tierra-santa`, de la Antigüedad a hoy, con las regiones del Levante, Arabia, el Magreb, Chipre, Armenia y
-    Cilicia: las escrituras, la primera expansión islámica, las cruzadas desde todos los lados, el pensamiento de
-    judíos, cristianos y musulmanes y los documentos modernos. La demografía sigue a DellaPergola (2001) y a los
-    censos del Mandato.
-  - `regiones-del-mundo`, las 46 regiones que completan el mapa (de Siberia y Japón a África, las Américas y
-    Oceanía), armadas con las fronteras de los países actuales de Natural Earth: resumen, eras y población; las
-    americanas y Asia central tienen además religiones, culturas e idiomas.
-  - La época contemporánea, en siete paquetes temáticos: `pensamiento-economico`, `ideas-politicas`,
-    `argentina-contemporanea` (de 1880 a hoy), `ciencia-y-tecnologia`, `cultura-libre-y-hackers`,
-    `guerras-y-orden-mundial` y `letras-y-pensamiento-del-siglo-xx`.
-  - La Argentina hasta 1912, en siete paquetes: `pueblos-originarios-del-cono-sur`, `rio-de-la-plata-colonial`,
-    `virreinato-e-independencia`, `guerras-civiles-y-organizacion-nacional`, `rosas-y-la-confederacion`,
-    `argentina-1862-1912` e `historiografia-argentina`.
-  - Los celtas, en nueve paquetes: `celtas-origenes-y-prehistoria`, `galos-y-galia`, `celtas-del-danubio-y-galacia`,
-    `celtas-de-hispania`, `celtas-de-britania-e-irlanda`, `religion-celta`, `celtas-en-las-fuentes-antiguas`,
-    `celtas-legado-e-historiografia` y `mundo-celta`, con siete subregiones.
-  - Los pueblos originarios de América y su colonización, del poblamiento a las independencias, en catorce paquetes:
-    `poblamiento-de-america-y-artico`, `mesoamerica-antigua`, `mexica-y-conquista-de-mexico`,
-    `nueva-espana-y-centroamerica`, `andes-antiguos-e-incas`, `conquista-y-virreinato-del-peru`,
-    `nueva-granada-venezuela-y-guayanas`, `caribe-indigena-y-colonial`, `brasil-colonial-y-amazonia`,
-    `norteamerica-indigena`, `norteamerica-colonial`, `debates-sobre-la-conquista-de-america`,
-    `chile-colonial-y-araucania` y `areas-culturales-de-america`, con las diez áreas culturales de Norteamérica, el área
-    maya y la Amazonía brasileña como subregiones.
-  - La Edad del Bronce en Egipto y Mesopotamia, de 3400 a. C. al fin del Reino Nuevo y de los casitas, en cuatro
-    paquetes: `egipto-arcaico-y-reino-antiguo`, `egipto-reino-medio-y-nuevo`, `sumer-y-acad` y
-    `mesopotamia-del-segundo-milenio`.
-  - La Edad del Bronce en Anatolia, el Levante y el Egeo, de 3400 a. C. a las destrucciones de c. 1200, en tres
-    paquetes: `anatolia-y-el-caucaso-en-el-bronce`, `levante-chipre-y-arabia-en-el-bronce` y `el-egeo-en-el-bronce`.
+Los estados y sus fronteras vienen de Cliopatria y, donde no llega, de 242 entidades propias. Cada uno trae su artículo
+de Wikipedia, que la app muestra resumido en tu idioma, o en el otro si no hay artículo, y guarda por 30 días.
 
-  Desde `edad-media`, cada paquete está verificado contra Wikipedia y Wikidata (títulos, ids, coordenadas y fechas de
-  vida), y sus enlaces de lectura respondieron al comprobarlos.
-- **Series por país desde 1800** (población, esperanza de vida, fecundidad, economía, educación) en la pestaña
-  «Datos», para el país actual de cada punto: `data/demografia/`, de `tools/demografia/series.py`.
-- **Población de todas las regiones**: `tools/enciclopedia/poblacion.py` suma, para cada región, la serie por país de
-  Our World in Data (HYDE 3.3, Gapminder y la ONU), según la asignación de `tools/enciclopedia/poblacion_regiones.json`.
-  Las estimaciones curadas de especialistas mandan: en los años que cubren no se agrega nada.
-  `tools/enciclopedia/cobertura.py` rehace el informe de cobertura y `validar.py` avisa si quedó viejo.
-- El formato está en [ESQUEMA.md](../../data/enciclopedia/ESQUEMA.md) y se valida con
-  `python3 tools/enciclopedia/validar.py`. Para escribir muchas fichas de una vez hay un [formato
-  compacto](../../tools/enciclopedia/compacto/FORMATO.md) de texto que `tools/enciclopedia/compacto/construir.py`
-  convierte en paquetes verificados contra Wikipedia y Wikidata.
-- **La enciclopedia en inglés**: cada paquete tiene su traducción en `data/enciclopedia/traducciones/en/`, una capa
-  aparte que se arma con `tools/traduccion/enciclopedia.py`
-  ([el esquema](../../data/enciclopedia/ESQUEMA.md#traducciones)).
-  Con la app en inglés se leen esos textos; lo que todavía no está traducido se ve en español.
-- **Un editor dentro de la app** para cargar y corregir todo eso sin tocar JSON (ver [más abajo](#el-editor)).
+Encima van los paquetes: un archivo JSON por tema en `data/enciclopedia/paquetes/`, más `familias.json`, que ordena las
+religiones, las culturas y los idiomas. Sus regiones cubren el 99,6 % de la tierra firme. Todas tienen población
+estimada desde el 10 000 a. C., propia o contada dentro de otra región, y casi todas tienen también eras, religión,
+cultura e idioma. El recuento completo está en [la cobertura](cobertura.md), que se genera sola.
 
-## ¿Y Grokipedia?
+| Tema | Años | Paquetes |
+|---|---|---|
+| Una muestra de once regiones, de Mesopotamia a los Andes | 1760 a. C. a 1830 | `mundo` |
+| El antiguo Egipto, el piloto, con eras hasta la época moderna | 3300 a. C. a 1820 | `egipto` |
+| La Edad del Bronce en todo el mundo, de las ciudades de Sumer a Micenas, el Indo y China | Desde 3400 a. C. hasta que termina en cada región | catorce: diez terminados en `-en-el-bronce` y `sumer-y-acad`, `mesopotamia-del-segundo-milenio`, `egipto-arcaico-y-reino-antiguo` y `egipto-reino-medio-y-nuevo` |
+| La Edad del Hierro en Oriente Próximo, hasta la caída de Babilonia | 1200 a 539 a. C. | `asiria-y-babilonia-…`, `el-levante-…` y `anatolia-egipto-e-iran-en-la-edad-del-hierro` |
+| Los celtas, de su origen a lo que se escribió sobre ellos | 5500 a. C. a hoy | nueve: `celtas-…`, `galos-y-galia`, `religion-celta` y `mundo-celta` |
+| La Europa medieval, con énfasis en la historia de la filosofía | 410 a 1500 | `edad-media` |
+| Tierra Santa: las escrituras, la expansión del islam, las cruzadas vistas desde todos los lados y los documentos modernos | 520 a. C. a hoy | `tierra-santa` |
+| Los pueblos originarios de América y su colonización | Del poblamiento a las independencias | catorce, de `poblamiento-de-america-y-artico` a `chile-colonial-y-araucania` |
+| La Argentina hasta 1912, con sus pueblos originarios y su historiografía | 740 a 1912 | siete, de `rio-de-la-plata-colonial` a `argentina-1862-1912` |
+| La época contemporánea: economía, ideas políticas, ciencia, cultura libre, guerras, letras y la Argentina | 1770 a hoy | siete, como `ideas-politicas` y `guerras-y-orden-mundial` |
+| Las 46 regiones que completan el mundo | De la primera era conocida a hoy | `regiones-del-mundo` |
 
-TellMAP no usa Grokipedia: a noviembre de 2026 no tiene una API oficial (solo hay clientes no oficiales que leen el
-sitio) y buena parte de su contenido se deriva de Wikipedia. Usa Wikipedia (API pública y estable, CC BY-SA) y Wikidata
-(datos estructurados, CC0); las fichas largas se redactan *a partir de esas fuentes, citadas*.
+En la pestaña «Datos» se suman las series del país actual de cada punto (población, esperanza de vida, economía,
+educación) desde 1800, y la población de cada región, que `tools/enciclopedia/poblacion.py` arma con Our World in Data.
+Donde hay una estimación de especialistas, vale esa.
+
+Todo está en español y en inglés. La versión inglesa es una traducción automática, guardada [en una capa
+aparte](../../data/enciclopedia/ESQUEMA.md#traducciones) por paquete; lo que todavía no está traducido se ve en español.
 
 ## Cuatro niveles de ficha
 
-| Nivel | Qué es | Estado |
+| Nivel | Qué es | Dónde está |
 |---|---|---|
-| 0 | Datos de Cliopatria: nombre, años y territorio | Todo el mundo |
-| 1 | Resumen de Wikipedia en vivo | Todo lo que tenga artículo |
-| 2 | Ficha curada: eras, fuentes primarias y secundarias, personas, hechos, población, religión, cultura e idioma | Las regiones y los temas de los paquetes |
-| 3 | Ficha extendida «estilo enciclopedia»: historia completa por secciones, redactada desde fuentes citadas y revisada | El editor y el validador están; todavía no hay fichas publicadas |
+| 0 | Nombre, años y territorio de un estado | Todo el mundo |
+| 1 | El resumen de Wikipedia, en vivo | Todo lo que tiene artículo |
+| 2 | Ficha curada: eras, fuentes, personas, hechos, población, religión, cultura e idioma | Los temas de la tabla |
+| 3 | Ficha extendida: la historia completa por secciones, con cada párrafo citado y revisada por una persona | El editor y el validador la aceptan; la primera está en [la hoja de ruta](../../ROADMAP.md) |
 
 ## Cómo se completa
 
-1. **Qué falta lo dice el uso.** La app anota en `user://pendientes.json` lo que se abre y no tiene ficha curada: la
-   entidad, su Wikidata, el lugar, los años consultados y cuántas veces. No sale de la computadora. En Ajustes →
-   Enciclopedia se ven los más consultados y se puede copiar la cola. (En Linux, `user://` es
-   `~/.local/share/godot/app_userdata/TellMAP/` en la versión instalada y `~/.local/share/TellMAP-codigo/` desde el
-   código; `borradores.py` lee por defecto la de la instalada.)
-2. **Borrador automático.** `python3 tools/enciclopedia/borradores.py` toma las entradas más consultadas (`-n 3` por
-   defecto; `--cola` para una cola copiada, `--wikidata Q12560` para una entidad puntual) y junta:
-   - de Wikidata, la capital con sus coordenadas, las personas clave (quienes ocuparon sus cargos y las más conocidas
-     de su época) con fechas y lugares de nacimiento y muerte, y los hechos fechados en los que participó;
-   - de Wikipedia, el resumen y el artículo completo por secciones, en español o, si no hay, en inglés;
-   - de Cliopatria, los años de la entidad.
+Hay dos caminos, según se cargue un tema entero o una ficha suelta. En los dos, `python3 tools/enciclopedia/validar.py`
+controla el resultado y las [reglas editoriales](#reglas-editoriales) son las mismas.
 
-   Lo deja en `data/enciclopedia/paquetes/borradores/`, con el formato del esquema y marcado «sin revisar».
-3. **Ficha extendida, con citas obligatorias.** Sobre el borrador se redacta la historia por secciones a partir de
-   sus fuentes numeradas (cada sección del artículo y la ficha de Wikidata), y cada párrafo dice con `[n]` de qué
-   fuente sale. Va en `extendida` de la región ([el esquema](../../data/enciclopedia/ESQUEMA.md)):
-   `python3 tools/enciclopedia/validar.py --borradores` rechaza las secciones sin cita y las citas a fuentes que no
-   están en las referencias.
-4. **Revisión humana.** En la app, Ajustes → «Abrir el editor de la enciclopedia» → Borradores: se calcula el área de
-   estudio con el territorio de Cliopatria, se abre y corrige cada elemento, se lee la ficha extendida contra sus
-   fuentes y, cuando todo está bien, se marca «Revisé cada dato y cada sección contra sus fuentes» y se aprueba. Recién
-   ahí los elementos pasan a un paquete, con la fecha y la nota de la revisión. Una ficha extendida sin revisión no
-   pasa el validador.
-5. **De a poco.** Se completa en lotes chicos, cuando hace falta, nunca de forma desatendida: así la revisión alcanza
-   a todo lo que entra.
+### Un tema entero
 
-## Que lo investigado no quede con huecos
+1. Se escribe en el [formato compacto](../../tools/enciclopedia/compacto/FORMATO.md), un texto con una línea o un bloque
+   por ficha.
+2. `tools/enciclopedia/compacto/construir.py` lo convierte en un paquete y lo compara con Wikipedia y Wikidata: títulos,
+   identificadores, coordenadas, fechas y enlaces de lectura. Se corrige hasta que el informe quede limpio.
+3. `validar.py` revisa el paquete contra [el esquema](../../data/enciclopedia/ESQUEMA.md) y `cobertura.py` rehace el
+   informe de cobertura.
+4. `tools/traduccion/enciclopedia.py` saca lo que falta traducir y aplica la traducción.
+5. Más adelante se vuelve sobre el tema para completar lo que le falta adentro: el presidente o la batalla que no está.
+   [Los huecos de lo investigado](huecos.md) explica cómo se buscan.
 
-Lo de arriba completa lo que se consulta. Lo que ya se investigó, además, no tiene que quedar con huecos: si un tema
-tiene a diez de los doce presidentes de su período, le faltan dos. `python3 tools/enciclopedia/huecos.py informe
---red` busca esos huecos dentro del alcance de cada paquete (sus regiones, sus años y qué tan conocido es lo que
-incluye) y se rellenan por rondas, a mano. El procedimiento está en [los huecos de lo investigado](huecos.md).
+### Una ficha, desde lo que se consulta
+
+1. **La app anota qué falta.** Cada vez que alguien abre algo sin ficha, queda en `user://pendientes.json` con los años
+   consultados y cuántas veces. No sale de la computadora. Los más consultados se ven en Ajustes → Enciclopedia. (En
+   Linux, `user://` es `~/.local/share/godot/app_userdata/TellMAP/` en la versión instalada y
+   `~/.local/share/TellMAP-codigo/` desde el código.)
+2. **Un programa arma el borrador.** `python3 tools/enciclopedia/borradores.py` toma lo más consultado (`-n 3` por
+   defecto; `--cola` para una lista copiada, `--wikidata Q12560` para una entidad puntual) y junta la capital, las
+   personas y los hechos fechados de Wikidata, el artículo de Wikipedia por secciones y los años de Cliopatria. Lo deja
+   en `data/enciclopedia/paquetes/borradores/`, marcado «sin revisar».
+3. **Se escribe la historia larga, si va a tenerla.** Cada párrafo dice con `[n]` de qué fuente sale. `validar.py
+   --borradores` rechaza una sección sin cita y una cita que no está en las referencias.
+4. **Una persona lo revisa.** En el editor, «Borradores» muestra cada elemento junto a sus fuentes. Al marcar «Revisé
+   cada dato y cada sección contra sus fuentes» y aprobarlo, pasa a un paquete con la fecha y la nota de la revisión.
+   Sin eso, una ficha extendida no pasa el validador.
 
 ## El editor
 
-Desde Ajustes → «Abrir el editor de la enciclopedia», o con «Editar esta ficha» en cualquier ficha de fuente, persona,
-hecho, lugar o región:
+Se abre desde Ajustes → «Abrir el editor de la enciclopedia», o con «Editar esta ficha» en cualquier fuente, persona,
+hecho, lugar o región.
 
-- **Formularios** para cada sección, con los campos del esquema: los años se escriben «-1274» o «1274 a. C.», las
-  listas de ids separadas por comas, y los enlaces de lectura y las eras como filas que se agregan y se quitan.
-- **Coordenadas con un clic**: «Elegir en el mapa» y el próximo clic en el mapa las pone; «Ver» lleva el mapa a ellas.
-- **Validación al guardar**: años sin año 0, coordenadas en rango, ids y referencias que existan, campos cerrados. Los
-  errores frenan el guardado; los avisos (una fuente sin lugar de escritura, por ejemplo) solo se muestran.
-- **El mismo formato**: guarda en el JSON del paquete de cada elemento, o en el que se elija para uno nuevo, sin cambiar
-  nada más del archivo. Al guardar, el mapa y las fichas se actualizan solos.
+- **Formularios** con los campos del esquema: los años se escriben «-1274» o «1274 a. C.», y las eras y los enlaces de
+  lectura son filas que se agregan y se quitan.
+- **Coordenadas con un clic**: «Elegir en el mapa» toma el próximo clic; «Ver» lleva el mapa hasta ahí.
+- **Validación al guardar**: un error frena el guardado y un aviso, como una fuente sin lugar de escritura, solo se
+  muestra.
+- **El mismo archivo**: guarda en el paquete de cada elemento sin tocar el resto, y el mapa se actualiza solo.
 
-Desde el código fuente (con Godot) escribe en los archivos del proyecto. En una versión exportada, donde los paquetes
-van dentro del ejecutable, guarda copias en la carpeta del usuario (`user://enciclopedia/`; en Windows,
-`%APPDATA%\Godot\app_userdata\TellMAP\enciclopedia\`) que tapan a los de adentro: para sumar esos cambios al proyecto,
-se mandan esos archivos. Las regiones se editan en sus datos principales, su área, sus
-eras, sus religiones, culturas e idiomas (la familia se elige entre las de `familias.json`) y su población. Las cifras
-de población de Our World in Data no se muestran ni se tocan: las escribe `tools/enciclopedia/poblacion.py`, que hay
-que volver a correr cuando cambian las estimaciones curadas (el editor lo avisa).
+Desde el código fuente, escribe en los archivos del proyecto. En una versión instalada guarda copias en
+`user://enciclopedia/` (en Windows, `%APPDATA%\Godot\app_userdata\TellMAP\enciclopedia\`), que se ven en lugar de las
+que trae la app; para sumar esos cambios al proyecto, se mandan esos archivos. Las cifras de Our World in Data no se
+editan: las escribe `poblacion.py`, que se vuelve a correr cuando cambian las estimaciones de especialistas.
 
 ## Reglas editoriales
 
-- **Nada inventado.** Si una fecha es incierta se marca `aprox` y se baja la `confianza`; si un dato no tiene fuente,
-  no se carga.
+Valen para todo lo que entra, se escriba como se escriba.
+
+- **Nada inventado.** Una fecha incierta se marca `aprox` y baja la `confianza`. Un dato sin fuente no se carga.
 - **Lo incierto se ve distinto.** Una fecha aproximada lleva «c.». De alguien sin años conocidos se da el tramo más
-  estrecho que permiten las fuentes («en algún punto entre…»); lo que conoce solo la tradición lo dice, y un hecho que
-  cuentan solo textos posteriores va marcado como de fuente débil. En las listas van en cursiva y en el mapa, con el
-  filete punteado. Una ciudad cuyo sitio no se identificó no se deja afuera: va en su ubicación estimada, con un
-  radio de incertidumbre que abarca las propuestas serias.
-- **Fuentes primarias primero**, en ediciones de dominio público o de acceso abierto cuando existan.
+  estrecho que permiten las fuentes; lo que cuenta solo la tradición, o solo textos posteriores, lo dice. Una ciudad
+  cuyo sitio no se identificó va en su ubicación estimada, con un radio que abarca las propuestas serias.
+- **Fuentes primarias primero**, en ediciones de dominio público o de acceso abierto cuando existen.
+- **Documentos antes que interpretaciones.** En lo disputado se dice primero qué muestran los documentos y después, con
+  nombre, quién lo interpreta cómo y cuál es la crítica principal. Sin adjetivos de opinión, sin propaganda de ningún
+  lado y sin tomar una historia oficial como verdad. Un fallo judicial dice el tribunal, la fecha, qué resolvió, las
+  penas y si está firme; si la persona condenada lo denuncia como persecución, se dice.
 - **Dos coordenadas por texto**: dónde y cuándo se escribió, y de qué lugar y época trata.
-- **Estimaciones con su autor y su rango.** Las cifras de autores antiguos son testimonios, no estimaciones.
-- **Más de una tradición.** Las eras de cada región usan su propia periodización; la periodización europea aparece
-  solo como referencia global y se dice que es orientativa.
+- **Estimaciones con su autor y su rango.** Las cifras de los autores antiguos son testimonios, no estimaciones.
+- **Las capas, siempre completas.** En cada región investigada, todos los años tienen era, religión, cultura e idioma.
+  Donde no hay registro, la entrada dice eso mismo; cómo, en [los huecos](huecos.md#las-capas-siempre-completas).
+- **Más de una tradición.** Las eras de cada región usan su propia periodización; la europea aparece solo como
+  referencia global.
 - **Licencias claras.** Lo que se deriva de Wikipedia hereda CC BY-SA 4.0 y se atribuye.
