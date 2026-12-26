@@ -82,10 +82,10 @@ the Chacho, and the year of the Instituto Rosas (1938 or 1941).
 Among the Celts, the death toll of Galba's massacre. In the Bronze Age, the dates of Tudhaliya I and Arnuwanda I, which
 have to agree between their activity and their death.
 
-Seven entries tell the same thing as another one and have to be merged: the Hungarian Revolution of 1956, the arrival of
-Siyaj K'ak' at Tikal, Khrushchev's secret speech, Von Neumann and Morgenstern's *Theory of Games*, Kelly's *A Guide to
-Early Irish Law*, Fraser's *The Gypsies* and Anthony's *The Horse, the Wheel, and Language*. In the Italy region, the
-“Bronce antiguo” era appears twice.
+Seven pairs of entries are left to merge: the Hungarian Revolution of 1956, the arrival of Siyaj K'ak' at Tikal,
+Khrushchev's secret speech, Von Neumann and Morgenstern's *Theory of Games*, Kelly's *A Guide to Early Irish Law*,
+Fraser's *The Gypsies* and Anthony's *The Horse, the Wheel, and Language*. In the Italy region, so are the two “Bronce
+antiguo” era entries.
 
 ## Sources without a link or a place
 
@@ -155,6 +155,11 @@ Transjordan, Arabia, the Maghreb and Cyprus.
 In Buenos Aires, London, Paris and Rome there are hundreds of people and sources on the same point, and the map shows
 them in a list. Where it's known for certain, people can go to their university or newspaper, and sources, to the place
 where they were written.
+
+### The Columbus monument in Buenos Aires
+
+It's on the map where it was inaugurated, behind the Casa Rosada. Today it stands on the Costanera Norte, across from
+the Aeroparque: its current location is missing.
 
 ### Pleiades
 

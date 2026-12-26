@@ -117,4 +117,8 @@ They apply to everything that goes in, however it's written.
   and a language. Where there's no record, the entry says just that; how, in [the gaps](gaps.md#layers-always-complete).
 - **More than one tradition.** Each region's eras use its own periodization; the European one appears only as a global
   reference.
+- **A single chronology per region** for ancient dates that are in dispute, so that a country's kings and events don't
+  contradict each other. Egypt follows Shaw (2000); Mesopotamia, the middle chronology, and Assyria, the eponym list;
+  the Hittite 13th century, Bryce; Israel and Judah, Thiele, anchored in the Assyrian synchronisms. Where there are no
+  texts, the dates come from calibrated radiocarbon.
 - **Clear licenses.** Whatever derives from Wikipedia inherits CC BY-SA 4.0 and is attributed.

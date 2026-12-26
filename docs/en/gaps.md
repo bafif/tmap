@@ -70,9 +70,9 @@ The first online run can take half an hour, because QLever slows down back-to-ba
 (`serie:Q12969145:Q254041`). Once filled, it disappears on its own. If it isn't going to be filled, it's recorded in
 [`decisiones.json`](../../tools/enciclopedia/huecos/decisiones.json) with its reason:
 
-    python3 tools/enciclopedia/huecos.py decidir <key> descartado "not on topic: …" python3 tools/enciclopedia/huecos.py
-    decidir <key> sin-datos "no source gives the date" python3 tools/enciclopedia/huecos.py decidir --archivo
-    decisiones.json   # [{"clave", "decision", "motivo"}]
+    python3 tools/enciclopedia/huecos.py decidir <key> descartado "not on topic: …"
+    python3 tools/enciclopedia/huecos.py decidir <key> sin-datos "no source gives the date"
+    python3 tools/enciclopedia/huecos.py decidir --archivo decisiones.json   # [{"clave", "decision", "motivo"}]
 
 A decision also applies to the keys that start with it: `serie:Q123` discards the whole series and
 `candidato:<package>:personas`, every person candidate in a package.
@@ -119,3 +119,5 @@ The usual [editorial rules](encyclopedia.md#editorial-rules) apply. When filling
   region with layers covers the one that contains it. Before adding an entry, check what it's going to paint.
 - **The same mold.** A gap is filled like its neighbors: if the package has one event per presidency, the missing one
   gets its own.
+- **Extra finds aren't lost.** If they fall inside the scope, they go in; if they fall outside, they're noted in
+  [what's left](encyclopedia-todo.md).

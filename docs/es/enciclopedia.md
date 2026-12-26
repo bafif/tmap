@@ -114,4 +114,8 @@ Valen para todo lo que entra, se escriba como se escriba.
   Donde no hay registro, la entrada dice eso mismo; cómo, en [los huecos](huecos.md#las-capas-siempre-completas).
 - **Más de una tradición.** Las eras de cada región usan su propia periodización; la europea aparece solo como
   referencia global.
+- **Una sola cronología por región** en las fechas antiguas que se discuten, para que los reyes y los hechos de un país
+  no se contradigan. Egipto sigue a Shaw (2000); Mesopotamia, la cronología media, y Asiria, la lista de epónimos; el
+  siglo XIII hitita, a Bryce; Israel y Judá, a Thiele, anclado en las sincronías asirias. Donde no hay textos, las
+  fechas son de radiocarbono calibrado.
 - **Licencias claras.** Lo que se deriva de Wikipedia hereda CC BY-SA 4.0 y se atribuye.

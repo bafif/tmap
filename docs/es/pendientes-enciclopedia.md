@@ -82,10 +82,10 @@ año del Instituto Rosas (1938 o 1941).
 Entre los celtas, la cifra de muertos de la matanza de Galba. En el Bronce, las fechas de Tudhaliya I y Arnuwanda I, que
 tienen que ser coherentes entre su actividad y su muerte.
 
-Siete fichas cuentan lo mismo que otra y hay que unirlas: la Revolución húngara de 1956, la llegada de Siyaj K'ak' a
-Tikal, el discurso secreto de Jruschov, la *Teoría de juegos* de Von Neumann y Morgenstern, *A Guide to Early Irish Law*
-de Kelly, *The Gypsies* de Fraser y *The Horse, the Wheel, and Language* de Anthony. En la región Italia, la era «Bronce
-antiguo» está dos veces.
+Quedan siete pares de fichas para unir: la Revolución húngara de 1956, la llegada de Siyaj K'ak' a Tikal, el discurso
+secreto de Jruschov, la *Teoría de juegos* de Von Neumann y Morgenstern, *A Guide to Early Irish Law* de Kelly, *The
+Gypsies* de Fraser y *The Horse, the Wheel, and Language* de Anthony. En la región Italia, también las dos entradas de
+la era «Bronce antiguo».
 
 ## Fuentes sin enlace o sin lugar
 
@@ -155,6 +155,11 @@ Chipre.
 En Buenos Aires, Londres, París y Roma hay cientos de personas y fuentes en un mismo punto, y el mapa las muestra en una
 lista. Donde se sepa con seguridad, las personas pueden ir a su universidad o su diario, y las fuentes, al lugar donde
 se escribieron.
+
+### El monumento a Colón de Buenos Aires
+
+Está en el mapa donde se inauguró, detrás de la Casa Rosada. Hoy está en la Costanera Norte, frente al Aeroparque: falta
+su ubicación actual.
 
 ### Pleiades
 

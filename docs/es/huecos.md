@@ -69,9 +69,9 @@ La primera corrida con red puede tardar media hora, porque QLever frena los pedi
 estable (`serie:Q12969145:Q254041`). Al completarlo desaparece solo. Si no se va a completar, se anota en
 [`decisiones.json`](../../tools/enciclopedia/huecos/decisiones.json) con su motivo:
 
-    python3 tools/enciclopedia/huecos.py decidir <clave> descartado "no es del tema: …" python3
-    tools/enciclopedia/huecos.py decidir <clave> sin-datos "ninguna fuente da la fecha" python3
-    tools/enciclopedia/huecos.py decidir --archivo decisiones.json   # [{"clave", "decision", "motivo"}]
+    python3 tools/enciclopedia/huecos.py decidir <clave> descartado "no es del tema: …"
+    python3 tools/enciclopedia/huecos.py decidir <clave> sin-datos "ninguna fuente da la fecha"
+    python3 tools/enciclopedia/huecos.py decidir --archivo decisiones.json   # [{"clave", "decision", "motivo"}]
 
 Una decisión vale también para las claves que empiezan con ella: `serie:Q123` descarta la serie entera y
 `candidato:<paquete>:personas`, todos los candidatos de personas de un paquete.
@@ -119,3 +119,5 @@ Valen las [reglas editoriales](enciclopedia.md#reglas-editoriales) de siempre. A
   con capas tapa a la que la contiene. Antes de sumar una entrada se mira qué va a pintar.
 - **El mismo molde.** Un hueco se completa como sus vecinos: si el paquete tiene un hecho por presidencia, la que falta
   lleva el suyo.
+- **Lo que aparece de más no se pierde.** Si cae dentro del alcance, entra; si cae afuera, se anota en
+  [lo pendiente](pendientes-enciclopedia.md).
