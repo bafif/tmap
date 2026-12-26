@@ -23,8 +23,8 @@ Each package is a topic researched in a place and a period. Its **scope**, in
   the Wikidata sitelinks of its events, sources and people), plus the median.
 
 A gap is something that falls **inside** the scope and is **at least as notable** as what the topic already has, but
-is missing. What falls outside is not a gap but an expansion: it goes to "To do" in
-[PROGRESO.en.md](../../PROGRESO.en.md).
+is missing. What falls outside is not a gap but an expansion: it goes to
+[what's left in the encyclopedia](encyclopedia-todo.md).
 
 Scope and depth are fixed once (`huecos.py alcances --fijar` infers them from the data and the package description,
 and then they are checked by hand) and are never recomputed on their own: if every round lowered the bar, the search
@@ -144,8 +144,8 @@ When finished:
   new reading links get their Wayback Machine copy with `python3 tools/enciclopedia/enlaces.py`.
 - **Test.** `validar.py`, `cobertura.py --comprobar`, `tools/godot/tmap.py prueba` and `prueba --idioma en`, and
   `tmap.py registros --errores`.
-- **Record.** In PROGRESO.md and PROGRESO.en.md, what was done; under "To do", what was left `sin-datos` and is worth
-  looking for again, and whatever turned up outside the scope.
+- **Record.** In [the versions](versions.md), what was done; in [what's left](encyclopedia-todo.md), what ended up
+  `sin-datos` and is worth looking for again, and whatever turned up outside the scope.
 
 ## Criteria
 

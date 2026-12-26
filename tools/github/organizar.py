@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Organiza el repo de TellMAP en GitHub con gh: datos del repo, etiquetas, versiones (milestones), un issue por cada
-tarea pendiente de PROGRESO.md, el tablero del proyecto, GitHub Pages, la seguridad gratuita y la release 0.1.
+tarea de ROADMAP.md, el tablero del proyecto, GitHub Pages y la seguridad gratuita.
 
 Uso:  python3 tools/github/organizar.py              muestra lo que haría, sin tocar nada
       python3 tools/github/organizar.py --aplicar    lo hace
@@ -8,7 +8,7 @@ Uso:  python3 tools/github/organizar.py              muestra lo que haría, sin 
 Necesita gh con sesión iniciada en la cuenta dueña del repo y permiso para proyectos:
       gh auth login        (una vez)
       gh auth refresh -s project
-Se puede correr de nuevo cuando cambie PROGRESO.md: crea los issues que faltan y cierra los que creó para una tarea que
+Se puede correr de nuevo cuando cambie ROADMAP.md: crea los issues que faltan y cierra los que creó para una tarea que
 ya no está pendiente (se reconocen por el título y por el final del texto). Los que abrió otra persona no se tocan.
 """
 
@@ -29,8 +29,9 @@ APLICAR = "--aplicar" in sys.argv
 
 DESCRIPCION = ("Recorré la historia del mundo en un mapa, con las fuentes a mano. · "
                "Walk through world history on a map, sources at hand.")
-# Con esto termina el texto de cada issue que crea este programa.
-ORIGEN = "Viene de [PROGRESO.md]"
+# Con esto termina el texto de cada issue que crea este programa; los primeros nombran el archivo como se llamaba antes.
+ORIGEN = "Viene de [ROADMAP.md]"
+ORIGENES = (ORIGEN, "Viene de [PROGRESO.md]")
 TEMAS = ["history", "historia", "atlas", "map", "historical-maps", "godot", "godot4", "gdscript", "education",
          "primary-sources", "encyclopedia", "open-data", "digital-humanities"]
 
@@ -53,21 +54,19 @@ ETIQUETAS = {
 VERSIONES = {
     "0.2": "Que todo lo que se ve se pueda tocar; mapa nítido de cerca; ejecutables",
     "0.3": "Enciclopedia progresiva: editor, Wikipedia y Wikidata, revisión",
-    "0.4": "Datos abiertos a escala: Pleiades, Wikidata, HYDE, vasallaje",
+    "0.4": "Datos abiertos a escala: Pleiades, Wikidata, HYDE, estados dependientes",
     "0.5": "Movimiento: migraciones, rutas, campañas y difusión animadas",
     "0.6": "Vista 3D con relieve, agua y efectos",
     "1.0": "Versiones descargables y web, guía para sumar paquetes, revisión por especialistas",
 }
 
-# Bloque de PROGRESO.md → etiquetas de sus issues
-ETIQUETAS_BLOQUE = [
-    ("Ahora", ["mejora", "área: interfaz", "prioridad alta"]),
-    ("Mapa, rendimiento", ["mejora", "área: mapa"]),
-    ("Enciclopedia progresiva", ["datos", "área: enciclopedia"]),
-    ("Datos abiertos", ["datos", "área: enciclopedia"]),
-    ("Movimiento", ["mejora", "área: mapa"]),
-    ("Vista 3D", ["mejora", "área: 3D"]),
-    ("Versión 1.0", ["mejora"]),
+# Bloque de ROADMAP.md → etiquetas de sus issues y versión, cuando el título del bloque no la dice entre paréntesis
+BLOQUES = [
+    ("La próxima versión", ["mejora", "prioridad alta"], "0.3"),
+    ("Cerrar la 0.3", ["mejora", "prioridad alta"], "0.3"),
+    ("La enciclopedia", ["datos", "área: enciclopedia"], ""),
+    ("Datos abiertos", ["datos", "área: enciclopedia"], ""),
+    ("Más adelante", ["mejora"], ""),
 ]
 
 
@@ -83,39 +82,32 @@ def gh(*args: str, leer: bool = False, entrada: str | None = None) -> str:
 
 
 def tareas_pendientes() -> list[dict]:
-    """Lee «Por hacer» de PROGRESO.md: cada «- [ ]» con sus líneas de continuación es una tarea."""
-    texto = (RAIZ / "PROGRESO.md").read_text(encoding="utf-8")
-    texto = texto.split("\n## Hecho", 1)[0]
+    """Lee ROADMAP.md: cada «- [ ]» con sus líneas de continuación es una tarea, y su primera oración, el título."""
     tareas, actual, bloque, version, etiquetas = [], None, "", "", []
-    for linea in texto.splitlines():
-        if linea.startswith("### "):
-            bloque = linea[4:].strip()
-            m = re.search(r"\((\d\.\d)\)|Versión (\d\.\d)", bloque)
-            version = (m.group(1) or m.group(2)) if m else ""
-            etiquetas = next((e for clave, e in ETIQUETAS_BLOQUE if bloque.startswith(clave)), ["mejora"])
-            actual = None
-        elif linea.startswith("Datos que necesita"):
-            etiquetas = ["datos", "área: enciclopedia", "prioridad alta"]
+    for linea in (RAIZ / "ROADMAP.md").read_text(encoding="utf-8").splitlines():
+        if linea.startswith("## "):
+            bloque = linea[3:].strip()
+            etiquetas, version = next(((e, v) for clave, e, v in BLOQUES if bloque.startswith(clave)), (["mejora"], ""))
             actual = None
         elif linea.startswith("- [ ] "):
             actual = {"texto": linea[6:].strip(), "bloque": bloque, "version": version, "etiquetas": list(etiquetas)}
             tareas.append(actual)
         elif actual and linea.startswith("  "):
-            actual["texto"] += ("\n" if linea.lstrip().startswith("- ") else " ") + linea.strip()
+            actual["texto"] += " " + linea.strip()
         elif not linea.strip():
             actual = None
     for t in tareas:
-        m = re.match(r"\*\*(.+?)\*\*", t["texto"])
-        titulo = m.group(1) if m else re.split(r"(?<=[a-záéíóú)])[.:](\s|$)", t["texto"])[0]
-        t["titulo"] = titulo.strip().rstrip(".")[:90]
+        t["titulo"] = re.split(r"[.:](?:\s|$)", t["texto"])[0].strip()[:90]
+        m = re.search(r"\((\d\.\d)\)", t["titulo"]) or re.search(r"\((\d\.\d)\)", t["bloque"])
+        t["version"] = m.group(1) if m else t["version"]
         t["cuerpo"] = (t["texto"] + f"\n\n---\n{ORIGEN}(https://github.com/{REPO}/blob/main/"
-                       f"PROGRESO.md), bloque «{t['bloque']}».")
+                       f"ROADMAP.md), bloque «{t['bloque']}».")
     return tareas
 
 
 def terminados(abiertos: list[dict], pendientes: set[str]) -> list[dict]:
-    """Los issues abiertos que creó este programa y cuya tarea ya no está en «Por hacer»."""
-    return [i for i in abiertos if ORIGEN in (i.get("body") or "") and i["title"] not in pendientes]
+    """Los issues abiertos que creó este programa y cuya tarea ya no está en ROADMAP.md."""
+    return [i for i in abiertos if any(o in (i.get("body") or "") for o in ORIGENES) and i["title"] not in pendientes]
 
 
 def main() -> int:
@@ -139,7 +131,7 @@ def main() -> int:
         if v not in existentes:
             gh("api", f"repos/{REPO}/milestones", "-f", f"title={v}", "-f", f"description={desc}")
 
-    print("\n4. Issues desde PROGRESO.md")
+    print("\n4. Issues desde ROADMAP.md")
     ya = {i["title"]: i["url"] for i in json.loads(gh("issue", "list", "--repo", REPO, "--state", "all", "--limit",
                                                        "500", "--json", "title,url", leer=True) or "[]")}
     urls = []
@@ -149,7 +141,7 @@ def main() -> int:
     for i in terminados(abiertos, {t["titulo"] for t in tareas}):
         print(f"  - cierra #{i['number']} {i['title']}")
         gh("issue", "close", str(i["number"]), "--repo", REPO, "--comment",
-           "Ya no está en lo pendiente de PROGRESO.md: lo hecho está ahí, por versión.")
+           "Ya no está en ROADMAP.md: lo hecho está en docs/es/versiones.md, por versión.")
     for t in tareas:
         if t["titulo"] in ya:
             urls.append(ya[t["titulo"]])
@@ -187,16 +179,6 @@ def main() -> int:
     gh("api", "-X", "PATCH", f"repos/{REPO}", "--input", "-", entrada=json.dumps({"security_and_analysis": {
         "secret_scanning": {"status": "enabled"}, "secret_scanning_push_protection": {"status": "enabled"}}}))
     gh("api", "-X", "PATCH", f"repos/{REPO}/code-scanning/default-setup", "-f", "state=configured")
-
-    print("\n8. Release 0.1")
-    if gh("release", "view", "v0.1.0", "--repo", REPO, leer=True):
-        print("  Ya existe.")
-    else:
-        notas = ("Primera versión que funciona de punta a punta: mapa 2D con fronteras de 3400 a. C. a 2024, línea de "
-                 "tiempo, panel con fuentes y Wikipedia, enciclopedia piloto del antiguo Egipto, tres temas visuales. "
-                 f"Detalle en [PROGRESO.md](https://github.com/{REPO}/blob/main/PROGRESO.md).")
-        gh("release", "create", "v0.1.0", "--repo", REPO, "--target", "main", "--title", "TellMAP 0.1",
-           "--notes", notas)
 
     print("\nA mano en la web (GitHub no lo deja hacer por gh):")
     print("  - Settings → General → Social preview: subir docs/img/social.jpg")

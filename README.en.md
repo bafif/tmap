@@ -91,7 +91,7 @@ F1 opens the help with every shortcut. On a touchscreen, one finger moves the ma
   over almost all the land. What's covered and what's missing is in
   [the coverage report](docs/en/coverage.md).
 - **What's next:** people from Wikidata and population grids, animated migrations and routes, a 3D view and a browser
-  version. The details are in [the progress page](PROGRESO.en.md).
+  version. The details are in [the roadmap](ROADMAP.en.md).
 
 ## More documentation
 
@@ -104,7 +104,7 @@ F1 opens the help with every shortcut. On a touchscreen, one finger moves the ma
 - [Data and licenses](docs/en/data.md): where each piece of data comes from, how it's processed and its license.
 - [Plan](docs/en/plan.md): how the map is built, the technical decisions and the roadmap.
 - [Storage and downloads](docs/en/storage.md): how much each thing weighs and how the app will fetch the bulk data.
-- [Progress](PROGRESO.en.md): what's left and the milestones of each version.
+- [Roadmap](ROADMAP.en.md) and [versions](docs/en/versions.md): what's coming and what each one brought.
 - [How to work on TellMAP](docs/en/contributing.md): conventions, tests and [the bridge](tools/godot/README.en.md) to
   drive the app from the terminal.
 - [Data pipeline](tools/pipeline/README.en.md): how the map and the borders are generated.

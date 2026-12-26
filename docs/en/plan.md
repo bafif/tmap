@@ -112,7 +112,8 @@ not Google Drive) are in [Storage and downloads](storage.md).
 
 ## Roadmap
 
-What's left of each step and the milestones of each version are in [the progress page](../../PROGRESO.en.md).
+What's left of each step and the milestones of each version are in [the roadmap](../../ROADMAP.en.md) and in
+[the versions](versions.md).
 
 | Phase | What it includes | Status |
 |---|---|---|

@@ -5,7 +5,7 @@ Gracias por el interés. Para avisar de un error, proponer una idea o sumar una 
 están las [discusiones](https://github.com/bafif/tmap/discussions).
 
 Para tocar el código, la guía está en [docs/es/contribuir.md](../docs/es/contribuir.md): convenciones, cómo probar y
-cómo ver los cambios. Lo hecho y lo que falta está en [PROGRESO.md](../PROGRESO.md) y en el tablero del proyecto.
+cómo ver los cambios. Lo que viene está en [la hoja de ruta](../ROADMAP.md).
 
 ---
 
@@ -14,5 +14,4 @@ Thanks for your interest. To report a bug, suggest an idea or add a source, open
 For questions and conversation, there are the [discussions](https://github.com/bafif/tmap/discussions).
 
 To work on the code, the guide is in [docs/en/contributing.md](../docs/en/contributing.md): conventions, how to test
-and how to see your changes. What's done and what's left is in [PROGRESO.en.md](../PROGRESO.en.md) and on the project
-board.
+and how to see your changes. What's coming is in [the roadmap](../ROADMAP.en.md).

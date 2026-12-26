@@ -23,7 +23,7 @@ Cada paquete es un tema investigado en un lugar y una época. Su **alcance**, en
   de los sitelinks de Wikidata de sus hechos, fuentes y personas), y la mediana.
 
 Un hueco es algo que cae **adentro** del alcance y es **al menos tan notable** como lo que el tema ya tiene, pero
-falta. Lo que cae afuera no es un hueco sino una ampliación: va a «Por hacer» de [PROGRESO.md](../../PROGRESO.md).
+falta. Lo que cae afuera no es un hueco sino una ampliación: va a [lo pendiente de la enciclopedia](pendientes-enciclopedia.md).
 
 El alcance y la profundidad se fijan una vez (`huecos.py alcances --fijar`, que los infiere de los datos y de la
 descripción del paquete, y después se revisan a mano) y no se recalculan solos: si cada ronda bajara la vara, la
@@ -144,8 +144,8 @@ Al terminar:
   los enlaces de lectura nuevos reciben su copia en la Wayback Machine con `python3 tools/enciclopedia/enlaces.py`.
 - **Probar.** `validar.py`, `cobertura.py --comprobar`, `tools/godot/tmap.py prueba` y `prueba --idioma en`, y
   `tmap.py registros --errores`.
-- **Anotar.** En PROGRESO.md y PROGRESO.en.md, lo hecho; en «Por hacer», lo que quedó `sin-datos` y vale la pena
-  volver a buscar, y lo de fuera del alcance que apareció.
+- **Anotar.** En [las versiones](versiones.md), lo hecho; en [lo pendiente](pendientes-enciclopedia.md), lo que quedó
+  `sin-datos` y vale la pena volver a buscar, y lo de fuera del alcance que apareció.
 
 ## Criterio
 

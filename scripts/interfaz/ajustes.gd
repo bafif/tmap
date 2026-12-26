@@ -90,7 +90,7 @@ func _construir() -> void:
 		b.button_pressed = Estado.ajustes["vista"] == v[0]
 		b.focus_mode = Control.FOCUS_ALL
 		if not v[2]:
-			b.tooltip_text = tr("La vista 3D con relieve, agua y efectos está planificada en docs/es/plan.md.")
+			b.tooltip_text = tr("La vista 3D con relieve, agua y efectos está en la hoja de ruta (ROADMAP.md).")
 		vista.add_child(b)
 
 	# Calidad

@@ -26,7 +26,8 @@ Guía corta para colaborar con el código. Qué es el proyecto y cómo está hec
 
 - `tools/godot/tmap.py revisar`: compila todos los scripts.
 - `tools/godot/tmap.py prueba`: la prueba automática completa. Con `--parte fichas`, `--parte editor` o
-  `--parte interfaz` corre solo ese tramo, como lo hace el CI.
+  `--parte interfaz` corre solo ese tramo, como lo hace el CI. El CI usa Godot 4.7.2; con otra versión pueden fallar
+  dos comprobaciones de gestos táctiles que no tienen que ver con tu cambio.
 - `tools/godot/tmap.py lanzar`: abre la app con el puente (sin monitor usa `cage`). Después se usan `anio`, `ir`,
   `seleccionar`, `pestana`, `captura`, `eval`, `errores`, `shader`, `recargar`, `clic` y los demás comandos
   (`ayuda`). Al terminar, `cerrar`.
@@ -69,13 +70,14 @@ Guía corta para colaborar con el código. Qué es el proyecto y cómo está hec
   falta su par o si un enlace relativo apunta a un archivo que no existe. Si se cambia uno, se cambia el otro en el
   mismo commit.
 
-## Progreso
+## Hoja de ruta
 
-- Lo que queda pendiente va en «Por hacer» de [PROGRESO.md](../../PROGRESO.md), en su bloque y en orden de
-  prioridad, con un título en negrita: `tools/github/organizar.py` crea un issue por cada uno y lo reconoce por ese
-  título, así que no se cambia.
-- Lo terminado sale de «Por hacer». Si es un hito, va a «Hecho», en la versión que lo trae (o en «La enciclopedia» si
-  es contenido): qué se decidió y por qué, en una o dos frases, en presente y sin fecha ni relato de cómo se hizo.
+- Lo que falta de la app va en [ROADMAP.md](../../ROADMAP.md), en su bloque y en orden de prioridad. La primera oración
+  de cada tarea es su título: `tools/github/organizar.py` crea con él un issue y lo reconoce después, así que no se
+  cambia.
+- Lo que falta cargar va en [lo pendiente de la enciclopedia](pendientes-enciclopedia.md).
+- Lo terminado sale de esas listas y pasa a «Sin publicar», en [las versiones](versiones.md): qué hace y por qué se
+  decidió así, en una o dos oraciones, en presente y sin contar cómo se hizo.
 
 ## Git
 

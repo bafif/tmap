@@ -26,7 +26,8 @@ and [the plan](plan.md). Encyclopedia format: [ESQUEMA.en.md](../../data/enciclo
 
 - `tools/godot/tmap.py revisar`: compiles all the scripts.
 - `tools/godot/tmap.py prueba`: the full automated test. With `--parte fichas`, `--parte editor` or
-  `--parte interfaz` it runs only that part, as the CI does.
+  `--parte interfaz` it runs only that part, as the CI does. The CI uses Godot 4.7.2; with another version, two touch
+  gesture checks may fail that have nothing to do with your change.
 - `tools/godot/tmap.py lanzar`: opens the app with the bridge (without a display it uses `cage`). Then you use
   `anio`, `ir`, `seleccionar`, `pestana`, `captura`, `eval`, `errores`, `shader`, `recargar`, `clic` and the other
   commands (`ayuda`). When you're done, `cerrar`.
@@ -70,14 +71,14 @@ and [the plan](plan.md). Encyclopedia format: [ESQUEMA.en.md](../../data/enciclo
   document is missing its pair or if a relative link points to a file that doesn't exist. If you change one, change
   the other in the same commit.
 
-## Progress
+## Roadmap
 
-- Anything still pending goes under "To do" in [PROGRESO.en.md](../../PROGRESO.en.md), in its block and in priority
-  order, with a bold title: `tools/github/organizar.py` creates one issue per item and recognizes it by that title, so
-  it isn't changed. The Spanish `PROGRESO.md` is the one the script reads.
-- Finished items leave "To do". If it's a milestone, it goes under "Done", in the version that ships it (or under
-  "The encyclopedia" if it's content): what was decided and why, in one or two sentences, in the present tense and
-  without a date or an account of how it was done.
+- What's left in the app goes in [ROADMAP.en.md](../../ROADMAP.en.md), in its block and in priority order. The first
+  sentence of each task is its title: `tools/github/organizar.py` creates an issue from it and recognizes it later, so
+  it isn't changed. The script reads the Spanish `ROADMAP.md`.
+- What's left to load goes in [what's left in the encyclopedia](encyclopedia-todo.md).
+- Finished items leave those lists and move to "Unreleased", in [the versions](versions.md): what it does and why it
+  was decided that way, in one or two sentences, in the present tense and without an account of how it was done.
 
 ## Git
 

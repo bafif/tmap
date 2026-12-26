@@ -114,7 +114,8 @@ no) están en [Almacenamiento y descargas](almacenamiento.md).
 
 ## Hoja de ruta
 
-Lo que falta de cada paso y los hitos de cada versión están en [el progreso](../../PROGRESO.md).
+Lo que falta de cada paso y los hitos de cada versión están en [la hoja de ruta](../../ROADMAP.md) y en
+[las versiones](versiones.md).
 
 | Fase | Qué incluye | Estado |
 |---|---|---|
