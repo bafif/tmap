@@ -20,6 +20,7 @@ permissions:
 concurrency:
   group: actualizaciones
   cancel-in-progress: false
+  queue: max
 
 env:
   GODOT_VERSION: "4.7.2"
