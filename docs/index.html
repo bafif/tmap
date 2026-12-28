@@ -827,9 +827,11 @@ footer .marca { font-size: 1.1rem; display: inline; }
           .sort(comparar).reverse().forEach(function (v) {
             var fila = cuerpo.insertRow();
             fila.insertCell().textContent = v.slice(1);
-            celda(fila, [["Windows", archivo(v, "windows-x86_64.zip")]]);
-            celda(fila, [["Linux", archivo(v, "linux-x86_64.zip")]]);
-            celda(fila, deMac(v).map(function (m) { return [m[0], archivo(v, m[1])]; }));
+            [[["Windows", "windows-x86_64.zip"]], [["Linux", "linux-x86_64.zip"]], deMac(v)].forEach(function (c) {
+              // En la última, solo lo que ya se subió: los de macOS llegan unos minutos después.
+              celda(fila, c.filter(function (m) { return v !== d[0] || subidos.indexOf("TellMAP-" + v + "-" + m[1]) >= 0; })
+                .map(function (m) { return [m[0], archivo(v, m[1])]; }));
+            });
             celda(fila, [["GitHub ↗", REPO + "tag/" + v]]);
           });
       }).catch(function () { pedida = false; document.getElementById("versiones-error").hidden = false; });
