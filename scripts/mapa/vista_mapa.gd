@@ -4,6 +4,8 @@ extends Node2D
 ## Maneja el mouse, el teclado y la pantalla táctil sobre el mapa (lo que no atrapó la interfaz): con el dedo, arrastrar
 ## mueve, tocar elige, dos dedos acercan o alejan (y mueven) y un doble toque acerca.
 
+## El mapa se está moviendo a menos cuadros por segundo de los que hacen falta (ver Equipo).
+signal va_lento
 signal hover_cambiado(unidad: int, elemento: Dictionary, pos_pantalla: Vector2)
 
 const ZOOM_MAX := 10.0
@@ -27,6 +29,9 @@ var _arrastrando := false
 var _boton_arrastre := 0
 var _recorrido := 0.0
 var _vuelo: Tween
+var _fluidez := Equipo.Fluidez.new()
+var _camara_antes := Vector3.ZERO
+var _se_movia := false
 var _hover_unidad := 0
 var _hover_valor := -1
 ## Si el último movimiento del mouse cayó sobre el mapa y no sobre la interfaz (el panel, la línea de tiempo).
@@ -185,7 +190,18 @@ func _valor_de(u: int) -> int:
 # Cámara
 
 
+## Si la cámara se movió desde el cuadro anterior, ese cuadro cuenta para saber si el mapa va lento.
+func _medir_fluidez(delta: float) -> void:
+	var ahora := Vector3(camara.position.x, camara.position.y, camara.zoom.x)
+	var se_mueve := ahora != _camara_antes
+	_camara_antes = ahora
+	if se_mueve and _se_movia and _fluidez.anotar(delta):
+		va_lento.emit()
+	_se_movia = se_mueve
+
+
 func _process(delta: float) -> void:
+	_medir_fluidez(delta)
 	if _movimiento_sin_mapa:
 		_movimiento_sin_mapa = false
 		if _mouse_en_mapa:

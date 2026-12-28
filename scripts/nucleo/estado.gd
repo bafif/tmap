@@ -77,6 +77,10 @@ var ajustes := {
 	"mostrar_pleiades": true,
 	"mostrar_nombres": true,
 	"bienvenida_vista": false,
+	## Si ya se eligió la calidad en la bienvenida, leyendo el equipo o a mano.
+	"calidad_elegida": false,
+	## Ofrecer una calidad más baja cuando el mapa se mueve lento (ver AvisoFluidez).
+	"avisar_lento": true,
 	## Buscar y bajar actualizaciones al abrir y cada hora (solo la versión exportada: ver Actualizador).
 	"actualizar_solo": true,
 	## Después de elegir otro motor de dibujo, el que andaba antes, hasta que se confirme el nuevo (ver MotorGrafico).

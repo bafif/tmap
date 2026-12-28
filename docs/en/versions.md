@@ -10,7 +10,11 @@ encyclopedia](encyclopedia.md#whats-there-today).
 
 ## Unreleased
 
-Nothing yet.
+- The first time, the app offers to read the computer's specs and sets the graphics quality that suits it; it can also be
+  chosen by hand. What it reads stays there.
+- If the map moves slowly, it offers to lower the quality one step. It asks only once.
+- The welcome screen opens on four moments with plenty to read: Egypt in 1350 BC, Rome in 44 BC, Tenochtitlan in 1519
+  and Buenos Aires in 1810. Esc closes it.
 
 ## 0.3.7 (December 27, 2026)
 

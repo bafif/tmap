@@ -45,7 +45,7 @@ CONSTANTES: dict[str, dict[str, list[str] | list[int] | None]] = {
     "scripts/nucleo/enciclopedia.gd": {"NOMBRE_CAPA": None, "NOMBRE_PESO": None},
     "scripts/nucleo/pleiades.gd": {"NOMBRES_CATEGORIA": None},
     "scripts/interfaz/ajustes.gd": {"DESCRIPCION_CALIDAD": None, "NOMBRES_CALIDAD": None, "CREDITOS": None},
-    "scripts/interfaz/bienvenida.gd": {"TEXTO": None, "ATAJOS": [0, 1]},
+    "scripts/interfaz/bienvenida.gd": {"TEXTO": None, "ATAJOS": [0, 1], "PUERTAS": [0, 1]},
     "scripts/interfaz/panel_info.gd": {"PESTANAS": None, "NOMBRES_TIPO": None, "NOMBRES_GENERO": None,
                                        "NOMBRES_TIPO_HECHO": None, "NOMBRES_TIPO_LUGAR": None, "NOMBRES_CONFIANZA": None,
                                        "NOMBRES_TRAMO": None, "NOMBRES_PRECISION": None},

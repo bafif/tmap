@@ -2,21 +2,18 @@
 
 [English](ROADMAP.en.md)
 
-Esto es lo que viene en TellMAP, en orden. Primero, una versión chica, la 0.3.7, con todo lo que se cargó en la
-enciclopedia desde noviembre. Después se cierra la 0.3, la app de escritorio completa: probada en computadoras comunes y
+Esto es lo que viene en TellMAP, en orden. Primero, una versión chica, la 0.3.8, que mejora el primer minuto y el
+uso de todos los días. Después se cierra la 0.3, la app de escritorio completa: probada en computadoras comunes y
 con al menos una región que tenga su historia larga, escrita desde las fuentes. Recién entonces siguen los datos de a
 miles, el movimiento y la vista en 3D, que se apoyan en eso.
 
 Lo que ya salió está en [las versiones](docs/es/versiones.md). Lo que falta cargar en la enciclopedia, tema por tema,
 está en [su propia lista](docs/es/pendientes-enciclopedia.md).
 
-## La próxima versión (0.3.7)
+## La próxima versión (0.3.8)
 
-Lleva a todas las copias la Edad del Bronce y la del Hierro del mundo entero, las fronteras propias y las capas de
-religión, cultura e idioma en todos los años. El resto son mejoras de uso y de publicación.
+Son mejoras de uso y de publicación.
 
-- [ ] Publicar los datos con la prueba en tres partes. La enciclopedia creció tanto que conviene probarla por tramos, y
-      así los datos nuevos llegan solos a las copias instaladas sin esperar una versión.
 - [ ] Una sola mayoría por región y por año. Donde conviven dos religiones, culturas o idiomas mayoritarios, la región
       se parte en subregiones o se elige cuál pesa más, y `validar.py` lo exige de ahí en adelante.
 - [ ] Preguntar antes de descartar una ficha a medio editar. La cruz del editor ya pregunta; falta que también lo hagan
@@ -26,7 +23,7 @@ religión, cultura e idioma en todos los años. El resto son mejoras de uso y de
       quede siempre a la vista.
 - [ ] Fuentes y estudios que se distingan por la forma también en el mapa, como ya pasa en la línea de tiempo.
 - [ ] Exportar cada versión desde su etiqueta, y solo cuando sus pruebas terminaron bien.
-- [ ] Detalles de uso. Que Esc cierre la bienvenida y F1 no la repita, que el último año visto se guarde al cerrar, que
+- [ ] Detalles de uso. Que el último año visto se guarde al cerrar, que
       la rueda no corra la línea de tiempo cuando el acercamiento llegó al máximo y que el instalador de macOS deje la
       app anterior hasta tener lista la nueva.
 - [ ] Textos más claros en la app. Que un artículo que no existe no parezca un problema de conexión, que «Datos» hable
@@ -41,8 +38,9 @@ religión, cultura e idioma en todos los años. El resto son mejoras de uso y de
       la prueba completa), una Mac con Apple Silicon y otra con placa Radeon, una notebook con gráficos
       integrados y una pantalla táctil.
       `tools/probar-macos.sh` prueba cualquier Mac y deja un informe.
-- [ ] La primera ficha extendida. Es la historia completa de una región, por secciones, con cada párrafo citado y
-      revisada por una persona. El formato, el validador y el editor ya están.
+- [ ] La primera ficha extendida: el Río de la Plata. Es la historia completa de una región, por secciones, con cada
+      párrafo citado, escrita solo desde textos de época y estudios. La firma quien la revisa. El formato, el validador
+      y el editor ya están.
 - [ ] La Mac, a la par de los demás. Hoy ahí se actualizan solos los datos, pero la app no: cambiar el ejecutable
       invalida la firma, así que hay que bajar el `.app` entero y reemplazarlo de una vez. Falta también abrir el `.dmg`
       en una Mac; mientras tanto, el instalador por la Terminal no depende de él.

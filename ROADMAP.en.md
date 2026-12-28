@@ -2,21 +2,18 @@
 
 [Español](ROADMAP.md)
 
-This is what comes next in TellMAP, in order. First, a small release, 0.3.7, with everything added to the encyclopedia
-since November. Then 0.3 gets wrapped up, the complete desktop app: tested on ordinary computers and with at least one
+This is what comes next in TellMAP, in order. First, a small release, 0.3.8, which improves the first minute and
+everyday use. Then 0.3 gets wrapped up, the complete desktop app: tested on ordinary computers and with at least one
 region that has its long history, written from the sources. Only then come data by the thousands, movement and the 3D
 view, which build on that.
 
 What has already shipped is in [the versions](docs/en/versions.md). What's left to add to the encyclopedia, topic by
 topic, is in [its own list](docs/en/encyclopedia-todo.md).
 
-## The next release (0.3.7)
+## The next release (0.3.8)
 
-It brings every copy the Bronze and Iron Ages of the whole world, the project's own borders, and the religion, culture
-and language layers in every year. The rest is about making the app nicer to use and easier to publish.
+It makes the app nicer to use and easier to publish.
 
-- [ ] Publish the data with the test in three parts. The encyclopedia has grown so much that it's better tested in
-      stages, and that way new data reaches the installed copies on its own, without waiting for a release.
 - [ ] A single majority per region and year. Where two majority religions, cultures or languages coexist, the region is
       split into subregions or the one that weighs more is chosen, and `validar.py` requires it from then on.
 - [ ] Ask before dropping a half-edited entry. The editor's close button already asks; changing the language or the
@@ -26,7 +23,7 @@ and language layers in every year. The rest is about making the app nicer to use
       sight.
 - [ ] Sources and studies told apart by shape on the map as well, as they already are on the timeline.
 - [ ] Export each release from its tag, and only once its tests have passed.
-- [ ] Small touches. Esc closes the welcome screen and F1 doesn't open it twice, the last year viewed is saved on exit,
+- [ ] Small touches. The last year viewed is saved on exit,
       the wheel doesn't scroll the timeline once it's zoomed in all the way, and the macOS installer keeps the previous
       app until the new one is ready.
 - [ ] Clearer wording in the app. An article that doesn't exist no longer looks like a connection problem, the "Data"
@@ -41,8 +38,9 @@ and language layers in every year. The rest is about making the app nicer to use
       the full test under wine), a Mac with Apple Silicon and one with a Radeon card, a laptop with integrated
       graphics and a touchscreen.
       `tools/probar-macos.sh` tests any Mac and leaves a report.
-- [ ] The first extended entry. It's the full history of a region, by sections, with every paragraph cited and reviewed
-      by a person. The format, the validator and the editor are ready.
+- [ ] The first extended entry: the Río de la Plata. It's the full history of a region, by sections, with every paragraph
+      cited, written only from texts of the period and studies. Whoever reviews it signs it. The format, the validator
+      and the editor are ready.
 - [ ] The Mac, on a par with the rest. Today the data updates itself there but the app doesn't: changing the executable
       invalidates the signature, so the whole `.app` has to be downloaded and swapped in one go. The `.dmg` also still
       has to be opened on a Mac; in the meantime, the Terminal installer doesn't depend on it.

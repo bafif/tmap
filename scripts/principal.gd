@@ -200,7 +200,14 @@ func _captura_automatica(args: Dictionary) -> void:
 			await get_tree().process_frame
 			interfaz.editor._desliza.scroll_vertical = int(args["desplazar"])
 	if args.has("bienvenida"):
+		# --bienvenida=equipo o --bienvenida=calidad muestran la elección de la calidad gráfica de la primera vez.
+		Estado.ajustes["calidad_elegida"] = not args["bienvenida"] in ["equipo", "calidad"]
+		Estado.ajustes["bienvenida_vista"] = Estado.ajustes["calidad_elegida"]
 		interfaz.mostrar_bienvenida()
+		if args["bienvenida"] == "calidad":
+			for c in interfaz.raiz.get_children():
+				if c is Bienvenida:
+					c._mostrar_calidad(Equipo.leer())
 	if args.has("aviso_graficos"):
 		interfaz.confirmar_graficos()
 	await get_tree().create_timer(float(args.get("espera", 2.5))).timeout
@@ -498,6 +505,30 @@ func _prueba_interfaz(paso: Callable) -> void:
 		await get_tree().process_frame
 	interfaz.ajustes.cerrar()
 	paso.call("ajustes y temas")
+	_prueba_equipo()
+	for puerta in Bienvenida.PUERTAS:
+		if DatosMapa.unidad_en(Proyeccion.a_px(puerta[3], puerta[4])) <= 0:
+			push_error("[prueba] «%s», de la bienvenida, no cae en ningún lugar del mapa" % puerta[0])
+
+
+## La calidad que se propone a cada clase de equipo, y cuándo el mapa cuenta como lento.
+func _prueba_equipo() -> void:
+	for c in [["NVIDIA GeForce RTX 3060", RenderingDevice.DEVICE_TYPE_DISCRETE_GPU, 16.0, "alta"],
+			["Intel(R) UHD Graphics 620", RenderingDevice.DEVICE_TYPE_INTEGRATED_GPU, 8.0, "media"],
+			["Intel(R) HD Graphics 4000", RenderingDevice.DEVICE_TYPE_INTEGRATED_GPU, 4.0, "baja"],
+			["Apple M2", RenderingDevice.DEVICE_TYPE_INTEGRATED_GPU, 8.0, "alta"],
+			["llvmpipe", RenderingDevice.DEVICE_TYPE_CPU, 32.0, "baja"],
+			["", RenderingDevice.DEVICE_TYPE_OTHER, 0.0, "media"]]:
+		var dio := Equipo.recomendar({"placa": c[0], "tipo": c[1], "memoria_gb": c[2]})
+		if dio != c[3]:
+			push_error("[prueba] a «%s» le propone calidad %s y no %s" % [c[0], dio, c[3]])
+	for c in [[60.0, false], [15.0, true]]:
+		var f := Equipo.Fluidez.new()
+		var lento := false
+		for i in int(c[0] * 5.0):
+			lento = f.anotar(1.0 / c[0]) or lento
+		if lento != c[1]:
+			push_error("[prueba] a %d cuadros por segundo, lento da %s" % [c[0], lento])
 
 
 

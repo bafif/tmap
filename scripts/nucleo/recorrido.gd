@@ -67,7 +67,18 @@ func correr(solo := "") -> Dictionary:
 			Estado.pedir_ficha(tipo, id if tipo != "entidad" else DatosMapa.dueno(Estado.unidad_seleccionada))])
 	escenarios.append(["modo religión", func(): Estado.fijar_modo("religion")])
 	escenarios.append(["ajustes", func(): _interfaz.ajustes.abrir()])
-	escenarios.append(["ayuda", func(): _interfaz.barra.ayuda_pedida.emit()])
+	escenarios.append(["ayuda", func():
+		Estado.ajustes["bienvenida_vista"] = true
+		_interfaz.barra.ayuda_pedida.emit()])
+	for equipo in [false, true]:
+		escenarios.append(["primera vez, calidad" if equipo else "primera vez", func():
+			Estado.ajustes["bienvenida_vista"] = false
+			Estado.ajustes["calidad_elegida"] = false
+			_interfaz.mostrar_bienvenida()
+			for c in _interfaz.raiz.get_children():
+				if equipo and c is Bienvenida and not c.is_queued_for_deletion():
+					c._mostrar_calidad(Equipo.leer())])
+	escenarios.append(["aviso de que va lento", func(): _interfaz.raiz.add_child(AvisoFluidez.new())])
 	escenarios.append(["búsqueda", func(): _interfaz.barra._buscar("egip")])
 	var region_corta := "egipto"
 	for r in Enciclopedia.regiones.values():
@@ -141,7 +152,7 @@ func _preparar(escenario: Callable) -> void:
 		_interfaz._cambiar_idioma()
 		await _arbol.process_frame
 	for n in _interfaz.raiz.get_children():
-		if n is Bienvenida:
+		if n is Bienvenida or n is AvisoFluidez:
 			n.queue_free()
 	# Si un clic dejó la línea de tiempo reproduciendo, el año seguiría cambiando y reconstruyendo el panel.
 	if _interfaz.linea._reproduciendo:

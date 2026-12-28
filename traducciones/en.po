@@ -289,6 +289,26 @@ msgid_plural "Listo: tus cambios quedaron encima de lo nuevo. %d elementos cambi
 msgstr[0] "Done: your changes are now on top of what's new. %d item changed on both sides and your version was kept: %s."
 msgstr[1] "Done: your changes are now on top of what's new. %d items changed on both sides and your version was kept: %s."
 
+#: scripts/interfaz/aviso_fluidez.gd
+msgid "El mapa va lento en esta computadora. ¿Bajo la calidad gráfica a «%s»?"
+msgstr "The map is running slowly on this computer. Lower the graphics quality to \"%s\"?"
+
+#: scripts/interfaz/aviso_fluidez.gd
+msgid "Bajarla"
+msgstr "Lower it"
+
+#: scripts/interfaz/aviso_fluidez.gd
+msgid "Dejarla así"
+msgstr "Leave it as is"
+
+#: scripts/interfaz/aviso_fluidez.gd
+msgid "No se vuelve a preguntar. La calidad se cambia en Ajustes"
+msgstr "You won't be asked again. Quality can be changed in Settings"
+
+#: scripts/interfaz/aviso_fluidez.gd
+msgid "Listo. Al volver a abrir TellMAP, también las texturas van a ser más livianas."
+msgstr "Done. Next time you open TellMAP, the textures will be lighter too."
+
 #: scripts/interfaz/aviso_graficos.gd
 msgid "Se ve bien"
 msgstr "It looks fine"
@@ -446,24 +466,96 @@ msgid "esta ayuda"
 msgstr "this help"
 
 #: scripts/interfaz/bienvenida.gd
+msgid "Egipto, 1350 a. C."
+msgstr "Egypt, 1350 BC"
+
+#: scripts/interfaz/bienvenida.gd
+msgid "Akenatón cambia los dioses del imperio"
+msgstr "Akhenaten changes the empire's gods"
+
+#: scripts/interfaz/bienvenida.gd
+msgid "Roma, 44 a. C."
+msgstr "Rome, 44 BC"
+
+#: scripts/interfaz/bienvenida.gd
+msgid "César, dictador; en marzo lo matan"
+msgstr "Caesar, dictator; killed in March"
+
+#: scripts/interfaz/bienvenida.gd
+msgid "Tenochtitlan, 1519"
+msgstr "Tenochtitlan, 1519"
+
+#: scripts/interfaz/bienvenida.gd
+msgid "Cortés llega a la capital de los mexicas"
+msgstr "Cortés reaches the Mexica capital"
+
+#: scripts/interfaz/bienvenida.gd
+msgid "Buenos Aires, 1810"
+msgstr "Buenos Aires, 1810"
+
+#: scripts/interfaz/bienvenida.gd
+msgid "Mayo: la Primera Junta reemplaza al virrey"
+msgstr "May: the First Junta replaces the viceroy"
+
+#: scripts/interfaz/bienvenida.gd
 msgid "Bienvenido a TellMAP"
 msgstr "Welcome to TellMAP"
 
 #: scripts/interfaz/bienvenida.gd
-msgid "Atlas de la historia y sus fuentes"
-msgstr "An atlas of history and its sources"
+msgid "Atlas de la historia y sus fuentes en un mapa interactivo del espacio y el tiempo"
+msgstr "An atlas of history and its sources on an interactive map of space and time"
 
 #: scripts/interfaz/bienvenida.gd
-msgid "[b]Teclado[/b] (todo se puede usar sin mouse; en Ajustes también hay un tema de alto contraste y la escala de la interfaz)"
-msgstr "[b]Keyboard[/b] (everything works without a mouse; Settings also has a high-contrast theme and the interface scale)"
+msgid "Para que el mapa se mueva bien, TellMAP puede leer qué computadora tenés y elegir la calidad gráfica. Lo que lee no sale de acá."
+msgstr "To keep the map smooth, TellMAP can read your computer's specs and pick the graphics quality. What it reads stays here."
 
 #: scripts/interfaz/bienvenida.gd
-msgid "Empezar por Egipto, 1350 a. C."
-msgstr "Start with Egypt, 1350 BC"
+msgid "Leer mi computadora y ajustar"
+msgstr "Read my specs and adjust"
+
+#: scripts/interfaz/bienvenida.gd
+msgid "Elegir yo"
+msgstr "I'll choose"
+
+#: scripts/interfaz/bienvenida.gd
+msgid "Placa de video: %s"
+msgstr "Graphics card: %s"
+
+#: scripts/interfaz/bienvenida.gd
+msgid "Procesador: %s (%d núcleos)"
+msgstr "Processor: %s (%d cores)"
+
+#: scripts/interfaz/bienvenida.gd
+msgid "Memoria: %d GB"
+msgstr "Memory: %d GB"
+
+#: scripts/interfaz/bienvenida.gd
+msgid "Pantalla: %d × %d"
+msgstr "Screen: %d × %d"
+
+#: scripts/interfaz/bienvenida.gd
+msgid "Para este equipo va la calidad «%s», y ya quedó puesta. Si querés otra, elegila acá o después en Ajustes."
+msgstr "\"%s\" quality suits this computer, and it's already set. If you'd rather have another, pick it here or later in Settings."
+
+#: scripts/interfaz/bienvenida.gd
+msgid "¿Con qué calidad gráfica empezamos? Se cambia cuando quieras en Ajustes."
+msgstr "Which graphics quality do we start with? You can change it any time in Settings."
+
+#: scripts/interfaz/bienvenida.gd
+msgid "Seguir"
+msgstr "Continue"
+
+#: scripts/interfaz/bienvenida.gd
+msgid "¿Por dónde empezamos?"
+msgstr "Where do we start?"
 
 #: scripts/interfaz/bienvenida.gd
 msgid "Explorar libremente"
 msgstr "Explore freely"
+
+#: scripts/interfaz/bienvenida.gd
+msgid "[b]Teclado[/b] (todo se puede usar sin mouse; en Ajustes también hay un tema de alto contraste y la escala de la interfaz)"
+msgstr "[b]Keyboard[/b] (everything works without a mouse; Settings also has a high-contrast theme and the interface scale)"
 
 #: scripts/interfaz/editor_enciclopedia.gd scripts/interfaz/panel_info.gd
 msgid "Fuentes"
@@ -2220,6 +2312,10 @@ msgid "la versión %s que se bajó no coincide con la publicada (sha256)."
 msgstr "the downloaded version %s doesn't match the published one (sha256)."
 
 #: scripts/nucleo/actualizador.gd
+msgid "no se pudo guardar %s (%s)."
+msgstr "couldn't save %s (%s)."
+
+#: scripts/nucleo/actualizador.gd
 msgid "no se pudo reemplazar el ejecutable (%s)."
 msgstr "couldn't replace the executable (%s)."
 
@@ -2234,10 +2330,6 @@ msgstr "couldn't download %s (%s)."
 #: scripts/nucleo/actualizador.gd
 msgid "%s no coincide con lo publicado (sha256)."
 msgstr "%s doesn't match what was published (sha256)."
-
-#: scripts/nucleo/actualizador.gd
-msgid "no se pudo guardar %s (%s)."
-msgstr "couldn't save %s (%s)."
 
 #: scripts/nucleo/actualizador.gd
 msgid "se ven al volver a abrir TellMAP"

@@ -21,6 +21,7 @@ func _init(v: VistaMapa) -> void:
 func _ready() -> void:
 	_construir()
 	vista.hover_cambiado.connect(_al_hover)
+	vista.va_lento.connect(_al_ir_lento)
 	Estado.editor_pedido.connect(func(tipo: String, id: String):
 		ajustes.cerrar()
 		editor.abrir(tipo, id))
@@ -132,8 +133,19 @@ func _aviso_arriba() -> void:
 
 
 func mostrar_bienvenida() -> void:
-	var b := Bienvenida.new()
-	raiz.add_child(b)
+	if raiz.get_children().any(func(c): return c is Bienvenida and not c.is_queued_for_deletion()):
+		return
+	raiz.add_child(Bienvenida.new())
+
+
+var _aviso_lento_visto := false
+
+
+func _al_ir_lento() -> void:
+	if _aviso_lento_visto or Estado.sin_animaciones or not Estado.ajustes["avisar_lento"] or Estado.ajustes["calidad"] == "baja":
+		return
+	_aviso_lento_visto = true
+	raiz.add_child(AvisoFluidez.new())
 
 
 ## Después de cambiar el motor de dibujo: pregunta si se ve bien. Va encima de todo (también de la bienvenida): si

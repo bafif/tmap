@@ -10,7 +10,11 @@ enciclopedia](enciclopedia.md#qué-hay-hoy).
 
 ## Sin publicar
 
-Nada todavía.
+- La primera vez, la app ofrece leer qué computadora es y pone la calidad gráfica que le va; también se puede elegir a
+  mano. Lo que lee no sale de ahí.
+- Si el mapa se mueve lento, ofrece bajar la calidad un escalón. Lo pregunta una sola vez.
+- La bienvenida abre por cuatro momentos con mucho para leer: Egipto en 1350 a. C., Roma en 44 a. C., Tenochtitlan en
+  1519 y Buenos Aires en 1810. Se cierra con Esc.
 
 ## 0.3.7 (27 de diciembre de 2026)
 
