@@ -4,7 +4,7 @@
 
 # TellMAP
 
-**La historia del mundo en un mapa vivo, con sus fuentes a mano.**<br>
+**Atlas de la historia y sus fuentes en un mapa interactivo del espacio y el tiempo.**<br>
 [English](README.en.md) · [Sitio](https://bafif.github.io/tmap/) · [Instalar](#instalar) · [Cómo se usa](#cómo-se-usa)
 
 </div>

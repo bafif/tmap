@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>TellMAP · Atlas de la historia y sus fuentes</title>
-<meta name="description" content="La historia del mundo en un mapa vivo, con sus fuentes a mano: fronteras de 3400 a. C. a hoy, pensadores, hechos y los textos escritos en cada lugar y época.">
+<meta name="description" content="Atlas de la historia y sus fuentes en un mapa interactivo del espacio y el tiempo: fronteras de 3400 a. C. a hoy, pensadores, hechos y los textos escritos en cada lugar y época.">
 <meta name="theme-color" content="#1a1e24">
 <meta property="og:title" content="TellMAP · Atlas de la historia y sus fuentes">
 <meta property="og:description" content="Mové la línea de tiempo y mirá cómo se corren las fronteras, nacen las ciudades y aparecen los textos que se escribieron en cada lugar.">
@@ -179,6 +179,19 @@ header.barra.solida .regla b { opacity: .9; }
 .boton::after { content: ""; position: absolute; top: 0; bottom: 0; width: 40%; left: -60%; transform: skewX(-20deg);
   background: linear-gradient(90deg, transparent, #ffffff40, transparent); transition: left .7s var(--curva); }
 .boton:hover::after { left: 130%; }
+.mas-versiones { background: none; border: 0; padding: .8rem 0; font: inherit; font-size: 1.1rem; color: #f6efe0; cursor: pointer;
+  text-decoration: underline; text-underline-offset: .25em; text-shadow: 0 2px 14px #000; }
+.mas-versiones:hover { color: var(--titulo); }
+#versiones { color-scheme: dark; width: min(94vw, 760px); max-height: 86vh; overflow: auto; background: #1a1e24; color: #f6efe0; border: 2px solid #c9a04a;
+  padding: 1.6rem; font-size: 1.1rem; }
+#versiones::backdrop { background: #000b; }
+#versiones h2 { margin: 0 0 .8rem; font-size: 1.6rem; }
+#versiones .cerrar { float: right; min-width: 44px; min-height: 44px; background: none; border: 1px solid #c9a04a; color: inherit; font-size: 1.1rem; cursor: pointer; }
+#versiones pre { overflow-x: auto; background: #0f1216; padding: .8rem; font-size: .9rem; user-select: all; }
+#versiones .tabla { overflow-x: auto; }
+#versiones table { width: 100%; border-collapse: collapse; }
+#versiones th, #versiones td { text-align: left; padding: .6rem .7rem .6rem 0; border-bottom: 1px solid #c9a04a55; white-space: nowrap; }
+#versiones a { color: var(--titulo); }
 
 /* ───── Ornamentos de la marca: el marco doble con rombos, como en la app ───── */
 .marco { position: relative; border: 1px solid var(--borde); padding: 6px; background: var(--fondo2);
@@ -413,14 +426,15 @@ footer .marca { font-size: 1.1rem; display: inline; }
       </div>
     </div>
     <div class="texto">
-      <p class="sobretitulo entra" data-t="sobretitulo">Atlas histórico libre</p>
-      <h1 class="entra" data-t="titulo">La historia del mundo<br>en un mapa vivo</h1>
-      <p class="lema entra" data-t="lema">Mové la línea de tiempo y mirá cómo se corren las fronteras, nacen las ciudades y aparecen
+      <p class="sobretitulo entra" data-t="sobretitulo">Libre y gratis</p>
+      <h1 class="entra" data-t="titulo">Atlas de la historia<br>y sus fuentes</h1>
+      <p class="lema entra" data-t="lema">En un mapa interactivo del espacio y el tiempo. Mové la línea y mirá cómo se corren las fronteras, nacen las ciudades y aparecen
         <em>los textos que se escribieron en cada lugar</em>, de 3400 a. C. a hoy.</p>
       <div class="botones entra">
-        <a class="boton principal" href="https://github.com/bafif/tmap#instalar" data-t="probarlo" data-href-en="https://github.com/bafif/tmap/blob/main/README.en.md#install">Probarlo</a>
+        <a class="boton principal" href="https://github.com/bafif/tmap/releases/latest" data-descarga><span data-t="descargar">Descargar</span><span data-sistema></span></a>
         <a class="boton" href="https://github.com/bafif/tmap" data-t="codigo">Ver el código</a>
       </div>
+      <button type="button" class="mas-versiones entra" data-versiones data-t="versiones">Ver más versiones</button>
     </div>
     <a class="bajar" href="#biblioteca"><span data-t="bajar">Recorrer</span><i></i></a>
   </section>
@@ -567,8 +581,8 @@ footer .marca { font-size: 1.1rem; display: inline; }
       <div class="divisor revelar"><span></span></div>
       <h2 class="revelar" data-t="como">Cómo se hace</h2>
       <p class="intro revelar" style="--i:1" data-t="como_intro">Software libre (AGPL-3.0) hecho con Godot, sobre datos abiertos. La enciclopedia crece de a
-        poco, en paquetes que cualquiera puede leer y revisar, con Wikipedia y Wikidata, fichas que siempre citan sus
-        fuentes y revisión humana.</p>
+        poco, en paquetes que cualquiera puede leer y revisar, con Wikipedia y Wikidata y con fichas que siempre citan sus
+        fuentes.</p>
       <div class="datos revelar" style="--i:2">
         <a href="https://github.com/Seshat-Global-History-Databank/cliopatria">Cliopatria (CC BY 4.0)</a>
         <a href="https://www.naturalearthdata.com">Natural Earth</a>
@@ -590,7 +604,7 @@ footer .marca { font-size: 1.1rem; display: inline; }
       <div class="hoja">
         <div class="fase hecha revelar" style="--i:0"><b data-t="f1">0.1 · hecha</b><span data-t="f1s">Mapa 2D, fronteras, línea de tiempo, panel, enciclopedia piloto de Egipto</span></div>
         <div class="fase hecha revelar" style="--i:1"><b data-t="f2">0.2 · hecha</b><span data-t="f2s">Que todo se pueda tocar: religiones, culturas e idiomas con su desglose</span></div>
-        <div class="fase hecha revelar" style="--i:2"><b data-t="f3">0.3 · hecha</b><span data-t="f3s">Enciclopedia progresiva con editor, Wikipedia y revisión humana</span></div>
+        <div class="fase hecha revelar" style="--i:2"><b data-t="f3">0.3 · hecha</b><span data-t="f3s">Enciclopedia progresiva con editor y Wikipedia</span></div>
         <div class="fase ahora revelar" style="--i:3"><b data-t="f4">0.4 · 0.5 · sigue</b><span data-t="f4s">Datos abiertos a escala, migraciones y rutas animadas</span></div>
         <div class="fase revelar" style="--i:4"><b>0.6 · 1.0</b><span data-t="f5s">Vista 3D, versión web y datos revisados por especialistas</span></div>
       </div>
@@ -607,12 +621,27 @@ footer .marca { font-size: 1.1rem; display: inline; }
       <h2 class="revelar" data-t="final">Abrí el atlas</h2>
       <p class="intro revelar" style="--i:1; color: var(--suave)" data-t="final_intro">Libre, sin cuentas y sin telemetría. Para Windows, macOS y Linux.</p>
       <div class="botones revelar" style="--i:2">
-        <a class="boton principal" href="https://github.com/bafif/tmap#instalar" data-t="probarlo" data-href-en="https://github.com/bafif/tmap/blob/main/README.en.md#install">Probarlo</a>
+        <a class="boton principal" href="https://github.com/bafif/tmap/releases/latest" data-descarga><span data-t="descargar">Descargar</span><span data-sistema></span></a>
         <a class="boton" href="https://github.com/bafif/tmap/blob/main/ROADMAP.md" data-href-en="https://github.com/bafif/tmap/blob/main/ROADMAP.en.md" data-t="seguir">Seguir el progreso</a>
       </div>
+      <button type="button" class="mas-versiones" data-versiones data-t="versiones">Ver más versiones</button>
     </div>
   </section>
 </main>
+
+<dialog id="versiones" aria-labelledby="versiones-titulo">
+  <form method="dialog"><button class="cerrar" aria-label="Cerrar · Close">✕</button></form>
+  <h2 id="versiones-titulo">TellMAP</h2>
+  <p data-t="v_mac">En una Mac es más fácil pegar esto en la Terminal: elige la versión que corresponde y la abre a la primera.</p>
+  <pre tabindex="0">curl -fsSL https://raw.githubusercontent.com/bafif/tmap/main/tools/instalar-macos.sh | bash</pre>
+  <div class="tabla" tabindex="0">
+    <table>
+      <thead><tr><th data-t="v_version">Versión</th><th>Windows</th><th>Linux</th><th>macOS</th><th data-t="v_github">Ver en GitHub</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+  <p id="versiones-error" hidden data-t="v_error">No se pudo cargar la lista. Las versiones están en <a href="https://github.com/bafif/tmap/releases">GitHub</a>.</p>
+</dialog>
 
 <footer>
   <div class="contenedor">
@@ -636,14 +665,15 @@ footer .marca { font-size: 1.1rem; display: inline; }
   // se lee también sin JavaScript); el inglés, acá.
   var EN = {
     titulo_pagina: "TellMAP · An atlas of history and its sources",
-    descripcion: "World history on a living map, with its sources at hand: borders from 3400 BC to today, thinkers, events and the texts written in each place and period.",
+    descripcion: "An atlas of history and its sources on an interactive map of space and time: borders from 3400 BC to today, thinkers, events and the texts written in each place and period.",
     lema_corto: "an atlas of history and its sources",
     saltar: "click to enter",
     nav_biblioteca: "The library", nav_miradas: "The map", nav_como: "How it's made", nav_progreso: "Progress",
-    sobretitulo: "A free historical atlas",
-    titulo: "World history<br>on a living map",
-    lema: "Move the timeline and watch borders shift, cities rise and <em>the texts written in each place</em> appear, from 3400 BC to today.",
-    probarlo: "Try it", codigo: "See the code", seguir: "Follow the progress", bajar: "Explore",
+    sobretitulo: "Free and open source",
+    titulo: "An atlas of history<br>and its sources",
+    lema: "On an interactive map of space and time. Move the timeline and watch borders shift, cities rise and <em>the texts written in each place</em> appear, from 3400 BC to today.",
+    descargar: "Download", versiones: "See more versions", v_version: "Version", v_github: "See on GitHub", v_mac: "On a Mac it's easier to paste this into the Terminal: it picks the right build and opens it on the first try.", v_error: "The list couldn't be loaded. The versions are on <a href=\"https://github.com/bafif/tmap/releases\">GitHub</a>.",
+    codigo: "See the code", seguir: "Follow the progress", bajar: "Explore",
     alt_cine: "Five thousand years of borders in TellMAP: from 3000 BC to 1900, from Europe to India",
     et_biblioteca: "I · The library",
     biblioteca: "A library ordered in space and time",
@@ -687,13 +717,13 @@ footer .marca { font-size: 1.1rem; display: inline; }
     cap_temas: "The same Egypt in Marble and bronze, Illuminated parchment and Ink and brass.",
     et_como: "VI · The workshop",
     como: "How it's made",
-    como_intro: "Free software (AGPL-3.0) built with Godot, on open data. The encyclopedia grows bit by bit, in packages anyone can read and review, with Wikipedia and Wikidata, entries that always cite their sources, and human review.",
+    como_intro: "Free software (AGPL-3.0) built with Godot, on open data. The encyclopedia grows bit by bit, in packages anyone can read and review, with Wikipedia and Wikidata and with entries that always cite their sources.",
     et_progreso: "VII · The road",
     progreso: "Where it stands",
     progreso_intro: "It's in development and built in the open: every step has its issue on GitHub.",
     f1: "0.1 · done", f1s: "2D map, borders, timeline, side panel, pilot encyclopedia on Egypt",
     f2: "0.2 · done", f2s: "Everything clickable: religions, cultures and languages with their breakdown",
-    f3: "0.3 · done", f3s: "A growing encyclopedia with an editor, Wikipedia and human review",
+    f3: "0.3 · done", f3s: "A growing encyclopedia with an editor and Wikipedia",
     f4: "0.4 · 0.5 · next", f4s: "Open data at scale, animated migrations and routes",
     f5s: "3D view, web version and data reviewed by specialists",
     hecho_falta: "The roadmap", proponer: "Suggest an idea or a source",
@@ -742,6 +772,85 @@ footer .marca { font-size: 1.1rem; display: inline; }
       aplicar(b.dataset.idioma);
     });
   });
+
+  // ───── Descargas ─────
+  // El botón baja el archivo del sistema de quien mira, de la última versión. Sin JavaScript, sin conexión con la API de
+  // GitHub o en un teléfono, lleva a la página de la última versión o abre la tabla.
+  (function () {
+    var REPO = "https://github.com/bafif/tmap/releases/";
+    var API = "https://api.github.com/repos/bafif/tmap/";
+    var agente = navigator.userAgent;
+    var movil = /Android|iPhone|iPad|Mobile/i.test(agente) || (/Mac/.test(agente) && navigator.maxTouchPoints > 1);
+    var sistema = movil ? "" : /Windows/.test(agente) ? "Windows" : /Mac/.test(agente) ? "macOS" : /Linux/.test(agente) ? "Linux" : "";
+    var ventana = document.getElementById("versiones");
+    var cuerpo = ventana.querySelector("tbody");
+    var pedida = false;
+    var subidos = [];
+
+    function numeros(v) { return v.slice(1).split(".").map(Number); }
+    function comparar(a, b) {
+      var x = numeros(a), y = numeros(b);
+      for (var i = 0; i < 3; i++) if (x[i] !== y[i]) return x[i] - y[i];
+      return 0;
+    }
+    function archivo(v, final) { return REPO + "download/" + v + "/TellMAP-" + v + "-" + final; }
+    // Los archivos de macOS cambiaron de nombre: no hay hasta la 0.3.1, uno universal hasta la 0.3.5, y uno por procesador.
+    function deMac(v) {
+      if (comparar(v, "v0.3.6") >= 0) return [["Intel", "macos-x86_64.dmg"], ["Apple Silicon", "macos-arm64.dmg"]];
+      return comparar(v, "v0.3.2") >= 0 ? [["Universal", "macos-universal.zip"]] : [];
+    }
+    function celda(fila, enlaces) {
+      var td = fila.insertCell();
+      enlaces.forEach(function (e, i) {
+        if (i) td.appendChild(document.createElement("br"));
+        var a = document.createElement("a");
+        a.textContent = e[0]; a.href = e[1]; td.appendChild(a);
+      });
+      if (!enlaces.length) td.textContent = "—";
+    }
+    function pedir(ruta) {
+      return fetch(API + ruta).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); });
+    }
+    var ultima = pedir("releases/latest").then(function (r) { 
+      subidos = r.assets.map(function (x) { return x.name; });
+      return /^v\d+\.\d+\.\d+$/.test(r.tag_name) ? r.tag_name : Promise.reject();
+    });
+
+    function abrir() {
+      ventana.showModal();
+      if (pedida) return;
+      pedida = true;
+      Promise.all([ultima, pedir("git/matching-refs/tags/v")]).then(function (d) {
+        d[1].map(function (t) { return t.ref.replace("refs/tags/", ""); })
+          // Antes de la 0.3.0 no había programas para bajar; una etiqueta más nueva que la última todavía se está armando.
+          .filter(function (v) { return /^v\d+\.\d+\.\d+$/.test(v) && comparar(v, "v0.3.0") >= 0 && comparar(v, d[0]) <= 0; })
+          .sort(comparar).reverse().forEach(function (v) {
+            var fila = cuerpo.insertRow();
+            fila.insertCell().textContent = v.slice(1);
+            celda(fila, [["Windows", archivo(v, "windows-x86_64.zip")]]);
+            celda(fila, [["Linux", archivo(v, "linux-x86_64.zip")]]);
+            celda(fila, deMac(v).map(function (m) { return [m[0], archivo(v, m[1])]; }));
+            celda(fila, [["GitHub ↗", REPO + "tag/" + v]]);
+          });
+      }).catch(function () { pedida = false; document.getElementById("versiones-error").hidden = false; });
+    }
+    document.querySelectorAll("[data-versiones]").forEach(function (b) { b.addEventListener("click", abrir); });
+
+    var botones = document.querySelectorAll("[data-descarga]");
+    if (sistema) document.querySelectorAll("[data-sistema]").forEach(function (s) { s.textContent = " · " + sistema; });
+    // El navegador no dice si una Mac es Intel o Apple Silicon: ahí se elige en la tabla.
+    if (sistema === "Windows" || sistema === "Linux") {
+      ultima.then(function (v) {
+        var final = sistema.toLowerCase() + "-x86_64.zip";
+        // Recién publicada, una versión puede no tener todavía sus programas: queda el enlace a su página.
+        if (subidos.indexOf("TellMAP-" + v + "-" + final) < 0) return;
+        botones.forEach(function (b) { b.href = archivo(v, final); });
+      }).catch(function () {});
+    } else {
+      ultima.catch(function () {});
+      botones.forEach(function (b) { b.addEventListener("click", function (e) { e.preventDefault(); abrir(); }); });
+    }
+  })();
 
   // Los videos muestran la app en el idioma de la página: los ingleses están en video/en/.
   function rutaDelIdioma(url) {

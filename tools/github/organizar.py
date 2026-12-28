@@ -27,8 +27,8 @@ PAGINA = "https://bafif.github.io/tmap/"
 RAIZ = Path(__file__).resolve().parents[2]
 APLICAR = "--aplicar" in sys.argv
 
-DESCRIPCION = ("Recorré la historia del mundo en un mapa, con las fuentes a mano. · "
-               "Walk through world history on a map, sources at hand.")
+DESCRIPCION = ("Atlas de la historia y sus fuentes en un mapa interactivo del espacio y el tiempo. · "
+               "An atlas of history and its sources on an interactive map of space and time.")
 # Con esto termina el texto de cada issue que crea este programa; los primeros nombran el archivo como se llamaba antes.
 ORIGEN = "Viene de [ROADMAP.md]"
 ORIGENES = (ORIGEN, "Viene de [PROGRESO.md]")
