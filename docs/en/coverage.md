@@ -6,11 +6,11 @@
 
 ## By the numbers
 
-- **Regions:** 107 (81 top-level) in 59 packages.
+- **Regions:** 108 (81 top-level) in 59 packages.
 - **Land inside some region:** 99.6% of the map's 135.4 million km² (excluding Antarctica), measured over the map's 58,235 units.
-- **Population:** 64 regions have their own series and 43 are counted within another; 26 also have curated estimates from specialists.
-- **Layers:** 105 regions with eras and 105 with religions, cultures or languages.
-- **Items:** 4,748 sources (243 with no place of writing), 4,828 people, 5,070 events and 1,939 places.
+- **Population:** 64 regions have their own series and 44 are counted within another; 26 also have curated estimates from specialists.
+- **Layers:** 106 regions with eras and 106 with religions, cultures or languages.
+- **Items:** 4,749 sources (243 with no place of writing), 4,828 people, 5,070 events and 1,939 places.
 
 ## Population: how much of the world each period covers
 
@@ -131,6 +131,7 @@ Eras: count and period. Population: curated estimates and the countries the seri
 | Russian Far East | regiones-del-mundo | 13 (700 BC to today) | no series of its own; counted in Rus' | 13 · 10 · 10 | 9 · 4 · 0 |
 | Sahara (north) | regiones-del-mundo | 7 (9000 BC to today) | no series of its own; counted in Maghreb | 6 · 8 · 10 | 13 · 7 · 4 |
 | Siberia | regiones-del-mundo | 14 (3400 BC to today) | no series of its own; counted in Rus' | 18 · 17 · 13 | 11 · 19 · 1 |
+| Somalia, Djibouti and the Ogaden (in Ethiopia and the Horn of Africa) | regiones-del-mundo | 6 (800 to today) | no series of its own; counted in Ethiopia and the Horn of Africa | 3 · 1 · 2 | 0 · 0 · 0 |
 | South China | regiones-del-mundo | 10 (214 BC to today) | no series of its own; counted in China (Yellow River and Yangtze basins) | 11 · 5 · 7 | 5 · 11 · 0 |
 | South India (Deccan) | regiones-del-mundo | 13 (3400 BC to today) | no series of its own; counted in India (Indus and Ganges basins) | 14 · 11 · 12 | 4 · 8 · 6 |
 | Southern Africa | regiones-del-mundo | 7 (200 BC to today) | by country: ZAF, NAM, BWA, ZWE, MOZ, ZMB, MWI, LSO, SWZ | 12 · 17 · 11 | 8 · 2 · 1 |
@@ -146,8 +147,8 @@ Eras: count and period. Population: curated estimates and the countries the seri
 | Cyprus | tierra-santa | 15 (3400 BC to today) | by country: CYP | 8 · 7 · 8 | 14 · 32 · 16 |
 | Holy Land (in Levant) | tierra-santa | 26 (12500 BC to today) | curated: Censos del Mandato británico de Palestina, DellaPergola, Oficina Central de Estadística de Israel, Village Statistics del gobierno del Mandato (1–2023); by country: ISR, PSE | 20 · 14 · 16 | 258 · 259 · 101 |
 | Lebanon (in Levant) | tierra-santa | 9 (3000 BC to today) | by country: LBN | 5 · 5 · 4 | 56 · 59 · 10 |
-| Maghreb | tierra-santa | 15 (3400 BC to today) | by country: MAR, DZA, TUN, LBY, ESH | 10 · 8 · 8 | 28 · 38 · 18 |
-| Syria (in Levant) | tierra-santa | 22 (3500 BC to today) | by country: SYR | 13 · 11 · 18 | 162 · 209 · 49 |
+| Maghreb | tierra-santa | 15 (3400 BC to today) | by country: MAR, DZA, TUN, LBY, ESH | 10 · 8 · 10 | 28 · 38 · 18 |
+| Syria (in Levant) | tierra-santa | 22 (3500 BC to today) | by country: SYR | 13 · 11 · 18 | 163 · 209 · 49 |
 | Transjordan (in Levant) | tierra-santa | 11 (1200 BC to today) | by country: JOR | 4 · 4 · 3 | 22 · 24 · 23 |
 
 ## What's missing
@@ -217,6 +218,7 @@ Per-country series can't be split: these regions have no population of their own
 - Sardinia and Corsica: Sardinia is counted in Italy and Corsica in France.
 - Siberia: Part of Russia (Rus region).
 - Sicily and Malta: Per-country series don't separate Sicily from Italy.
+- Somalia, Djibouti and the Ogaden: Somalia, Djibouti and eastern Ethiopia.
 - South China: Part of China, along with Hong Kong and Macao.
 - South India (Deccan): Part of India.
 - Southeastern North America: Part of the United States.

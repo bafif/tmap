@@ -6,11 +6,11 @@
 
 ## En números
 
-- **Regiones:** 107 (81 de primer nivel) en 59 paquetes.
+- **Regiones:** 108 (81 de primer nivel) en 59 paquetes.
 - **Tierra firme dentro de alguna región:** 99,6 % de los 135,4 millones de km² del mapa (sin la Antártida), medido con las 58 235 unidades del mapa.
-- **Población:** 64 regiones tienen serie propia y 43 se cuentan dentro de otra; 26 tienen además estimaciones curadas de especialistas.
-- **Capas:** 105 regiones con eras y 105 con religiones, culturas o idiomas.
-- **Elementos:** 4748 fuentes (243 sin lugar de escritura), 4828 personas, 5070 hechos y 1939 lugares.
+- **Población:** 64 regiones tienen serie propia y 44 se cuentan dentro de otra; 26 tienen además estimaciones curadas de especialistas.
+- **Capas:** 106 regiones con eras y 106 con religiones, culturas o idiomas.
+- **Elementos:** 4749 fuentes (243 sin lugar de escritura), 4828 personas, 5070 hechos y 1939 lugares.
 
 ## Población: qué parte del mundo cubre cada época
 
@@ -128,6 +128,7 @@ Eras: cantidad y período. Población: estimaciones curadas y países que suma l
 | Polinesia | regiones-del-mundo | 5 (3400 a. C. a hoy) | por país: WSM, ASM, TON, NIU, WLF, TKL, COK, PYF, TUV | 10 · 7 · 7 | 15 · 16 · 6 |
 | Sahara (norte) | regiones-del-mundo | 7 (9000 a. C. a hoy) | sin serie propia; cuenta en Magreb | 6 · 8 · 10 | 13 · 7 · 4 |
 | Siberia | regiones-del-mundo | 14 (3400 a. C. a hoy) | sin serie propia; cuenta en Rus | 18 · 17 · 13 | 11 · 19 · 1 |
+| Somalia, Yibuti y el Ogaden (en Etiopía y el Cuerno de África) | regiones-del-mundo | 6 (800 a hoy) | sin serie propia; cuenta en Etiopía y el Cuerno de África | 3 · 1 · 2 | 0 · 0 · 0 |
 | Sri Lanka | regiones-del-mundo | 8 (3400 a. C. a hoy) | por país: LKA, MDV | 8 · 6 · 6 | 1 · 0 · 0 |
 | Sudeste asiático continental | regiones-del-mundo | 13 (3400 a. C. a hoy) | por país: MMR, THA, LAO, KHM, VNM | 17 · 20 · 14 | 22 · 24 · 9 |
 | Sudán y Sudán del Sur | regiones-del-mundo | 15 (3400 a. C. a hoy) | por país: SDN, SSD | 17 · 21 · 15 | 11 · 10 · 2 |
@@ -145,8 +146,8 @@ Eras: cantidad y período. Población: estimaciones curadas y países que suma l
 | Chipre | tierra-santa | 15 (3400 a. C. a hoy) | por país: CYP | 8 · 7 · 8 | 14 · 32 · 16 |
 | Cilicia (en Anatolia) | tierra-santa | 8 (1500 a. C. a hoy) | sin serie propia; cuenta en Anatolia | 6 · 4 · 4 | 7 · 18 · 10 |
 | Líbano (en Levante) | tierra-santa | 9 (3000 a. C. a hoy) | por país: LBN | 5 · 5 · 4 | 56 · 59 · 10 |
-| Magreb | tierra-santa | 15 (3400 a. C. a hoy) | por país: MAR, DZA, TUN, LBY, ESH | 10 · 8 · 8 | 28 · 38 · 18 |
-| Siria (en Levante) | tierra-santa | 22 (3500 a. C. a hoy) | por país: SYR | 13 · 11 · 18 | 162 · 209 · 49 |
+| Magreb | tierra-santa | 15 (3400 a. C. a hoy) | por país: MAR, DZA, TUN, LBY, ESH | 10 · 8 · 10 | 28 · 38 · 18 |
+| Siria (en Levante) | tierra-santa | 22 (3500 a. C. a hoy) | por país: SYR | 13 · 11 · 18 | 163 · 209 · 49 |
 | Tierra Santa (en Levante) | tierra-santa | 26 (12500 a. C. a hoy) | curada: Censos del Mandato británico de Palestina, DellaPergola, Oficina Central de Estadística de Israel, Village Statistics del gobierno del Mandato (1–2023); por país: ISR, PSE | 20 · 14 · 16 | 258 · 259 · 101 |
 | Transjordania (en Levante) | tierra-santa | 11 (1200 a. C. a hoy) | por país: JOR | 4 · 4 · 3 | 22 · 24 · 23 |
 
@@ -214,6 +215,7 @@ Las series por país no se pueden partir: estas regiones no tienen población pr
 - Sahara (norte): Su población se cuenta en los países del Magreb.
 - Siberia: Parte de Rusia (región Rus).
 - Sicilia y Malta: Las series por país no separan Sicilia de Italia.
+- Somalia, Yibuti y el Ogaden: Somalia, Yibuti y el este de Etiopía.
 - Subártico norteamericano: Parte de Canadá y de los Estados Unidos (Alaska).
 - Sudeste norteamericano: Parte de los Estados Unidos.
 - Sur de la India (Decán): Parte de la India.

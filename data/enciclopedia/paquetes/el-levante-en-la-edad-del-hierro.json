@@ -2456,6 +2456,35 @@
         }
       ],
       "confianza": "alta"
+    },
+    {
+      "id": "oppenheim-der-tell-halaf",
+      "titulo": "Tell Halaf: una nueva cultura en la Mesopotamia más antigua",
+      "titulo_original": "Der Tell Halaf: Eine neue Kultur im ältesten Mesopotamien",
+      "autor": "Max von Oppenheim",
+      "autor_id": null,
+      "tipo": "secundaria",
+      "genero": "arqueologia",
+      "escrita": {
+        "anio": 1931,
+        "aprox": false,
+        "lugar": "Leipzig (editorial F. A. Brockhaus)",
+        "lon": 12.3731,
+        "lat": 51.3397
+      },
+      "trata": {
+        "regiones": [
+          "siria"
+        ],
+        "desde": -1000,
+        "hasta": -800
+      },
+      "idioma_original": "Alemán",
+      "soporte": "Libro (F. A. Brockhaus)",
+      "resumen": "Relato de las excavaciones de Max von Oppenheim en Tell Halaf, la antigua Guzana, donde aparecieron el palacio de Kapara, con sus estatuas y relieves, y, debajo, la cerámica prehistórica que dio nombre a la cultura de Halaf.",
+      "por_que_importa": "Es la presentación del palacio por quien lo excavó. El museo de Berlín que guardaba las esculturas se incendió en un bombardeo de 1943.",
+      "leer": [],
+      "confianza": "media"
     }
   ],
   "personas": [
@@ -7883,7 +7912,9 @@
       "regiones": [
         "siria"
       ],
-      "fuentes": [],
+      "fuentes": [
+        "oppenheim-der-tell-halaf"
+      ],
       "wikipedia": {
         "es": "Tell Halaf",
         "en": "Tell Halaf"

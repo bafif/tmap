@@ -299,6 +299,15 @@ def main():
         anios = [x.get("anio") for x in (p.get("nacimiento"), p.get("muerte")) if isinstance(x, dict)]
         if isinstance(p.get("activo"), dict):
             anios += [p["activo"].get("desde"), p["activo"].get("hasta")]
+        act = p["activo"] if isinstance(p.get("activo"), dict) else {}
+        nace, muere = ((p.get(k) or {}).get("anio") for k in ("nacimiento", "muerte"))
+        desde, hasta = act.get("desde"), act.get("hasta")
+        for antes, despues, que in ((nace, muere, "muere antes de nacer"), (desde, hasta, "«activo» termina antes de empezar"),
+                                    (nace, hasta, "«activo» termina antes del nacimiento"),
+                                    (desde, muere, "muere antes de que empiece «activo»"),
+                                    (hasta, muere, "«activo» sigue después de la muerte")):
+            if isinstance(antes, int) and isinstance(despues, int) and antes > despues:
+                avisos.append(f"{d}: {que} ({antes} y {despues})")
         if all(a is None for a in anios) and (p.get("activo") or {}).get("tramo") != "tradicion":
             avisos.append(f"{d}: sin ningún año (no se ubica en el tiempo)")
         for o in p.get("obras", []):

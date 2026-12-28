@@ -3519,7 +3519,7 @@
       "idiomas": [
         {
           "desde": -814,
-          "hasta": null,
+          "hasta": 1400,
           "nombre": "Lenguas bereberes",
           "familia": "bereberes",
           "peso": "mayoritaria",
@@ -3541,10 +3541,11 @@
         },
         {
           "desde": 700,
-          "hasta": null,
+          "hasta": 1400,
           "nombre": "Árabe",
           "familia": "arabe",
-          "peso": "mayoritaria"
+          "peso": "importante",
+          "nota": "Llega con la conquista (647-709) a las ciudades y sus alrededores; en el campo se extiende sobre todo desde el siglo XI, con las migraciones de los Banu Hilal y los Banu Sulaym."
         },
         {
           "desde": 1830,
@@ -3576,6 +3577,22 @@
           "familia": "fenicio",
           "peso": "minoritaria",
           "nota": "Lengua de los mercaderes de las escalas de la costa, desde hacia 900 a. C. según el radiocarbono del pozo de Útica (hacia 925-900 a. C.; su cerámica, último cuarto del siglo IX). Las fuentes clásicas, que ponen Útica hacia 1100 a. C., no tienen respaldo arqueológico. Fecha estimada."
+        },
+        {
+          "desde": 1400,
+          "hasta": null,
+          "nombre": "Árabe",
+          "familia": "arabe",
+          "peso": "mayoritaria",
+          "nota": "La fecha en que pasa a ser la lengua de la mayoría es estimada: no hay censos. Las migraciones de los Banu Hilal, los Banu Sulaym y los Maqil (siglos XI y XII) lo llevaron al campo, y a comienzos del siglo XX los hablantes de bereber ya eran minoría: un 29 % en Argelia en 1906 (sin el Sahara) y entre un 40 y un 45 % en Marruecos."
+        },
+        {
+          "desde": 1400,
+          "hasta": null,
+          "nombre": "Lenguas bereberes",
+          "familia": "bereberes",
+          "peso": "importante",
+          "nota": "Siguen sobre todo en las montañas (el Rif, el Atlas, la Cabilia, el Aurés) y en el Sahara; el censo de Marruecos de 2004 cuenta un 28 % de hablantes. Son lengua oficial en Marruecos desde 2011 y en Argelia desde 2016."
         }
       ],
       "demografia": [
@@ -16591,7 +16608,7 @@
         "lon": 35.2137,
         "lat": 31.7683,
         "desde": -167,
-        "hasta": 160,
+        "hasta": -160,
         "aprox": false
       },
       "roles": [

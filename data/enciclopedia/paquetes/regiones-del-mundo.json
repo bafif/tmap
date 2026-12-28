@@ -17061,6 +17061,187 @@
       ]
     },
     {
+      "id": "somalia-y-el-ogaden",
+      "nombre": "Somalia, Yibuti y el Ogaden",
+      "padre": "cuerno-de-africa",
+      "poligono": [
+        [
+          43.35,
+          12.6
+        ],
+        [
+          43.95,
+          12.6
+        ],
+        [
+          44.0,
+          11.85
+        ],
+        [
+          44.65,
+          11.1
+        ],
+        [
+          51.45,
+          12.5
+        ],
+        [
+          52.0,
+          9.95
+        ],
+        [
+          51.5,
+          9.75
+        ],
+        [
+          48.5,
+          3.95
+        ],
+        [
+          44.15,
+          0.3
+        ],
+        [
+          42.15,
+          -2.1
+        ],
+        [
+          41.0,
+          -0.85
+        ],
+        [
+          41.0,
+          2.75
+        ],
+        [
+          41.9,
+          3.95
+        ],
+        [
+          42.0,
+          5.5
+        ],
+        [
+          42.3,
+          7.0
+        ],
+        [
+          42.0,
+          8.5
+        ],
+        [
+          41.9,
+          9.4
+        ],
+        [
+          41.6,
+          10.4
+        ],
+        [
+          41.8,
+          11.0
+        ],
+        [
+          42.4,
+          12.3
+        ]
+      ],
+      "resumen": "Las tierras bajas y las costas del este del Cuerno de África, donde vive la mayoría de los somalíes y parte de los afar. Sus puertos, como Zeila, Berbera y Mogadiscio, comerciaban con Arabia, Persia y la India, y allí se formaron sultanatos musulmanes que disputaron el este de Etiopía al reino cristiano de las tierras altas.",
+      "eras": [
+        {
+          "desde": 800,
+          "hasta": 1285,
+          "nombre": "Puertos musulmanes de la costa",
+          "resumen": "A fines del siglo IX al-Yaqubi escribe que hay musulmanes en la costa norte, donde está Zeila. En el sur, Mogadiscio crece con el comercio del océano Índico."
+        },
+        {
+          "desde": 1285,
+          "hasta": 1415,
+          "nombre": "Sultanato de Ifat",
+          "resumen": "La dinastía Walashma gobierna desde el este de Shewa hasta Zeila y pelea con los reyes salomónicos de Etiopía."
+        },
+        {
+          "desde": 1415,
+          "hasta": 1577,
+          "nombre": "Sultanato de Adal",
+          "resumen": "Sucede a Ifat en el este. Desde Harar, el imán Ahmad ibn Ibrahim invade Etiopía en el siglo XVI con ejércitos en los que combaten somalíes."
+        },
+        {
+          "desde": 1577,
+          "hasta": 1884,
+          "nombre": "Sultanatos somalíes",
+          "resumen": "Sin un poder único: en el sur gobiernan el sultanato Ajuran, hasta fines del siglo XVII, y después el de los Geledi, y en el noreste, el de los Majeerteen."
+        },
+        {
+          "desde": 1884,
+          "hasta": 1960,
+          "nombre": "Dominio colonial",
+          "resumen": "Francia, Gran Bretaña e Italia se reparten la costa, y Etiopía se queda con el Ogaden. En 1960 la Somalilandia británica y la Somalia italiana se independizan y se unen."
+        },
+        {
+          "desde": 1960,
+          "hasta": null,
+          "nombre": "Estados independientes",
+          "resumen": "Yibuti se independiza de Francia en 1977. Somalia invade el Ogaden en 1977 y pierde la guerra en 1978; su gobierno cae en 1991 y el país entra en guerra civil. Somalilandia declara su independencia ese año."
+        }
+      ],
+      "demografia": [],
+      "religiones": [
+        {
+          "desde": -980,
+          "hasta": 1200,
+          "nombre": "Cultos locales de los pueblos del Cuerno",
+          "familia": "religiones-tradicionales-africanas",
+          "peso": "mayoritaria",
+          "nota": "Sin textos propios: se infieren por la arqueología y por la etnografía posterior. La fecha final es estimada: los especialistas no coinciden en cuándo se islamizó el interior, y algunos la ponen en los siglos XI y XII y otros antes."
+        },
+        {
+          "desde": 700,
+          "hasta": 1200,
+          "nombre": "Islam sunní en los puertos",
+          "familia": "islam-sunni",
+          "peso": "importante",
+          "nota": "La mezquita de los dos mihrabs de Zeila se suele fechar en el siglo VII, y al-Yaqubi menciona musulmanes en la costa norte a fines del IX."
+        },
+        {
+          "desde": 1200,
+          "hasta": null,
+          "nombre": "Islam sunní",
+          "familia": "islam-sunni",
+          "peso": "mayoritaria",
+          "nota": "De la escuela shafií, con fuerte presencia de las cofradías sufíes. La fecha en que pasa a ser la religión de la mayoría es estimada (siglos XI y XII, o antes, según el autor). Hoy es musulmana casi toda la población de Somalia y la gran mayoría de la de Yibuti."
+        }
+      ],
+      "culturas": [
+        {
+          "desde": 1415,
+          "hasta": null,
+          "nombre": "Somalíes y afar",
+          "familia": "cusita",
+          "peso": "mayoritaria",
+          "nota": "El nombre de los somalíes aparece por primera vez en un himno de victoria del rey etíope Yeshaq (1414-1429); que vivían allí desde antes se infiere de las lenguas."
+        }
+      ],
+      "idiomas": [
+        {
+          "desde": -980,
+          "hasta": null,
+          "nombre": "Lenguas cusitas (somalí, maay, afar)",
+          "familia": "cusiticas",
+          "peso": "mayoritaria",
+          "nota": "El somalí se escribe con alfabeto latino oficial desde 1972; para épocas anteriores, la presencia cusita se infiere por el reparto de las lenguas actuales."
+        },
+        {
+          "desde": 700,
+          "hasta": null,
+          "nombre": "Árabe",
+          "familia": "arabe",
+          "peso": "minoritaria",
+          "nota": "Lengua religiosa y de comercio de la costa; hoy es oficial en Somalia y en Yibuti."
+        }
+      ]
+    },
+    {
       "id": "africa-central",
       "nombre": "África central",
       "padre": null,

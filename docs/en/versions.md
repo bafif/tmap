@@ -15,6 +15,11 @@ encyclopedia](encyclopedia.md#whats-there-today).
 - If the map moves slowly, it offers to lower the quality one step. It asks only once.
 - The welcome screen opens on four moments with plenty to read: Egypt in 1350 BC, Rome in 44 BC, Tenochtitlan in 1519
   and Buenos Aires in 1810. Esc closes it.
+- With the timeline zoomed in all the way, zooming further no longer shifts it, and moving the mouse over it costs less.
+- Somalia, Djibouti and the Ogaden are a region of their own within the Horn of Africa, because their religious history
+  is a different one: the map painted them with Ethiopian Christianity. In the Maghreb, Arabic becomes the majority
+  language around 1400, with the date marked as an estimate.
+- After downloading a new map, population data stays with the map on screen until the app restarts.
 
 ## 0.3.7 (December 27, 2026)
 

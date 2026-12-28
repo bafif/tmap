@@ -15,6 +15,11 @@ enciclopedia](enciclopedia.md#qué-hay-hoy).
 - Si el mapa se mueve lento, ofrece bajar la calidad un escalón. Lo pregunta una sola vez.
 - La bienvenida abre por cuatro momentos con mucho para leer: Egipto en 1350 a. C., Roma en 44 a. C., Tenochtitlan en
   1519 y Buenos Aires en 1810. Se cierra con Esc.
+- Con la línea de tiempo acercada al máximo, seguir acercando ya no la corre, y pasar el mouse por encima cuesta menos.
+- Somalia, Yibuti y el Ogaden son una región propia dentro del Cuerno de África, porque su historia religiosa es otra: el
+  mapa los pintaba con el cristianismo etíope. En el Magreb, el árabe pasa a ser la lengua de la mayoría hacia 1400, con
+  la fecha marcada como estimada.
+- Después de bajar un mapa nuevo, los datos de población siguen con el mapa que se está viendo hasta reiniciar.
 
 ## 0.3.7 (27 de diciembre de 2026)
 
