@@ -23,7 +23,7 @@ body:
     attributes:
       label: Versión · Version
       description: Está en Ajustes. · You can find it in Settings.
-      placeholder: "0.3.6"
+      placeholder: "0.3.7"
     validations:
       required: true
   - type: input

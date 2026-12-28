@@ -82,7 +82,7 @@ F1 opens the help with every shortcut. On a touchscreen, one finger moves the ma
 
 ## Status
 
-- **Released version:** 0.3.6.
+- **Released version:** 0.3.7.
 - **Linux:** tested with Vulkan and with OpenGL; the automatic test runs on every change.
 - **macOS:** tested on an Intel Mac. On every release, the Terminal command is also tested on two of GitHub's Macs, an
   Intel one and an Apple Silicon one, and on the latter it's checked that it draws; it still needs using on a real Apple

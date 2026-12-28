@@ -80,7 +80,7 @@ F1 abre la ayuda con todos los atajos. Con una pantalla táctil, un dedo mueve e
 
 ## Estado
 
-- **Versión publicada:** la 0.3.6.
+- **Versión publicada:** la 0.3.7.
 - **Linux:** probada con Vulkan y con OpenGL; la prueba automática corre con cada cambio.
 - **macOS:** probada en una Mac con Intel. En cada versión, el comando de la Terminal se prueba además en dos Mac de
   GitHub, una con Intel y otra con Apple Silicon, y en esta última se comprueba que dibuje; falta usarla en una Apple

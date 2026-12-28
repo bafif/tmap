@@ -10,6 +10,10 @@ enciclopedia](enciclopedia.md#qué-hay-hoy).
 
 ## Sin publicar
 
+Nada todavía.
+
+## 0.3.7 (27 de diciembre de 2026)
+
 - La Edad del Bronce y la del Hierro del resto del mundo: Europa, la estepa, Irán y el Indo, Asia oriental, Oceanía,
   África y América, y Oriente Próximo hasta la caída de Babilonia en 539 a. C.
 - Fronteras propias donde Cliopatria no llega, de las ciudades de Sumer a las polis griegas y los reinos mayas

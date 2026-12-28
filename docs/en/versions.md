@@ -10,6 +10,10 @@ encyclopedia](encyclopedia.md#whats-there-today).
 
 ## Unreleased
 
+Nothing yet.
+
+## 0.3.7 (December 27, 2026)
+
 - The Bronze and Iron Ages of the rest of the world: Europe, the steppe, Iran and the Indus, East Asia, Oceania, Africa
   and the Americas, and the Near East down to the fall of Babylon in 539 BC.
 - The project's own borders where Cliopatria doesn't reach, from the cities of Sumer to the Greek poleis and the early
