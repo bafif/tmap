@@ -37,6 +37,10 @@ var _hover_x := -1.0
 ## Marcas bajo el mouse: [{tipo, id, x}], la más cercana primero.
 var _hover_marcas: Array = []
 const RADIO_MARCA := 5.0
+## Tipo → {anios, ids}: las marcas ordenadas por año lineal, para buscar las que están bajo el mouse sin recorrer todas.
+var _indice := {}
+## Con qué carga de la enciclopedia se armó `_indice`.
+var _indice_carga := -1
 ## Hasta cuántos píxeles de la línea del año un arrastre mueve el año (con el dedo, el doble).
 const AGARRE_ANIO := 7.0
 ## Un arrastre más corto que esto todavía es un clic.
@@ -229,7 +233,10 @@ func _correr(d: float) -> void:
 
 ## Acerca (f < 1) o aleja (f > 1) el tramo visible, con el año bajo `x` fijo.
 func _acercar(f: float, x: float) -> void:
-	var centro := vista_desde + x / maxf(size.x, 1.0) * (vista_hasta - vista_desde)
+	var tramo := vista_hasta - vista_desde
+	# El tope se aplica antes de mover los extremos: si no, con el acercamiento al máximo la pista se corre.
+	f = clampf(tramo * f, TRAMO_MIN, lineal(Estado.ANIO_MAX) - lineal(Estado.ANIO_MIN)) / tramo
+	var centro := vista_desde + x / maxf(size.x, 1.0) * tramo
 	vista_desde = centro - (centro - vista_desde) * f
 	vista_hasta = centro + (vista_hasta - centro) * f
 	_ajustar_vista()
@@ -257,23 +264,43 @@ func _notification(what: int) -> void:
 ## Fuentes (franja de abajo) y hechos (rombos) que caen bajo un punto de la pista, la más cercana primero.
 func marcas_en(pos: Vector2) -> Array:
 	var y_base := size.y - 4.0
-	var tabla: Dictionary = {}
 	var tipo := ""
 	if pos.y >= y_base - 15 and pos.y <= y_base + 3:
-		tabla = Enciclopedia.fuentes
 		tipo = "fuente"
 	elif absf(pos.y - (y_base - 20)) <= 6.0:
-		tabla = Enciclopedia.hechos
 		tipo = "hecho"
 	else:
 		return []
 	var out: Array = []
-	for el in tabla.values():
-		var x := _x(int(el["_desde"]))
+	var ordenadas := _marcas_ordenadas(tipo)
+	var anios: PackedFloat64Array = ordenadas["anios"]
+	var ids: Array = ordenadas["ids"]
+	var por_px := (vista_hasta - vista_desde) / maxf(size.x, 1.0)
+	# Un píxel más de cada lado: la distancia exacta se mira abajo.
+	var i := anios.bsearch(vista_desde + (pos.x - RADIO_MARCA - 1.0) * por_px)
+	var fin := vista_desde + (pos.x + RADIO_MARCA + 1.0) * por_px
+	while i < anios.size() and anios[i] <= fin:
+		var x := (anios[i] - vista_desde) / por_px
 		if absf(x - pos.x) <= RADIO_MARCA:
-			out.append({"tipo": tipo, "id": el["id"], "x": x})
+			out.append({"tipo": tipo, "id": ids[i], "x": x})
+		i += 1
 	out.sort_custom(func(a, b): return absf(a["x"] - pos.x) < absf(b["x"] - pos.x))
 	return out
+
+
+## Las fuentes o los hechos por año lineal: {anios, ids}. Se rehace cuando la enciclopedia se vuelve a cargar.
+func _marcas_ordenadas(tipo: String) -> Dictionary:
+	if _indice_carga != Enciclopedia.cargas:
+		_indice.clear()
+		_indice_carga = Enciclopedia.cargas
+	if not _indice.has(tipo):
+		var elementos: Array = (Enciclopedia.fuentes if tipo == "fuente" else Enciclopedia.hechos).values()
+		elementos.sort_custom(func(a, b): return a["_desde"] < b["_desde"])
+		var anios := PackedFloat64Array()
+		for el in elementos:
+			anios.append(lineal(int(el["_desde"])))
+		_indice[tipo] = {"anios": anios, "ids": elementos.map(func(el): return el["id"])}
+	return _indice[tipo]
 
 
 func _get_tooltip(pos: Vector2) -> String:

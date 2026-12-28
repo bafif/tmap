@@ -687,6 +687,25 @@ func _prueba_entrada() -> void:
 	await rueda.call(q, false, false)
 	if pista.vista_hasta - pista.vista_desde >= tramo:
 		push_error("[prueba] la rueda sobre la línea de tiempo no acercó el período")
+	# Con el acercamiento al máximo, seguir acercando no corre la pista.
+	for i in 40:
+		pista._acercar(0.8, pista.size.x * 0.75)
+	desde0 = pista.vista_desde
+	pista._acercar(0.8, pista.size.x * 0.75)
+	if not is_equal_approx(pista.vista_desde, desde0):
+		push_error("[prueba] acercar la línea de tiempo al máximo la corrió (%s → %s)" % [desde0, pista.vista_desde])
+	# Las marcas bajo el mouse salen de una tabla ordenada: tienen que ser las mismas que mirando todas.
+	pista.vista_desde = PistaTiempo.lineal(-1500)
+	pista.vista_hasta = PistaTiempo.lineal(1500)
+	for k in 12:
+		var px := pista.size.x * k / 11.0
+		var todas := 0
+		for h in Enciclopedia.hechos.values():
+			if absf(pista._x(int(h["_desde"])) - px) <= PistaTiempo.RADIO_MARCA:
+				todas += 1
+		var halladas := pista.marcas_en(Vector2(px, pista.size.y - 24.0)).size()
+		if absi(halladas - todas) > 0:
+			push_error("[prueba] la línea de tiempo halló %d hechos en x = %d y hay %d" % [halladas, px, todas])
 
 	# Pantalla táctil: dos dedos que se separan acercan el mapa y no hacen clic.
 	Estado.seleccionar_lugar(0, Vector2.ZERO)

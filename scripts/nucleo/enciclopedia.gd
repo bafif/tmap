@@ -47,7 +47,12 @@ var _colores_capa := {}
 var _cache_valores := {}
 
 
+## Cuántas veces se cargó: quien guarda algo armado con los datos lo rehace cuando cambia.
+var cargas := 0
+
+
 func cargar() -> void:
+	cargas += 1
 	for sec in SECCIONES:
 		get(sec).clear()
 	familias.clear()
