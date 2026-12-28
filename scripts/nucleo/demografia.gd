@@ -21,7 +21,7 @@ static var _por_clave: Dictionary = {}
 static var _nombres_en: Dictionary = {}
 
 
-static func _cargar() -> void:
+static func cargar() -> void:
 	if _cargado:
 		return
 	_cargado = true
@@ -45,7 +45,7 @@ static func _cargar() -> void:
 
 ## Código del país actual (el de Our World in Data) que cubre la unidad, o "" si ninguno (mar, hielo, zonas en disputa).
 static func pais_de_unidad(u: int) -> String:
-	_cargar()
+	cargar()
 	if u <= 0 or u >= _pais_de_unidad.size():
 		return ""
 	var i := int(_pais_de_unidad[u])
@@ -53,7 +53,7 @@ static func pais_de_unidad(u: int) -> String:
 
 
 static func nombre(codigo: String) -> String:
-	_cargar()
+	cargar()
 	if Idioma.ingles():
 		if codigo == MUNDO:
 			return Idioma.t("Mundo")
@@ -63,13 +63,13 @@ static func nombre(codigo: String) -> String:
 
 
 static func indicador(clave: String) -> Dictionary:
-	_cargar()
+	cargar()
 	return _por_clave.get(clave, {})
 
 
 ## El último dato publicado hasta `anio`, si no tiene más de MARGEN años: {"valor", "anio"}; vacío si no hay.
 static func valor(codigo: String, clave: String, anio: int) -> Dictionary:
-	_cargar()
+	cargar()
 	var ind := indicador(clave)
 	var fila: Variant = paises.get(codigo, {}).get("series", {}).get(clave)
 	if ind.is_empty() or not fila is Array:
@@ -88,7 +88,7 @@ static func valor(codigo: String, clave: String, anio: int) -> Dictionary:
 
 ## La serie completa para GraficoSerie: [{"anio", "valor", "fuente"}].
 static func serie(codigo: String, clave: String) -> Array:
-	_cargar()
+	cargar()
 	var ind := indicador(clave)
 	var fila: Variant = paises.get(codigo, {}).get("series", {}).get(clave)
 	var out: Array = []

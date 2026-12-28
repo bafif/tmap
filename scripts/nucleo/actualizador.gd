@@ -320,6 +320,9 @@ func _actualizar_datos(datos: Dictionary) -> String:
 	if err != "":
 		return err
 	var antes := Datos.grupos.duplicate()
+	# La demografía va con las unidades del mapa cargado: se lee antes de pasar a los datos nuevos, y así sigue con las
+	# de este mapa hasta reiniciar.
+	Demografia.cargar()
 	Datos.activar(version_app())
 	var del_mapa: bool = Datos.grupos.get("mapa", "") != antes.get("mapa", "")
 	var cuando := tr("se ven al volver a abrir TellMAP") if del_mapa else tr("ya están en el mapa")
