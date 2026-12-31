@@ -96,3 +96,40 @@ jobs:
       - name: Registro de la prueba
         if: always()
         run: python3 tools/godot/tmap.py registros --errores -n 200 || true
+
+  publicar:
+    # Lo que pasa las pruebas en main se publica solo: crea la versión que sigue y llama a version.yml, que arma los
+    # programas y recién entonces la deja como la última. Una versión creada con el permiso del propio flujo no
+    # dispara el evento de version.yml, por eso se lo llama. No publica si main ya avanzó (publica lo más nuevo) ni si
+    # no cambió nada de lo que va adentro de la app.
+    needs: [revisar, probar]
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      actions: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Crear la versión que sigue y armar los programas
+        run: |
+          if [ "$(git ls-remote origin refs/heads/main | cut -f1)" != "$GITHUB_SHA" ]; then
+            echo "main ya avanzó: se publica lo más nuevo."; exit 0
+          fi
+          ultima="$(gh release view --json tagName -q .tagName)"
+          if git diff --quiet "$ultima" "$GITHUB_SHA" -- . ':!docs' ':!tools' ':!.github' ':!*.md'; then
+            echo "Desde $ultima no cambió nada de lo que va adentro de la app."; exit 0
+          fi
+          # Un intento anterior que no llegó a armarse puede haber dejado su etiqueta: se sigue desde la más alta.
+          mayor="$(git tag -l 'v[0-9]*.[0-9]*.[0-9]*' | sort -V | tail -1)"
+          etiqueta="v$(python3 tools/actualizacion/publicar.py siguiente --ultima "$mayor")"
+          { echo "Cambios desde $ultima · Changes since $ultima:"; echo
+            git log --format='- %s' "$ultima..$GITHUB_SHA"; } > notas.md
+          gh release create "$etiqueta" --latest=false --target "$GITHUB_SHA" \
+            --title "TellMAP ${etiqueta#v}" --notes-file notas.md
+          gh workflow run version.yml -f etiqueta="$etiqueta"

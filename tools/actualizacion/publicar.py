@@ -17,6 +17,13 @@
   publicar.py etiqueta-app --previo actualizacion.json
       Imprime la etiqueta de la última versión de la app publicada (vX.Y.Z).
 
+  publicar.py siguiente --ultima vX.Y.Z
+      Imprime la versión que sigue: la de project.godot si es más nueva que la última publicada y, si no, la última con
+      el tercer número más uno.
+
+  publicar.py versionar X.Y.Z
+      Pone esa versión en project.godot y en export_presets.cfg, antes de exportar.
+
 Sin dependencias: Python 3.10 o más nuevo.
 """
 
@@ -59,6 +66,30 @@ def version_app() -> str:
     if not m:
         sys.exit("project.godot no tiene config/version")
     return m.group(1)
+
+
+def siguiente(ultima: str, del_proyecto: str) -> str:
+    def numeros(v: str) -> tuple[int, ...]:
+        return tuple(int(x) for x in v.removeprefix("v").split("."))
+
+    if numeros(del_proyecto) > numeros(ultima):
+        return del_proyecto
+    a, b, c = numeros(ultima)
+    return f"{a}.{b}.{c + 1}"
+
+
+def versionar(version: str) -> None:
+    if not re.fullmatch(r"\d+\.\d+\.\d+", version):
+        sys.exit(f"«{version}» no es una versión X.Y.Z")
+    for nombre, patron, nuevo in (
+        ("project.godot", r'^config/version="[^"]*"', f'config/version="{version}"'),
+        ("export_presets.cfg", r'^(application/(?:file|product)_version)="[^"]+"', rf'\g<1>="{version}.0"'),
+    ):
+        p = RAIZ / nombre
+        texto, n = re.subn(patron, nuevo, p.read_text(encoding="utf-8"), flags=re.M)
+        if not n:
+            sys.exit(f"{nombre} no tiene dónde poner la versión")
+        p.write_text(texto, encoding="utf-8")
 
 
 def sellar(datos: Path, version: int) -> dict:
@@ -143,6 +174,10 @@ def main() -> None:
     c.add_argument("--previo", type=Path, required=True)
     e = sub.add_parser("etiqueta-app")
     e.add_argument("--previo", type=Path, required=True)
+    g = sub.add_parser("siguiente")
+    g.add_argument("--ultima", required=True)
+    v = sub.add_parser("versionar")
+    v.add_argument("version")
     a = ap.parse_args()
     datos = RAIZ / "data"
 
@@ -166,6 +201,11 @@ def main() -> None:
         si = previo is None or cambiaron(previo, datos)
         print("Los datos cambiaron respecto de lo publicado." if si else "Los datos son iguales a los publicados.")
         sys.exit(0 if si else 1)
+    elif a.orden == "siguiente":
+        print(siguiente(a.ultima, version_app()))
+    elif a.orden == "versionar":
+        versionar(a.version.removeprefix("v"))
+        print(f"Versión {version_app()}")
     elif a.orden == "etiqueta-app":
         previo = leer_previo(a.previo)
         if not previo:

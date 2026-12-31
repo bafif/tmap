@@ -38,6 +38,9 @@ jobs:
       ETIQUETA: ${{ github.event.release.tag_name || inputs.etiqueta }}
     steps:
       - uses: actions/checkout@v7
+        with:
+          # El código de la versión, y no el de main, también cuando se corre a mano.
+          ref: ${{ github.event.release.tag_name || inputs.etiqueta }}
 
       - name: Instalar Godot ${{ env.GODOT_VERSION }} y sus plantillas de exportación
         run: |
@@ -68,6 +71,9 @@ jobs:
             zip -q "$destino/macos.zip" "$dir/godot_macos_release.$arq"
           done
           "$lipo" -info "$dir/godot_macos_release.arm64" "$dir/godot_macos_release.x86_64"
+
+      - name: Poner el número de la versión
+        run: python3 tools/actualizacion/publicar.py versionar "$ETIQUETA"
 
       - name: Importar el proyecto
         run: godot --headless --path . --import || true
@@ -140,6 +146,18 @@ jobs:
           EOF
           gh release edit "$ETIQUETA" --notes-file notas.md
 
+      # Hasta acá, quien entra a descargar sigue recibiendo la anterior: nunca una versión sin sus programas.
+      - name: Dejarla como la última
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$(gh release view "$ETIQUETA" --json isPrerelease -q .isPrerelease)" = "false" ]; then
+            ultima="$(gh release view --json tagName -q .tagName)"
+            if [ "$(printf '%s\n%s\n' "$ultima" "$ETIQUETA" | sort -V | tail -1)" = "$ETIQUETA" ]; then
+              gh release edit "$ETIQUETA" --latest
+            fi
+          fi
+
       # Una versión preliminar (para probar los ejecutables) no se anuncia a las apps instaladas. Se pregunta a GitHub y
       # no al evento, para que valga también al correrlo a mano.
       - name: Publicar la actualización automática
@@ -183,6 +201,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
+          ref: ${{ github.event.release.tag_name || inputs.etiqueta }}
           sparse-checkout: tools/instalar-macos.sh
           sparse-checkout-cone-mode: false
 
