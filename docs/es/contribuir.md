@@ -76,7 +76,7 @@ dentro, en [cómo está hecho](como-esta-hecho.md). Formato de la enciclopedia: 
   de cada tarea es su título: `tools/github/organizar.py` crea con él un issue y lo reconoce después, así que no se
   cambia.
 - Lo que falta cargar va en [lo pendiente de la enciclopedia](pendientes-enciclopedia.md).
-- Lo terminado sale de esas listas y pasa a «Sin publicar», en [las versiones](versiones.md): qué hace y por qué se
+- Lo terminado sale de esas listas y pasa al primer apartado de [las versiones](versiones.md): qué hace y por qué se
   decidió así, en una o dos oraciones, en presente y sin contar cómo se hizo.
 
 ## Git

@@ -8,7 +8,9 @@ La enciclopedia va por su cuenta: los temas nuevos llegan como actualización de
 app. Por eso acá se cuentan con la primera versión que los muestra. Qué cubre cada tema está en [la
 enciclopedia](enciclopedia.md#qué-hay-hoy).
 
-## Sin publicar
+## Desde la 0.3.7
+
+Cada cambio que pasa las pruebas se publica solo, con el número que sigue.
 
 - La primera vez, la app ofrece leer qué computadora es y pone la calidad gráfica que le va; también se puede elegir a
   mano. Lo que lee no sale de ahí.

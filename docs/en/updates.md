@@ -63,9 +63,11 @@ send anything about the user: it's a request to GitHub, like opening the project
 
 ## Publishing
 
-- **An app version**: publish the `vX.Y.Z` release on GitHub, with `config/version` in
-  `project.godot` set to `X.Y.Z` (if they don't match, the workflow fails: the app would think it's outdated forever).
-  `version.yml` exports, stamps the data, uploads the `.gz` files and the new manifest.
+- **An app version**: it comes out by itself with every push to `main` that changes something that ships in the app and
+  passes the tests, so what people download is always the latest. `pruebas.yml` creates the next version (the third
+  number plus one, or the one in `config/version` in `project.godot` if it's higher) and calls `version.yml`, which
+  exports from that tag, stamps the data and uploads the programs, the `.gz` files and the new manifest. Only once the
+  programs are up does it become the latest. To raise the first or second number, change `config/version`.
 - **Data only**: just get the `data/` changes into `main`. `datos.yml` checks whether they changed compared to what's
   published, validates the encyclopedia, runs the full automated test, in parts, **with the code of the latest published app
   version** and the new data, and if it passes publishes a `datos-AAAAMMDD-HHMMSS` release and the new manifest. If

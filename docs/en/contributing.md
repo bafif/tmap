@@ -77,7 +77,7 @@ and [how it works](how-it-works.md). Encyclopedia format: [ESQUEMA.en.md](../../
   sentence of each task is its title: `tools/github/organizar.py` creates an issue from it and recognizes it later, so
   it isn't changed. The script reads the Spanish `ROADMAP.md`.
 - What's left to load goes in [what's left in the encyclopedia](encyclopedia-todo.md).
-- Finished items leave those lists and move to "Unreleased", in [the versions](versions.md): what it does and why it
+- Finished items leave those lists and move to the first section of [the versions](versions.md): what it does and why it
   was decided that way, in one or two sentences, in the present tense and without an account of how it was done.
 
 ## Git

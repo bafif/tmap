@@ -8,7 +8,9 @@ The encyclopedia moves on its own: new topics arrive as data updates, without wa
 they're listed here with the first version that shows them. What each topic covers is in [the
 encyclopedia](encyclopedia.md#whats-there-today).
 
-## Unreleased
+## Since 0.3.7
+
+Every change that passes the tests is released by itself, with the next number.
 
 - The first time, the app offers to read the computer's specs and sets the graphics quality that suits it; it can also be
   chosen by hand. What it reads stays there.

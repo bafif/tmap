@@ -22,9 +22,8 @@ Son mejoras de uso y de publicación.
 - [ ] Ajustes a mano en pantallas chicas. Con la interfaz agrandada, la barra de arriba se achica para que el botón
       quede siempre a la vista.
 - [ ] Fuentes y estudios que se distingan por la forma también en el mapa, como ya pasa en la línea de tiempo.
-- [ ] Exportar cada versión desde su etiqueta, y solo cuando sus pruebas terminaron bien.
-- [ ] Detalles de uso. Que el último año visto se guarde al cerrar, que
-      la rueda no corra la línea de tiempo cuando el acercamiento llegó al máximo y que el instalador de macOS deje la
+- [ ] Detalles de uso. Que el último año visto se guarde al cerrar, y que
+      el instalador de macOS deje la
       app anterior hasta tener lista la nueva.
 - [ ] Textos más claros en la app. Que un artículo que no existe no parezca un problema de conexión, que «Datos» hable
       del lugar y no de la unidad del mapa, que la ayuda esté en la propia app y no en un archivo del repositorio, y que

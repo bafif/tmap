@@ -22,9 +22,8 @@ It makes the app nicer to use and easier to publish.
 - [ ] Settings within reach on small screens. With an enlarged interface, the top bar shrinks so the button is always in
       sight.
 - [ ] Sources and studies told apart by shape on the map as well, as they already are on the timeline.
-- [ ] Export each release from its tag, and only once its tests have passed.
 - [ ] Small touches. The last year viewed is saved on exit,
-      the wheel doesn't scroll the timeline once it's zoomed in all the way, and the macOS installer keeps the previous
+      and the macOS installer keeps the previous
       app until the new one is ready.
 - [ ] Clearer wording in the app. An article that doesn't exist no longer looks like a connection problem, the "Data"
       tab talks about the place and not about the map unit, the help lives in the app and not in a repository file, and

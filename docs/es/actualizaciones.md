@@ -62,9 +62,11 @@ página del proyecto.
 
 ## Publicar
 
-- **Una versión de la app**: se publica la versión `vX.Y.Z` en GitHub, con `config/version` de
-  `project.godot` igual a `X.Y.Z` (si no coinciden, el workflow falla: la app se creería vieja para siempre).
-  `version.yml` exporta, sella los datos, sube los `.gz` y el manifiesto nuevo.
+- **Una versión de la app**: sale sola con cada push a `main` que cambia algo de lo que va adentro y pasa las pruebas,
+  así lo que se baja es siempre lo último. `pruebas.yml` crea la versión que sigue (el tercer número más uno, o el de
+  `config/version` de `project.godot` si es más alto) y llama a `version.yml`, que exporta desde esa etiqueta, sella los
+  datos y sube los programas, los `.gz` y el manifiesto nuevo. Recién con los programas arriba pasa a ser la última. Para
+  subir el primer o el segundo número, se cambia `config/version`.
 - **Solo datos**: alcanza con llevar los cambios de `data/` a `main`. `datos.yml` se fija si cambiaron respecto de
   lo publicado, valida la enciclopedia, corre la prueba automática completa, por partes, **con el código de la última versión
   publicada de la app** y los datos nuevos, y si pasa publica una versión `datos-AAAAMMDD-HHMMSS` y el manifiesto
